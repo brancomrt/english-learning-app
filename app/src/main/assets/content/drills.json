@@ -8928,6 +8928,1223 @@
         "'My car, which is red, is parked outside.' NOT 'My car, that is red, is parked outside.'"
       ],
       "grammar": "that - restrictions"
+    },
+    {
+      "id": 741,
+      "level": 1,
+      "lesson": 1,
+      "prompt": "Is he Charlie?",
+      "context": "Chart 1: Charlie Best",
+      "answer": "Yes, he's Charlie.",
+      "alt_answers": [
+        "Yes, he is Charlie."
+      ],
+      "grammar": "to be - affirmative (he's)"
+    },
+    {
+      "id": 742,
+      "level": 1,
+      "lesson": 1,
+      "prompt": "Is she Kate?",
+      "context": "Chart 1: Kate Best",
+      "answer": "Yes, she's Kate.",
+      "alt_answers": [
+        "Yes, she is Kate."
+      ],
+      "grammar": "to be - affirmative (she's)"
+    },
+    {
+      "id": 743,
+      "level": 1,
+      "lesson": 1,
+      "prompt": "Is he a man?",
+      "context": "Chart 1: Mr Best",
+      "answer": "Yes, he's a man.",
+      "alt_answers": [
+        "Yes, he is a man."
+      ],
+      "grammar": "man / woman / boy / girl"
+    },
+    {
+      "id": 744,
+      "level": 1,
+      "lesson": 1,
+      "prompt": "Is she a woman?",
+      "context": "Chart 1: Mrs Best",
+      "answer": "Yes, she's a woman.",
+      "alt_answers": [
+        "Yes, she is a woman."
+      ],
+      "grammar": "man / woman / boy / girl"
+    },
+    {
+      "id": 745,
+      "level": 1,
+      "lesson": 1,
+      "prompt": "Is he a boy?",
+      "context": "Chart 1: Charlie",
+      "answer": "Yes, he's a boy.",
+      "alt_answers": [
+        "Yes, he is a boy."
+      ],
+      "grammar": "man / woman / boy / girl"
+    },
+    {
+      "id": 746,
+      "level": 1,
+      "lesson": 1,
+      "prompt": "Is she a girl?",
+      "context": "Chart 1: Kate",
+      "answer": "Yes, she's a girl.",
+      "alt_answers": [
+        "Yes, she is a girl."
+      ],
+      "grammar": "man / woman / boy / girl"
+    },
+    {
+      "id": 747,
+      "level": 1,
+      "lesson": 1,
+      "prompt": "Is the pen long?",
+      "context": "Chart 2: long pen",
+      "answer": "Yes, the pen's long.",
+      "alt_answers": [
+        "Yes, the pen is long."
+      ],
+      "grammar": "long / short"
+    },
+    {
+      "id": 748,
+      "level": 1,
+      "lesson": 1,
+      "prompt": "Is the pencil short?",
+      "context": "Chart 2: short pencil",
+      "answer": "Yes, the pencil's short.",
+      "alt_answers": [
+        "Yes, the pencil is short."
+      ],
+      "grammar": "long / short"
+    },
+    {
+      "id": 749,
+      "level": 1,
+      "lesson": 1,
+      "prompt": "Is the pen short?",
+      "context": "Chart 2: long pen",
+      "answer": "No, the pen isn't short; it's long.",
+      "alt_answers": [
+        "No, the pen is not short; it is long."
+      ],
+      "grammar": "long / short - negative"
+    },
+    {
+      "id": 750,
+      "level": 1,
+      "lesson": 1,
+      "prompt": "Is the pencil long?",
+      "context": "Chart 2: short pencil",
+      "answer": "No, the pencil isn't long; it's short.",
+      "alt_answers": [
+        "No, the pencil is not long; it is short."
+      ],
+      "grammar": "long / short - negative"
+    },
+    {
+      "id": 751,
+      "level": 1,
+      "lesson": 1,
+      "prompt": "Is the dog large?",
+      "context": "Chart 3a: large black dog",
+      "answer": "Yes, the dog's large.",
+      "alt_answers": [
+        "Yes, the dog is large."
+      ],
+      "grammar": "large / small"
+    },
+    {
+      "id": 752,
+      "level": 1,
+      "lesson": 1,
+      "prompt": "Is the mouse small?",
+      "context": "Chart 3a: small brown mouse",
+      "answer": "Yes, the mouse is small.",
+      "alt_answers": [
+        "Yes, the mouse's small."
+      ],
+      "grammar": "large / small"
+    },
+    {
+      "id": 753,
+      "level": 1,
+      "lesson": 1,
+      "prompt": "Is the dog small?",
+      "context": "Chart 3a: large black dog",
+      "answer": "No, the dog isn't small; it's large.",
+      "alt_answers": [
+        "No, the dog is not small; it is large."
+      ],
+      "grammar": "large / small - negative"
+    },
+    {
+      "id": 754,
+      "level": 1,
+      "lesson": 1,
+      "prompt": "Is the mouse large?",
+      "context": "Chart 3a: small brown mouse",
+      "answer": "No, the mouse isn't large; it's small.",
+      "alt_answers": [
+        "No, the mouse is not large; it is small."
+      ],
+      "grammar": "large / small - negative"
+    },
+    {
+      "id": 755,
+      "level": 1,
+      "lesson": 2,
+      "prompt": "Is this the Best family?",
+      "context": "Chart 1: Best family",
+      "answer": "Yes, this is the Best family.",
+      "alt_answers": [
+        "Yes, it's the Best family."
+      ],
+      "grammar": "the Best family"
+    },
+    {
+      "id": 756,
+      "level": 1,
+      "lesson": 2,
+      "prompt": "Is he Kate Best?",
+      "context": "Chart 1: Mr Best",
+      "answer": "No, he isn't Kate Best; he's Mr Best.",
+      "alt_answers": [
+        "No, he is not Kate Best; he is Mr Best."
+      ],
+      "grammar": "the Best family"
+    },
+    {
+      "id": 757,
+      "level": 1,
+      "lesson": 2,
+      "prompt": "Is she Mr Best?",
+      "context": "Chart 1: Mrs Best",
+      "answer": "No, she isn't Mr Best; she's Mrs Best.",
+      "alt_answers": [
+        "No, she is not Mr Best; she is Mrs Best."
+      ],
+      "grammar": "the Best family"
+    },
+    {
+      "id": 758,
+      "level": 1,
+      "lesson": 2,
+      "prompt": "Is he Mrs Best?",
+      "context": "Chart 1: Charlie Best",
+      "answer": "No, he isn't Mrs Best; he's Charlie Best.",
+      "alt_answers": [
+        "No, he is not Mrs Best; he is Charlie Best."
+      ],
+      "grammar": "the Best family"
+    },
+    {
+      "id": 759,
+      "level": 1,
+      "lesson": 2,
+      "prompt": "Is she Charlie Best?",
+      "context": "Chart 1: Kate Best",
+      "answer": "No, she isn't Charlie Best; she's Kate Best.",
+      "alt_answers": [
+        "No, she is not Charlie Best; she is Kate Best."
+      ],
+      "grammar": "the Best family"
+    },
+    {
+      "id": 760,
+      "level": 1,
+      "lesson": 2,
+      "prompt": "Where's the dog?",
+      "context": "Chart 3a: dog on the chair",
+      "answer": "The dog's on the chair.",
+      "alt_answers": [
+        "The dog is on the chair."
+      ],
+      "grammar": "where's - location"
+    },
+    {
+      "id": 761,
+      "level": 1,
+      "lesson": 2,
+      "prompt": "Where's the cat?",
+      "context": "Chart 3a: cat under the chair",
+      "answer": "The cat's under the chair.",
+      "alt_answers": [
+        "The cat is under the chair."
+      ],
+      "grammar": "where's - location"
+    },
+    {
+      "id": 762,
+      "level": 1,
+      "lesson": 2,
+      "prompt": "Where's the mouse?",
+      "context": "Chart 3a: mouse in the box",
+      "answer": "The mouse is in the box.",
+      "alt_answers": [
+        "The mouse's in the box."
+      ],
+      "grammar": "where's - location"
+    },
+    {
+      "id": 763,
+      "level": 1,
+      "lesson": 2,
+      "prompt": "What colour's the dog?",
+      "context": "Chart 3a: black dog",
+      "answer": "The dog's black.",
+      "alt_answers": [
+        "The dog is black."
+      ],
+      "grammar": "what colour - colours"
+    },
+    {
+      "id": 764,
+      "level": 1,
+      "lesson": 2,
+      "prompt": "What colour's the chair?",
+      "context": "Chart 3a: red chair",
+      "answer": "The chair's red.",
+      "alt_answers": [
+        "The chair is red."
+      ],
+      "grammar": "what colour - colours"
+    },
+    {
+      "id": 765,
+      "level": 1,
+      "lesson": 2,
+      "prompt": "What colour's the cat?",
+      "context": "Chart 3a: white cat",
+      "answer": "The cat's white.",
+      "alt_answers": [
+        "The cat is white."
+      ],
+      "grammar": "what colour - colours"
+    },
+    {
+      "id": 766,
+      "level": 1,
+      "lesson": 2,
+      "prompt": "What colour's the box?",
+      "context": "Chart 3a: green box",
+      "answer": "The box is green.",
+      "alt_answers": [
+        "The box's green."
+      ],
+      "grammar": "what colour - colours"
+    },
+    {
+      "id": 767,
+      "level": 1,
+      "lesson": 2,
+      "prompt": "What colour's the mouse?",
+      "context": "Chart 3a: brown mouse",
+      "answer": "The mouse is brown.",
+      "alt_answers": [
+        "The mouse's brown."
+      ],
+      "grammar": "what colour - colours"
+    },
+    {
+      "id": 768,
+      "level": 1,
+      "lesson": 3,
+      "prompt": "Is the mouse behind the dog?",
+      "context": "Chart 3b: mouse in front of dog",
+      "answer": "No, the mouse isn't behind the dog; it's in front of the dog.",
+      "alt_answers": [
+        "No, the mouse is not behind the dog; it is in front of the dog."
+      ],
+      "grammar": "in front of / behind"
+    },
+    {
+      "id": 769,
+      "level": 1,
+      "lesson": 3,
+      "prompt": "Is the cat standing behind the mouse?",
+      "context": "Chart 3b: cat sitting behind mouse",
+      "answer": "No, the cat isn't standing behind the mouse; it's sitting behind the mouse.",
+      "alt_answers": [
+        "No, the cat is not standing behind the mouse; it is sitting behind the mouse."
+      ],
+      "grammar": "standing / sitting"
+    },
+    {
+      "id": 770,
+      "level": 1,
+      "lesson": 4,
+      "prompt": "What's the plural of 'clock'?",
+      "context": "plural",
+      "answer": "The plural of 'clock' is 'clocks'.",
+      "alt_answers": [
+        "Clocks."
+      ],
+      "grammar": "plurals"
+    },
+    {
+      "id": 771,
+      "level": 1,
+      "lesson": 4,
+      "prompt": "What's the plural of 'wall'?",
+      "context": "plural",
+      "answer": "The plural of 'wall' is 'walls'.",
+      "alt_answers": [
+        "Walls."
+      ],
+      "grammar": "plurals"
+    },
+    {
+      "id": 772,
+      "level": 1,
+      "lesson": 4,
+      "prompt": "Where are they standing?",
+      "context": "Chart 1: Best family",
+      "answer": "They're standing in front of the house.",
+      "alt_answers": [
+        "They are standing in front of the house."
+      ],
+      "grammar": "they are / they're"
+    },
+    {
+      "id": 773,
+      "level": 1,
+      "lesson": 4,
+      "prompt": "Are they sitting?",
+      "context": "Chart 1: Best family standing",
+      "answer": "No, they aren't sitting; they're standing.",
+      "alt_answers": [
+        "No, they are not sitting; they are standing."
+      ],
+      "grammar": "they aren't"
+    },
+    {
+      "id": 774,
+      "level": 1,
+      "lesson": 4,
+      "prompt": "Are they standing behind the house?",
+      "context": "Chart 1: Best family in front of the house",
+      "answer": "No, they aren't standing behind the house; they're standing in front of the house.",
+      "alt_answers": [
+        "No, they are not standing behind the house; they are standing in front of the house."
+      ],
+      "grammar": "they aren't"
+    },
+    {
+      "id": 775,
+      "level": 1,
+      "lesson": 5,
+      "prompt": "What are these?",
+      "context": "Chart 4: clothes",
+      "answer": "These are clothes.",
+      "alt_answers": [
+        "They're clothes."
+      ],
+      "grammar": "clothes vocabulary"
+    },
+    {
+      "id": 776,
+      "level": 1,
+      "lesson": 5,
+      "prompt": "How much is 2 plus 2?",
+      "context": "2 + 2 = 4",
+      "answer": "2 plus 2 equals 4.",
+      "alt_answers": [
+        "Two plus two equals four."
+      ],
+      "grammar": "numbers: plus / minus / equals"
+    },
+    {
+      "id": 777,
+      "level": 1,
+      "lesson": 5,
+      "prompt": "How much is 9 minus 6?",
+      "context": "9 - 6 = 3",
+      "answer": "9 minus 6 equals 3.",
+      "alt_answers": [
+        "Nine minus six equals three."
+      ],
+      "grammar": "numbers: plus / minus / equals"
+    },
+    {
+      "id": 778,
+      "level": 1,
+      "lesson": 5,
+      "prompt": "Who are they?",
+      "context": "Chart 1: Mr Best and Mrs Best",
+      "answer": "They're Mr Best and Mrs Best.",
+      "alt_answers": [
+        "They are Mr Best and Mrs Best."
+      ],
+      "grammar": "who are they"
+    },
+    {
+      "id": 779,
+      "level": 1,
+      "lesson": 5,
+      "prompt": "Who's Charlie Best standing next to?",
+      "context": "Chart 1: Charlie next to Mrs Best",
+      "answer": "Charlie Best's standing next to Mrs Best.",
+      "alt_answers": [
+        "Charlie Best is standing next to Mrs Best."
+      ],
+      "grammar": "next to"
+    },
+    {
+      "id": 780,
+      "level": 1,
+      "lesson": 5,
+      "prompt": "In this picture, who's Kate Best looking at?",
+      "context": "Chart 4: Kate looking at the tall man",
+      "answer": "In that picture, Kate Best's looking at the tall man.",
+      "alt_answers": [
+        "Kate Best is looking at the tall man."
+      ],
+      "grammar": "looking at"
+    },
+    {
+      "id": 781,
+      "level": 1,
+      "lesson": 5,
+      "prompt": "And where's Charlie Best looking: at Mrs Best or at the giraffe?",
+      "context": "Chart 4: Charlie looking at Mrs Best",
+      "answer": "Charlie Best's looking at Mrs Best.",
+      "alt_answers": [
+        "Charlie Best is looking at Mrs Best."
+      ],
+      "grammar": "looking at"
+    },
+    {
+      "id": 782,
+      "level": 1,
+      "lesson": 6,
+      "prompt": "Is there a chair in this picture?",
+      "context": "Chart 3a: red chair",
+      "answer": "Yes, there's a chair in that picture.",
+      "alt_answers": [
+        "Yes, there is a chair in that picture."
+      ],
+      "grammar": "there is / there's"
+    },
+    {
+      "id": 783,
+      "level": 1,
+      "lesson": 6,
+      "prompt": "Is there a bag in this picture?",
+      "context": "Chart 3a: no bag",
+      "answer": "No, there isn't a bag in that picture.",
+      "alt_answers": [
+        "No, there is not a bag in that picture."
+      ],
+      "grammar": "there isn't"
+    },
+    {
+      "id": 784,
+      "level": 1,
+      "lesson": 6,
+      "prompt": "Are there six clocks on that wall?",
+      "context": "one clock on the wall",
+      "answer": "No, there aren't six clocks on that wall; there's one clock on that wall.",
+      "alt_answers": [
+        "No, there are not six clocks on that wall; there is one clock on that wall."
+      ],
+      "grammar": "there aren't"
+    },
+    {
+      "id": 785,
+      "level": 1,
+      "lesson": 6,
+      "prompt": "In this picture, who's Mrs Best listening to?",
+      "context": "Chart 4: Mrs Best listening to Charlie",
+      "answer": "In that picture, Mrs Best's listening to Charlie Best.",
+      "alt_answers": [
+        "Mrs Best is listening to Charlie Best."
+      ],
+      "grammar": "listening to"
+    },
+    {
+      "id": 786,
+      "level": 1,
+      "lesson": 6,
+      "prompt": "What's his name?",
+      "context": "Chart 1: Charlie Best",
+      "answer": "His name's Charlie Best.",
+      "alt_answers": [
+        "His name is Charlie Best.",
+        "His name's Mr Best."
+      ],
+      "grammar": "possessive adjectives: his / her"
+    },
+    {
+      "id": 787,
+      "level": 1,
+      "lesson": 6,
+      "prompt": "What's her name?",
+      "context": "Chart 1: Kate Best",
+      "answer": "Her name's Kate Best.",
+      "alt_answers": [
+        "Her name is Kate Best.",
+        "Her name's Mrs Best."
+      ],
+      "grammar": "possessive adjectives: his / her"
+    },
+    {
+      "id": 788,
+      "level": 1,
+      "lesson": 6,
+      "prompt": "Are these his boots?",
+      "context": "Chart 1: Mrs Best's boots",
+      "answer": "No, they aren't his boots; they're her boots.",
+      "alt_answers": [
+        "No, they are not his boots; they are her boots."
+      ],
+      "grammar": "his / her"
+    },
+    {
+      "id": 789,
+      "level": 1,
+      "lesson": 7,
+      "prompt": "Is the letter 'B' a vowel?",
+      "context": "Chart 6: letter B",
+      "answer": "No, the letter 'B' isn't a vowel; it's a consonant.",
+      "alt_answers": [
+        "No, the letter B is not a vowel; it is a consonant."
+      ],
+      "grammar": "alphabet: vowels and consonants"
+    },
+    {
+      "id": 790,
+      "level": 1,
+      "lesson": 7,
+      "prompt": "Which letter's before 'E'?",
+      "context": "alphabet: D, E",
+      "answer": "'D' is before 'E'.",
+      "alt_answers": [
+        "D is before E."
+      ],
+      "grammar": "before / after / between"
+    },
+    {
+      "id": 791,
+      "level": 1,
+      "lesson": 7,
+      "prompt": "Which letter's after 'I'?",
+      "context": "alphabet: I, J",
+      "answer": "'J' is after 'I'.",
+      "alt_answers": [
+        "J is after I."
+      ],
+      "grammar": "before / after / between"
+    },
+    {
+      "id": 792,
+      "level": 1,
+      "lesson": 7,
+      "prompt": "Which letter's between 'D' and 'F'?",
+      "context": "alphabet: D, E, F",
+      "answer": "'E' is between 'D' and 'F'.",
+      "alt_answers": [
+        "E is between D and F."
+      ],
+      "grammar": "before / after / between"
+    },
+    {
+      "id": 793,
+      "level": 1,
+      "lesson": 7,
+      "prompt": "How many vowels are there in the alphabet?",
+      "context": "A, E, I, O, U",
+      "answer": "There are five vowels in the alphabet.",
+      "alt_answers": [
+        "There are 5 vowels in the alphabet."
+      ],
+      "grammar": "how many"
+    },
+    {
+      "id": 794,
+      "level": 1,
+      "lesson": 8,
+      "prompt": "Which is the second letter of the alphabet?",
+      "context": "Chart 6: B",
+      "answer": "'B' is the second letter of the alphabet.",
+      "alt_answers": [
+        "B is the second letter of the alphabet."
+      ],
+      "grammar": "ordinal numbers"
+    },
+    {
+      "id": 795,
+      "level": 1,
+      "lesson": 8,
+      "prompt": "Which is the fourth letter of the alphabet?",
+      "context": "Chart 6: D",
+      "answer": "'D' is the fourth letter of the alphabet.",
+      "alt_answers": [
+        "D is the fourth letter of the alphabet."
+      ],
+      "grammar": "ordinal numbers"
+    },
+    {
+      "id": 796,
+      "level": 1,
+      "lesson": 8,
+      "prompt": "Which is the last letter of the alphabet?",
+      "context": "Chart 6: Z",
+      "answer": "'Z' is the last letter of the alphabet.",
+      "alt_answers": [
+        "Z is the last letter of the alphabet."
+      ],
+      "grammar": "first / last"
+    },
+    {
+      "id": 797,
+      "level": 1,
+      "lesson": 8,
+      "prompt": "Is 'A' the last letter of the alphabet?",
+      "context": "Chart 6: A",
+      "answer": "No, 'A' isn't the last letter of the alphabet; it's the first letter of the alphabet.",
+      "alt_answers": [
+        "No, A is not the last letter of the alphabet; it is the first letter of the alphabet."
+      ],
+      "grammar": "first / last"
+    },
+    {
+      "id": 798,
+      "level": 1,
+      "lesson": 8,
+      "prompt": "How many people are there in that picture?",
+      "context": "Chart 4: 5 people",
+      "answer": "There are five people in that picture.",
+      "alt_answers": [
+        "There are 5 people in that picture."
+      ],
+      "grammar": "how many people"
+    },
+    {
+      "id": 799,
+      "level": 1,
+      "lesson": 9,
+      "prompt": "How many trees are there in the garden?",
+      "context": "Chart 1: 2 trees",
+      "answer": "There are two trees in the garden.",
+      "alt_answers": [
+        "There are 2 trees in the garden."
+      ],
+      "grammar": "garden vocabulary"
+    },
+    {
+      "id": 800,
+      "level": 1,
+      "lesson": 9,
+      "prompt": "What colour are the flowers?",
+      "context": "Chart 1: red and yellow flowers",
+      "answer": "The flowers are red and yellow.",
+      "alt_answers": [
+        "They're red and yellow."
+      ],
+      "grammar": "garden vocabulary"
+    },
+    {
+      "id": 801,
+      "level": 1,
+      "lesson": 9,
+      "prompt": "What colour's the grass?",
+      "context": "Chart 1: green grass",
+      "answer": "The grass is green.",
+      "alt_answers": [
+        "It's green."
+      ],
+      "grammar": "garden vocabulary"
+    },
+    {
+      "id": 802,
+      "level": 1,
+      "lesson": 9,
+      "prompt": "How many words are there in this sentence?",
+      "context": "Chart 6: 'The black dog is sitting on the chair.' (8 words)",
+      "answer": "There are eight words in that sentence.",
+      "alt_answers": [
+        "There are 8 words in that sentence."
+      ],
+      "grammar": "sentence / words"
+    },
+    {
+      "id": 803,
+      "level": 1,
+      "lesson": 10,
+      "prompt": "Is it right that 8 + 2 = 10?",
+      "context": "Chart 5: 8 + 2 = 10",
+      "answer": "Yes, it's right that 8 plus 2 equals 10.",
+      "alt_answers": [
+        "Yes, it's right that 8 + 2 = 10.",
+        "Yes, it is right."
+      ],
+      "grammar": "right / wrong"
+    },
+    {
+      "id": 804,
+      "level": 1,
+      "lesson": 10,
+      "prompt": "Is it right that 2 + 2 = 5?",
+      "context": "Chart 5: 2 + 2 = 4",
+      "answer": "No, it isn't right that 2 plus 2 equals 5; it's wrong.",
+      "alt_answers": [
+        "No, it isn't right; it's wrong."
+      ],
+      "grammar": "right / wrong"
+    },
+    {
+      "id": 805,
+      "level": 1,
+      "lesson": 10,
+      "prompt": "What's the tall man holding?",
+      "context": "Chart 4: tall man with a bag",
+      "answer": "The tall man's holding a bag.",
+      "alt_answers": [
+        "The tall man is holding a bag."
+      ],
+      "grammar": "hold / holding"
+    },
+    {
+      "id": 806,
+      "level": 1,
+      "lesson": 10,
+      "prompt": "Is the short woman holding a bag?",
+      "context": "Chart 4: short woman with an umbrella",
+      "answer": "No, the short woman isn't holding a bag; she's holding an umbrella.",
+      "alt_answers": [
+        "No, the short woman is not holding a bag; she is holding an umbrella."
+      ],
+      "grammar": "hold / holding"
+    },
+    {
+      "id": 807,
+      "level": 1,
+      "lesson": 10,
+      "prompt": "Is English a language?",
+      "context": "language",
+      "answer": "Yes, English is a language.",
+      "alt_answers": [
+        "Yes, it is."
+      ],
+      "grammar": "speak / language"
+    },
+    {
+      "id": 808,
+      "level": 1,
+      "lesson": 11,
+      "prompt": "Is England a large country or a small country?",
+      "context": "Chart 7: World Map",
+      "answer": "England's a small country.",
+      "alt_answers": [
+        "England is a small country."
+      ],
+      "grammar": "countries - large / small"
+    },
+    {
+      "id": 809,
+      "level": 1,
+      "lesson": 11,
+      "prompt": "Is Brazil a small country?",
+      "context": "Chart 7: World Map",
+      "answer": "No, Brazil isn't a small country; it's a large country.",
+      "alt_answers": [
+        "No, Brazil is not a small country; it is a large country."
+      ],
+      "grammar": "countries - large / small"
+    },
+    {
+      "id": 810,
+      "level": 1,
+      "lesson": 11,
+      "prompt": "What's the name of the country between England and Spain?",
+      "context": "Chart 7: France",
+      "answer": "France is the name of the country between England and Spain.",
+      "alt_answers": [
+        "It's France.",
+        "France."
+      ],
+      "grammar": "countries - between"
+    },
+    {
+      "id": 811,
+      "level": 1,
+      "lesson": 11,
+      "prompt": "Is this Kate's arm?",
+      "context": "Chart 1: Charlie's arm",
+      "answer": "No, it isn't Kate's arm; it's Charlie's arm.",
+      "alt_answers": [
+        "No, it is not Kate's arm; it is Charlie's arm."
+      ],
+      "grammar": "possessive 's"
+    },
+    {
+      "id": 812,
+      "level": 1,
+      "lesson": 11,
+      "prompt": "Is this Mr Best's bag?",
+      "context": "Chart 1: Mrs Best's bag",
+      "answer": "No, it isn't Mr Best's bag; it's Mrs Best's bag.",
+      "alt_answers": [
+        "No, it is not Mr Best's bag; it is Mrs Best's bag."
+      ],
+      "grammar": "possessive 's"
+    },
+    {
+      "id": 813,
+      "level": 1,
+      "lesson": 11,
+      "prompt": "What's the difference between the yellow face and the pink face?",
+      "context": "Chart 2: yellow happy face, pink sad face",
+      "answer": "The difference between the yellow face and the pink face is that the yellow face is happy and the pink face is sad.",
+      "alt_answers": [
+        "The yellow face is happy and the pink face is sad."
+      ],
+      "grammar": "difference between - happy / sad"
+    },
+    {
+      "id": 814,
+      "level": 1,
+      "lesson": 12,
+      "prompt": "What's a verb?",
+      "context": "grammar definition",
+      "answer": "A verb is a word we use for an action.",
+      "alt_answers": [
+        "It's a word we use for an action."
+      ],
+      "grammar": "verb / noun"
+    },
+    {
+      "id": 815,
+      "level": 1,
+      "lesson": 12,
+      "prompt": "Is the word 'read' a verb?",
+      "context": "read",
+      "answer": "Yes, the word 'read' is a verb.",
+      "alt_answers": [
+        "Yes, it's a verb."
+      ],
+      "grammar": "verb / noun"
+    },
+    {
+      "id": 816,
+      "level": 1,
+      "lesson": 12,
+      "prompt": "What's a noun?",
+      "context": "grammar definition",
+      "answer": "A noun is the name of a thing, person or animal.",
+      "alt_answers": [
+        "It's the name of a thing, person or animal."
+      ],
+      "grammar": "verb / noun"
+    },
+    {
+      "id": 817,
+      "level": 1,
+      "lesson": 12,
+      "prompt": "Is the word 'come' a noun?",
+      "context": "come",
+      "answer": "No, the word 'come' isn't a noun; it's a verb.",
+      "alt_answers": [
+        "No, the word come is not a noun; it is a verb."
+      ],
+      "grammar": "verb / noun"
+    },
+    {
+      "id": 818,
+      "level": 1,
+      "lesson": 12,
+      "prompt": "Have you got two ears?",
+      "context": "body parts",
+      "answer": "Yes, I've got two ears.",
+      "alt_answers": [
+        "Yes, I have got two ears."
+      ],
+      "grammar": "have got - affirmative"
+    },
+    {
+      "id": 819,
+      "level": 1,
+      "lesson": 12,
+      "prompt": "Has he got one nose?",
+      "context": "body parts",
+      "answer": "Yes, he's got one nose.",
+      "alt_answers": [
+        "Yes, he has got one nose."
+      ],
+      "grammar": "has got - affirmative"
+    },
+    {
+      "id": 820,
+      "level": 1,
+      "lesson": 12,
+      "prompt": "How many seconds are there in a minute?",
+      "context": "time",
+      "answer": "There are sixty seconds in a minute.",
+      "alt_answers": [
+        "There are 60 seconds in a minute."
+      ],
+      "grammar": "second / minute / hour"
+    },
+    {
+      "id": 821,
+      "level": 1,
+      "lesson": 12,
+      "prompt": "How many minutes are there in an hour?",
+      "context": "time",
+      "answer": "There are sixty minutes in an hour.",
+      "alt_answers": [
+        "There are 60 minutes in an hour."
+      ],
+      "grammar": "second / minute / hour"
+    },
+    {
+      "id": 822,
+      "level": 1,
+      "lesson": 12,
+      "prompt": "Have Mr and Mrs Best got a son?",
+      "context": "Chart 1: Charlie Best",
+      "answer": "Yes, Mr and Mrs Best have got a son.",
+      "alt_answers": [
+        "Yes, they've got a son."
+      ],
+      "grammar": "family: son / daughter"
+    },
+    {
+      "id": 823,
+      "level": 1,
+      "lesson": 12,
+      "prompt": "Who's their mother?",
+      "context": "Chart 1: Mrs Best",
+      "answer": "Their mother is Mrs Best.",
+      "alt_answers": [
+        "Mrs Best is their mother."
+      ],
+      "grammar": "family: mother / father"
+    },
+    {
+      "id": 824,
+      "level": 1,
+      "lesson": 12,
+      "prompt": "Who's their father?",
+      "context": "Chart 1: Mr Best",
+      "answer": "Their father is Mr Best.",
+      "alt_answers": [
+        "Mr Best is their father."
+      ],
+      "grammar": "family: mother / father"
+    },
+    {
+      "id": 825,
+      "level": 1,
+      "lesson": 13,
+      "prompt": "How many days are there in a week?",
+      "context": "calendar",
+      "answer": "There are seven days in a week.",
+      "alt_answers": [
+        "There are 7 days in a week."
+      ],
+      "grammar": "days of the week"
+    },
+    {
+      "id": 826,
+      "level": 1,
+      "lesson": 13,
+      "prompt": "Tell me the names of the days of the week, please.",
+      "context": "calendar",
+      "answer": "The names of the days of the week are Monday, Tuesday, Wednesday, Thursday, Friday, Saturday and Sunday.",
+      "alt_answers": [
+        "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday and Sunday."
+      ],
+      "grammar": "days of the week"
+    },
+    {
+      "id": 827,
+      "level": 1,
+      "lesson": 13,
+      "prompt": "Have you got two heads?",
+      "context": "body",
+      "answer": "No, I haven't got two heads; I've only got one head.",
+      "alt_answers": [
+        "No, I have not got two heads; I have only got one head."
+      ],
+      "grammar": "haven't got / only"
+    },
+    {
+      "id": 828,
+      "level": 1,
+      "lesson": 13,
+      "prompt": "Has this chair only got two legs?",
+      "context": "chair with 4 legs",
+      "answer": "No, that chair hasn't only got two legs; it's got four legs.",
+      "alt_answers": [
+        "No, that chair has not only got two legs; it has got four legs."
+      ],
+      "grammar": "hasn't got / only"
+    },
+    {
+      "id": 829,
+      "level": 1,
+      "lesson": 13,
+      "prompt": "Is Mrs Best wearing a suit?",
+      "context": "Chart 4: Mrs Best in a dress",
+      "answer": "No, Mrs Best isn't wearing a suit; she's wearing a dress.",
+      "alt_answers": [
+        "No, Mrs Best is not wearing a suit; she is wearing a dress."
+      ],
+      "grammar": "wearing clothes"
+    },
+    {
+      "id": 830,
+      "level": 1,
+      "lesson": 13,
+      "prompt": "Is the short woman wearing a hat?",
+      "context": "Chart 4: short woman in yellow hat",
+      "answer": "Yes, the short woman's wearing a hat.",
+      "alt_answers": [
+        "Yes, the short woman is wearing a hat."
+      ],
+      "grammar": "wearing clothes"
+    },
+    {
+      "id": 831,
+      "level": 1,
+      "lesson": 13,
+      "prompt": "Who's wearing a tie?",
+      "context": "Chart 4: tall man in grey suit",
+      "answer": "The tall man's wearing a tie.",
+      "alt_answers": [
+        "The tall man is wearing a tie."
+      ],
+      "grammar": "wearing clothes"
+    },
+    {
+      "id": 832,
+      "level": 1,
+      "lesson": 13,
+      "prompt": "What are their first names?",
+      "context": "Chart 1: Charlie and Kate Best",
+      "answer": "Their first names are Charlie and Kate.",
+      "alt_answers": [
+        "Charlie and Kate."
+      ],
+      "grammar": "first name / surname"
+    },
+    {
+      "id": 833,
+      "level": 1,
+      "lesson": 13,
+      "prompt": "What's their surname?",
+      "context": "Chart 1: Charlie and Kate Best",
+      "answer": "Their surname's Best.",
+      "alt_answers": [
+        "Their surname is Best."
+      ],
+      "grammar": "first name / surname"
+    },
+    {
+      "id": 834,
+      "level": 1,
+      "lesson": 14,
+      "prompt": "Are there any books on the table?",
+      "context": "books on the table",
+      "answer": "Yes, there are some books on the table.",
+      "alt_answers": [
+        "Yes, there are some."
+      ],
+      "grammar": "some / any"
+    },
+    {
+      "id": 835,
+      "level": 1,
+      "lesson": 14,
+      "prompt": "Has this boy got any toys?",
+      "context": "Chart 8: boy with no toys",
+      "answer": "No, that boy hasn't got any toys.",
+      "alt_answers": [
+        "No, that boy has not got any toys."
+      ],
+      "grammar": "hasn't got any"
+    },
+    {
+      "id": 836,
+      "level": 1,
+      "lesson": 14,
+      "prompt": "What's the difference between 'any' and 'some'?",
+      "context": "grammar rule",
+      "answer": "The difference between 'any' and 'some' is that we use 'any' in questions and negative sentences, and we use 'some' in positive sentences.",
+      "alt_answers": [
+        "We use any in questions and negative sentences, and some in positive sentences."
+      ],
+      "grammar": "some vs any"
+    },
+    {
+      "id": 837,
+      "level": 1,
+      "lesson": 14,
+      "prompt": "How many toys has this boy got?",
+      "context": "Chart 8: 11 toys",
+      "answer": "That boy's got eleven toys.",
+      "alt_answers": [
+        "That boy's got 11 toys.",
+        "That boy has got 11 toys."
+      ],
+      "grammar": "how many / none"
+    },
+    {
+      "id": 838,
+      "level": 1,
+      "lesson": 14,
+      "prompt": "How many legs has a bird got?",
+      "context": "bird",
+      "answer": "A bird's got two legs.",
+      "alt_answers": [
+        "A bird has got two legs."
+      ],
+      "grammar": "how many legs"
+    },
+    {
+      "id": 839,
+      "level": 1,
+      "lesson": 14,
+      "prompt": "How many legs has a spider got?",
+      "context": "spider",
+      "answer": "A spider's got eight legs.",
+      "alt_answers": [
+        "A spider has got eight legs."
+      ],
+      "grammar": "how many legs"
+    },
+    {
+      "id": 840,
+      "level": 1,
+      "lesson": 14,
+      "prompt": "How many legs has a snake got?",
+      "context": "snake",
+      "answer": "A snake's got none.",
+      "alt_answers": [
+        "A snake has got none."
+      ],
+      "grammar": "how many / none"
+    },
+    {
+      "id": 841,
+      "level": 1,
+      "lesson": 14,
+      "prompt": "Where are we now: at home or at school?",
+      "context": "in the classroom",
+      "answer": "We're at school now.",
+      "alt_answers": [
+        "We are at school now."
+      ],
+      "grammar": "at home / at school"
     }
   ]
 }

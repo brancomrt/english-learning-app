@@ -71,7 +71,8 @@ fun DrillingScreen(
                     ttsManager = ttsManager,
                     ttsState = ttsState,
                     onSubmit = viewModel::submitAnswer,
-                    onNext = viewModel::next
+                    onNext = viewModel::next,
+                    onSelectDirection = viewModel::setDirection
                 )
                 is DrillUiState.Done -> DoneScreen(
                     state = state,
@@ -89,9 +90,10 @@ private fun QuestionScreen(
     ttsManager: TtsManager?,
     ttsState: TtsState,
     onSubmit: (String) -> Unit,
-    onNext: () -> Unit
+    onNext: () -> Unit,
+    onSelectDirection: (DrillDirection) -> Unit
 ) {
-    var input by rememberSaveable(state.index) { mutableStateOf("") }
+    var input by rememberSaveable(state.index, state.direction) { mutableStateOf("") }
     val focusRequester = remember { FocusRequester() }
     val timerProgress by animateFloatAsState(
         targetValue = state.secondsLeft.toFloat() / DrillingViewModel.TIMER_SECONDS,
@@ -99,19 +101,40 @@ private fun QuestionScreen(
         label = "timer"
     )
 
-    // TTS automático ao aparecer a pergunta
-    val promptText = state.drill.prompt
-    LaunchedEffect(state.index) {
+    // TTS automático ao aparecer a pergunta ou resposta
+    val displayedPrompt = if (state.isReverse) state.drill.answer else state.drill.prompt
+    LaunchedEffect(state.index, state.direction) {
         kotlinx.coroutines.delay(200)
-        ttsManager?.speak(promptText)
+        ttsManager?.speak(displayedPrompt)
         if (!state.showResult) focusRequester.requestFocus()
     }
 
     Column(
         modifier = Modifier.fillMaxSize().padding(16.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
-        verticalArrangement = Arrangement.spacedBy(12.dp)
+        verticalArrangement = Arrangement.spacedBy(10.dp)
     ) {
+        // Seletor de direção Callan: Pergunta -> Resposta, Resposta -> Pergunta ou Misto
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally)
+        ) {
+            FilterChip(
+                selected = state.direction == DrillDirection.MIXED,
+                onClick = { onSelectDirection(DrillDirection.MIXED) },
+                label = { Text("⚡ Misto (Q↔A)") }
+            )
+            FilterChip(
+                selected = state.direction == DrillDirection.QUESTION_TO_ANSWER,
+                onClick = { onSelectDirection(DrillDirection.QUESTION_TO_ANSWER) },
+                label = { Text("Q → Resposta") }
+            )
+            FilterChip(
+                selected = state.direction == DrillDirection.ANSWER_TO_QUESTION,
+                onClick = { onSelectDirection(DrillDirection.ANSWER_TO_QUESTION) },
+                label = { Text("A → Pergunta") }
+            )
+        }
         // Progresso e score
         Row(
             modifier = Modifier.fillMaxWidth(),
@@ -179,26 +202,59 @@ private fun QuestionScreen(
                     horizontalAlignment = Alignment.CenterHorizontally,
                     verticalArrangement = Arrangement.spacedBy(8.dp)
                 ) {
+                    Surface(
+                        shape = RoundedCornerShape(12.dp),
+                        color = MaterialTheme.colorScheme.primary.copy(alpha = 0.12f)
+                    ) {
+                        val modeLabel = if (state.isReverse) "Formule a PERGUNTA" else "Formule a RESPOSTA"
+                        Text(
+                            text = "Stage ${state.drill.level} • Lesson ${state.drill.lesson} • $modeLabel",
+                            modifier = Modifier.padding(horizontal = 10.dp, vertical = 4.dp),
+                            style = MaterialTheme.typography.labelMedium,
+                            fontWeight = FontWeight.SemiBold,
+                            color = MaterialTheme.colorScheme.primary
+                        )
+                    }
                     Text(
-                        "🗣️",
+                        if (state.isReverse) "❓" else "🗣️",
                         fontSize = 32.sp
                     )
                     Text(
-                        text = promptText,
+                        text = displayedPrompt,
                         style = MaterialTheme.typography.headlineSmall,
                         fontWeight = FontWeight.Bold,
                         color = MaterialTheme.colorScheme.onSecondaryContainer,
                         textAlign = TextAlign.Center
                     )
+                    if (state.drill.context.isNotBlank()) {
+                        Surface(
+                            shape = RoundedCornerShape(8.dp),
+                            color = MaterialTheme.colorScheme.surface.copy(alpha = 0.75f)
+                        ) {
+                            Text(
+                                text = "🎯 Cue: ${state.drill.context}",
+                                modifier = Modifier.padding(horizontal = 12.dp, vertical = 6.dp),
+                                style = MaterialTheme.typography.bodyMedium,
+                                fontWeight = FontWeight.SemiBold,
+                                color = MaterialTheme.colorScheme.onSurface,
+                                textAlign = TextAlign.Center
+                            )
+                        }
+                    }
                     // Mostra o foco gramatical como contexto
-                    Text(
-                        text = state.drill.grammar,
-                        style = MaterialTheme.typography.bodySmall.copy(
-                            fontStyle = androidx.compose.ui.text.font.FontStyle.Italic
-                        ),
-                        color = MaterialTheme.colorScheme.onSecondaryContainer.copy(alpha = 0.7f),
-                        textAlign = TextAlign.Center
-                    )
+                    if (state.drill.grammar.isNotBlank()) {
+                        Text(
+                            text = state.drill.grammar,
+                            style = MaterialTheme.typography.bodySmall.copy(
+                                fontStyle = androidx.compose.ui.text.font.FontStyle.Italic
+                            ),
+                            color = MaterialTheme.colorScheme.onSecondaryContainer.copy(alpha = 0.7f),
+                            textAlign = TextAlign.Center
+                        )
+                    }
+                    TextButton(onClick = { ttsManager?.speak(displayedPrompt) }) {
+                        Text("🔊 Ouvir novamente")
+                    }
                 }
             }
         }
@@ -224,8 +280,8 @@ private fun QuestionScreen(
                     value = input,
                     onValueChange = { input = it },
                     modifier = Modifier.weight(1f).focusRequester(focusRequester),
-                    label = { Text("Answer in English") },
-                    placeholder = { Text("Full sentence!") },
+                    label = { Text(if (state.isReverse) "Ask the question in English" else "Answer in English") },
+                    placeholder = { Text(if (state.isReverse) "Type or speak the question!" else "Full sentence!") },
                     singleLine = false,
                     maxLines = 3,
                     keyboardOptions = KeyboardOptions(imeAction = ImeAction.Done),

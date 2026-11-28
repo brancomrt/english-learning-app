@@ -2255,6 +2255,1222 @@
       "level_id": 1,
       "category_id": 2,
       "image_url": "local:bandwidth_personal.jpg"
+    },
+    {
+      "word": "hello",
+      "definition": "oi, olá",
+      "example_sentence": "Hello! Welcome to Callan for Kids!",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "pen",
+      "definition": "caneta",
+      "example_sentence": "What's this? It's a pen.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "pencil",
+      "definition": "lápis",
+      "example_sentence": "No, it isn't a pen; it's a pencil.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "room",
+      "definition": "sala",
+      "example_sentence": "No, the room isn't small; it's large.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "floor",
+      "definition": "chão",
+      "example_sentence": "You're standing on the floor.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "ceiling",
+      "definition": "teto",
+      "example_sentence": "No, there isn't a pen on the ceiling.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "wall",
+      "definition": "parede",
+      "example_sentence": "The wall is behind me.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "table",
+      "definition": "mesa",
+      "example_sentence": "The book's on the table.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "picture",
+      "definition": "quadro, figura",
+      "example_sentence": "Yes, there's a chair in that picture.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "light",
+      "definition": "luz",
+      "example_sentence": "What's this? It's a light.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "clock",
+      "definition": "relógio de parede",
+      "example_sentence": "There's one clock on that wall.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "man",
+      "definition": "homem",
+      "example_sentence": "Yes, he's a man.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "woman",
+      "definition": "mulher",
+      "example_sentence": "Yes, she's a woman.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "boy",
+      "definition": "menino",
+      "example_sentence": "Yes, he's a boy.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "girl",
+      "definition": "menina",
+      "example_sentence": "Yes, she's a girl.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "long",
+      "definition": "comprido",
+      "example_sentence": "Yes, the pen's long.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "short",
+      "definition": "curto, baixo",
+      "example_sentence": "Yes, the pencil's short.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "contraction",
+      "definition": "contração",
+      "example_sentence": "The contraction of 'I have not got' is 'I haven't got'.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "cat",
+      "definition": "gato",
+      "example_sentence": "The cat's under the chair.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "mouse",
+      "definition": "rato, camundongo",
+      "example_sentence": "The mouse is in the box.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "large",
+      "definition": "grande",
+      "example_sentence": "No, the dog isn't small; it's large.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "box",
+      "definition": "caixa",
+      "example_sentence": "No, the box isn't large; it's small.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "on",
+      "definition": "sobre, em cima de",
+      "example_sentence": "The book's on the table.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "under",
+      "definition": "embaixo de",
+      "example_sentence": "The cat's under the chair.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "in",
+      "definition": "dentro de",
+      "example_sentence": "The mouse is in the box.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "black",
+      "definition": "preto",
+      "example_sentence": "The dog's black.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "white",
+      "definition": "branco",
+      "example_sentence": "The cat's white.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "brown",
+      "definition": "marrom",
+      "example_sentence": "The mouse is brown.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "red",
+      "definition": "vermelho",
+      "example_sentence": "The chair's red.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "green",
+      "definition": "verde",
+      "example_sentence": "The box is green.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "in front of",
+      "definition": "em frente de, na frente de",
+      "example_sentence": "The table's in front of me.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "behind",
+      "definition": "atrás de",
+      "example_sentence": "The wall's behind me.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "standing",
+      "definition": "em pé",
+      "example_sentence": "Yes, you're standing on the floor.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "sitting",
+      "definition": "sentado",
+      "example_sentence": "Yes, I'm sitting on the chair.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "putting",
+      "definition": "colocando",
+      "example_sentence": "You're putting the book on the table.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "taking",
+      "definition": "pegando",
+      "example_sentence": "You're taking the book from the table.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "opening",
+      "definition": "abrindo",
+      "example_sentence": "Yes, you're opening the door.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "closing",
+      "definition": "fechando",
+      "example_sentence": "Yes, you're closing the book.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "animal",
+      "definition": "animal",
+      "example_sentence": "Which animal's black? The dog's black.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "chart",
+      "definition": "gráfico, quadro",
+      "example_sentence": "This pencil's on the chart.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "plural",
+      "definition": "plural",
+      "example_sentence": "The plural of 'book' is 'books'.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "blue",
+      "definition": "azul",
+      "example_sentence": "That pencil's blue.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "yellow",
+      "definition": "amarelo",
+      "example_sentence": "The yellow face is happy.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "purple",
+      "definition": "roxo",
+      "example_sentence": "That pencil's purple.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "grey",
+      "definition": "cinza",
+      "example_sentence": "My jeans are blue but my belt is grey.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "pink",
+      "definition": "rosa",
+      "example_sentence": "Her shoes are pink.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "reading",
+      "definition": "lendo",
+      "example_sentence": "You're reading the book.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "writing",
+      "definition": "escrevendo",
+      "example_sentence": "You're writing in the book.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "T-shirt",
+      "definition": "camiseta",
+      "example_sentence": "The boy is wearing a blue T-shirt.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "trousers",
+      "definition": "calças",
+      "example_sentence": "These are shorts, not trousers.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "shorts",
+      "definition": "bermuda, shorts",
+      "example_sentence": "These are shorts, not trousers.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "jacket",
+      "definition": "jaqueta",
+      "example_sentence": "I'm taking the yellow jacket from the floor.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "shoe",
+      "definition": "sapato",
+      "example_sentence": "Her shoes are pink.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "boot",
+      "definition": "bota",
+      "example_sentence": "Put the boots under that table.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "sock",
+      "definition": "meia",
+      "example_sentence": "No, it isn't his sock; it's her sock.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "hat",
+      "definition": "chapéu",
+      "example_sentence": "Yes, the short woman's wearing a hat.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "teacher",
+      "definition": "professor(a)",
+      "example_sentence": "Yes, you're the teacher.",
+      "level_id": 1,
+      "category_id": 2,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "pupil",
+      "definition": "aluno(a)",
+      "example_sentence": "Yes, I'm a pupil.",
+      "level_id": 1,
+      "category_id": 2,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "plus",
+      "definition": "mais (+)",
+      "example_sentence": "2 plus 2 equals 4.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "minus",
+      "definition": "menos (-)",
+      "example_sentence": "9 minus 6 equals 3.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "equals",
+      "definition": "igual a (=)",
+      "example_sentence": "Ten minus six equals four.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "tall",
+      "definition": "alto",
+      "example_sentence": "Yes, that man's tall.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "giraffe",
+      "definition": "girafa",
+      "example_sentence": "No, a giraffe isn't a short animal; it's a tall animal.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "penguin",
+      "definition": "pinguim",
+      "example_sentence": "Yes, a penguin's a short animal.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "next to",
+      "definition": "ao lado de",
+      "example_sentence": "Charlie Best's standing next to Mrs Best.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "look at",
+      "definition": "olhar para",
+      "example_sentence": "I'm looking at the pupil next to me.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "listen to",
+      "definition": "escutar, prestar atenção",
+      "example_sentence": "Yes, I'm listening to you.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "say",
+      "definition": "dizer",
+      "example_sentence": "Stand up and say the alphabet.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "alphabet",
+      "definition": "alfabeto",
+      "example_sentence": "There are five vowels in the alphabet.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "letter",
+      "definition": "letra",
+      "example_sentence": "There are three letters in his name.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "vowel",
+      "definition": "vogal",
+      "example_sentence": "The five vowels are A, E, I, O, U.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "consonant",
+      "definition": "consoante",
+      "example_sentence": "No, the letter 'B' isn't a vowel; it's a consonant.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "before",
+      "definition": "antes de",
+      "example_sentence": "'D' is before 'E'.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "after",
+      "definition": "depois de",
+      "example_sentence": "'J' is after 'I'.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "between",
+      "definition": "entre (dois)",
+      "example_sentence": "'E' is between 'D' and 'F'.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "spell",
+      "definition": "soletrar",
+      "example_sentence": "Spell the word 'large', please.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "word",
+      "definition": "palavra",
+      "example_sentence": "Listen to this word, and spell it.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "touch",
+      "definition": "tocar",
+      "example_sentence": "You're touching the wall with your hand.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "hand",
+      "definition": "mão",
+      "example_sentence": "He's holding a pen in his hand.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "dress",
+      "definition": "vestido",
+      "example_sentence": "No, Mrs Best isn't wearing a suit; she's wearing a dress.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "skirt",
+      "definition": "saia",
+      "example_sentence": "What's this? It's a skirt.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "tights",
+      "definition": "meia-calça",
+      "example_sentence": "What are these? They're tights.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "blouse",
+      "definition": "blusa",
+      "example_sentence": "She's wearing a white blouse.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "suit",
+      "definition": "terno",
+      "example_sentence": "The tall man is wearing a grey suit.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "tie",
+      "definition": "gravata",
+      "example_sentence": "The tall man's wearing a tie.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "jeans",
+      "definition": "calça jeans",
+      "example_sentence": "My jeans are blue but my belt is grey.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "belt",
+      "definition": "cinto",
+      "example_sentence": "My jeans are blue but my belt is grey.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "pocket",
+      "definition": "bolso",
+      "example_sentence": "I'm taking a blue pen from my pocket.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "classroom",
+      "definition": "sala de aula",
+      "example_sentence": "Yes, this is a classroom.",
+      "level_id": 1,
+      "category_id": 2,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "page",
+      "definition": "página",
+      "example_sentence": "It's page 39 of the book.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "give",
+      "definition": "dar, entregar",
+      "example_sentence": "He's giving you the book.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "third",
+      "definition": "terceiro(a) (3rd)",
+      "example_sentence": "'Dog' is the third word of the sentence.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "person",
+      "definition": "pessoa",
+      "example_sentence": "Yes, I'm a person.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "people",
+      "definition": "pessoas",
+      "example_sentence": "There are five people in that picture.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "full stop",
+      "definition": "ponto final (.)",
+      "example_sentence": "What's this? It's a full stop.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "comma",
+      "definition": "vírgula (,)",
+      "example_sentence": "What's this? It's a comma.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "question mark",
+      "definition": "ponto de interrogação (?)",
+      "example_sentence": "What's this? It's a question mark.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "exclamation mark",
+      "definition": "ponto de exclamação (!)",
+      "example_sentence": "What's this? It's an exclamation mark.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "tree",
+      "definition": "árvore",
+      "example_sentence": "There are two trees in the garden.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "flower",
+      "definition": "flor",
+      "example_sentence": "The flowers are red and yellow.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "grass",
+      "definition": "grama",
+      "example_sentence": "The grass is green.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "sentence",
+      "definition": "frase, sentença",
+      "example_sentence": "There are eight words in that sentence.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "body",
+      "definition": "corpo",
+      "example_sentence": "That part of the body is a foot.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "foot",
+      "definition": "pé",
+      "example_sentence": "That part of the body is a foot.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "feet",
+      "definition": "pés (plural de foot)",
+      "example_sentence": "The plural of 'foot' is 'feet'.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "leg",
+      "definition": "perna",
+      "example_sentence": "A bird's got two legs.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "knee",
+      "definition": "joelho",
+      "example_sentence": "He's putting his right hand on his left knee.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "neck",
+      "definition": "pescoço",
+      "example_sentence": "The neck of a giraffe is long.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "shoulder",
+      "definition": "ombro",
+      "example_sentence": "Touch your shoulder, please.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "arm",
+      "definition": "braço",
+      "example_sentence": "No, you haven't got six arms; you've only got two arms.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "wrist",
+      "definition": "pulso",
+      "example_sentence": "Touch your wrist, please.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "finger",
+      "definition": "dedo da mão",
+      "example_sentence": "How many fingers have you got?",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "thumb",
+      "definition": "polegar",
+      "example_sentence": "What's this? It's a thumb.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "draw",
+      "definition": "desenhar",
+      "example_sentence": "You're drawing a picture of a bird.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "bird",
+      "definition": "pássaro",
+      "example_sentence": "A bird's got two legs.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "spider",
+      "definition": "aranha",
+      "example_sentence": "A spider's got eight legs.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "snake",
+      "definition": "cobra",
+      "example_sentence": "A snake's got none.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "fish",
+      "definition": "peixe",
+      "example_sentence": "She's drawing a fish.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "hold",
+      "definition": "segurar",
+      "example_sentence": "The tall man's holding a bag.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "meaning",
+      "definition": "significado",
+      "example_sentence": "What's the meaning of the word 'hello'?",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "head",
+      "definition": "cabeça",
+      "example_sentence": "I've only got one head.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "face",
+      "definition": "rosto, face",
+      "example_sentence": "The yellow face is happy.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "chin",
+      "definition": "queixo",
+      "example_sentence": "Touch your chin, please.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "mouth",
+      "definition": "boca",
+      "example_sentence": "Your tongue is in your mouth.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "nose",
+      "definition": "nariz",
+      "example_sentence": "Yes, he's got one nose.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "eye",
+      "definition": "olho",
+      "example_sentence": "Yes, you've got two eyes.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "ear",
+      "definition": "orelha",
+      "example_sentence": "Yes, I've got two ears.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "hair",
+      "definition": "cabelo",
+      "example_sentence": "He has short hair.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "tongue",
+      "definition": "língua (anatomia)",
+      "example_sentence": "Is your tongue in your mouth?",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "stay",
+      "definition": "permanecer, ficar",
+      "example_sentence": "No, I'm not going there; I'm staying here.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "world",
+      "definition": "mundo",
+      "example_sentence": "It's a map of the world.",
+      "level_id": 1,
+      "category_id": 3,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "difference",
+      "definition": "diferença",
+      "example_sentence": "What's the difference between 'any' and 'some'?",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "ask",
+      "definition": "perguntar",
+      "example_sentence": "You're asking him a question.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "men",
+      "definition": "homens (plural de man)",
+      "example_sentence": "The plural of 'man' is 'men'.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "women",
+      "definition": "mulheres (plural de woman)",
+      "example_sentence": "The plural of 'woman' is 'women'.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "verb",
+      "definition": "verbo",
+      "example_sentence": "A verb is a word we use for an action.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "noun",
+      "definition": "substantivo",
+      "example_sentence": "A noun is the name of a thing, person or animal.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "closed",
+      "definition": "fechado",
+      "example_sentence": "That door is closed.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "minute",
+      "definition": "minuto",
+      "example_sentence": "There are sixty minutes in an hour.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "hour",
+      "definition": "hora",
+      "example_sentence": "There are sixty minutes in an hour.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "son",
+      "definition": "filho",
+      "example_sentence": "Yes, Mr and Mrs Best have got a son.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "daughter",
+      "definition": "filha",
+      "example_sentence": "Yes, they've got a daughter.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "mum",
+      "definition": "mãe, mamãe",
+      "example_sentence": "Charlie's standing next to his mum.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "dad",
+      "definition": "pai, papai",
+      "example_sentence": "What's your dad's name?",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "wear",
+      "definition": "vestir, usar (roupa/óculos)",
+      "example_sentence": "The tall man's wearing a tie.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "glasses",
+      "definition": "óculos",
+      "example_sentence": "Yes, you're wearing glasses.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "guitar",
+      "definition": "guitarra, violão",
+      "example_sentence": "You're playing the guitar.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "piano",
+      "definition": "piano",
+      "example_sentence": "You're playing the piano.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "football",
+      "definition": "futebol",
+      "example_sentence": "You're playing football.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "surname",
+      "definition": "sobrenome",
+      "example_sentence": "Their surname's Best.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "toy",
+      "definition": "brinquedo",
+      "example_sentence": "That boy's got eleven toys.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "pet",
+      "definition": "animal de estimação",
+      "example_sentence": "Yes, I've got a pet at home.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
     }
   ]
 }

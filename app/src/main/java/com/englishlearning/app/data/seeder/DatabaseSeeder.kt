@@ -98,16 +98,46 @@ class DatabaseSeeder @Inject constructor(
         val savedVersion = prefs.getInt(KEY_CONTENT_VERSION, 1)
         if (savedVersion >= CURRENT_CONTENT_VERSION) return
 
-        Log.i(TAG, "Content update detected (v$savedVersion -> v$CURRENT_CONTENT_VERSION) — syncing exercises...")
+        Log.i(TAG, "Content update detected (v$savedVersion -> v$CURRENT_CONTENT_VERSION) — syncing content...")
         try {
             val exerciseFiles = listExerciseAssets()
             for (fileName in exerciseFiles) {
                 seedExercisesFromFile("$EXERCISES_ASSET_DIR/$fileName", useUpsert = true)
             }
+            seedDictationExercises()
+            syncMissingVocabularyCards()
             prefs.edit().putInt(KEY_CONTENT_VERSION, CURRENT_CONTENT_VERSION).apply()
             Log.i(TAG, "Content sync to v$CURRENT_CONTENT_VERSION completed.")
         } catch (e: Exception) {
             Log.e(TAG, "Content sync failed — will retry on next launch.", e)
+        }
+    }
+
+    /**
+     * Insere apenas cards de vocabulário novos (cuja palavra ainda não existe no nível),
+     * evitando duplicatas em atualizações de conteúdo.
+     */
+    private suspend fun syncMissingVocabularyCards() {
+        val vocabFiles = listVocabularyAssets()
+        for (fileName in vocabFiles) {
+            val assetPath = "$VOCABULARY_ASSET_DIR/$fileName"
+            val fileContent = readAsset(assetPath) ?: continue
+            val vocabFile = try {
+                json.decodeFromString<VocabularyFileJsonModel>(fileContent)
+            } catch (e: Exception) {
+                continue
+            }
+            val levelId = vocabFile.cards.firstOrNull()?.levelId ?: continue
+            val existingWords = db.vocabularyDao().getByLevel(levelId)
+                .map { it.word.trim().lowercase() }
+                .toSet()
+            val newCards = vocabFile.cards
+                .filter { it.word.trim().lowercase() !in existingWords }
+                .map { it.toEntity() }
+            if (newCards.isNotEmpty()) {
+                db.vocabularyDao().insertAll(newCards)
+                Log.d(TAG, "Synced ${newCards.size} new vocabulary cards from '$assetPath'.")
+            }
         }
     }
     
@@ -523,7 +553,7 @@ class DatabaseSeeder @Inject constructor(
         private const val PREFS_NAME = "app_prefs"
         private const val KEY_DB_SEEDED = "db_seeded"
         private const val KEY_CONTENT_VERSION = "content_version"
-        private const val CURRENT_CONTENT_VERSION = 2
+        private const val CURRENT_CONTENT_VERSION = 3
         private const val LEVELS_ASSET_PATH = "content/levels.json"
         private const val CATEGORIES_ASSET_PATH = "content/categories.json"
         private const val EXERCISES_ASSET_DIR = "content/exercises"

@@ -3992,5 +3992,933 @@
         "hint_type": "answer"
       }
     ]
+  },
+  {
+    "id": 601,
+    "level_id": 1,
+    "category_id": 29,
+    "answer_text": "The dog's on the chair.",
+    "context_text": "Callan Stage 1 (Lesson 2 - Chart 3a): Ask where the dog is.",
+    "question_type": "WH_WHERE",
+    "grammar_focus": "where is - prepositions of place (on/under/in)",
+    "difficulty_score": 1,
+    "xp_reward": 10,
+    "sort_order": 51,
+    "accepted_answers": [
+      {
+        "id": 1001,
+        "question_text": "Where's the dog?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1002,
+        "question_text": "Where is the dog?",
+        "is_primary": false,
+        "match_threshold": 0.85
+      }
+    ],
+    "hints": [
+      {
+        "id": 1101,
+        "hint_order": 1,
+        "hint_text": "Use 'Where' to ask about location.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1102,
+        "hint_order": 2,
+        "hint_text": "Start with 'Where's...' or 'Where is...'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1103,
+        "hint_order": 3,
+        "hint_text": "Where's the dog?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 602,
+    "level_id": 1,
+    "category_id": 29,
+    "answer_text": "No, the cat isn't in the box; it's under the chair.",
+    "context_text": "Callan Stage 1 (Lesson 2 - Chart 3a): The white cat is under the red chair.",
+    "question_type": "YES_NO",
+    "grammar_focus": "to be - negative + correction (on/under/in)",
+    "difficulty_score": 1,
+    "xp_reward": 10,
+    "sort_order": 52,
+    "accepted_answers": [
+      {
+        "id": 1003,
+        "question_text": "No, the cat isn't in the box; it's under the chair.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1004,
+        "question_text": "No, it isn't in the box; it's under the chair.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1005,
+        "question_text": "No, the cat isn't.",
+        "is_primary": false,
+        "match_threshold": 0.85
+      }
+    ],
+    "hints": [
+      {
+        "id": 1104,
+        "hint_order": 1,
+        "hint_text": "Start with 'No, the cat isn't...'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1105,
+        "hint_order": 2,
+        "hint_text": "Say where it is: '...it's under the chair.'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1106,
+        "hint_order": 3,
+        "hint_text": "No, the cat isn't in the box; it's under the chair.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Is the cat in the box?",
+    "exercise_mode": "ANSWER_FROM_QUESTION"
+  },
+  {
+    "id": 603,
+    "level_id": 1,
+    "category_id": 29,
+    "answer_text": "The mouse is in the box.",
+    "context_text": "Callan Stage 1 (Lesson 2 - Chart 3a): Ask where the mouse is.",
+    "question_type": "WH_WHERE",
+    "grammar_focus": "where is - prepositions of place",
+    "difficulty_score": 1,
+    "xp_reward": 10,
+    "sort_order": 53,
+    "accepted_answers": [
+      {
+        "id": 1006,
+        "question_text": "Where's the mouse?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1007,
+        "question_text": "Where is the mouse?",
+        "is_primary": false,
+        "match_threshold": 0.85
+      }
+    ],
+    "hints": [
+      {
+        "id": 1107,
+        "hint_order": 1,
+        "hint_text": "Ask about the location of the mouse.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1108,
+        "hint_order": 2,
+        "hint_text": "Use 'Where's the...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1109,
+        "hint_order": 3,
+        "hint_text": "Where's the mouse?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 604,
+    "level_id": 1,
+    "category_id": 30,
+    "answer_text": "The chair's red.",
+    "context_text": "Callan Stage 1 (Lesson 2 - Chart 3a): Ask about the colour of the chair.",
+    "question_type": "WH_WHAT",
+    "grammar_focus": "what colour - colours",
+    "difficulty_score": 1,
+    "xp_reward": 10,
+    "sort_order": 54,
+    "accepted_answers": [
+      {
+        "id": 1008,
+        "question_text": "What colour's the chair?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1009,
+        "question_text": "What colour is the chair?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1010,
+        "question_text": "What color is the chair?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1110,
+        "hint_order": 1,
+        "hint_text": "Ask about colour using 'What colour...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1111,
+        "hint_order": 2,
+        "hint_text": "What colour's the...?",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1112,
+        "hint_order": 3,
+        "hint_text": "What colour's the chair?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 605,
+    "level_id": 1,
+    "category_id": 29,
+    "answer_text": "No, the dog isn't in front of the cat; it's behind the cat.",
+    "context_text": "Callan Stage 1 (Lesson 3 - Chart 3b): The black dog is sitting behind the white cat.",
+    "question_type": "YES_NO",
+    "grammar_focus": "in front of / behind",
+    "difficulty_score": 1,
+    "xp_reward": 10,
+    "sort_order": 55,
+    "accepted_answers": [
+      {
+        "id": 1011,
+        "question_text": "No, the dog isn't in front of the cat; it's behind the cat.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1012,
+        "question_text": "No, it isn't in front of the cat; it's behind the cat.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1113,
+        "hint_order": 1,
+        "hint_text": "Answer negatively with 'No, the dog isn't...'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1114,
+        "hint_order": 2,
+        "hint_text": "Use the opposite of 'in front of': 'behind'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1115,
+        "hint_order": 3,
+        "hint_text": "No, the dog isn't in front of the cat; it's behind the cat.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Is the dog in front of the cat?",
+    "exercise_mode": "ANSWER_FROM_QUESTION"
+  },
+  {
+    "id": 606,
+    "level_id": 1,
+    "category_id": 1,
+    "answer_text": "They're standing in front of the house.",
+    "context_text": "Callan Stage 1 (Lesson 4 - Chart 1): Ask where the Best family are standing.",
+    "question_type": "WH_WHERE",
+    "grammar_focus": "present continuous - where are they",
+    "difficulty_score": 1,
+    "xp_reward": 10,
+    "sort_order": 56,
+    "accepted_answers": [
+      {
+        "id": 1013,
+        "question_text": "Where are they standing?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1014,
+        "question_text": "Where are they?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1116,
+        "hint_order": 1,
+        "hint_text": "Use 'Where are they...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1117,
+        "hint_order": 2,
+        "hint_text": "Include the verb 'standing'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1118,
+        "hint_order": 3,
+        "hint_text": "Where are they standing?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 607,
+    "level_id": 1,
+    "category_id": 30,
+    "answer_text": "2 plus 2 equals 4.",
+    "context_text": "Callan Stage 1 (Lesson 5 - Chart 5): Ask the math question for 2 + 2.",
+    "question_type": "WH_HOW_MUCH",
+    "grammar_focus": "numbers - how much is ... plus ...",
+    "difficulty_score": 1,
+    "xp_reward": 10,
+    "sort_order": 57,
+    "accepted_answers": [
+      {
+        "id": 1015,
+        "question_text": "How much is 2 plus 2?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1016,
+        "question_text": "How much is two plus two?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1017,
+        "question_text": "What is 2 plus 2?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1119,
+        "hint_order": 1,
+        "hint_text": "In Callan Stage 1, use 'How much is...?' for addition.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1120,
+        "hint_order": 2,
+        "hint_text": "How much is 2 plus...?",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1121,
+        "hint_order": 3,
+        "hint_text": "How much is 2 plus 2?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 608,
+    "level_id": 1,
+    "category_id": 29,
+    "answer_text": "No, a giraffe isn't a short animal; it's a tall animal.",
+    "context_text": "Callan Stage 1 (Lesson 5 - Chart 4): Looking at the tall giraffe at the zoo.",
+    "question_type": "YES_NO",
+    "grammar_focus": "adjectives - tall / short",
+    "difficulty_score": 1,
+    "xp_reward": 10,
+    "sort_order": 58,
+    "accepted_answers": [
+      {
+        "id": 1018,
+        "question_text": "No, a giraffe isn't a short animal; it's a tall animal.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1019,
+        "question_text": "No, it isn't a short animal; it's a tall animal.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1122,
+        "hint_order": 1,
+        "hint_text": "Start with 'No, a giraffe isn't...'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1123,
+        "hint_order": 2,
+        "hint_text": "Contrast 'short' with 'tall'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1124,
+        "hint_order": 3,
+        "hint_text": "No, a giraffe isn't a short animal; it's a tall animal.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Is a giraffe a short animal?",
+    "exercise_mode": "ANSWER_FROM_QUESTION"
+  },
+  {
+    "id": 609,
+    "level_id": 1,
+    "category_id": 1,
+    "answer_text": "Charlie Best's standing next to Mrs Best.",
+    "context_text": "Callan Stage 1 (Lesson 5 - Chart 1): Ask who Charlie Best is standing next to.",
+    "question_type": "WH_WHO",
+    "grammar_focus": "present continuous - next to",
+    "difficulty_score": 1,
+    "xp_reward": 10,
+    "sort_order": 59,
+    "accepted_answers": [
+      {
+        "id": 1020,
+        "question_text": "Who's Charlie Best standing next to?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1021,
+        "question_text": "Who is Charlie Best standing next to?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1125,
+        "hint_order": 1,
+        "hint_text": "Start with 'Who's...' or 'Who is...'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1126,
+        "hint_order": 2,
+        "hint_text": "End with '...standing next to?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1127,
+        "hint_order": 3,
+        "hint_text": "Who's Charlie Best standing next to?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 610,
+    "level_id": 1,
+    "category_id": 29,
+    "answer_text": "No, there aren't six clocks on that wall; there's one clock on that wall.",
+    "context_text": "Callan Stage 1 (Lesson 6): There is only 1 clock on the classroom wall.",
+    "question_type": "YES_NO",
+    "grammar_focus": "there is / there are - negative",
+    "difficulty_score": 1,
+    "xp_reward": 10,
+    "sort_order": 60,
+    "accepted_answers": [
+      {
+        "id": 1022,
+        "question_text": "No, there aren't six clocks on that wall; there's one clock on that wall.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1023,
+        "question_text": "No, there aren't; there's one clock on that wall.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1128,
+        "hint_order": 1,
+        "hint_text": "Use 'No, there aren't...'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1129,
+        "hint_order": 2,
+        "hint_text": "State the correct amount with 'there's one clock...'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1130,
+        "hint_order": 3,
+        "hint_text": "No, there aren't six clocks on that wall; there's one clock on that wall.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Are there six clocks on that wall?",
+    "exercise_mode": "ANSWER_FROM_QUESTION"
+  },
+  {
+    "id": 611,
+    "level_id": 1,
+    "category_id": 29,
+    "answer_text": "There are five vowels in the alphabet.",
+    "context_text": "Callan Stage 1 (Lesson 7 - Chart 6): Ask how many vowels there are in the alphabet.",
+    "question_type": "WH_HOW_MANY",
+    "grammar_focus": "how many + there are",
+    "difficulty_score": 1,
+    "xp_reward": 10,
+    "sort_order": 61,
+    "accepted_answers": [
+      {
+        "id": 1024,
+        "question_text": "How many vowels are there in the alphabet?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      }
+    ],
+    "hints": [
+      {
+        "id": 1131,
+        "hint_order": 1,
+        "hint_text": "Use 'How many vowels...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1132,
+        "hint_order": 2,
+        "hint_text": "Follow with '...are there in the alphabet?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1133,
+        "hint_order": 3,
+        "hint_text": "How many vowels are there in the alphabet?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 612,
+    "level_id": 1,
+    "category_id": 29,
+    "answer_text": "'Z' is the last letter of the alphabet.",
+    "context_text": "Callan Stage 1 (Lesson 8 - Chart 6): Ask which letter is the last letter of the alphabet.",
+    "question_type": "WH_WHICH",
+    "grammar_focus": "ordinal numbers - first / last",
+    "difficulty_score": 1,
+    "xp_reward": 10,
+    "sort_order": 62,
+    "accepted_answers": [
+      {
+        "id": 1025,
+        "question_text": "Which is the last letter of the alphabet?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1026,
+        "question_text": "What is the last letter of the alphabet?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1134,
+        "hint_order": 1,
+        "hint_text": "Start with 'Which is the...'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1135,
+        "hint_order": 2,
+        "hint_text": "Ask about 'the last letter of the alphabet'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1136,
+        "hint_order": 3,
+        "hint_text": "Which is the last letter of the alphabet?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 613,
+    "level_id": 1,
+    "category_id": 1,
+    "answer_text": "There are two trees in the garden.",
+    "context_text": "Callan Stage 1 (Lesson 9 - Chart 1): Ask about the number of trees in the garden.",
+    "question_type": "WH_HOW_MANY",
+    "grammar_focus": "how many + garden vocabulary",
+    "difficulty_score": 1,
+    "xp_reward": 10,
+    "sort_order": 63,
+    "accepted_answers": [
+      {
+        "id": 1027,
+        "question_text": "How many trees are there in the garden?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      }
+    ],
+    "hints": [
+      {
+        "id": 1137,
+        "hint_order": 1,
+        "hint_text": "Start with 'How many trees...'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1138,
+        "hint_order": 2,
+        "hint_text": "Use '...are there in the garden?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1139,
+        "hint_order": 3,
+        "hint_text": "How many trees are there in the garden?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 614,
+    "level_id": 1,
+    "category_id": 1,
+    "answer_text": "The tall man's holding a bag.",
+    "context_text": "Callan Stage 1 (Lesson 10 - Chart 4): Ask what the tall man is holding.",
+    "question_type": "WH_WHAT",
+    "grammar_focus": "present continuous - holding",
+    "difficulty_score": 1,
+    "xp_reward": 10,
+    "sort_order": 64,
+    "accepted_answers": [
+      {
+        "id": 1028,
+        "question_text": "What's the tall man holding?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1029,
+        "question_text": "What is the tall man holding?",
+        "is_primary": false,
+        "match_threshold": 0.85
+      }
+    ],
+    "hints": [
+      {
+        "id": 1140,
+        "hint_order": 1,
+        "hint_text": "Ask with 'What's...' or 'What is...'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1141,
+        "hint_order": 2,
+        "hint_text": "Include 'the tall man holding'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1142,
+        "hint_order": 3,
+        "hint_text": "What's the tall man holding?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 615,
+    "level_id": 1,
+    "category_id": 3,
+    "answer_text": "No, Brazil isn't a small country; it's a large country.",
+    "context_text": "Callan Stage 1 (Lesson 11 - Chart 7): Looking at Brazil on the World Map.",
+    "question_type": "YES_NO",
+    "grammar_focus": "countries - large / small",
+    "difficulty_score": 1,
+    "xp_reward": 10,
+    "sort_order": 65,
+    "accepted_answers": [
+      {
+        "id": 1030,
+        "question_text": "No, Brazil isn't a small country; it's a large country.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1031,
+        "question_text": "No, it isn't a small country; it's a large country.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1143,
+        "hint_order": 1,
+        "hint_text": "Answer negatively: 'No, Brazil isn't...'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1144,
+        "hint_order": 2,
+        "hint_text": "Add '...it's a large country.'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1145,
+        "hint_order": 3,
+        "hint_text": "No, Brazil isn't a small country; it's a large country.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Is Brazil a small country?",
+    "exercise_mode": "ANSWER_FROM_QUESTION"
+  },
+  {
+    "id": 616,
+    "level_id": 1,
+    "category_id": 30,
+    "answer_text": "There are sixty minutes in an hour.",
+    "context_text": "Callan Stage 1 (Lesson 12): Ask how many minutes there are in an hour.",
+    "question_type": "WH_HOW_MANY",
+    "grammar_focus": "time - seconds, minutes, hours",
+    "difficulty_score": 1,
+    "xp_reward": 10,
+    "sort_order": 66,
+    "accepted_answers": [
+      {
+        "id": 1032,
+        "question_text": "How many minutes are there in an hour?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      }
+    ],
+    "hints": [
+      {
+        "id": 1146,
+        "hint_order": 1,
+        "hint_text": "Start with 'How many minutes...'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1147,
+        "hint_order": 2,
+        "hint_text": "Use '...are there in an hour?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1148,
+        "hint_order": 3,
+        "hint_text": "How many minutes are there in an hour?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 617,
+    "level_id": 1,
+    "category_id": 1,
+    "answer_text": "There are seven days in a week.",
+    "context_text": "Callan Stage 1 (Lesson 13): Ask how many days there are in a week.",
+    "question_type": "WH_HOW_MANY",
+    "grammar_focus": "days of the week",
+    "difficulty_score": 1,
+    "xp_reward": 10,
+    "sort_order": 67,
+    "accepted_answers": [
+      {
+        "id": 1033,
+        "question_text": "How many days are there in a week?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      }
+    ],
+    "hints": [
+      {
+        "id": 1149,
+        "hint_order": 1,
+        "hint_text": "Start with 'How many days...'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1150,
+        "hint_order": 2,
+        "hint_text": "Use '...are there in a week?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1151,
+        "hint_order": 3,
+        "hint_text": "How many days are there in a week?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 618,
+    "level_id": 1,
+    "category_id": 1,
+    "answer_text": "No, Mrs Best isn't wearing a suit; she's wearing a dress.",
+    "context_text": "Callan Stage 1 (Lesson 13 - Chart 4): Mrs Best is wearing a blue dress.",
+    "question_type": "YES_NO",
+    "grammar_focus": "present continuous - wearing clothes",
+    "difficulty_score": 1,
+    "xp_reward": 10,
+    "sort_order": 68,
+    "accepted_answers": [
+      {
+        "id": 1034,
+        "question_text": "No, Mrs Best isn't wearing a suit; she's wearing a dress.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1035,
+        "question_text": "No, she isn't wearing a suit; she's wearing a dress.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1152,
+        "hint_order": 1,
+        "hint_text": "Start with 'No, Mrs Best isn't wearing a suit...'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1153,
+        "hint_order": 2,
+        "hint_text": "Say what she is wearing: '...she's wearing a dress.'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1154,
+        "hint_order": 3,
+        "hint_text": "No, Mrs Best isn't wearing a suit; she's wearing a dress.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Is Mrs Best wearing a suit?",
+    "exercise_mode": "ANSWER_FROM_QUESTION"
+  },
+  {
+    "id": 619,
+    "level_id": 1,
+    "category_id": 29,
+    "answer_text": "Yes, there are some books on the table.",
+    "context_text": "Callan Stage 1 (Lesson 14): There are books on the table (affirmative with 'some').",
+    "question_type": "YES_NO",
+    "grammar_focus": "some / any - affirmative",
+    "difficulty_score": 1,
+    "xp_reward": 10,
+    "sort_order": 69,
+    "accepted_answers": [
+      {
+        "id": 1036,
+        "question_text": "Yes, there are some books on the table.",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1037,
+        "question_text": "Yes, there are.",
+        "is_primary": false,
+        "match_threshold": 0.85
+      }
+    ],
+    "hints": [
+      {
+        "id": 1155,
+        "hint_order": 1,
+        "hint_text": "Use 'some' in positive sentences.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1156,
+        "hint_order": 2,
+        "hint_text": "Start with 'Yes, there are some...'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1157,
+        "hint_order": 3,
+        "hint_text": "Yes, there are some books on the table.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Are there any books on the table?",
+    "exercise_mode": "ANSWER_FROM_QUESTION"
+  },
+  {
+    "id": 620,
+    "level_id": 1,
+    "category_id": 29,
+    "answer_text": "A spider's got eight legs.",
+    "context_text": "Callan Stage 1 (Lesson 14): Ask how many legs a spider has got.",
+    "question_type": "WH_HOW_MANY",
+    "grammar_focus": "how many + have got",
+    "difficulty_score": 1,
+    "xp_reward": 10,
+    "sort_order": 70,
+    "accepted_answers": [
+      {
+        "id": 1038,
+        "question_text": "How many legs has a spider got?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1039,
+        "question_text": "How many legs does a spider have?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1158,
+        "hint_order": 1,
+        "hint_text": "Use 'How many legs...'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1159,
+        "hint_order": 2,
+        "hint_text": "In Callan Stage 1: 'How many legs has a spider got?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1160,
+        "hint_order": 3,
+        "hint_text": "How many legs has a spider got?",
+        "hint_type": "answer"
+      }
+    ]
   }
 ]

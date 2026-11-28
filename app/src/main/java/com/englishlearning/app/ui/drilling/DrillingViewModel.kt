@@ -25,10 +25,12 @@ import javax.inject.Inject
 data class Drill(
     val id: Int,
     val level: Int,
+    val lesson: Int = 1,
     val prompt: String,
+    val context: String = "",
     val answer: String,
     @SerialName("alt_answers") val altAnswers: List<String> = emptyList(),
-    val grammar: String
+    val grammar: String = ""
 )
 
 @Serializable
@@ -36,6 +38,12 @@ data class DrillsFile(
     val description: String,
     val drills: List<Drill>
 )
+
+enum class DrillDirection {
+    QUESTION_TO_ANSWER, // App mostra pergunta -> usuário responde
+    ANSWER_TO_QUESTION, // App mostra resposta -> usuário formula a pergunta
+    MIXED               // Alterna entre Q->A e A->Q na mesma sessão
+}
 
 sealed class DrillUiState {
     object Loading : DrillUiState()
@@ -47,7 +55,9 @@ sealed class DrillUiState {
         val secondsLeft: Int = 15,
         val showResult: Boolean = false,
         val wasCorrect: Boolean = false,
-        val correctAnswer: String = ""
+        val correctAnswer: String = "",
+        val isReverse: Boolean = false,
+        val direction: DrillDirection = DrillDirection.QUESTION_TO_ANSWER
     ) : DrillUiState()
     data class Done(
         val score: Int,
@@ -78,7 +88,15 @@ class DrillingViewModel @Inject constructor(
     private var sessionDrills: List<Drill> = emptyList()
     private var currentIndex = 0
     private var score = 0
+    private var currentDirection: DrillDirection = DrillDirection.MIXED
     private var timerJob: Job? = null
+
+    fun setDirection(direction: DrillDirection) {
+        if (currentDirection != direction) {
+            currentDirection = direction
+            startSession()
+        }
+    }
 
     init {
         loadDrills()
@@ -126,13 +144,20 @@ class DrillingViewModel @Inject constructor(
 
     private fun showQuestion() {
         val drill = sessionDrills.getOrNull(currentIndex) ?: return
+        val isReverse = when (currentDirection) {
+            DrillDirection.QUESTION_TO_ANSWER -> false
+            DrillDirection.ANSWER_TO_QUESTION -> true
+            DrillDirection.MIXED -> currentIndex % 2 == 1
+        }
         _uiState.value = DrillUiState.Question(
             drill = drill,
             index = currentIndex + 1,
             total = sessionDrills.size,
             score = score,
             secondsLeft = TIMER_SECONDS,
-            showResult = false
+            showResult = false,
+            isReverse = isReverse,
+            direction = currentDirection
         )
         startTimer()
     }
@@ -147,11 +172,12 @@ class DrillingViewModel @Inject constructor(
                     val left = TIMER_SECONDS - elapsed - 1
                     _uiState.value = s.copy(secondsLeft = left)
                     if (left == 0) {
+                        val expected = if (s.isReverse) s.drill.prompt else s.drill.answer
                         // Tempo esgotado — mostra resposta correta
                         _uiState.value = s.copy(
                             showResult = true,
                             wasCorrect = false,
-                            correctAnswer = s.drill.answer
+                            correctAnswer = expected
                         )
                     }
                 }
@@ -167,14 +193,22 @@ class DrillingViewModel @Inject constructor(
 
         val normalizedInput = normalizer.normalize(input)
         val drill = s.drill
-        
-        // Verifica se a resposta está correta
-        val allAccepted = listOf(drill.answer) + drill.altAnswers
+        val expectedPrimary = if (s.isReverse) drill.prompt else drill.answer
+
+        // Verifica se a resposta/pergunta está correta (aceita forma com ou sem "but", estilo Callan / Callan for Kids)
+        val allAccepted = if (s.isReverse) {
+            listOf(drill.prompt)
+        } else {
+            listOf(drill.answer) + drill.altAnswers
+        }
+        val normalizedNoBut = normalizedInput.replace(" but ", " ")
         val isCorrect = allAccepted.any { accepted ->
             val normalizedAccepted = normalizer.normalize(accepted)
-            // Aceita se for igual ou muito similar (permite pequenos erros)
+            val acceptedNoBut = normalizedAccepted.replace(" but ", " ")
             normalizedInput == normalizedAccepted ||
-            calculateSimilarity(normalizedInput, normalizedAccepted) >= 0.85
+                normalizedNoBut == acceptedNoBut ||
+                calculateSimilarity(normalizedInput, normalizedAccepted) >= 0.85 ||
+                calculateSimilarity(normalizedNoBut, acceptedNoBut) >= 0.85
         }
         
         if (isCorrect) score++
@@ -182,7 +216,7 @@ class DrillingViewModel @Inject constructor(
         _uiState.value = s.copy(
             showResult = true,
             wasCorrect = isCorrect,
-            correctAnswer = drill.answer,
+            correctAnswer = expectedPrimary,
             score = score
         )
     }
