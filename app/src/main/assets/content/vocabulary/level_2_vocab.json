@@ -2299,6 +2299,222 @@
       "example_sentence": "I want to lose some weight.",
       "level_id": 2,
       "category_id": 20
+    },
+    {
+      "word": "bookcase",
+      "definition": "estante de livros",
+      "example_sentence": "Are all the books in Kate's bookcase yellow?",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "mice",
+      "definition": "ratos, camundongos (plural de mouse)",
+      "example_sentence": "The plural of 'mouse' is 'mice'.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "high",
+      "definition": "alto (para coisas/construções)",
+      "example_sentence": "The ceiling in this room is high.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "low",
+      "definition": "baixo (para coisas/objetos)",
+      "example_sentence": "No, my chair isn't high; it's low.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "building",
+      "definition": "prédio, edifício",
+      "example_sentence": "This building's a school.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "elephant",
+      "definition": "elefante",
+      "example_sentence": "An elephant is a very large animal.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "flag",
+      "definition": "bandeira",
+      "example_sentence": "Do you know what colour the flag of this country is?",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "friendly",
+      "definition": "amigável, simpático",
+      "example_sentence": "Some dogs are friendly, and some dogs are unfriendly.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "unfriendly",
+      "definition": "antipático, hostil",
+      "example_sentence": "Some dogs are friendly, and some dogs are unfriendly.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "moving",
+      "definition": "em movimento, movendo-se",
+      "example_sentence": "No, your hand isn't moving; it's still.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "still",
+      "definition": "parado, imóvel",
+      "example_sentence": "No, your hand isn't moving; it's still.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "both",
+      "definition": "ambos, os dois",
+      "example_sentence": "Yes, both these books are open.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "quarter",
+      "definition": "um quarto (1/4)",
+      "example_sentence": "Ten is a quarter of forty.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "bicycle",
+      "definition": "bicicleta",
+      "example_sentence": "There are two wheels on a bicycle.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "wheel",
+      "definition": "roda",
+      "example_sentence": "There are two wheels on a bicycle.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "soap",
+      "definition": "sabão, sabonete",
+      "example_sentence": "I wash my hands with soap and water before I eat.",
+      "level_id": 2,
+      "category_id": 20,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "shampoo",
+      "definition": "xampu",
+      "example_sentence": "We wash our hair with shampoo.",
+      "level_id": 2,
+      "category_id": 20,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "kangaroo",
+      "definition": "canguru",
+      "example_sentence": "In that picture, the kangaroo's jumping into the box.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "frog",
+      "definition": "sapo, rã",
+      "example_sentence": "The frog's jumping out of the box.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "sofa",
+      "definition": "sofá",
+      "example_sentence": "The living room generally has a sofa in it.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "single",
+      "definition": "solteiro(a)",
+      "example_sentence": "No, Miss Best isn't married; she's single.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "mirror",
+      "definition": "espelho",
+      "example_sentence": "I see my face if I look in the bathroom mirror.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "zoo",
+      "definition": "zoológico",
+      "example_sentence": "We look at animals when we go to a zoo.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "tiger",
+      "definition": "tigre",
+      "example_sentence": "Some animals we can see in a zoo are elephants, lions and tigers.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "monkey",
+      "definition": "macaco",
+      "example_sentence": "No, monkeys don't hate bananas; they love bananas.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "whale",
+      "definition": "baleia",
+      "example_sentence": "Whales live in the sea.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "smell",
+      "definition": "cheirar / cheiro",
+      "example_sentence": "We smell with our noses.",
+      "level_id": 2,
+      "category_id": 20,
+      "image_url": "local:book.jpg"
     }
   ]
 }

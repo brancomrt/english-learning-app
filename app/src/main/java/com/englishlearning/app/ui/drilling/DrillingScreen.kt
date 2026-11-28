@@ -1,17 +1,22 @@
 package com.englishlearning.app.ui.drilling
 
+import androidx.annotation.DrawableRes
 import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.tween
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
 import androidx.compose.animation.togetherWith
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
+import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.KeyboardActions
 import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.Mic
@@ -23,7 +28,11 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.focus.focusRequester
+import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.style.TextAlign
@@ -32,10 +41,11 @@ import androidx.compose.ui.unit.sp
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.navigation.NavController
-import com.englishlearning.app.ui.learning.rememberSpeechLauncher
+import com.englishlearning.app.R
 import com.englishlearning.app.ui.components.TtsManager
 import com.englishlearning.app.ui.components.TtsState
 import com.englishlearning.app.ui.components.rememberTtsManager
+import com.englishlearning.app.ui.learning.rememberSpeechLauncher
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -49,7 +59,7 @@ fun DrillingScreen(
     Scaffold(
         topBar = {
             TopAppBar(
-                title = { Text("⚡ Drilling") },
+                title = { Text("⚡ Callan Drilling") },
                 navigationIcon = {
                     IconButton(onClick = { navController.popBackStack() }) {
                         Icon(Icons.AutoMirrored.Filled.ArrowBack, "Voltar")
@@ -72,7 +82,8 @@ fun DrillingScreen(
                     ttsState = ttsState,
                     onSubmit = viewModel::submitAnswer,
                     onNext = viewModel::next,
-                    onSelectDirection = viewModel::setDirection
+                    onSelectDirection = viewModel::setDirection,
+                    onSelectStage = viewModel::setStageFilter
                 )
                 is DrillUiState.Done -> DoneScreen(
                     state = state,
@@ -91,30 +102,73 @@ private fun QuestionScreen(
     ttsState: TtsState,
     onSubmit: (String) -> Unit,
     onNext: () -> Unit,
-    onSelectDirection: (DrillDirection) -> Unit
+    onSelectDirection: (DrillDirection) -> Unit,
+    onSelectStage: (Int) -> Unit
 ) {
-    var input by rememberSaveable(state.index, state.direction) { mutableStateOf("") }
+    var input by rememberSaveable(state.index, state.direction, state.selectedStageFilter) { mutableStateOf("") }
     val focusRequester = remember { FocusRequester() }
     val timerProgress by animateFloatAsState(
         targetValue = state.secondsLeft.toFloat() / DrillingViewModel.TIMER_SECONDS,
         animationSpec = tween(900),
         label = "timer"
     )
+    val sessionProgress by animateFloatAsState(
+        targetValue = if (state.total > 0) state.index.toFloat() / state.total else 0f,
+        animationSpec = tween(400),
+        label = "session_progress"
+    )
 
-    // TTS automático ao aparecer a pergunta ou resposta
     val displayedPrompt = if (state.isReverse) state.drill.answer else state.drill.prompt
-    LaunchedEffect(state.index, state.direction) {
+    LaunchedEffect(state.index, state.direction, state.selectedStageFilter) {
         kotlinx.coroutines.delay(200)
         ttsManager?.speak(displayedPrompt)
         if (!state.showResult) focusRequester.requestFocus()
     }
 
     Column(
-        modifier = Modifier.fillMaxSize().padding(16.dp),
+        modifier = Modifier
+            .fillMaxSize()
+            .verticalScroll(rememberScrollState())
+            .padding(horizontal = 16.dp, vertical = 10.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.spacedBy(10.dp)
     ) {
-        // Seletor de direção Callan: Pergunta -> Resposta, Resposta -> Pergunta ou Misto
+        // Barra de progresso linear da sessão
+        LinearProgressIndicator(
+            progress = { sessionProgress },
+            modifier = Modifier
+                .fillMaxWidth()
+                .height(6.dp)
+                .clip(RoundedCornerShape(3.dp)),
+            color = MaterialTheme.colorScheme.primary,
+            trackColor = MaterialTheme.colorScheme.surfaceVariant
+        )
+
+        // Filtro rápido de Stage (Callan Stages 1 a 4 e 5+)
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .horizontalScroll(rememberScrollState()),
+            horizontalArrangement = Arrangement.spacedBy(6.dp)
+        ) {
+            val stages = listOf(
+                0 to "Todos",
+                1 to "Stage 1",
+                2 to "Stage 2",
+                3 to "Stage 3",
+                4 to "Stage 4",
+                5 to "Stage 5+"
+            )
+            stages.forEach { (stageId, label) ->
+                FilterChip(
+                    selected = state.selectedStageFilter == stageId,
+                    onClick = { onSelectStage(stageId) },
+                    label = { Text(label, style = MaterialTheme.typography.labelMedium) }
+                )
+            }
+        }
+
+        // Seletor de direção Callan: Misto (Q↔A), Q -> Resposta, A -> Pergunta
         Row(
             modifier = Modifier.fillMaxWidth(),
             horizontalArrangement = Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally)
@@ -135,7 +189,8 @@ private fun QuestionScreen(
                 label = { Text("A → Pergunta") }
             )
         }
-        // Progresso e score
+
+        // Progresso, Timer circular, Combo Streak e Acertos
         Row(
             modifier = Modifier.fillMaxWidth(),
             horizontalArrangement = Arrangement.SpaceBetween,
@@ -144,13 +199,15 @@ private fun QuestionScreen(
             Text(
                 "${state.index}/${state.total}",
                 style = MaterialTheme.typography.labelLarge,
+                fontWeight = FontWeight.SemiBold,
                 color = MaterialTheme.colorScheme.onSurfaceVariant
             )
+
             // Timer circular
             Box(contentAlignment = Alignment.Center) {
                 CircularProgressIndicator(
                     progress = { timerProgress },
-                    modifier = Modifier.size(48.dp),
+                    modifier = Modifier.size(46.dp),
                     color = when {
                         state.secondsLeft > 8 -> MaterialTheme.colorScheme.primary
                         state.secondsLeft > 4 -> MaterialTheme.colorScheme.tertiary
@@ -160,100 +217,120 @@ private fun QuestionScreen(
                     strokeWidth = 4.dp
                 )
                 Text(
-                    "${state.secondsLeft}",
+                    "${state.secondsLeft}s",
                     style = MaterialTheme.typography.labelMedium,
                     fontWeight = FontWeight.Bold
                 )
             }
-            // Acertos
-            Surface(
-                shape = RoundedCornerShape(8.dp),
-                color = MaterialTheme.colorScheme.primaryContainer
-            ) {
-                Text(
-                    "✅ ${state.score}",
-                    modifier = Modifier.padding(horizontal = 12.dp, vertical = 6.dp),
-                    style = MaterialTheme.typography.labelLarge,
-                    fontWeight = FontWeight.Bold,
-                    color = MaterialTheme.colorScheme.onPrimaryContainer
-                )
+
+            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                if (state.streak >= 2) {
+                    Surface(
+                        shape = RoundedCornerShape(8.dp),
+                        color = MaterialTheme.colorScheme.tertiaryContainer
+                    ) {
+                        Text(
+                            "🔥 ${state.streak}x",
+                            modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp),
+                            style = MaterialTheme.typography.labelLarge,
+                            fontWeight = FontWeight.Bold,
+                            color = MaterialTheme.colorScheme.onTertiaryContainer
+                        )
+                    }
+                }
+                Surface(
+                    shape = RoundedCornerShape(8.dp),
+                    color = MaterialTheme.colorScheme.primaryContainer
+                ) {
+                    Text(
+                        "✅ ${state.score}",
+                        modifier = Modifier.padding(horizontal = 12.dp, vertical = 6.dp),
+                        style = MaterialTheme.typography.labelLarge,
+                        fontWeight = FontWeight.Bold,
+                        color = MaterialTheme.colorScheme.onPrimaryContainer
+                    )
+                }
             }
         }
 
-        Spacer(Modifier.height(8.dp))
-
-        // Card da pergunta
+        // Card Visual do Exercício Callan
         AnimatedContent(
             targetState = state.index,
             transitionSpec = {
-                fadeIn(tween(200)) togetherWith fadeOut(tween(100))
+                fadeIn(tween(220)) togetherWith fadeOut(tween(120))
             },
             label = "question"
         ) {
+            val visual = remember(state.drill.id) { resolveDrillVisual(state.drill) }
+
             Card(
                 modifier = Modifier.fillMaxWidth(),
-                elevation = CardDefaults.cardElevation(4.dp),
+                shape = RoundedCornerShape(20.dp),
+                elevation = CardDefaults.cardElevation(6.dp),
                 colors = CardDefaults.cardColors(
                     containerColor = MaterialTheme.colorScheme.secondaryContainer
                 )
             ) {
                 Column(
-                    modifier = Modifier.fillMaxWidth().padding(20.dp),
-                    horizontalAlignment = Alignment.CenterHorizontally,
-                    verticalArrangement = Arrangement.spacedBy(8.dp)
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalAlignment = Alignment.CenterHorizontally
                 ) {
-                    Surface(
-                        shape = RoundedCornerShape(12.dp),
-                        color = MaterialTheme.colorScheme.primary.copy(alpha = 0.12f)
+                    // Banner Ilustrado do Quadro Callan (Wall Chart Visual)
+                    DrillIllustrationBanner(
+                        visual = visual,
+                        level = state.drill.level,
+                        lesson = state.drill.lesson,
+                        isReverse = state.isReverse
+                    )
+
+                    Column(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(horizontal = 20.dp, vertical = 16.dp),
+                        horizontalAlignment = Alignment.CenterHorizontally,
+                        verticalArrangement = Arrangement.spacedBy(10.dp)
                     ) {
-                        val modeLabel = if (state.isReverse) "Formule a PERGUNTA" else "Formule a RESPOSTA"
                         Text(
-                            text = "Stage ${state.drill.level} • Lesson ${state.drill.lesson} • $modeLabel",
-                            modifier = Modifier.padding(horizontal = 10.dp, vertical = 4.dp),
-                            style = MaterialTheme.typography.labelMedium,
-                            fontWeight = FontWeight.SemiBold,
-                            color = MaterialTheme.colorScheme.primary
+                            text = displayedPrompt,
+                            style = MaterialTheme.typography.headlineSmall,
+                            fontWeight = FontWeight.Bold,
+                            color = MaterialTheme.colorScheme.onSecondaryContainer,
+                            textAlign = TextAlign.Center
                         )
-                    }
-                    Text(
-                        if (state.isReverse) "❓" else "🗣️",
-                        fontSize = 32.sp
-                    )
-                    Text(
-                        text = displayedPrompt,
-                        style = MaterialTheme.typography.headlineSmall,
-                        fontWeight = FontWeight.Bold,
-                        color = MaterialTheme.colorScheme.onSecondaryContainer,
-                        textAlign = TextAlign.Center
-                    )
-                    if (state.drill.context.isNotBlank()) {
-                        Surface(
-                            shape = RoundedCornerShape(8.dp),
-                            color = MaterialTheme.colorScheme.surface.copy(alpha = 0.75f)
-                        ) {
+
+                        if (state.drill.context.isNotBlank()) {
+                            Surface(
+                                shape = RoundedCornerShape(10.dp),
+                                color = MaterialTheme.colorScheme.surface.copy(alpha = 0.85f)
+                            ) {
+                                Text(
+                                    text = "🎯 Cue: ${state.drill.context}",
+                                    modifier = Modifier.padding(horizontal = 14.dp, vertical = 6.dp),
+                                    style = MaterialTheme.typography.bodyMedium,
+                                    fontWeight = FontWeight.SemiBold,
+                                    color = MaterialTheme.colorScheme.onSurface,
+                                    textAlign = TextAlign.Center
+                                )
+                            }
+                        }
+
+                        if (state.drill.grammar.isNotBlank()) {
                             Text(
-                                text = "🎯 Cue: ${state.drill.context}",
-                                modifier = Modifier.padding(horizontal = 12.dp, vertical = 6.dp),
-                                style = MaterialTheme.typography.bodyMedium,
-                                fontWeight = FontWeight.SemiBold,
-                                color = MaterialTheme.colorScheme.onSurface,
+                                text = "📘 ${state.drill.grammar}",
+                                style = MaterialTheme.typography.bodySmall.copy(
+                                    fontStyle = FontStyle.Italic
+                                ),
+                                color = MaterialTheme.colorScheme.onSecondaryContainer.copy(alpha = 0.75f),
                                 textAlign = TextAlign.Center
                             )
                         }
-                    }
-                    // Mostra o foco gramatical como contexto
-                    if (state.drill.grammar.isNotBlank()) {
-                        Text(
-                            text = state.drill.grammar,
-                            style = MaterialTheme.typography.bodySmall.copy(
-                                fontStyle = androidx.compose.ui.text.font.FontStyle.Italic
-                            ),
-                            color = MaterialTheme.colorScheme.onSecondaryContainer.copy(alpha = 0.7f),
-                            textAlign = TextAlign.Center
-                        )
-                    }
-                    TextButton(onClick = { ttsManager?.speak(displayedPrompt) }) {
-                        Text("🔊 Ouvir novamente")
+
+                        FilledTonalButton(
+                            onClick = { ttsManager?.speak(displayedPrompt) },
+                            contentPadding = PaddingValues(horizontal = 16.dp, vertical = 6.dp)
+                        ) {
+                            Text("🔊 Ouvir novamente")
+                        }
                     }
                 }
             }
@@ -263,11 +340,13 @@ private fun QuestionScreen(
         if (state.showResult) {
             ResultCard(
                 wasCorrect = state.wasCorrect,
+                questionText = state.drill.prompt,
+                answerText = state.drill.answer,
                 correctAnswer = state.correctAnswer,
+                ttsManager = ttsManager,
                 onNext = onNext
             )
         } else {
-            // Campo de resposta + voz
             val launchSpeech = rememberSpeechLauncher { transcribed ->
                 input = transcribed
             }
@@ -280,6 +359,7 @@ private fun QuestionScreen(
                     value = input,
                     onValueChange = { input = it },
                     modifier = Modifier.weight(1f).focusRequester(focusRequester),
+                    shape = RoundedCornerShape(14.dp),
                     label = { Text(if (state.isReverse) "Ask the question in English" else "Answer in English") },
                     placeholder = { Text(if (state.isReverse) "Type or speak the question!" else "Full sentence!") },
                     singleLine = false,
@@ -292,15 +372,14 @@ private fun QuestionScreen(
                     )
                 )
                 Spacer(Modifier.width(8.dp))
-                IconButton(
+                FilledIconButton(
                     onClick = { launchSpeech() },
-                    modifier = Modifier.size(48.dp)
+                    modifier = Modifier.size(50.dp)
                 ) {
                     Icon(
                         Icons.Filled.Mic,
                         contentDescription = "Voice",
-                        tint = MaterialTheme.colorScheme.primary,
-                        modifier = Modifier.size(28.dp)
+                        modifier = Modifier.size(26.dp)
                     )
                 }
             }
@@ -308,10 +387,175 @@ private fun QuestionScreen(
             Button(
                 onClick = { if (input.isNotBlank()) onSubmit(input) },
                 enabled = input.isNotBlank(),
-                modifier = Modifier.fillMaxWidth()
+                shape = RoundedCornerShape(14.dp),
+                modifier = Modifier.fillMaxWidth().height(48.dp)
             ) {
-                Text("Check ✓", style = MaterialTheme.typography.labelLarge)
+                Text("Check ✓", style = MaterialTheme.typography.titleMedium)
             }
+        }
+    }
+}
+
+private data class DrillVisual(
+    @DrawableRes val drawableRes: Int,
+    val sceneEmojis: String,
+    val themeTitle: String,
+    val gradientColors: List<Color>
+)
+
+private fun resolveDrillVisual(drill: Drill): DrillVisual {
+    val combined = "${drill.prompt} ${drill.answer} ${drill.context} ${drill.grammar}".lowercase()
+    return when {
+        combined.containsAny("dog", "cat", "mouse", "mice", "giraffe", "penguin", "elephant", "monkey", "tiger", "whale", "frog", "kangaroo", "bird", "spider", "snake", "rabbit", "tortoise", "puppy", "kitten", "pet", "animal", "zoo") ->
+            DrillVisual(
+                drawableRes = R.drawable.vocab_home,
+                sceneEmojis = "🐶 🐱 🦒 🐧",
+                themeTitle = "Animals & Nature",
+                gradientColors = listOf(Color(0xFF1B5E20), Color(0xFF43A047))
+            )
+        combined.containsAny("best", "charlie", "kate", "family", "mother", "father", "mum", "dad", "son", "daughter", "wife", "husband", "married", "single", "grandma", "grandpa", "grandmother", "grandfather", "teenager", "boy", "girl", "man", "woman", "people") ->
+            DrillVisual(
+                drawableRes = R.drawable.vocab_people,
+                sceneEmojis = "👨‍👩‍👧‍👦 👦 👧",
+                themeTitle = "People & The Best Family",
+                gradientColors = listOf(Color(0xFF0D47A1), Color(0xFF1E88E5))
+            )
+        combined.containsAny("colour", "color", "black", "white", "red", "green", "blue", "yellow", "purple", "grey", "pink", "brown") ->
+            DrillVisual(
+                drawableRes = R.drawable.vocab_docs,
+                sceneEmojis = "🎨 🌈 🖍️",
+                themeTitle = "Colours & Charts",
+                gradientColors = listOf(Color(0xFF4A148C), Color(0xFF8E24AA))
+            )
+        combined.containsAny("shirt", "trousers", "shorts", "jacket", "shoe", "boot", "sock", "hat", "dress", "skirt", "suit", "tie", "jeans", "belt", "pocket", "pyjamas", "clothes", "wear", "glasses") ->
+            DrillVisual(
+                drawableRes = R.drawable.vocab_people,
+                sceneEmojis = "👗 👔 👟 🎩",
+                themeTitle = "Clothes & Wearing",
+                gradientColors = listOf(Color(0xFF880E4F), Color(0xFFD81B60))
+            )
+        combined.containsAny("plus", "minus", "equals", "quarter", "twice", "number", "how much is", "sixty", "hundred", "million", "first", "second", "third", "fourth", "last") ->
+            DrillVisual(
+                drawableRes = R.drawable.vocab_database,
+                sceneEmojis = "🔢 ➕ ➖ 🟰",
+                themeTitle = "Numbers & Counting",
+                gradientColors = listOf(Color(0xFF283593), Color(0xFF3949AB))
+            )
+        combined.containsAny("head", "face", "chin", "mouth", "nose", "eye", "ear", "hair", "tongue", "foot", "feet", "leg", "knee", "neck", "shoulder", "arm", "wrist", "finger", "thumb", "hand", "heart", "body", "sneeze", "cough", "doctor", "nurse", "hospital") ->
+            DrillVisual(
+                drawableRes = R.drawable.vocab_people,
+                sceneEmojis = "🖐️ 👀 👂 ❤️",
+                themeTitle = "Body & Health",
+                gradientColors = listOf(Color(0xFFB71C1C), Color(0xFFE53935))
+            )
+        combined.containsAny("england", "brazil", "france", "spain", "italy", "germany", "india", "china", "japan", "british", "brazilian", "country", "world", "map", "island", "lake", "sea", "forest", "countryside", "mountain", "car", "bus", "train", "bicycle", "lorry", "truck", "plane") ->
+            DrillVisual(
+                drawableRes = R.drawable.vocab_travel,
+                sceneEmojis = "🌍 🗺️ 🚲 ✈️",
+                themeTitle = "World, Places & Travel",
+                gradientColors = listOf(Color(0xFF004D40), Color(0xFF00897B))
+            )
+        combined.containsAny("food", "eat", "drink", "cake", "sugar", "sweet", "ice cream", "biscuit", "lemon", "pasta", "bread", "toast", "breakfast", "lunch", "dinner", "kitchen", "cup", "glass", "birthday", "party") ->
+            DrillVisual(
+                drawableRes = R.drawable.vocab_food,
+                sceneEmojis = "🎂 🍎 🍦 ☕",
+                themeTitle = "Food & Celebrations",
+                gradientColors = listOf(Color(0xFFE65100), Color(0xFFFB8C00))
+            )
+        combined.containsAny("rain", "rainy", "windy", "snow", "snowman", "snowball", "sun", "weather", "winter", "summer", "monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday", "january", "month", "week", "yesterday", "tomorrow") ->
+            DrillVisual(
+                drawableRes = R.drawable.vocab_cloud,
+                sceneEmojis = "☀️ 🌧️ ⛄ 📅",
+                themeTitle = "Time, Calendar & Weather",
+                gradientColors = listOf(Color(0xFF01579B), Color(0xFF039BE5))
+            )
+        combined.containsAny("guitar", "piano", "football", "basketball", "tennis", "racket", "golf", "rugby", "swim", "play", "toy", "game") ->
+            DrillVisual(
+                drawableRes = R.drawable.vocab_agile,
+                sceneEmojis = "🎸 🎹 ⚽ 🎾",
+                themeTitle = "Sports, Music & Games",
+                gradientColors = listOf(Color(0xFF33691E), Color(0xFF7CB342))
+            )
+        else ->
+            DrillVisual(
+                drawableRes = R.drawable.vocab_docs,
+                sceneEmojis = "📖 ✏️ 🪑 🏫",
+                themeTitle = "Classroom & Callan Objects",
+                gradientColors = listOf(Color(0xFF1A237E), Color(0xFF3F51B5))
+            )
+    }
+}
+
+private fun String.containsAny(vararg keywords: String): Boolean =
+    keywords.any { this.contains(it) }
+
+@Composable
+private fun DrillIllustrationBanner(
+    visual: DrillVisual,
+    level: Int,
+    lesson: Int,
+    isReverse: Boolean
+) {
+    Box(
+        modifier = Modifier
+            .fillMaxWidth()
+            .background(Brush.horizontalGradient(visual.gradientColors))
+            .padding(horizontal = 16.dp, vertical = 14.dp)
+    ) {
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.SpaceBetween
+        ) {
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(12.dp),
+                modifier = Modifier.weight(1f)
+            ) {
+                Surface(
+                    shape = CircleShape,
+                    color = Color.White.copy(alpha = 0.2f),
+                    modifier = Modifier.size(56.dp)
+                ) {
+                    Image(
+                        painter = painterResource(id = visual.drawableRes),
+                        contentDescription = visual.themeTitle,
+                        contentScale = ContentScale.Crop,
+                        modifier = Modifier.fillMaxSize().padding(6.dp)
+                    )
+                }
+                Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                    Text(
+                        text = "STAGE $level • LESSON $lesson",
+                        style = MaterialTheme.typography.labelSmall,
+                        fontWeight = FontWeight.Bold,
+                        color = Color.White.copy(alpha = 0.85f)
+                    )
+                    Text(
+                        text = visual.themeTitle,
+                        style = MaterialTheme.typography.titleSmall,
+                        fontWeight = FontWeight.Bold,
+                        color = Color.White
+                    )
+                    Surface(
+                        shape = RoundedCornerShape(6.dp),
+                        color = Color.White.copy(alpha = 0.22f)
+                    ) {
+                        Text(
+                            text = if (isReverse) "❓ Formule a PERGUNTA" else "🗣️ Formule a RESPOSTA",
+                            modifier = Modifier.padding(horizontal = 8.dp, vertical = 2.dp),
+                            style = MaterialTheme.typography.labelSmall,
+                            fontWeight = FontWeight.SemiBold,
+                            color = Color.White
+                        )
+                    }
+                }
+            }
+            Text(
+                text = visual.sceneEmojis,
+                fontSize = 24.sp,
+                textAlign = TextAlign.End
+            )
         }
     }
 }
@@ -319,11 +563,15 @@ private fun QuestionScreen(
 @Composable
 private fun ResultCard(
     wasCorrect: Boolean,
+    questionText: String,
+    answerText: String,
     correctAnswer: String,
+    ttsManager: TtsManager?,
     onNext: () -> Unit
 ) {
     Card(
         modifier = Modifier.fillMaxWidth(),
+        shape = RoundedCornerShape(16.dp),
         colors = CardDefaults.cardColors(
             containerColor = if (wasCorrect)
                 MaterialTheme.colorScheme.tertiaryContainer
@@ -335,31 +583,61 @@ private fun ResultCard(
             modifier = Modifier.fillMaxWidth().padding(16.dp),
             verticalArrangement = Arrangement.spacedBy(8.dp)
         ) {
-            Text(
-                text = if (wasCorrect) "✅ Correct!" else "❌ Answer:",
-                style = MaterialTheme.typography.titleMedium,
-                fontWeight = FontWeight.Bold,
-                color = if (wasCorrect)
-                    MaterialTheme.colorScheme.onTertiaryContainer
-                else
-                    MaterialTheme.colorScheme.onErrorContainer
-            )
-            if (!wasCorrect) {
+            val contentColor = if (wasCorrect)
+                MaterialTheme.colorScheme.onTertiaryContainer
+            else
+                MaterialTheme.colorScheme.onErrorContainer
+
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.SpaceBetween,
+                verticalAlignment = Alignment.CenterVertically
+            ) {
                 Text(
-                    text = correctAnswer,
-                    style = MaterialTheme.typography.bodyLarge,
+                    text = if (wasCorrect) "✅ Excellent! Full sentence:" else "❌ Expected Callan response:",
+                    style = MaterialTheme.typography.titleMedium,
                     fontWeight = FontWeight.Bold,
-                    color = MaterialTheme.colorScheme.onErrorContainer
+                    color = contentColor
                 )
-                Text(
-                    text = "Repeat it out loud!",
-                    style = MaterialTheme.typography.bodySmall,
-                    color = MaterialTheme.colorScheme.onErrorContainer.copy(alpha = 0.7f)
-                )
+                TextButton(onClick = { ttsManager?.speak(correctAnswer) }) {
+                    Text("🔊 Ouvir", color = contentColor, fontWeight = FontWeight.Bold)
+                }
             }
+
+            Surface(
+                shape = RoundedCornerShape(10.dp),
+                color = MaterialTheme.colorScheme.surface.copy(alpha = 0.65f),
+                modifier = Modifier.fillMaxWidth()
+            ) {
+                Column(
+                    modifier = Modifier.padding(12.dp),
+                    verticalArrangement = Arrangement.spacedBy(4.dp)
+                ) {
+                    Text(
+                        text = "Q: $questionText",
+                        style = MaterialTheme.typography.bodyMedium,
+                        fontWeight = FontWeight.SemiBold,
+                        color = MaterialTheme.colorScheme.onSurface
+                    )
+                    Text(
+                        text = "A: $answerText",
+                        style = MaterialTheme.typography.bodyLarge,
+                        fontWeight = FontWeight.Bold,
+                        color = MaterialTheme.colorScheme.primary
+                    )
+                }
+            }
+
+            Text(
+                text = "Repeat the full sentence out loud to lock it into memory!",
+                style = MaterialTheme.typography.bodySmall,
+                color = contentColor.copy(alpha = 0.8f)
+            )
+
             Button(
                 onClick = onNext,
                 modifier = Modifier.fillMaxWidth(),
+                shape = RoundedCornerShape(12.dp),
                 colors = ButtonDefaults.buttonColors(
                     containerColor = if (wasCorrect)
                         MaterialTheme.colorScheme.tertiary
@@ -403,9 +681,9 @@ private fun DoneScreen(
         Spacer(Modifier.height(8.dp))
         Text(
             when {
-                state.percentage >= 80 -> "Excellent! 🏆 Excellent! 🎉"
-                state.percentage >= 50 -> "Good progress! Keep practising."
-                else -> "Keep going! Repetition is the key."
+                state.percentage >= 80 -> "Excellent! 🏆 Fast & accurate Callan reflex!"
+                state.percentage >= 50 -> "Good progress! Keep practising full sentences."
+                else -> "Keep going! Repetition is the key in the Callan Method."
             },
             style = MaterialTheme.typography.bodyMedium,
             color = MaterialTheme.colorScheme.onSurfaceVariant,

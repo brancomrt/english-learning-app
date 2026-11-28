@@ -2152,6 +2152,206 @@
       "example_sentence": "What do you do for entertainment?",
       "level_id": 3,
       "category_id": 22
+    },
+    {
+      "word": "mine",
+      "definition": "meu, minha (pronome possessivo)",
+      "example_sentence": "This pen is mine.",
+      "level_id": 3,
+      "category_id": 33,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "yours",
+      "definition": "seu, sua (pronome possessivo)",
+      "example_sentence": "No, that ear isn't mine; it's yours.",
+      "level_id": 3,
+      "category_id": 33,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "hers",
+      "definition": "dela (pronome possessivo)",
+      "example_sentence": "No, that dress isn't his; it's hers.",
+      "level_id": 3,
+      "category_id": 33,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "ours",
+      "definition": "nosso, nossa (pronome possessivo)",
+      "example_sentence": "These books are ours.",
+      "level_id": 3,
+      "category_id": 33,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "theirs",
+      "definition": "deles, delas (pronome possessivo)",
+      "example_sentence": "No, those shoes aren't ours; they're theirs.",
+      "level_id": 3,
+      "category_id": 33,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "hairbrush",
+      "definition": "escova de cabelo",
+      "example_sentence": "We brush our hair with a hairbrush.",
+      "level_id": 3,
+      "category_id": 33,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "comb",
+      "definition": "pente / pentear",
+      "example_sentence": "We comb our hair with a comb.",
+      "level_id": 3,
+      "category_id": 33,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "grandfather",
+      "definition": "avô",
+      "example_sentence": "The word 'grandfather' means your mother's father, or your father's father.",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "grandmother",
+      "definition": "avó",
+      "example_sentence": "The word 'grandmother' means your mother's mother, or your father's mother.",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "grandparents",
+      "definition": "avós",
+      "example_sentence": "Do you know your grandparents' names?",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "strong",
+      "definition": "forte",
+      "example_sentence": "Elephants are big and strong.",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "weak",
+      "definition": "fraco",
+      "example_sentence": "No, elephants aren't small and weak; they're big and strong.",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "lorry",
+      "definition": "caminhão (UK)",
+      "example_sentence": "Another word for 'lorry' is 'truck'.",
+      "level_id": 3,
+      "category_id": 21,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "clap",
+      "definition": "bater palmas, aplaudir",
+      "example_sentence": "I'm clapping my hands.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "ugly",
+      "definition": "feio",
+      "example_sentence": "No, monsters in films aren't beautiful; they're ugly.",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "naughty",
+      "definition": "travesso, levado",
+      "example_sentence": "When a small child is doing something bad, we say 'Don't be naughty!'",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "clever",
+      "definition": "esperto, inteligente",
+      "example_sentence": "Yes, dogs and cats are clever animals.",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "pyjamas",
+      "definition": "pijama",
+      "example_sentence": "I change into my pyjamas before I go to bed.",
+      "level_id": 3,
+      "category_id": 33,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "syllable",
+      "definition": "sílaba",
+      "example_sentence": "There are three syllables in the word 'umbrella'.",
+      "level_id": 3,
+      "category_id": 33,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "bounce",
+      "definition": "quicar (bola)",
+      "example_sentence": "Basketball is a sport where we bounce the ball a lot.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "rubbish",
+      "definition": "lixo (UK)",
+      "example_sentence": "No, we don't throw rubbish on the ground; we put it in a bin.",
+      "level_id": 3,
+      "category_id": 21,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "bin",
+      "definition": "lixeira",
+      "example_sentence": "We put rubbish in a bin.",
+      "level_id": 3,
+      "category_id": 21,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "tasty",
+      "definition": "saboroso, gostoso",
+      "example_sentence": "The rice is tasty.",
+      "level_id": 3,
+      "category_id": 21,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "cupboard",
+      "definition": "armário",
+      "example_sentence": "People put plates, bowls, cups and glasses in their kitchen cupboards.",
+      "level_id": 3,
+      "category_id": 21,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "drawer",
+      "definition": "gaveta",
+      "example_sentence": "We put knives, forks and spoons in drawers.",
+      "level_id": 3,
+      "category_id": 21,
+      "image_url": "local:book.jpg"
     }
   ]
 }

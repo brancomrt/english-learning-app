@@ -1518,5 +1518,273 @@
         "hint_type": "answer"
       }
     ]
+  },
+  {
+    "id": 713,
+    "level_id": 4,
+    "category_id": 35,
+    "answer_text": "No, cats aren't the same size as lions; they're smaller than lions.",
+    "context_text": "Callan Stage 4 (Lesson 48): Compare the size of cats and lions.",
+    "question_type": "YES_NO",
+    "grammar_focus": "the same size as / smaller than",
+    "difficulty_score": 4,
+    "xp_reward": 30,
+    "sort_order": 27,
+    "accepted_answers": [
+      {
+        "id": 1224,
+        "question_text": "No, cats aren't the same size as lions; they're smaller than lions.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1225,
+        "question_text": "No, they're smaller than lions.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1337,
+        "hint_order": 1,
+        "hint_text": "Start with 'No, cats aren't the same size as lions...'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1338,
+        "hint_order": 2,
+        "hint_text": "Add '...they're smaller than lions.'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1339,
+        "hint_order": 3,
+        "hint_text": "No, cats aren't the same size as lions; they're smaller than lions.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Are cats the same size as lions?",
+    "exercise_mode": "ANSWER_FROM_QUESTION"
+  },
+  {
+    "id": 714,
+    "level_id": 4,
+    "category_id": 35,
+    "answer_text": "Swimming in a lake is safer than swimming in the sea.",
+    "context_text": "Callan Stage 4 (Lesson 49 - Chart 18b): Ask whether swimming in the sea or in a lake is safer.",
+    "question_type": "WH_WHICH",
+    "grammar_focus": "comparatives - safer than",
+    "difficulty_score": 4,
+    "xp_reward": 30,
+    "sort_order": 28,
+    "accepted_answers": [
+      {
+        "id": 1226,
+        "question_text": "Which is safer: swimming in the sea or swimming in a lake?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1227,
+        "question_text": "Which is safer, swimming in the sea or in a lake?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1340,
+        "hint_order": 1,
+        "hint_text": "Start with 'Which is safer...'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1341,
+        "hint_order": 2,
+        "hint_text": "Compare 'swimming in the sea or swimming in a lake'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1342,
+        "hint_order": 3,
+        "hint_text": "Which is safer: swimming in the sea or swimming in a lake?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 715,
+    "level_id": 4,
+    "category_id": 24,
+    "answer_text": "You correct our mistakes during the lesson to help us speak English well.",
+    "context_text": "Callan Stage 4 (Lesson 50): Ask why the teacher corrects your mistakes during the lesson.",
+    "question_type": "WH_WHY",
+    "grammar_focus": "infinitive of purpose - why / to do",
+    "difficulty_score": 4,
+    "xp_reward": 30,
+    "sort_order": 29,
+    "accepted_answers": [
+      {
+        "id": 1228,
+        "question_text": "Why do you correct our mistakes during the lesson?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1229,
+        "question_text": "Why do I correct your mistakes during the lesson?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1343,
+        "hint_order": 1,
+        "hint_text": "Start with 'Why do you correct...'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1344,
+        "hint_order": 2,
+        "hint_text": "Include '...our mistakes during the lesson?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1345,
+        "hint_order": 3,
+        "hint_text": "Why do you correct our mistakes during the lesson?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 716,
+    "level_id": 4,
+    "category_id": 23,
+    "answer_text": "Kate was with Sophie yesterday afternoon.",
+    "context_text": "Callan Stage 4 (Lesson 51 - Chart 17): Ask who Kate was with yesterday afternoon.",
+    "question_type": "WH_WHO",
+    "grammar_focus": "past simple of to be - was / were",
+    "difficulty_score": 4,
+    "xp_reward": 30,
+    "sort_order": 30,
+    "accepted_answers": [
+      {
+        "id": 1230,
+        "question_text": "Who was Kate with yesterday afternoon?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      }
+    ],
+    "hints": [
+      {
+        "id": 1346,
+        "hint_order": 1,
+        "hint_text": "Use past tense 'was': 'Who was Kate with...'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1347,
+        "hint_order": 2,
+        "hint_text": "End with '...yesterday afternoon?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1348,
+        "hint_order": 3,
+        "hint_text": "Who was Kate with yesterday afternoon?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 717,
+    "level_id": 4,
+    "category_id": 23,
+    "answer_text": "Charlie and Dan were at a party yesterday afternoon.",
+    "context_text": "Callan Stage 4 (Lesson 51 - Chart 17): Ask where Charlie and Dan were yesterday afternoon.",
+    "question_type": "WH_WHERE",
+    "grammar_focus": "past simple of to be - was / were",
+    "difficulty_score": 4,
+    "xp_reward": 30,
+    "sort_order": 31,
+    "accepted_answers": [
+      {
+        "id": 1231,
+        "question_text": "Where were Charlie and Dan yesterday afternoon?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      }
+    ],
+    "hints": [
+      {
+        "id": 1349,
+        "hint_order": 1,
+        "hint_text": "Use plural past 'were': 'Where were Charlie and Dan...'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1350,
+        "hint_order": 2,
+        "hint_text": "End with '...yesterday afternoon?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1351,
+        "hint_order": 3,
+        "hint_text": "Where were Charlie and Dan yesterday afternoon?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 718,
+    "level_id": 4,
+    "category_id": 24,
+    "answer_text": "No, I didn't wear a suit and tie in bed last night; I wore pyjamas in bed last night.",
+    "context_text": "Callan Stage 4 (Lesson 57): Past simple negative (didn't wear) + irregular affirmative (wore pyjamas).",
+    "question_type": "YES_NO",
+    "grammar_focus": "past simple - irregular verbs (wear -> wore)",
+    "difficulty_score": 4,
+    "xp_reward": 30,
+    "sort_order": 32,
+    "accepted_answers": [
+      {
+        "id": 1232,
+        "question_text": "No, I didn't wear a suit and tie in bed last night; I wore pyjamas in bed last night.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1233,
+        "question_text": "No, I wore pyjamas in bed last night.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1352,
+        "hint_order": 1,
+        "hint_text": "Use 'No, I didn't wear...'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1353,
+        "hint_order": 2,
+        "hint_text": "Use the past tense of wear ('wore'): '...I wore pyjamas in bed last night.'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1354,
+        "hint_order": 3,
+        "hint_text": "No, I didn't wear a suit and tie in bed last night; I wore pyjamas in bed last night.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Did you wear a suit and tie in bed last night?",
+    "exercise_mode": "ANSWER_FROM_QUESTION"
   }
 ]

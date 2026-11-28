@@ -1624,6 +1624,174 @@
       "example_sentence": "We should help the elderly.",
       "level_id": 4,
       "category_id": 24
+    },
+    {
+      "word": "countryside",
+      "definition": "campo, interior",
+      "example_sentence": "In England, there are lots of rabbits in the countryside.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "field",
+      "definition": "campo, pasto",
+      "example_sentence": "Are there any fields near this school?",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "millionaire",
+      "definition": "milionário",
+      "example_sentence": "A millionaire is a person who has a million pounds or more.",
+      "level_id": 4,
+      "category_id": 24,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "noisy",
+      "definition": "barulhento",
+      "example_sentence": "A busy street in a town is noisier than a road in the countryside.",
+      "level_id": 4,
+      "category_id": 35,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "quiet",
+      "definition": "silencioso, calmo",
+      "example_sentence": "No, it isn't noisy in the countryside; it's quiet.",
+      "level_id": 4,
+      "category_id": 35,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "nurse",
+      "definition": "enfermeiro(a)",
+      "example_sentence": "Doctors and nurses look after people when they're in hospital.",
+      "level_id": 4,
+      "category_id": 24,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "island",
+      "definition": "ilha",
+      "example_sentence": "An island is a piece of land with water all around it.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "sneeze",
+      "definition": "espirrar",
+      "example_sentence": "People sneeze a lot when they catch a cold.",
+      "level_id": 4,
+      "category_id": 24,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "cough",
+      "definition": "tossir",
+      "example_sentence": "We must always cover our mouths when we cough or sneeze.",
+      "level_id": 4,
+      "category_id": 24,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "handkerchief",
+      "definition": "lenço de pano",
+      "example_sentence": "We carry tissues or a handkerchief in our pocket when we have a cold.",
+      "level_id": 4,
+      "category_id": 24,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "lake",
+      "definition": "lago",
+      "example_sentence": "Swimming in a lake is safer than swimming in the sea.",
+      "level_id": 4,
+      "category_id": 35,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "snowman",
+      "definition": "boneco de neve",
+      "example_sentence": "Two things children love making from snow are snowmen and snowballs.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "tortoise",
+      "definition": "jabuti, tartaruga terrestre",
+      "example_sentence": "No, a tortoise isn't a quick animal; it's a very slow animal.",
+      "level_id": 4,
+      "category_id": 35,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "forest",
+      "definition": "floresta",
+      "example_sentence": "A forest is a part of the countryside with lots of trees everywhere.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "racket",
+      "definition": "raquete",
+      "example_sentence": "We use a racket to play tennis with.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "towel",
+      "definition": "toalha",
+      "example_sentence": "After swimming, we use a towel to dry our bodies.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "ruler",
+      "definition": "régua",
+      "example_sentence": "If we want to draw a very straight line, we need a ruler.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "puppy",
+      "definition": "filhote de cachorro",
+      "example_sentence": "A baby dog is called a puppy.",
+      "level_id": 4,
+      "category_id": 24,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "treasure",
+      "definition": "tesouro",
+      "example_sentence": "Pirates generally hide their treasure on islands.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "polite",
+      "definition": "educado, cortês",
+      "example_sentence": "Two things we say a lot when we want to be polite are 'please' and 'thank you'.",
+      "level_id": 4,
+      "category_id": 24,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "impolite",
+      "definition": "mal-educado, descortês",
+      "example_sentence": "No, it isn't polite to point at people and laugh at them; it's impolite.",
+      "level_id": 4,
+      "category_id": 24,
+      "image_url": "local:book.jpg"
     }
   ]
 }

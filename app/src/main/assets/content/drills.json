@@ -10145,6 +10145,1962 @@
         "We are at school now."
       ],
       "grammar": "at home / at school"
+    },
+    {
+      "id": 842,
+      "level": 2,
+      "lesson": 15,
+      "prompt": "And what's Charlie doing?",
+      "context": "Chart 9: Charlie with guitar",
+      "answer": "Charlie's playing the guitar.",
+      "alt_answers": [
+        "Charlie is playing the guitar."
+      ],
+      "grammar": "present continuous"
+    },
+    {
+      "id": 843,
+      "level": 2,
+      "lesson": 15,
+      "prompt": "Is Kate reading a book?",
+      "context": "Chart 9: Kate drawing a picture",
+      "answer": "No, Kate isn't reading a book; she's drawing a picture.",
+      "alt_answers": [
+        "No, Kate is not reading a book; she is drawing a picture."
+      ],
+      "grammar": "present continuous - negative"
+    },
+    {
+      "id": 844,
+      "level": 2,
+      "lesson": 15,
+      "prompt": "Is Charlie playing football?",
+      "context": "Chart 9: Charlie playing the guitar",
+      "answer": "No, Charlie isn't playing football; he's playing the guitar.",
+      "alt_answers": [
+        "No, Charlie is not playing football; he is playing the guitar."
+      ],
+      "grammar": "present continuous - negative"
+    },
+    {
+      "id": 845,
+      "level": 2,
+      "lesson": 15,
+      "prompt": "Do we read these books in the lesson?",
+      "context": "general habit",
+      "answer": "Yes, we read these books in the lesson.",
+      "alt_answers": [
+        "Yes, we do."
+      ],
+      "grammar": "present simple - do"
+    },
+    {
+      "id": 846,
+      "level": 2,
+      "lesson": 15,
+      "prompt": "Do we play football in the classroom?",
+      "context": "classroom rule",
+      "answer": "No, we don't play football in the classroom.",
+      "alt_answers": [
+        "No, we do not play football in the classroom."
+      ],
+      "grammar": "present simple - don't"
+    },
+    {
+      "id": 847,
+      "level": 2,
+      "lesson": 15,
+      "prompt": "Does she draw pictures on the classroom walls?",
+      "context": "classroom rule",
+      "answer": "No, she doesn't draw pictures on the classroom walls.",
+      "alt_answers": [
+        "No, she does not draw pictures on the classroom walls."
+      ],
+      "grammar": "present simple - doesn't"
+    },
+    {
+      "id": 848,
+      "level": 2,
+      "lesson": 16,
+      "prompt": "Do you know what I'm doing?",
+      "context": "teacher drawing a picture",
+      "answer": "Yes, I know what you're doing; you're drawing a picture.",
+      "alt_answers": [
+        "Yes, you're drawing a picture."
+      ],
+      "grammar": "know / know how to"
+    },
+    {
+      "id": 849,
+      "level": 2,
+      "lesson": 16,
+      "prompt": "What's the plural of 'mouse'?",
+      "context": "mouse -> mice",
+      "answer": "The plural of 'mouse' is 'mice'.",
+      "alt_answers": [
+        "Mice."
+      ],
+      "grammar": "irregular plural: mouse / mice"
+    },
+    {
+      "id": 850,
+      "level": 2,
+      "lesson": 16,
+      "prompt": "How many mice are there in this picture?",
+      "context": "Chart 1: 3 mice",
+      "answer": "There are three mice in that picture.",
+      "alt_answers": [
+        "There are 3 mice in that picture."
+      ],
+      "grammar": "mouse / mice"
+    },
+    {
+      "id": 851,
+      "level": 2,
+      "lesson": 16,
+      "prompt": "Can you speak English?",
+      "context": "ability",
+      "answer": "Yes, I can speak English.",
+      "alt_answers": [
+        "Yes, I can."
+      ],
+      "grammar": "can / can't"
+    },
+    {
+      "id": 852,
+      "level": 2,
+      "lesson": 16,
+      "prompt": "Can you touch the ceiling?",
+      "context": "high ceiling",
+      "answer": "No, I can't touch the ceiling.",
+      "alt_answers": [
+        "No, I cannot touch the ceiling."
+      ],
+      "grammar": "can / can't"
+    },
+    {
+      "id": 853,
+      "level": 2,
+      "lesson": 16,
+      "prompt": "Can mice speak?",
+      "context": "animals",
+      "answer": "No, mice can't speak.",
+      "alt_answers": [
+        "No, mice cannot speak."
+      ],
+      "grammar": "can / can't"
+    },
+    {
+      "id": 854,
+      "level": 2,
+      "lesson": 16,
+      "prompt": "What's the difference between 'tall' and 'short' and 'high' and 'low'?",
+      "context": "grammar rule",
+      "answer": "The difference between 'tall' and 'short' and 'high' and 'low' is that we use 'tall' and 'short' for people, and we use 'high' and 'low' for things.",
+      "alt_answers": [
+        "We use tall and short for people, and high and low for things."
+      ],
+      "grammar": "tall/short vs high/low"
+    },
+    {
+      "id": 855,
+      "level": 2,
+      "lesson": 16,
+      "prompt": "Is your chair high?",
+      "context": "low chair",
+      "answer": "No, my chair isn't high; it's low.",
+      "alt_answers": [
+        "No, my chair is not high; it is low."
+      ],
+      "grammar": "high / low"
+    },
+    {
+      "id": 856,
+      "level": 2,
+      "lesson": 16,
+      "prompt": "Is the wall low?",
+      "context": "high wall",
+      "answer": "No, the wall isn't low; it's high.",
+      "alt_answers": [
+        "No, the wall is not low; it is high."
+      ],
+      "grammar": "high / low"
+    },
+    {
+      "id": 857,
+      "level": 2,
+      "lesson": 16,
+      "prompt": "Do people generally like spiders and snakes?",
+      "context": "spiders and snakes",
+      "answer": "No, people don't generally like spiders and snakes.",
+      "alt_answers": [
+        "No, they don't."
+      ],
+      "grammar": "like / generally"
+    },
+    {
+      "id": 858,
+      "level": 2,
+      "lesson": 16,
+      "prompt": "Is a mouse a very large animal?",
+      "context": "small mouse",
+      "answer": "No, a mouse isn't a very large animal; it's a very small animal.",
+      "alt_answers": [
+        "No, a mouse is a very small animal."
+      ],
+      "grammar": "very + adjective"
+    },
+    {
+      "id": 859,
+      "level": 2,
+      "lesson": 16,
+      "prompt": "Tell me the name of a very large animal, please.",
+      "context": "elephant / giraffe",
+      "answer": "An elephant is a very large animal.",
+      "alt_answers": [
+        "A giraffe is a very large animal."
+      ],
+      "grammar": "very + elephant"
+    },
+    {
+      "id": 860,
+      "level": 2,
+      "lesson": 16,
+      "prompt": "Do we run when we play football?",
+      "context": "playing football",
+      "answer": "Yes, we run when we play football.",
+      "alt_answers": [
+        "Yes, we do."
+      ],
+      "grammar": "walk / run / when"
+    },
+    {
+      "id": 861,
+      "level": 2,
+      "lesson": 17,
+      "prompt": "What do we call the thing we wear on our heads?",
+      "context": "hat",
+      "answer": "We call the thing we wear on our heads a hat.",
+      "alt_answers": [
+        "We call it a hat."
+      ],
+      "grammar": "what do we call"
+    },
+    {
+      "id": 862,
+      "level": 2,
+      "lesson": 17,
+      "prompt": "What do you call your mother and father?",
+      "context": "family",
+      "answer": "I call my mother and father 'Mum' and 'Dad'.",
+      "alt_answers": [
+        "I call them Mum and Dad."
+      ],
+      "grammar": "call"
+    },
+    {
+      "id": 863,
+      "level": 2,
+      "lesson": 17,
+      "prompt": "Are all dogs friendly?",
+      "context": "dogs",
+      "answer": "No, not all dogs are friendly; some dogs are friendly, and some dogs are unfriendly.",
+      "alt_answers": [
+        "No, some dogs are friendly and some are unfriendly."
+      ],
+      "grammar": "friendly / unfriendly"
+    },
+    {
+      "id": 864,
+      "level": 2,
+      "lesson": 17,
+      "prompt": "Is my hand moving?",
+      "context": "teacher's hand is still",
+      "answer": "No, your hand isn't moving; it's still.",
+      "alt_answers": [
+        "No, your hand is not moving; it is still."
+      ],
+      "grammar": "moving / still"
+    },
+    {
+      "id": 865,
+      "level": 2,
+      "lesson": 17,
+      "prompt": "Are both these books open?",
+      "context": "two open books",
+      "answer": "Yes, both these books are open.",
+      "alt_answers": [
+        "Yes, both of them are open."
+      ],
+      "grammar": "both"
+    },
+    {
+      "id": 866,
+      "level": 2,
+      "lesson": 21,
+      "prompt": "What's a quarter of eight?",
+      "context": "8 / 4 = 2",
+      "answer": "Two is a quarter of eight.",
+      "alt_answers": [
+        "2 is a quarter of 8."
+      ],
+      "grammar": "quarter"
+    },
+    {
+      "id": 867,
+      "level": 2,
+      "lesson": 21,
+      "prompt": "How much is a quarter of forty?",
+      "context": "40 / 4 = 10",
+      "answer": "Ten is a quarter of forty.",
+      "alt_answers": [
+        "10 is a quarter of 40."
+      ],
+      "grammar": "quarter"
+    },
+    {
+      "id": 868,
+      "level": 2,
+      "lesson": 21,
+      "prompt": "Are you teaching me English?",
+      "context": "pupil and teacher",
+      "answer": "No, I'm not teaching you English; I'm learning English from you.",
+      "alt_answers": [
+        "No, I am learning English from you."
+      ],
+      "grammar": "teach / learn"
+    },
+    {
+      "id": 869,
+      "level": 2,
+      "lesson": 21,
+      "prompt": "How many wheels are there on a bicycle?",
+      "context": "bicycle",
+      "answer": "There are two wheels on a bicycle.",
+      "alt_answers": [
+        "There are 2 wheels on a bicycle."
+      ],
+      "grammar": "ride a bicycle / wheel"
+    },
+    {
+      "id": 870,
+      "level": 2,
+      "lesson": 21,
+      "prompt": "Can we ride a bicycle with only one wheel?",
+      "context": "bicycle",
+      "answer": "No, we can't ride a bicycle with only one wheel.",
+      "alt_answers": [
+        "No, we cannot."
+      ],
+      "grammar": "ride a bicycle / wheel"
+    },
+    {
+      "id": 871,
+      "level": 2,
+      "lesson": 21,
+      "prompt": "Do we speak Portuguese during the lesson?",
+      "context": "in English class",
+      "answer": "No, we don't speak Portuguese during the lesson; we speak English.",
+      "alt_answers": [
+        "No, we speak English during the lesson."
+      ],
+      "grammar": "during"
+    },
+    {
+      "id": 872,
+      "level": 2,
+      "lesson": 21,
+      "prompt": "Do you wash your hands with soap and water before you eat?",
+      "context": "hygiene",
+      "answer": "Yes, I wash my hands with soap and water before I eat.",
+      "alt_answers": [
+        "Yes, I do."
+      ],
+      "grammar": "clean / dirty / wash / soap"
+    },
+    {
+      "id": 873,
+      "level": 2,
+      "lesson": 21,
+      "prompt": "Do we wash our hair with soap?",
+      "context": "shampoo",
+      "answer": "No, we don't wash our hair with soap; we wash our hair with shampoo.",
+      "alt_answers": [
+        "No, we wash our hair with shampoo."
+      ],
+      "grammar": "wash / soap / shampoo"
+    },
+    {
+      "id": 874,
+      "level": 2,
+      "lesson": 21,
+      "prompt": "In this picture, what's the kangaroo doing?",
+      "context": "Chart 3c: kangaroo jumping into the box",
+      "answer": "In that picture, the kangaroo's jumping into the box.",
+      "alt_answers": [
+        "The kangaroo is jumping into the box."
+      ],
+      "grammar": "into / out of"
+    },
+    {
+      "id": 875,
+      "level": 2,
+      "lesson": 21,
+      "prompt": "What's the frog doing?",
+      "context": "Chart 3c: frog jumping out of the box",
+      "answer": "The frog's jumping out of the box.",
+      "alt_answers": [
+        "The frog is jumping out of the box."
+      ],
+      "grammar": "into / out of"
+    },
+    {
+      "id": 876,
+      "level": 2,
+      "lesson": 21,
+      "prompt": "Is Chinese an easy language to learn?",
+      "context": "difficult language",
+      "answer": "No, Chinese isn't an easy language to learn; it's a difficult language to learn.",
+      "alt_answers": [
+        "No, it's a difficult language to learn."
+      ],
+      "grammar": "easy / difficult"
+    },
+    {
+      "id": 877,
+      "level": 2,
+      "lesson": 21,
+      "prompt": "In a house, which room has a bath in it?",
+      "context": "rooms of a house",
+      "answer": "In a house, the bathroom has a bath in it.",
+      "alt_answers": [
+        "The bathroom has a bath in it."
+      ],
+      "grammar": "rooms of a house"
+    },
+    {
+      "id": 878,
+      "level": 2,
+      "lesson": 21,
+      "prompt": "Which room generally has a sofa in it?",
+      "context": "rooms of a house",
+      "answer": "The living room generally has a sofa in it.",
+      "alt_answers": [
+        "The living room."
+      ],
+      "grammar": "rooms of a house"
+    },
+    {
+      "id": 879,
+      "level": 2,
+      "lesson": 21,
+      "prompt": "Do we cook food in the living room?",
+      "context": "kitchen",
+      "answer": "No, we don't cook food in the living room; we cook food in the kitchen.",
+      "alt_answers": [
+        "No, we cook food in the kitchen."
+      ],
+      "grammar": "rooms of a house"
+    },
+    {
+      "id": 880,
+      "level": 2,
+      "lesson": 22,
+      "prompt": "Is Mrs Best single?",
+      "context": "Chart 1: Mrs Best",
+      "answer": "No, Mrs Best isn't single; she's married.",
+      "alt_answers": [
+        "No, she isn't single; she's married."
+      ],
+      "grammar": "married / single"
+    },
+    {
+      "id": 881,
+      "level": 2,
+      "lesson": 22,
+      "prompt": "Who's she married to?",
+      "context": "Chart 1: Mr Best",
+      "answer": "She's married to Mr Best.",
+      "alt_answers": [
+        "She is married to Mr Best."
+      ],
+      "grammar": "married to"
+    },
+    {
+      "id": 882,
+      "level": 2,
+      "lesson": 22,
+      "prompt": "Has Mr Best got a wife?",
+      "context": "Chart 1: Mrs Best",
+      "answer": "Yes, Mr Best's got a wife.",
+      "alt_answers": [
+        "Yes, Mr Best has got a wife."
+      ],
+      "grammar": "wife / husband"
+    },
+    {
+      "id": 883,
+      "level": 2,
+      "lesson": 22,
+      "prompt": "Has Mrs Best got a husband?",
+      "context": "Chart 1: Mr Best",
+      "answer": "Yes, Mrs Best's got a husband.",
+      "alt_answers": [
+        "Yes, Mrs Best has got a husband."
+      ],
+      "grammar": "wife / husband"
+    },
+    {
+      "id": 884,
+      "level": 2,
+      "lesson": 22,
+      "prompt": "Are both these animals penguins?",
+      "context": "Chart 4: penguin and giraffe",
+      "answer": "No, both those animals aren't penguins; one's a penguin and the other's a giraffe.",
+      "alt_answers": [
+        "No, one is a penguin and the other is a giraffe."
+      ],
+      "grammar": "one ... the other"
+    },
+    {
+      "id": 885,
+      "level": 2,
+      "lesson": 22,
+      "prompt": "In this picture, what's the tall man carrying?",
+      "context": "Chart 4: tall man with shopping bag",
+      "answer": "In that picture, the tall man's carrying his shopping.",
+      "alt_answers": [
+        "The tall man is carrying his shopping."
+      ],
+      "grammar": "shopping"
+    },
+    {
+      "id": 886,
+      "level": 2,
+      "lesson": 24,
+      "prompt": "Are all the books in Kate's bookcase yellow?",
+      "context": "Chart 10: yellow and purple books",
+      "answer": "No, not all the books in Kate's bookcase are yellow; some are yellow and some are purple.",
+      "alt_answers": [
+        "No, some are yellow and some are purple."
+      ],
+      "grammar": "some ... some"
+    },
+    {
+      "id": 887,
+      "level": 2,
+      "lesson": 24,
+      "prompt": "What's the difference between 'anything' and 'something'?",
+      "context": "Chart 11: grammar rule",
+      "answer": "The difference between 'anything' and 'something' is that we use 'anything' in questions and negative sentences, and we use 'something' in positive sentences.",
+      "alt_answers": [
+        "We use anything in questions and negative sentences, and something in positive sentences."
+      ],
+      "grammar": "something / anything"
+    },
+    {
+      "id": 888,
+      "level": 2,
+      "lesson": 24,
+      "prompt": "Have I got anything in my right hand?",
+      "context": "teacher holding a pen",
+      "answer": "Yes, you've got something in your right hand.",
+      "alt_answers": [
+        "Yes, you have got something in your right hand."
+      ],
+      "grammar": "something / anything"
+    },
+    {
+      "id": 889,
+      "level": 2,
+      "lesson": 24,
+      "prompt": "Have I got anything in my left hand?",
+      "context": "empty left hand",
+      "answer": "No, you haven't got anything in your left hand.",
+      "alt_answers": [
+        "No, you have not got anything in your left hand."
+      ],
+      "grammar": "not anything"
+    },
+    {
+      "id": 890,
+      "level": 2,
+      "lesson": 24,
+      "prompt": "What have I got in my left hand?",
+      "context": "empty left hand",
+      "answer": "You've got nothing in your left hand.",
+      "alt_answers": [
+        "You have got nothing in your left hand."
+      ],
+      "grammar": "nothing"
+    },
+    {
+      "id": 891,
+      "level": 2,
+      "lesson": 24,
+      "prompt": "What do you see if you look in the bathroom mirror?",
+      "context": "mirror",
+      "answer": "I see my face if I look in the bathroom mirror.",
+      "alt_answers": [
+        "I see my face."
+      ],
+      "grammar": "see / mirror / if"
+    },
+    {
+      "id": 892,
+      "level": 2,
+      "lesson": 24,
+      "prompt": "What do we do when we go to a zoo?",
+      "context": "zoo",
+      "answer": "We look at animals when we go to a zoo.",
+      "alt_answers": [
+        "We look at animals."
+      ],
+      "grammar": "zoo"
+    },
+    {
+      "id": 893,
+      "level": 2,
+      "lesson": 25,
+      "prompt": "Do monkeys hate bananas?",
+      "context": "monkeys and bananas",
+      "answer": "No, monkeys don't hate bananas; they love bananas.",
+      "alt_answers": [
+        "No, they love bananas."
+      ],
+      "grammar": "love / hate"
+    },
+    {
+      "id": 894,
+      "level": 2,
+      "lesson": 25,
+      "prompt": "Where do whales live: by the sea or in the sea?",
+      "context": "whales",
+      "answer": "Whales live in the sea.",
+      "alt_answers": [
+        "They live in the sea."
+      ],
+      "grammar": "by the sea / in the sea"
+    },
+    {
+      "id": 895,
+      "level": 2,
+      "lesson": 25,
+      "prompt": "Are my ears on the back of my head?",
+      "context": "sides of the head",
+      "answer": "No, your ears aren't on the back of your head; they're on the sides of your head.",
+      "alt_answers": [
+        "No, they're on the sides of your head."
+      ],
+      "grammar": "front / back / top / side"
+    },
+    {
+      "id": 896,
+      "level": 2,
+      "lesson": 25,
+      "prompt": "What's the opposite of 'catch'?",
+      "context": "throw / catch / drop",
+      "answer": "The opposite of 'catch' is 'drop'.",
+      "alt_answers": [
+        "Drop."
+      ],
+      "grammar": "throw / catch / drop"
+    },
+    {
+      "id": 897,
+      "level": 2,
+      "lesson": 25,
+      "prompt": "Can you lift the table with your little finger?",
+      "context": "heavy table",
+      "answer": "No, I can't lift the table with my little finger.",
+      "alt_answers": [
+        "No, I cannot."
+      ],
+      "grammar": "lift / little finger"
+    },
+    {
+      "id": 898,
+      "level": 2,
+      "lesson": 25,
+      "prompt": "What do we smell with?",
+      "context": "nose",
+      "answer": "We smell with our noses.",
+      "alt_answers": [
+        "With our noses."
+      ],
+      "grammar": "smell"
+    },
+    {
+      "id": 899,
+      "level": 2,
+      "lesson": 25,
+      "prompt": "When you want to ask a question in the lesson, what do you do?",
+      "context": "classroom",
+      "answer": "When I want to ask a question in the lesson, I hold up my hand.",
+      "alt_answers": [
+        "I hold up my hand."
+      ],
+      "grammar": "hold up"
+    },
+    {
+      "id": 900,
+      "level": 2,
+      "lesson": 25,
+      "prompt": "What colour is a very old banana?",
+      "context": "old banana",
+      "answer": "A very old banana is black.",
+      "alt_answers": [
+        "A very old banana is brown."
+      ],
+      "grammar": "new / old"
+    },
+    {
+      "id": 901,
+      "level": 3,
+      "lesson": 31,
+      "prompt": "Tell me the possessive adjectives, please.",
+      "context": "Chart 14",
+      "answer": "The possessive adjectives are my, your, his, her, its, our, your, their.",
+      "alt_answers": [
+        "My, your, his, her, its, our, your, their."
+      ],
+      "grammar": "possessive adjectives"
+    },
+    {
+      "id": 902,
+      "level": 3,
+      "lesson": 31,
+      "prompt": "What are the possessive pronouns?",
+      "context": "Chart 14",
+      "answer": "The possessive pronouns are mine, yours, his, hers, ours, yours, theirs.",
+      "alt_answers": [
+        "Mine, yours, his, hers, ours, yours, theirs."
+      ],
+      "grammar": "possessive pronouns"
+    },
+    {
+      "id": 903,
+      "level": 3,
+      "lesson": 31,
+      "prompt": "Are those shoes ours?",
+      "context": "their shoes",
+      "answer": "No, those shoes aren't ours; they're theirs.",
+      "alt_answers": [
+        "No, those shoes are not ours; they are theirs."
+      ],
+      "grammar": "ours / theirs"
+    },
+    {
+      "id": 904,
+      "level": 3,
+      "lesson": 31,
+      "prompt": "Are elephants small and weak?",
+      "context": "elephants",
+      "answer": "No, elephants aren't small and weak; they're big and strong.",
+      "alt_answers": [
+        "No, they're big and strong."
+      ],
+      "grammar": "strong / weak"
+    },
+    {
+      "id": 905,
+      "level": 3,
+      "lesson": 31,
+      "prompt": "Is an elephant strong enough to lift you up?",
+      "context": "elephant",
+      "answer": "Yes, an elephant is strong enough to lift me up.",
+      "alt_answers": [
+        "Yes, it is."
+      ],
+      "grammar": "strong enough"
+    },
+    {
+      "id": 906,
+      "level": 3,
+      "lesson": 31,
+      "prompt": "How many lines do we use to write the letter 'X'?",
+      "context": "letter X",
+      "answer": "We use two lines to write the letter 'X'.",
+      "alt_answers": [
+        "We use 2 lines."
+      ],
+      "grammar": "line"
+    },
+    {
+      "id": 907,
+      "level": 3,
+      "lesson": 31,
+      "prompt": "What do you do when you feel very tired?",
+      "context": "tired",
+      "answer": "I sleep when I feel very tired.",
+      "alt_answers": [
+        "I go to bed when I feel very tired."
+      ],
+      "grammar": "feel / tired"
+    },
+    {
+      "id": 908,
+      "level": 3,
+      "lesson": 31,
+      "prompt": "What's another word for 'lorry'?",
+      "context": "lorry = truck",
+      "answer": "Another word for 'lorry' is 'truck'.",
+      "alt_answers": [
+        "Truck."
+      ],
+      "grammar": "lorry / truck"
+    },
+    {
+      "id": 909,
+      "level": 3,
+      "lesson": 32,
+      "prompt": "Can we clap with only one hand?",
+      "context": "clapping",
+      "answer": "No, we can't clap with only one hand.",
+      "alt_answers": [
+        "No, we cannot."
+      ],
+      "grammar": "clap"
+    },
+    {
+      "id": 910,
+      "level": 3,
+      "lesson": 32,
+      "prompt": "How can we go to the top of a high building without walking up the stairs?",
+      "context": "lift / elevator",
+      "answer": "We can go to the top of a high building without walking up the stairs by using the lift.",
+      "alt_answers": [
+        "By using the lift."
+      ],
+      "grammar": "lift"
+    },
+    {
+      "id": 911,
+      "level": 3,
+      "lesson": 32,
+      "prompt": "Do we go out of the room when the lesson begins or when the lesson ends?",
+      "context": "begin / end",
+      "answer": "We go out of the room when the lesson ends.",
+      "alt_answers": [
+        "When the lesson ends."
+      ],
+      "grammar": "begin / end"
+    },
+    {
+      "id": 912,
+      "level": 3,
+      "lesson": 32,
+      "prompt": "Are monsters in films beautiful?",
+      "context": "ugly monsters",
+      "answer": "No, monsters in films aren't beautiful; they're ugly.",
+      "alt_answers": [
+        "No, they're ugly."
+      ],
+      "grammar": "beautiful / ugly"
+    },
+    {
+      "id": 913,
+      "level": 3,
+      "lesson": 32,
+      "prompt": "What's this book made of?",
+      "context": "paper book",
+      "answer": "That book's made of paper.",
+      "alt_answers": [
+        "That book is made of paper."
+      ],
+      "grammar": "made of"
+    },
+    {
+      "id": 914,
+      "level": 3,
+      "lesson": 32,
+      "prompt": "What are keys made of?",
+      "context": "metal keys",
+      "answer": "Keys are made of metal.",
+      "alt_answers": [
+        "They're made of metal."
+      ],
+      "grammar": "made of"
+    },
+    {
+      "id": 915,
+      "level": 3,
+      "lesson": 32,
+      "prompt": "Are pianos made of glass?",
+      "context": "wood and metal piano",
+      "answer": "No, pianos aren't made of glass; they're made of wood and metal.",
+      "alt_answers": [
+        "No, they're made of wood and metal."
+      ],
+      "grammar": "made of"
+    },
+    {
+      "id": 916,
+      "level": 3,
+      "lesson": 32,
+      "prompt": "What's the opposite of the verb 'to buy'?",
+      "context": "buy <-> sell",
+      "answer": "The opposite of the verb 'to buy' is 'to sell'.",
+      "alt_answers": [
+        "To sell."
+      ],
+      "grammar": "buy / sell"
+    },
+    {
+      "id": 917,
+      "level": 3,
+      "lesson": 32,
+      "prompt": "Do clothes shops sell food?",
+      "context": "supermarkets sell food",
+      "answer": "No, clothes shops don't sell food; supermarkets sell food.",
+      "alt_answers": [
+        "No, supermarkets sell food."
+      ],
+      "grammar": "sell"
+    },
+    {
+      "id": 918,
+      "level": 3,
+      "lesson": 32,
+      "prompt": "Do shoes cost more than socks?",
+      "context": "prices",
+      "answer": "Yes, shoes cost more than socks.",
+      "alt_answers": [
+        "Yes, they do."
+      ],
+      "grammar": "cost"
+    },
+    {
+      "id": 919,
+      "level": 3,
+      "lesson": 33,
+      "prompt": "Are dogs and cats clever animals?",
+      "context": "dogs and cats",
+      "answer": "Yes, dogs and cats are clever animals.",
+      "alt_answers": [
+        "Yes, they are."
+      ],
+      "grammar": "clever"
+    },
+    {
+      "id": 920,
+      "level": 3,
+      "lesson": 33,
+      "prompt": "Do we go to see a doctor when we feel well?",
+      "context": "doctor",
+      "answer": "No, we don't go to see a doctor when we feel well; we go to see a doctor when we feel ill.",
+      "alt_answers": [
+        "No, we go to see a doctor when we feel ill."
+      ],
+      "grammar": "well / ill / doctor"
+    },
+    {
+      "id": 921,
+      "level": 3,
+      "lesson": 33,
+      "prompt": "What do we do when we get hungry?",
+      "context": "hungry",
+      "answer": "We eat when we get hungry.",
+      "alt_answers": [
+        "We eat some food."
+      ],
+      "grammar": "get hungry / tired / angry"
+    },
+    {
+      "id": 922,
+      "level": 3,
+      "lesson": 33,
+      "prompt": "Do you get tired if you don't sleep enough?",
+      "context": "sleep",
+      "answer": "Yes, I get tired if I don't sleep enough.",
+      "alt_answers": [
+        "Yes, I do."
+      ],
+      "grammar": "get tired"
+    },
+    {
+      "id": 923,
+      "level": 3,
+      "lesson": 39,
+      "prompt": "Can we call a friend if we haven't got their phone number?",
+      "context": "telephone",
+      "answer": "No, we can't call a friend if we haven't got their phone number.",
+      "alt_answers": [
+        "No, we cannot."
+      ],
+      "grammar": "telephone / call"
+    },
+    {
+      "id": 924,
+      "level": 3,
+      "lesson": 39,
+      "prompt": "Do you live apart from your family?",
+      "context": "living with family",
+      "answer": "No, I don't live apart from my family; I live together with my family.",
+      "alt_answers": [
+        "No, I live together with my family."
+      ],
+      "grammar": "together / apart"
+    },
+    {
+      "id": 925,
+      "level": 3,
+      "lesson": 39,
+      "prompt": "When do you change into your pyjamas?",
+      "context": "bedtime",
+      "answer": "I change into my pyjamas before I go to bed.",
+      "alt_answers": [
+        "Before I go to bed."
+      ],
+      "grammar": "change / pyjamas"
+    },
+    {
+      "id": 926,
+      "level": 3,
+      "lesson": 39,
+      "prompt": "When do we do the washing-up: before or after eating a meal?",
+      "context": "washing-up",
+      "answer": "We do the washing-up after eating a meal.",
+      "alt_answers": [
+        "After eating a meal."
+      ],
+      "grammar": "do the washing-up"
+    },
+    {
+      "id": 927,
+      "level": 3,
+      "lesson": 39,
+      "prompt": "How much is twice fifty?",
+      "context": "2 x 50 = 100",
+      "answer": "Twice fifty is a hundred.",
+      "alt_answers": [
+        "Twice 50 is 100."
+      ],
+      "grammar": "once / twice / three times"
+    },
+    {
+      "id": 928,
+      "level": 3,
+      "lesson": 39,
+      "prompt": "Is Sophie shorter than Kimi?",
+      "context": "Chart 15: Sophie is taller",
+      "answer": "No, Sophie isn't shorter than Kimi; she's taller than Kimi.",
+      "alt_answers": [
+        "No, she's taller than Kimi."
+      ],
+      "grammar": "comparatives: taller / shorter than"
+    },
+    {
+      "id": 929,
+      "level": 3,
+      "lesson": 39,
+      "prompt": "Is a car cheaper than a bicycle?",
+      "context": "prices",
+      "answer": "No, a car isn't cheaper than a bicycle; it's more expensive than a bicycle.",
+      "alt_answers": [
+        "No, it's more expensive than a bicycle."
+      ],
+      "grammar": "cheaper / more expensive than"
+    },
+    {
+      "id": 930,
+      "level": 3,
+      "lesson": 39,
+      "prompt": "How many syllables are there in the word 'umbrella'?",
+      "context": "um-brel-la (3)",
+      "answer": "There are three syllables in the word 'umbrella'.",
+      "alt_answers": [
+        "There are 3 syllables in the word umbrella."
+      ],
+      "grammar": "syllables"
+    },
+    {
+      "id": 931,
+      "level": 3,
+      "lesson": 40,
+      "prompt": "How many months make a year?",
+      "context": "calendar",
+      "answer": "Twelve months make a year.",
+      "alt_answers": [
+        "12 months make a year."
+      ],
+      "grammar": "months of the year"
+    },
+    {
+      "id": 932,
+      "level": 3,
+      "lesson": 40,
+      "prompt": "Does January come at the end of the year?",
+      "context": "calendar",
+      "answer": "No, January doesn't come at the end of the year; it comes at the beginning of the year.",
+      "alt_answers": [
+        "No, it comes at the beginning of the year."
+      ],
+      "grammar": "months of the year"
+    },
+    {
+      "id": 933,
+      "level": 3,
+      "lesson": 40,
+      "prompt": "In this picture, what's Charlie pointing at?",
+      "context": "Chart 4: Charlie pointing at the giraffe",
+      "answer": "In that picture, Charlie's pointing at the giraffe.",
+      "alt_answers": [
+        "Charlie is pointing at the giraffe."
+      ],
+      "grammar": "point at"
+    },
+    {
+      "id": 934,
+      "level": 3,
+      "lesson": 41,
+      "prompt": "What do we say to people on their birthday?",
+      "context": "birthday",
+      "answer": "We say 'Happy Birthday' to people on their birthday.",
+      "alt_answers": [
+        "We say Happy Birthday."
+      ],
+      "grammar": "birthday"
+    },
+    {
+      "id": 935,
+      "level": 3,
+      "lesson": 41,
+      "prompt": "Name something that we always eat at a birthday party.",
+      "context": "birthday cake",
+      "answer": "We always eat cake at a birthday party.",
+      "alt_answers": [
+        "We eat cake at a birthday party."
+      ],
+      "grammar": "birthday party / cake"
+    },
+    {
+      "id": 936,
+      "level": 3,
+      "lesson": 41,
+      "prompt": "Do we say 'Goodbye' to our parents at bedtime?",
+      "context": "bedtime",
+      "answer": "No, we don't say 'Goodbye' to our parents at bedtime; we say 'Good night'.",
+      "alt_answers": [
+        "No, we say Good night."
+      ],
+      "grammar": "bedtime / good night"
+    },
+    {
+      "id": 937,
+      "level": 3,
+      "lesson": 41,
+      "prompt": "At bedtime, what must we remember to do before going to bed?",
+      "context": "brush our teeth",
+      "answer": "At bedtime, we must remember to brush our teeth before going to bed.",
+      "alt_answers": [
+        "We must remember to brush our teeth."
+      ],
+      "grammar": "bedtime"
+    },
+    {
+      "id": 938,
+      "level": 3,
+      "lesson": 41,
+      "prompt": "Name a sport where we bounce the ball a lot, please.",
+      "context": "basketball",
+      "answer": "Basketball is a sport where we bounce the ball a lot.",
+      "alt_answers": [
+        "Basketball."
+      ],
+      "grammar": "bounce"
+    },
+    {
+      "id": 939,
+      "level": 3,
+      "lesson": 41,
+      "prompt": "What nationality is a person from England?",
+      "context": "England -> British",
+      "answer": "A person from England is British.",
+      "alt_answers": [
+        "They're British."
+      ],
+      "grammar": "nationality"
+    },
+    {
+      "id": 940,
+      "level": 3,
+      "lesson": 41,
+      "prompt": "If somebody comes from Brazil, what nationality are they?",
+      "context": "Brazil -> Brazilian",
+      "answer": "If somebody comes from Brazil, they're Brazilian.",
+      "alt_answers": [
+        "They're Brazilian."
+      ],
+      "grammar": "nationality"
+    },
+    {
+      "id": 941,
+      "level": 3,
+      "lesson": 41,
+      "prompt": "Do we throw rubbish on the ground?",
+      "context": "rubbish bin",
+      "answer": "No, we don't throw rubbish on the ground; we put it in a bin.",
+      "alt_answers": [
+        "No, we put it in a bin."
+      ],
+      "grammar": "rubbish / bin"
+    },
+    {
+      "id": 942,
+      "level": 3,
+      "lesson": 41,
+      "prompt": "What do we taste with?",
+      "context": "tongue",
+      "answer": "We taste with our tongues.",
+      "alt_answers": [
+        "With our tongues."
+      ],
+      "grammar": "taste"
+    },
+    {
+      "id": 943,
+      "level": 3,
+      "lesson": 41,
+      "prompt": "Which do kids enjoy more: doing homework or going to parties?",
+      "context": "parties vs homework",
+      "answer": "Kids enjoy going to parties more than doing homework.",
+      "alt_answers": [
+        "Going to parties."
+      ],
+      "grammar": "enjoy"
+    },
+    {
+      "id": 944,
+      "level": 3,
+      "lesson": 41,
+      "prompt": "Have cats got longer ears than rabbits?",
+      "context": "cats vs rabbits",
+      "answer": "No, cats haven't got longer ears than rabbits; they've got shorter ears than rabbits.",
+      "alt_answers": [
+        "No, they've got shorter ears than rabbits."
+      ],
+      "grammar": "longer / shorter than"
+    },
+    {
+      "id": 945,
+      "level": 3,
+      "lesson": 41,
+      "prompt": "Is a frog larger than a whale?",
+      "context": "frog vs whale",
+      "answer": "No, a frog isn't larger than a whale; it's smaller than a whale.",
+      "alt_answers": [
+        "No, it's smaller than a whale."
+      ],
+      "grammar": "larger / smaller than"
+    },
+    {
+      "id": 946,
+      "level": 3,
+      "lesson": 41,
+      "prompt": "What do the words 'a lot of' mean?",
+      "context": "grammar rule",
+      "answer": "The words 'a lot of' mean the same as 'many' and 'much'.",
+      "alt_answers": [
+        "They mean the same as many and much."
+      ],
+      "grammar": "a lot of"
+    },
+    {
+      "id": 947,
+      "level": 3,
+      "lesson": 46,
+      "prompt": "Is it light during the night?",
+      "context": "night is dark",
+      "answer": "No, it isn't light during the night; it's dark.",
+      "alt_answers": [
+        "No, it's dark during the night."
+      ],
+      "grammar": "light / dark"
+    },
+    {
+      "id": 948,
+      "level": 3,
+      "lesson": 46,
+      "prompt": "Name an animal that can see well in the dark.",
+      "context": "cat",
+      "answer": "Cats can see well in the dark.",
+      "alt_answers": [
+        "A cat can see well in the dark."
+      ],
+      "grammar": "light / dark"
+    },
+    {
+      "id": 949,
+      "level": 4,
+      "lesson": 48,
+      "prompt": "In England, are there lots of rabbits in the countryside?",
+      "context": "Chart 18a: countryside",
+      "answer": "Yes, in England, there are lots of rabbits in the countryside.",
+      "alt_answers": [
+        "Yes, there are."
+      ],
+      "grammar": "countryside / field"
+    },
+    {
+      "id": 950,
+      "level": 4,
+      "lesson": 48,
+      "prompt": "Is it noisy in the countryside?",
+      "context": "countryside is quiet",
+      "answer": "No, it isn't noisy in the countryside; it's quiet.",
+      "alt_answers": [
+        "No, it's quiet in the countryside."
+      ],
+      "grammar": "noisy / quiet"
+    },
+    {
+      "id": 951,
+      "level": 4,
+      "lesson": 48,
+      "prompt": "Is a motorbike engine quiet?",
+      "context": "noisy engine",
+      "answer": "No, a motorbike engine isn't quiet; it's noisy.",
+      "alt_answers": [
+        "No, it's noisy."
+      ],
+      "grammar": "noisy / quiet"
+    },
+    {
+      "id": 952,
+      "level": 4,
+      "lesson": 48,
+      "prompt": "Is it safe to race bicycles in the street?",
+      "context": "safety",
+      "answer": "No, it isn't safe to race bicycles in the street; it's dangerous.",
+      "alt_answers": [
+        "No, it's dangerous."
+      ],
+      "grammar": "race / safe / dangerous"
+    },
+    {
+      "id": 953,
+      "level": 4,
+      "lesson": 48,
+      "prompt": "Who looks after people when they're in hospital?",
+      "context": "hospital",
+      "answer": "Doctors and nurses look after people when they're in hospital.",
+      "alt_answers": [
+        "Doctors and nurses."
+      ],
+      "grammar": "hospital / nurse"
+    },
+    {
+      "id": 954,
+      "level": 4,
+      "lesson": 48,
+      "prompt": "Do we say 'Every pupil is clever' or 'Every pupils are clever'?",
+      "context": "every + singular",
+      "answer": "We say 'Every pupil is clever'.",
+      "alt_answers": [
+        "Every pupil is clever."
+      ],
+      "grammar": "every"
+    },
+    {
+      "id": 955,
+      "level": 4,
+      "lesson": 49,
+      "prompt": "What's an island?",
+      "context": "island definition",
+      "answer": "An island is a piece of land with water all around it.",
+      "alt_answers": [
+        "A piece of land with water all around it."
+      ],
+      "grammar": "island"
+    },
+    {
+      "id": 956,
+      "level": 4,
+      "lesson": 49,
+      "prompt": "When do people sneeze a lot?",
+      "context": "catching a cold",
+      "answer": "People sneeze a lot when they catch a cold.",
+      "alt_answers": [
+        "When they catch a cold."
+      ],
+      "grammar": "catch a cold / sneeze"
+    },
+    {
+      "id": 957,
+      "level": 4,
+      "lesson": 49,
+      "prompt": "Must we always cover our mouths when we cough or sneeze?",
+      "context": "hygiene",
+      "answer": "Yes, we must always cover our mouths when we cough or sneeze.",
+      "alt_answers": [
+        "Yes, we must."
+      ],
+      "grammar": "cough / sneeze"
+    },
+    {
+      "id": 958,
+      "level": 4,
+      "lesson": 49,
+      "prompt": "What's another word for 'also'?",
+      "context": "also = too",
+      "answer": "Another word for 'also' is 'too'.",
+      "alt_answers": [
+        "Too."
+      ],
+      "grammar": "too"
+    },
+    {
+      "id": 959,
+      "level": 4,
+      "lesson": 49,
+      "prompt": "Is it right to say 'Ducks are good at swim'?",
+      "context": "preposition + -ing",
+      "answer": "No, it isn't right to say 'Ducks are good at swim'; we must say 'Ducks are good at swimming'.",
+      "alt_answers": [
+        "No, we must say Ducks are good at swimming."
+      ],
+      "grammar": "preposition + -ing"
+    },
+    {
+      "id": 960,
+      "level": 4,
+      "lesson": 49,
+      "prompt": "Which is safer: swimming in the sea or swimming in a lake?",
+      "context": "Chart 18b: lake",
+      "answer": "Swimming in a lake is safer than swimming in the sea.",
+      "alt_answers": [
+        "Swimming in a lake."
+      ],
+      "grammar": "lake / safer than"
+    },
+    {
+      "id": 961,
+      "level": 4,
+      "lesson": 49,
+      "prompt": "What's the difference between 'bring' and 'take'?",
+      "context": "bring vs take",
+      "answer": "The difference between 'bring' and 'take' is that 'bring' means 'carry here' and 'take' means 'carry there'.",
+      "alt_answers": [
+        "Bring means carry here and take means carry there."
+      ],
+      "grammar": "bring vs take"
+    },
+    {
+      "id": 962,
+      "level": 4,
+      "lesson": 50,
+      "prompt": "Are there very many mice in a big city?",
+      "context": "very many",
+      "answer": "Yes, there are very many mice in a big city.",
+      "alt_answers": [
+        "Yes, there are."
+      ],
+      "grammar": "very many / very much"
+    },
+    {
+      "id": 963,
+      "level": 4,
+      "lesson": 50,
+      "prompt": "What words can we use instead of 'anybody', 'somebody' and 'nobody'?",
+      "context": "anyone / someone / no one",
+      "answer": "Instead of 'anybody', 'somebody' and 'nobody', we can use 'anyone', 'someone' and 'no one'.",
+      "alt_answers": [
+        "We can use anyone, someone and no one."
+      ],
+      "grammar": "anyone / someone / no one"
+    },
+    {
+      "id": 964,
+      "level": 4,
+      "lesson": 50,
+      "prompt": "Why do I correct your mistakes during the lesson?",
+      "context": "infinitive of purpose",
+      "answer": "You correct our mistakes during the lesson to help us speak English well.",
+      "alt_answers": [
+        "To help us speak English well."
+      ],
+      "grammar": "why / to + verb"
+    },
+    {
+      "id": 965,
+      "level": 4,
+      "lesson": 50,
+      "prompt": "What can we do in a park on a windy day?",
+      "context": "Chart 16: weather",
+      "answer": "We can fly kites in a park on a windy day.",
+      "alt_answers": [
+        "We can fly kites."
+      ],
+      "grammar": "weather: rainy / windy / snow"
+    },
+    {
+      "id": 966,
+      "level": 4,
+      "lesson": 50,
+      "prompt": "In very cold weather, does it rain or snow?",
+      "context": "Chart 16: snow",
+      "answer": "In very cold weather, it snows.",
+      "alt_answers": [
+        "It snows."
+      ],
+      "grammar": "weather: snow"
+    },
+    {
+      "id": 967,
+      "level": 4,
+      "lesson": 50,
+      "prompt": "What does the word 'simple' mean?",
+      "context": "simple = easy",
+      "answer": "The word 'simple' means the same as 'easy'.",
+      "alt_answers": [
+        "It means the same as easy."
+      ],
+      "grammar": "simple"
+    },
+    {
+      "id": 968,
+      "level": 4,
+      "lesson": 50,
+      "prompt": "Of the words 'I', 'you', 'he', 'she', 'it', 'we' or 'they', which always has a capital letter?",
+      "context": "capital letters",
+      "answer": "Of those words, the word 'I' always has a capital letter.",
+      "alt_answers": [
+        "The word I always has a capital letter."
+      ],
+      "grammar": "capital letter"
+    },
+    {
+      "id": 969,
+      "level": 4,
+      "lesson": 51,
+      "prompt": "Do fish need water to live?",
+      "context": "fish",
+      "answer": "Yes, fish need water to live.",
+      "alt_answers": [
+        "Yes, they do."
+      ],
+      "grammar": "need"
+    },
+    {
+      "id": 970,
+      "level": 4,
+      "lesson": 51,
+      "prompt": "Is a tortoise a quick animal?",
+      "context": "tortoise",
+      "answer": "No, a tortoise isn't a quick animal; it's a very slow animal.",
+      "alt_answers": [
+        "No, it's a very slow animal."
+      ],
+      "grammar": "quick / slow"
+    },
+    {
+      "id": 971,
+      "level": 4,
+      "lesson": 51,
+      "prompt": "Which is quicker: a bird or a plane?",
+      "context": "bird vs plane",
+      "answer": "A plane is quicker than a bird.",
+      "alt_answers": [
+        "A plane."
+      ],
+      "grammar": "quicker / slower"
+    },
+    {
+      "id": 972,
+      "level": 4,
+      "lesson": 51,
+      "prompt": "Does it snow everywhere in the world?",
+      "context": "everywhere",
+      "answer": "No, it doesn't snow everywhere in the world; in some places it snows and in some places it doesn't snow.",
+      "alt_answers": [
+        "No, it doesn't snow everywhere in the world."
+      ],
+      "grammar": "everybody / everything / everywhere"
+    },
+    {
+      "id": 973,
+      "level": 4,
+      "lesson": 51,
+      "prompt": "What's a forest?",
+      "context": "forest definition",
+      "answer": "A forest is a part of the countryside with lots of trees everywhere.",
+      "alt_answers": [
+        "A part of the countryside with lots of trees everywhere."
+      ],
+      "grammar": "forest"
+    },
+    {
+      "id": 974,
+      "level": 4,
+      "lesson": 51,
+      "prompt": "Which do we use to play tennis with: a racket or a bat?",
+      "context": "tennis racket",
+      "answer": "We use a racket to play tennis with.",
+      "alt_answers": [
+        "We use a racket."
+      ],
+      "grammar": "racket / bat"
+    },
+    {
+      "id": 975,
+      "level": 4,
+      "lesson": 51,
+      "prompt": "Why are fish always wet?",
+      "context": "wet / dry",
+      "answer": "Fish are always wet because they live in water.",
+      "alt_answers": [
+        "Because they live in water."
+      ],
+      "grammar": "wet / dry"
+    },
+    {
+      "id": 976,
+      "level": 4,
+      "lesson": 51,
+      "prompt": "After swimming, what do we use to dry our bodies?",
+      "context": "towel",
+      "answer": "After swimming, we use a towel to dry our bodies.",
+      "alt_answers": [
+        "We use a towel."
+      ],
+      "grammar": "towel / dry"
+    },
+    {
+      "id": 977,
+      "level": 4,
+      "lesson": 51,
+      "prompt": "Who was Kate with yesterday afternoon?",
+      "context": "Chart 17: past tense of be",
+      "answer": "Kate was with Sophie yesterday afternoon.",
+      "alt_answers": [
+        "She was with Sophie."
+      ],
+      "grammar": "was / were"
+    },
+    {
+      "id": 978,
+      "level": 4,
+      "lesson": 51,
+      "prompt": "Where were Charlie and Dan yesterday afternoon?",
+      "context": "Chart 17: past tense of be",
+      "answer": "Charlie and Dan were at a party yesterday afternoon.",
+      "alt_answers": [
+        "They were at a party."
+      ],
+      "grammar": "was / were"
+    },
+    {
+      "id": 979,
+      "level": 4,
+      "lesson": 52,
+      "prompt": "Which generally has shops in it: a road or a street?",
+      "context": "road vs street",
+      "answer": "A street generally has shops in it.",
+      "alt_answers": [
+        "A street."
+      ],
+      "grammar": "road / street"
+    },
+    {
+      "id": 980,
+      "level": 4,
+      "lesson": 52,
+      "prompt": "What's another word for 'middle'?",
+      "context": "middle = centre",
+      "answer": "Another word for 'middle' is 'centre'.",
+      "alt_answers": [
+        "Centre."
+      ],
+      "grammar": "centre"
+    },
+    {
+      "id": 981,
+      "level": 4,
+      "lesson": 52,
+      "prompt": "When something funny happens, what do people do?",
+      "context": "laugh",
+      "answer": "When something funny happens, people laugh.",
+      "alt_answers": [
+        "People laugh."
+      ],
+      "grammar": "happen"
+    },
+    {
+      "id": 982,
+      "level": 4,
+      "lesson": 52,
+      "prompt": "If we want to draw a very straight line on a piece of paper, what do we need?",
+      "context": "ruler",
+      "answer": "If we want to draw a very straight line on a piece of paper, we need a ruler.",
+      "alt_answers": [
+        "We need a ruler."
+      ],
+      "grammar": "straight / wavy"
+    },
+    {
+      "id": 983,
+      "level": 4,
+      "lesson": 52,
+      "prompt": "Is your heart on the left or right side of your body?",
+      "context": "heart",
+      "answer": "My heart is on the left side of my body.",
+      "alt_answers": [
+        "On the left side of my body."
+      ],
+      "grammar": "heart"
+    },
+    {
+      "id": 984,
+      "level": 4,
+      "lesson": 52,
+      "prompt": "Can snails move quickly?",
+      "context": "adverbs: quickly / slowly",
+      "answer": "No, snails can't move quickly; they move slowly.",
+      "alt_answers": [
+        "No, they move slowly."
+      ],
+      "grammar": "adverbs: quickly / slowly"
+    },
+    {
+      "id": 985,
+      "level": 4,
+      "lesson": 53,
+      "prompt": "Do you ever go to school at night?",
+      "context": "ever / never",
+      "answer": "No, I never go to school at night.",
+      "alt_answers": [
+        "No, never."
+      ],
+      "grammar": "ever / never"
+    },
+    {
+      "id": 986,
+      "level": 4,
+      "lesson": 53,
+      "prompt": "Does the sun ever shine during the night?",
+      "context": "ever / never",
+      "answer": "No, the sun never shines during the night.",
+      "alt_answers": [
+        "No, never."
+      ],
+      "grammar": "ever / never"
+    },
+    {
+      "id": 987,
+      "level": 4,
+      "lesson": 53,
+      "prompt": "What's a teenager?",
+      "context": "ages 13-19",
+      "answer": "A teenager is a young person between the ages of thirteen and nineteen.",
+      "alt_answers": [
+        "A young person between 13 and 19."
+      ],
+      "grammar": "teenager"
+    },
+    {
+      "id": 988,
+      "level": 4,
+      "lesson": 53,
+      "prompt": "Is a baby dog called a puppy or a kitten?",
+      "context": "puppy vs kitten",
+      "answer": "A baby dog is called a puppy.",
+      "alt_answers": [
+        "It's called a puppy."
+      ],
+      "grammar": "it is called"
+    },
+    {
+      "id": 989,
+      "level": 4,
+      "lesson": 53,
+      "prompt": "What's a big building full of doctors and nurses called?",
+      "context": "hospital",
+      "answer": "A big building full of doctors and nurses is called a hospital.",
+      "alt_answers": [
+        "It's called a hospital."
+      ],
+      "grammar": "it is called"
+    },
+    {
+      "id": 990,
+      "level": 4,
+      "lesson": 53,
+      "prompt": "Is a tiger more or less the same size as a lion?",
+      "context": "tiger vs lion",
+      "answer": "Yes, a tiger is more or less the same size as a lion.",
+      "alt_answers": [
+        "Yes, it is."
+      ],
+      "grammar": "more or less"
+    },
+    {
+      "id": 991,
+      "level": 4,
+      "lesson": 53,
+      "prompt": "What's the opposite of the verb 'remember'?",
+      "context": "remember <-> forget",
+      "answer": "The opposite of the verb 'remember' is 'forget'.",
+      "alt_answers": [
+        "Forget."
+      ],
+      "grammar": "forget / remember"
+    },
+    {
+      "id": 992,
+      "level": 4,
+      "lesson": 57,
+      "prompt": "In stories, where do pirates generally hide their treasure?",
+      "context": "pirates and treasure",
+      "answer": "In stories, pirates generally hide their treasure on islands in the middle of the sea.",
+      "alt_answers": [
+        "On islands in the middle of the sea."
+      ],
+      "grammar": "hide / treasure"
+    },
+    {
+      "id": 993,
+      "level": 4,
+      "lesson": 57,
+      "prompt": "What's the past tense of the verb 'speak'?",
+      "context": "speak -> spoke",
+      "answer": "The past tense of the verb 'speak' is 'spoke'.",
+      "alt_answers": [
+        "Spoke."
+      ],
+      "grammar": "irregular past tense"
+    },
+    {
+      "id": 994,
+      "level": 4,
+      "lesson": 57,
+      "prompt": "Did Kate drink any juice at Sophie's house yesterday?",
+      "context": "Chart 17: drank",
+      "answer": "Yes, Kate drank some juice at Sophie's house yesterday.",
+      "alt_answers": [
+        "Yes, she drank some juice."
+      ],
+      "grammar": "irregular past: drank"
+    },
+    {
+      "id": 995,
+      "level": 4,
+      "lesson": 57,
+      "prompt": "Did Charlie and Dan eat cake at the birthday party yesterday?",
+      "context": "Chart 17: ate",
+      "answer": "Yes, Charlie and Dan ate cake at the birthday party yesterday.",
+      "alt_answers": [
+        "Yes, they ate cake."
+      ],
+      "grammar": "irregular past: ate"
+    },
+    {
+      "id": 996,
+      "level": 4,
+      "lesson": 57,
+      "prompt": "Why did you come here today?",
+      "context": "came",
+      "answer": "I came here today to learn English.",
+      "alt_answers": [
+        "To learn English."
+      ],
+      "grammar": "irregular past: came"
+    },
+    {
+      "id": 997,
+      "level": 4,
+      "lesson": 57,
+      "prompt": "Did you wear a suit and tie in bed last night?",
+      "context": "wore pyjamas",
+      "answer": "No, I didn't wear a suit and tie in bed last night; I wore pyjamas in bed last night.",
+      "alt_answers": [
+        "No, I wore pyjamas in bed last night."
+      ],
+      "grammar": "irregular past: wore / didn't"
+    },
+    {
+      "id": 998,
+      "level": 4,
+      "lesson": 57,
+      "prompt": "Tell me two things we say a lot when we want to be polite.",
+      "context": "please and thank you",
+      "answer": "Two things we say a lot when we want to be polite are 'please' and 'thank you'.",
+      "alt_answers": [
+        "Please and thank you."
+      ],
+      "grammar": "polite / impolite"
+    },
+    {
+      "id": 999,
+      "level": 4,
+      "lesson": 57,
+      "prompt": "Which is it more polite to say: 'I want' or 'I'd like'?",
+      "context": "polite requests",
+      "answer": "It's more polite to say 'I'd like' than 'I want'.",
+      "alt_answers": [
+        "I'd like."
+      ],
+      "grammar": "polite / I'd like"
+    },
+    {
+      "id": 1000,
+      "level": 4,
+      "lesson": 58,
+      "prompt": "If two adults are having a conversation and you want to ask a question, what's the polite thing to say first?",
+      "context": "Excuse me",
+      "answer": "If two adults are having a conversation and I want to ask a question, the polite thing to say first is 'Excuse me'.",
+      "alt_answers": [
+        "The polite thing to say first is Excuse me."
+      ],
+      "grammar": "conversation / excuse me"
+    },
+    {
+      "id": 1001,
+      "level": 4,
+      "lesson": 58,
+      "prompt": "Which meal do you eat before midday: your breakfast, your lunch or your dinner?",
+      "context": "midday",
+      "answer": "I eat my breakfast before midday.",
+      "alt_answers": [
+        "My breakfast."
+      ],
+      "grammar": "midday / midnight"
+    },
+    {
+      "id": 1002,
+      "level": 4,
+      "lesson": 58,
+      "prompt": "What's the past tense of the verb 'have'?",
+      "context": "have -> had",
+      "answer": "The past tense of the verb 'have' is 'had'.",
+      "alt_answers": [
+        "Had."
+      ],
+      "grammar": "past tense: had"
+    },
+    {
+      "id": 1003,
+      "level": 4,
+      "lesson": 58,
+      "prompt": "What do we have to do to make toast?",
+      "context": "have to = must",
+      "answer": "We have to put some bread into a toaster to make toast.",
+      "alt_answers": [
+        "We have to put bread into a toaster."
+      ],
+      "grammar": "have to"
+    },
+    {
+      "id": 1004,
+      "level": 4,
+      "lesson": 58,
+      "prompt": "What do parents say to little children: 'You mustn't be naughty' or 'You don't have to be naughty'?",
+      "context": "mustn't vs don't have to",
+      "answer": "Parents say 'You mustn't be naughty' to little children.",
+      "alt_answers": [
+        "You mustn't be naughty."
+      ],
+      "grammar": "mustn't vs don't have to"
     }
   ]
 }

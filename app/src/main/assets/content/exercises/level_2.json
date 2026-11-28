@@ -2050,5 +2050,287 @@
         "hint_type": "answer"
       }
     ]
+  },
+  {
+    "id": 701,
+    "level_id": 2,
+    "category_id": 32,
+    "answer_text": "No, Charlie isn't playing football; he's playing the guitar.",
+    "context_text": "Callan Stage 2 (Lesson 15 - Chart 9): Charlie is playing the guitar right now.",
+    "question_type": "YES_NO",
+    "grammar_focus": "present continuous - negative",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 33,
+    "accepted_answers": [
+      {
+        "id": 1201,
+        "question_text": "No, Charlie isn't playing football; he's playing the guitar.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1202,
+        "question_text": "No, he isn't playing football; he's playing the guitar.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1301,
+        "hint_order": 1,
+        "hint_text": "Start with 'No, Charlie isn't...'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1302,
+        "hint_order": 2,
+        "hint_text": "Add what he is doing: '...he's playing the guitar.'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1303,
+        "hint_order": 3,
+        "hint_text": "No, Charlie isn't playing football; he's playing the guitar.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Is Charlie playing football?",
+    "exercise_mode": "ANSWER_FROM_QUESTION"
+  },
+  {
+    "id": 702,
+    "level_id": 2,
+    "category_id": 31,
+    "answer_text": "The plural of 'mouse' is 'mice'.",
+    "context_text": "Callan Stage 2 (Lesson 16): Ask for the plural of 'mouse'.",
+    "question_type": "WH_WHAT",
+    "grammar_focus": "irregular plurals - mouse / mice",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 34,
+    "accepted_answers": [
+      {
+        "id": 1203,
+        "question_text": "What's the plural of 'mouse'?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1204,
+        "question_text": "What is the plural of mouse?",
+        "is_primary": false,
+        "match_threshold": 0.85
+      }
+    ],
+    "hints": [
+      {
+        "id": 1304,
+        "hint_order": 1,
+        "hint_text": "Use 'What's the plural of...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1305,
+        "hint_order": 2,
+        "hint_text": "Ask about the word 'mouse'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1306,
+        "hint_order": 3,
+        "hint_text": "What's the plural of 'mouse'?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 703,
+    "level_id": 2,
+    "category_id": 31,
+    "answer_text": "No, I can't touch the ceiling.",
+    "context_text": "Callan Stage 2 (Lesson 16): The ceiling is too high to reach.",
+    "question_type": "YES_NO",
+    "grammar_focus": "modal verb can / can't",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 35,
+    "accepted_answers": [
+      {
+        "id": 1205,
+        "question_text": "No, I can't touch the ceiling.",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1206,
+        "question_text": "No, I cannot touch the ceiling.",
+        "is_primary": false,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1207,
+        "question_text": "No, I can't.",
+        "is_primary": false,
+        "match_threshold": 0.85
+      }
+    ],
+    "hints": [
+      {
+        "id": 1307,
+        "hint_order": 1,
+        "hint_text": "Use the negative of 'can': 'can't'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1308,
+        "hint_order": 2,
+        "hint_text": "Start with 'No, I can't...'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1309,
+        "hint_order": 3,
+        "hint_text": "No, I can't touch the ceiling.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Can you touch the ceiling?",
+    "exercise_mode": "ANSWER_FROM_QUESTION"
+  },
+  {
+    "id": 704,
+    "level_id": 2,
+    "category_id": 31,
+    "answer_text": "There are two wheels on a bicycle.",
+    "context_text": "Callan Stage 2 (Lesson 21): Ask how many wheels there are on a bicycle.",
+    "question_type": "WH_HOW_MANY",
+    "grammar_focus": "how many + there are",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 36,
+    "accepted_answers": [
+      {
+        "id": 1208,
+        "question_text": "How many wheels are there on a bicycle?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      }
+    ],
+    "hints": [
+      {
+        "id": 1310,
+        "hint_order": 1,
+        "hint_text": "Start with 'How many wheels...'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1311,
+        "hint_order": 2,
+        "hint_text": "Follow with '...are there on a bicycle?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1312,
+        "hint_order": 3,
+        "hint_text": "How many wheels are there on a bicycle?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 705,
+    "level_id": 2,
+    "category_id": 32,
+    "answer_text": "No, we don't wash our hair with soap; we wash our hair with shampoo.",
+    "context_text": "Callan Stage 2 (Lesson 21): We use shampoo for our hair.",
+    "question_type": "YES_NO",
+    "grammar_focus": "present simple - don't + correction",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 37,
+    "accepted_answers": [
+      {
+        "id": 1209,
+        "question_text": "No, we don't wash our hair with soap; we wash our hair with shampoo.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1210,
+        "question_text": "No, we wash our hair with shampoo.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1313,
+        "hint_order": 1,
+        "hint_text": "Start with 'No, we don't...'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1314,
+        "hint_order": 2,
+        "hint_text": "Add '...we wash our hair with shampoo.'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1315,
+        "hint_order": 3,
+        "hint_text": "No, we don't wash our hair with soap; we wash our hair with shampoo.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Do we wash our hair with soap?",
+    "exercise_mode": "ANSWER_FROM_QUESTION"
+  },
+  {
+    "id": 706,
+    "level_id": 2,
+    "category_id": 32,
+    "answer_text": "Whales live in the sea.",
+    "context_text": "Callan Stage 2 (Lesson 25): Ask where whales live.",
+    "question_type": "WH_WHERE",
+    "grammar_focus": "present simple - where do",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 38,
+    "accepted_answers": [
+      {
+        "id": 1211,
+        "question_text": "Where do whales live?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1212,
+        "question_text": "Where do whales live: by the sea or in the sea?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1316,
+        "hint_order": 1,
+        "hint_text": "Start with 'Where do...'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1317,
+        "hint_order": 2,
+        "hint_text": "Ask about 'whales live'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1318,
+        "hint_order": 3,
+        "hint_text": "Where do whales live?",
+        "hint_type": "answer"
+      }
+    ]
   }
 ]

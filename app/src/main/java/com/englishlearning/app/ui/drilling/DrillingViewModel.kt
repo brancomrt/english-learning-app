@@ -52,12 +52,14 @@ sealed class DrillUiState {
         val index: Int,
         val total: Int,
         val score: Int,
+        val streak: Int = 0,
         val secondsLeft: Int = 15,
         val showResult: Boolean = false,
         val wasCorrect: Boolean = false,
         val correctAnswer: String = "",
         val isReverse: Boolean = false,
-        val direction: DrillDirection = DrillDirection.QUESTION_TO_ANSWER
+        val direction: DrillDirection = DrillDirection.MIXED,
+        val selectedStageFilter: Int = 0 // 0 = configurado/todos, 1..4 = Stage 1..4, 5 = Stage 5+
     ) : DrillUiState()
     data class Done(
         val score: Int,
@@ -88,12 +90,21 @@ class DrillingViewModel @Inject constructor(
     private var sessionDrills: List<Drill> = emptyList()
     private var currentIndex = 0
     private var score = 0
+    private var streak = 0
     private var currentDirection: DrillDirection = DrillDirection.MIXED
+    private var stageFilter: Int = 0 // 0 = range das configurações, 1..4 = Stage específico, 5 = Stage 5+
     private var timerJob: Job? = null
 
     fun setDirection(direction: DrillDirection) {
         if (currentDirection != direction) {
             currentDirection = direction
+            startSession()
+        }
+    }
+
+    fun setStageFilter(stage: Int) {
+        if (stageFilter != stage) {
+            stageFilter = stage
             startSession()
         }
     }
@@ -129,8 +140,12 @@ class DrillingViewModel @Inject constructor(
 
         _stageRange.value = minStage..maxStage
 
-        // Filtra pelo intervalo de stages configurado
-        val filtered = allDrills.filter { it.level in minStage..maxStage }
+        // Filtra pelo Stage selecionado na tela ou pelo intervalo configurado
+        val filtered = when (stageFilter) {
+            in 1..4 -> allDrills.filter { it.level == stageFilter }
+            5 -> allDrills.filter { it.level >= 5 }
+            else -> allDrills.filter { it.level in minStage..maxStage }
+        }.ifEmpty { allDrills }
         sessionDrills = filtered.shuffled().take(drillSize)
 
         if (sessionDrills.isEmpty()) {
@@ -138,6 +153,7 @@ class DrillingViewModel @Inject constructor(
         } else {
             currentIndex = 0
             score = 0
+            streak = 0
             showQuestion()
         }
     }
@@ -154,10 +170,12 @@ class DrillingViewModel @Inject constructor(
             index = currentIndex + 1,
             total = sessionDrills.size,
             score = score,
+            streak = streak,
             secondsLeft = TIMER_SECONDS,
             showResult = false,
             isReverse = isReverse,
-            direction = currentDirection
+            direction = currentDirection,
+            selectedStageFilter = stageFilter
         )
         startTimer()
     }
@@ -173,11 +191,13 @@ class DrillingViewModel @Inject constructor(
                     _uiState.value = s.copy(secondsLeft = left)
                     if (left == 0) {
                         val expected = if (s.isReverse) s.drill.prompt else s.drill.answer
+                        streak = 0
                         // Tempo esgotado — mostra resposta correta
                         _uiState.value = s.copy(
                             showResult = true,
                             wasCorrect = false,
-                            correctAnswer = expected
+                            correctAnswer = expected,
+                            streak = 0
                         )
                     }
                 }
@@ -211,13 +231,19 @@ class DrillingViewModel @Inject constructor(
                 calculateSimilarity(normalizedNoBut, acceptedNoBut) >= 0.85
         }
         
-        if (isCorrect) score++
+        if (isCorrect) {
+            score++
+            streak++
+        } else {
+            streak = 0
+        }
 
         _uiState.value = s.copy(
             showResult = true,
             wasCorrect = isCorrect,
             correctAnswer = expectedPrimary,
-            score = score
+            score = score,
+            streak = streak
         )
     }
 

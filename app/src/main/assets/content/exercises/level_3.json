@@ -1710,5 +1710,283 @@
         "hint_type": "answer"
       }
     ]
+  },
+  {
+    "id": 707,
+    "level_id": 3,
+    "category_id": 33,
+    "answer_text": "No, that dress isn't his; it's hers.",
+    "context_text": "Callan Stage 3 (Lesson 31 - Chart 14): The dress belongs to a woman (hers).",
+    "question_type": "YES_NO",
+    "grammar_focus": "possessive pronouns - his / hers",
+    "difficulty_score": 3,
+    "xp_reward": 25,
+    "sort_order": 28,
+    "accepted_answers": [
+      {
+        "id": 1213,
+        "question_text": "No, that dress isn't his; it's hers.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1214,
+        "question_text": "No, it isn't his; it's hers.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1319,
+        "hint_order": 1,
+        "hint_text": "Start with 'No, that dress isn't his...'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1320,
+        "hint_order": 2,
+        "hint_text": "Use the female possessive pronoun: 'hers'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1321,
+        "hint_order": 3,
+        "hint_text": "No, that dress isn't his; it's hers.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Is that dress his?",
+    "exercise_mode": "ANSWER_FROM_QUESTION"
+  },
+  {
+    "id": 708,
+    "level_id": 3,
+    "category_id": 34,
+    "answer_text": "No, elephants aren't small and weak; they're big and strong.",
+    "context_text": "Callan Stage 3 (Lesson 31): Contrast 'small and weak' with 'big and strong'.",
+    "question_type": "YES_NO",
+    "grammar_focus": "adjectives - strong / weak",
+    "difficulty_score": 3,
+    "xp_reward": 25,
+    "sort_order": 29,
+    "accepted_answers": [
+      {
+        "id": 1215,
+        "question_text": "No, elephants aren't small and weak; they're big and strong.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1216,
+        "question_text": "No, they're big and strong.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1322,
+        "hint_order": 1,
+        "hint_text": "Answer negatively: 'No, elephants aren't...'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1323,
+        "hint_order": 2,
+        "hint_text": "Use the opposites: 'big and strong'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1324,
+        "hint_order": 3,
+        "hint_text": "No, elephants aren't small and weak; they're big and strong.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Are elephants small and weak?",
+    "exercise_mode": "ANSWER_FROM_QUESTION"
+  },
+  {
+    "id": 709,
+    "level_id": 3,
+    "category_id": 21,
+    "answer_text": "The opposite of the verb 'to buy' is 'to sell'.",
+    "context_text": "Callan Stage 3 (Lesson 32): Ask for the opposite of the verb 'to buy'.",
+    "question_type": "WH_WHAT",
+    "grammar_focus": "vocabulary - buy / sell",
+    "difficulty_score": 3,
+    "xp_reward": 25,
+    "sort_order": 30,
+    "accepted_answers": [
+      {
+        "id": 1217,
+        "question_text": "What's the opposite of the verb 'to buy'?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1218,
+        "question_text": "What is the opposite of to buy?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1325,
+        "hint_order": 1,
+        "hint_text": "Start with 'What's the opposite of...'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1326,
+        "hint_order": 2,
+        "hint_text": "Ask about the verb 'to buy'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1327,
+        "hint_order": 3,
+        "hint_text": "What's the opposite of the verb 'to buy'?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 710,
+    "level_id": 3,
+    "category_id": 33,
+    "answer_text": "No, a car isn't cheaper than a bicycle; it's more expensive than a bicycle.",
+    "context_text": "Callan Stage 3 (Lesson 39): Compare the price of a car and a bicycle.",
+    "question_type": "YES_NO",
+    "grammar_focus": "comparatives - cheaper / more expensive than",
+    "difficulty_score": 3,
+    "xp_reward": 25,
+    "sort_order": 31,
+    "accepted_answers": [
+      {
+        "id": 1219,
+        "question_text": "No, a car isn't cheaper than a bicycle; it's more expensive than a bicycle.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1220,
+        "question_text": "No, it's more expensive than a bicycle.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1328,
+        "hint_order": 1,
+        "hint_text": "Start with 'No, a car isn't cheaper...'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1329,
+        "hint_order": 2,
+        "hint_text": "Use the comparative: 'more expensive than a bicycle'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1330,
+        "hint_order": 3,
+        "hint_text": "No, a car isn't cheaper than a bicycle; it's more expensive than a bicycle.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Is a car cheaper than a bicycle?",
+    "exercise_mode": "ANSWER_FROM_QUESTION"
+  },
+  {
+    "id": 711,
+    "level_id": 3,
+    "category_id": 34,
+    "answer_text": "A person from England is British.",
+    "context_text": "Callan Stage 3 (Lesson 41): Ask what nationality a person from England is.",
+    "question_type": "WH_WHAT",
+    "grammar_focus": "nationalities",
+    "difficulty_score": 3,
+    "xp_reward": 25,
+    "sort_order": 32,
+    "accepted_answers": [
+      {
+        "id": 1221,
+        "question_text": "What nationality is a person from England?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      }
+    ],
+    "hints": [
+      {
+        "id": 1331,
+        "hint_order": 1,
+        "hint_text": "Start with 'What nationality...'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1332,
+        "hint_order": 2,
+        "hint_text": "Follow with '...is a person from England?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1333,
+        "hint_order": 3,
+        "hint_text": "What nationality is a person from England?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 712,
+    "level_id": 3,
+    "category_id": 21,
+    "answer_text": "No, a frog isn't larger than a whale; it's smaller than a whale.",
+    "context_text": "Callan Stage 3 (Lesson 41): Compare the size of a frog and a whale.",
+    "question_type": "YES_NO",
+    "grammar_focus": "comparatives - larger / smaller than",
+    "difficulty_score": 3,
+    "xp_reward": 25,
+    "sort_order": 33,
+    "accepted_answers": [
+      {
+        "id": 1222,
+        "question_text": "No, a frog isn't larger than a whale; it's smaller than a whale.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1223,
+        "question_text": "No, it's smaller than a whale.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1334,
+        "hint_order": 1,
+        "hint_text": "Start with 'No, a frog isn't larger...'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1335,
+        "hint_order": 2,
+        "hint_text": "Use 'smaller than a whale'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1336,
+        "hint_order": 3,
+        "hint_text": "No, a frog isn't larger than a whale; it's smaller than a whale.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Is a frog larger than a whale?",
+    "exercise_mode": "ANSWER_FROM_QUESTION"
   }
 ]
