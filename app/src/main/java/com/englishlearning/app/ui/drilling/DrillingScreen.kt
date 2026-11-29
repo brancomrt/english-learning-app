@@ -1,13 +1,11 @@
 package com.englishlearning.app.ui.drilling
 
-import androidx.annotation.DrawableRes
 import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.tween
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
 import androidx.compose.animation.togetherWith
-import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.*
@@ -19,7 +17,18 @@ import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
+import androidx.compose.material.icons.filled.Calculate
+import androidx.compose.material.icons.filled.Checkroom
+import androidx.compose.material.icons.filled.Favorite
+import androidx.compose.material.icons.filled.Groups
+import androidx.compose.material.icons.filled.MenuBook
 import androidx.compose.material.icons.filled.Mic
+import androidx.compose.material.icons.filled.Palette
+import androidx.compose.material.icons.filled.Pets
+import androidx.compose.material.icons.filled.Public
+import androidx.compose.material.icons.filled.Restaurant
+import androidx.compose.material.icons.filled.SportsSoccer
+import androidx.compose.material.icons.filled.WbSunny
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
@@ -30,8 +39,7 @@ import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.layout.ContentScale
-import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.ImeAction
@@ -41,7 +49,6 @@ import androidx.compose.ui.unit.sp
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.navigation.NavController
-import com.englishlearning.app.R
 import com.englishlearning.app.ui.components.TtsManager
 import com.englishlearning.app.ui.components.TtsState
 import com.englishlearning.app.ui.components.rememberTtsManager
@@ -397,7 +404,7 @@ private fun QuestionScreen(
 }
 
 private data class DrillVisual(
-    @DrawableRes val drawableRes: Int,
+    val icon: ImageVector,
     val sceneEmojis: String,
     val themeTitle: String,
     val gradientColors: List<Color>
@@ -408,77 +415,77 @@ private fun resolveDrillVisual(drill: Drill): DrillVisual {
     return when {
         combined.containsAny("dog", "cat", "mouse", "mice", "giraffe", "penguin", "elephant", "monkey", "tiger", "whale", "frog", "kangaroo", "bird", "spider", "snake", "rabbit", "tortoise", "puppy", "kitten", "pet", "animal", "zoo") ->
             DrillVisual(
-                drawableRes = R.drawable.vocab_home,
+                icon = Icons.Filled.Pets,
                 sceneEmojis = "🐶 🐱 🦒 🐧",
                 themeTitle = "Animals & Nature",
                 gradientColors = listOf(Color(0xFF1B5E20), Color(0xFF43A047))
             )
         combined.containsAny("best", "charlie", "kate", "family", "mother", "father", "mum", "dad", "son", "daughter", "wife", "husband", "married", "single", "grandma", "grandpa", "grandmother", "grandfather", "teenager", "boy", "girl", "man", "woman", "people") ->
             DrillVisual(
-                drawableRes = R.drawable.vocab_people,
+                icon = Icons.Filled.Groups,
                 sceneEmojis = "👨‍👩‍👧‍👦 👦 👧",
                 themeTitle = "People & The Best Family",
                 gradientColors = listOf(Color(0xFF0D47A1), Color(0xFF1E88E5))
             )
         combined.containsAny("colour", "color", "black", "white", "red", "green", "blue", "yellow", "purple", "grey", "pink", "brown") ->
             DrillVisual(
-                drawableRes = R.drawable.vocab_docs,
+                icon = Icons.Filled.Palette,
                 sceneEmojis = "🎨 🌈 🖍️",
                 themeTitle = "Colours & Charts",
                 gradientColors = listOf(Color(0xFF4A148C), Color(0xFF8E24AA))
             )
         combined.containsAny("shirt", "trousers", "shorts", "jacket", "shoe", "boot", "sock", "hat", "dress", "skirt", "suit", "tie", "jeans", "belt", "pocket", "pyjamas", "clothes", "wear", "glasses") ->
             DrillVisual(
-                drawableRes = R.drawable.vocab_people,
+                icon = Icons.Filled.Checkroom,
                 sceneEmojis = "👗 👔 👟 🎩",
                 themeTitle = "Clothes & Wearing",
                 gradientColors = listOf(Color(0xFF880E4F), Color(0xFFD81B60))
             )
         combined.containsAny("plus", "minus", "equals", "quarter", "twice", "number", "how much is", "sixty", "hundred", "million", "first", "second", "third", "fourth", "last") ->
             DrillVisual(
-                drawableRes = R.drawable.vocab_database,
+                icon = Icons.Filled.Calculate,
                 sceneEmojis = "🔢 ➕ ➖ 🟰",
                 themeTitle = "Numbers & Counting",
                 gradientColors = listOf(Color(0xFF283593), Color(0xFF3949AB))
             )
         combined.containsAny("head", "face", "chin", "mouth", "nose", "eye", "ear", "hair", "tongue", "foot", "feet", "leg", "knee", "neck", "shoulder", "arm", "wrist", "finger", "thumb", "hand", "heart", "body", "sneeze", "cough", "doctor", "nurse", "hospital") ->
             DrillVisual(
-                drawableRes = R.drawable.vocab_people,
+                icon = Icons.Filled.Favorite,
                 sceneEmojis = "🖐️ 👀 👂 ❤️",
                 themeTitle = "Body & Health",
                 gradientColors = listOf(Color(0xFFB71C1C), Color(0xFFE53935))
             )
         combined.containsAny("england", "brazil", "france", "spain", "italy", "germany", "india", "china", "japan", "british", "brazilian", "country", "world", "map", "island", "lake", "sea", "forest", "countryside", "mountain", "car", "bus", "train", "bicycle", "lorry", "truck", "plane") ->
             DrillVisual(
-                drawableRes = R.drawable.vocab_travel,
+                icon = Icons.Filled.Public,
                 sceneEmojis = "🌍 🗺️ 🚲 ✈️",
                 themeTitle = "World, Places & Travel",
                 gradientColors = listOf(Color(0xFF004D40), Color(0xFF00897B))
             )
         combined.containsAny("food", "eat", "drink", "cake", "sugar", "sweet", "ice cream", "biscuit", "lemon", "pasta", "bread", "toast", "breakfast", "lunch", "dinner", "kitchen", "cup", "glass", "birthday", "party") ->
             DrillVisual(
-                drawableRes = R.drawable.vocab_food,
+                icon = Icons.Filled.Restaurant,
                 sceneEmojis = "🎂 🍎 🍦 ☕",
                 themeTitle = "Food & Celebrations",
                 gradientColors = listOf(Color(0xFFE65100), Color(0xFFFB8C00))
             )
         combined.containsAny("rain", "rainy", "windy", "snow", "snowman", "snowball", "sun", "weather", "winter", "summer", "monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday", "january", "month", "week", "yesterday", "tomorrow") ->
             DrillVisual(
-                drawableRes = R.drawable.vocab_cloud,
+                icon = Icons.Filled.WbSunny,
                 sceneEmojis = "☀️ 🌧️ ⛄ 📅",
                 themeTitle = "Time, Calendar & Weather",
                 gradientColors = listOf(Color(0xFF01579B), Color(0xFF039BE5))
             )
         combined.containsAny("guitar", "piano", "football", "basketball", "tennis", "racket", "golf", "rugby", "swim", "play", "toy", "game") ->
             DrillVisual(
-                drawableRes = R.drawable.vocab_agile,
+                icon = Icons.Filled.SportsSoccer,
                 sceneEmojis = "🎸 🎹 ⚽ 🎾",
                 themeTitle = "Sports, Music & Games",
                 gradientColors = listOf(Color(0xFF33691E), Color(0xFF7CB342))
             )
         else ->
             DrillVisual(
-                drawableRes = R.drawable.vocab_docs,
+                icon = Icons.Filled.MenuBook,
                 sceneEmojis = "📖 ✏️ 🪑 🏫",
                 themeTitle = "Classroom & Callan Objects",
                 gradientColors = listOf(Color(0xFF1A237E), Color(0xFF3F51B5))
@@ -515,14 +522,16 @@ private fun DrillIllustrationBanner(
                 Surface(
                     shape = CircleShape,
                     color = Color.White.copy(alpha = 0.2f),
-                    modifier = Modifier.size(56.dp)
+                    modifier = Modifier.size(52.dp)
                 ) {
-                    Image(
-                        painter = painterResource(id = visual.drawableRes),
-                        contentDescription = visual.themeTitle,
-                        contentScale = ContentScale.Crop,
-                        modifier = Modifier.fillMaxSize().padding(6.dp)
-                    )
+                    Box(contentAlignment = Alignment.Center, modifier = Modifier.fillMaxSize()) {
+                        Icon(
+                            imageVector = visual.icon,
+                            contentDescription = visual.themeTitle,
+                            tint = Color.White,
+                            modifier = Modifier.size(28.dp)
+                        )
+                    }
                 }
                 Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
                     Text(
