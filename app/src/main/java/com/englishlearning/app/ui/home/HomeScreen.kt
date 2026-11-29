@@ -1,5 +1,6 @@
 package com.englishlearning.app.ui.home
 
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -9,12 +10,14 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
@@ -44,9 +47,11 @@ import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
@@ -231,12 +236,27 @@ fun HomeContent(
                 .padding(horizontal = 16.dp, vertical = 8.dp),
             verticalArrangement = Arrangement.spacedBy(16.dp)
         ) {
-            // Saudação com nome de usuário (futuro) ou mensagem padrão
-            Text(
-                text = "Bom estudo! 👋",
-                style = MaterialTheme.typography.headlineSmall,
-                fontWeight = FontWeight.SemiBold
-            )
+            // Saudação dinâmica por horário
+            val greeting = remember {
+                val hour = java.util.Calendar.getInstance().get(java.util.Calendar.HOUR_OF_DAY)
+                when {
+                    hour < 12 -> "Bom dia! ☀️"
+                    hour < 18 -> "Boa tarde! 👋"
+                    else -> "Boa noite! 🌙"
+                }
+            }
+            Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                Text(
+                    text = greeting,
+                    style = MaterialTheme.typography.headlineSmall,
+                    fontWeight = FontWeight.Bold
+                )
+                Text(
+                    text = "Pronto para destravar seu inglês hoje?",
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                )
+            }
 
             // Hero card: nível CEFR, barra de XP, streak, exercícios (A + B)
             uiState.userStats?.let { stats ->
@@ -374,88 +394,114 @@ fun HeroCard(currentStreak: Int, stats: UserStats) {
     Card(
         modifier = Modifier.fillMaxWidth(),
         shape    = RoundedCornerShape(24.dp),
-        colors   = CardDefaults.cardColors(
-            containerColor = MaterialTheme.colorScheme.primary
-        ),
-        elevation = CardDefaults.cardElevation(defaultElevation = 6.dp)
+        colors   = CardDefaults.cardColors(containerColor = Color.Transparent),
+        elevation = CardDefaults.cardElevation(defaultElevation = 8.dp)
     ) {
-        Column(
+        Box(
             modifier = Modifier
                 .fillMaxWidth()
-                .padding(24.dp),
-            verticalArrangement = Arrangement.spacedBy(20.dp)
+                .background(
+                    Brush.linearGradient(
+                        colors = listOf(Color(0xFF4F46E5), Color(0xFF7C3AED))
+                    )
+                )
         ) {
-            // ── Linha superior: badge CEFR + stats ───────────────────────
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.SpaceBetween,
-                verticalAlignment = Alignment.CenterVertically
+            // Círculos decorativos translúcidos no fundo
+            Box(
+                modifier = Modifier
+                    .size(140.dp)
+                    .align(Alignment.TopEnd)
+                    .offset(x = 32.dp, y = (-32).dp)
+                    .clip(CircleShape)
+                    .background(Color.White.copy(alpha = 0.08f))
+            )
+            Box(
+                modifier = Modifier
+                    .size(96.dp)
+                    .align(Alignment.BottomStart)
+                    .offset(x = (-24).dp, y = 24.dp)
+                    .clip(CircleShape)
+                    .background(Color.White.copy(alpha = 0.06f))
+            )
+
+            Column(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(24.dp),
+                verticalArrangement = Arrangement.spacedBy(20.dp)
             ) {
-                // Badge de nível CEFR
-                Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
-                    Surface(
-                        shape = RoundedCornerShape(14.dp),
-                        color = Color.White.copy(alpha = 0.18f)
-                    ) {
-                        Text(
-                            text  = cefr,
-                            style = MaterialTheme.typography.displaySmall,
-                            fontWeight = FontWeight.ExtraBold,
-                            color = Color.White,
-                            modifier = Modifier.padding(horizontal = 20.dp, vertical = 6.dp)
-                        )
-                    }
-                    Text(
-                        text  = levelName,
-                        style = MaterialTheme.typography.labelMedium,
-                        color = Color.White.copy(alpha = 0.75f)
-                    )
-                }
-
-                // Stats: streak e exercícios
-                Row(horizontalArrangement = Arrangement.spacedBy(28.dp)) {
-                    HeroStat(
-                        emoji = "🔥",
-                        value = "$currentStreak",
-                        label = if (currentStreak == 1) "dia" else "dias"
-                    )
-                    HeroStat(
-                        emoji = "✏️",
-                        value = "${stats.totalExercisesCompleted}",
-                        label = "exercícios"
-                    )
-                }
-            }
-
-            // ── Barra de XP ───────────────────────────────────────────────
-            Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                // ── Linha superior: badge CEFR + stats ───────────────────────
                 Row(
                     modifier = Modifier.fillMaxWidth(),
                     horizontalArrangement = Arrangement.SpaceBetween,
                     verticalAlignment = Alignment.CenterVertically
                 ) {
-                    Text(
-                        text  = "⭐ ${stats.totalXp} XP",
-                        style = MaterialTheme.typography.labelLarge,
-                        fontWeight = FontWeight.SemiBold,
-                        color = Color.White
-                    )
-                    Text(
-                        text  = if (isMaxLevel) "Nível máximo 🏆"
-                                else "próximo: $xpMax XP",
-                        style = MaterialTheme.typography.labelSmall,
-                        color = Color.White.copy(alpha = 0.70f)
+                    // Badge de nível CEFR
+                    Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                        Surface(
+                            shape = RoundedCornerShape(14.dp),
+                            color = Color.White.copy(alpha = 0.18f)
+                        ) {
+                            Text(
+                                text  = cefr,
+                                style = MaterialTheme.typography.displaySmall,
+                                fontWeight = FontWeight.ExtraBold,
+                                color = Color.White,
+                                modifier = Modifier.padding(horizontal = 20.dp, vertical = 6.dp)
+                            )
+                        }
+                        Text(
+                            text  = levelName,
+                            style = MaterialTheme.typography.labelMedium,
+                            color = Color.White.copy(alpha = 0.85f)
+                        )
+                    }
+
+                    // Stats: streak e exercícios
+                    Row(horizontalArrangement = Arrangement.spacedBy(28.dp)) {
+                        HeroStat(
+                            emoji = "🔥",
+                            value = "$currentStreak",
+                            label = if (currentStreak == 1) "dia" else "dias"
+                        )
+                        HeroStat(
+                            emoji = "✏️",
+                            value = "${stats.totalExercisesCompleted}",
+                            label = "exercícios"
+                        )
+                    }
+                }
+
+                // ── Barra de XP ───────────────────────────────────────────────
+                Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.SpaceBetween,
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        Text(
+                            text  = "⭐ ${stats.totalXp} XP",
+                            style = MaterialTheme.typography.labelLarge,
+                            fontWeight = FontWeight.SemiBold,
+                            color = Color.White
+                        )
+                        Text(
+                            text  = if (isMaxLevel) "Nível máximo 🏆"
+                                    else "próximo: $xpMax XP",
+                            style = MaterialTheme.typography.labelSmall,
+                            color = Color.White.copy(alpha = 0.78f)
+                        )
+                    }
+                    LinearProgressIndicator(
+                        progress = { progress },
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .height(8.dp)
+                            .clip(RoundedCornerShape(4.dp)),
+                        color      = Color.White,
+                        trackColor = Color.White.copy(alpha = 0.28f)
                     )
                 }
-                LinearProgressIndicator(
-                    progress = { progress },
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .height(8.dp)
-                        .clip(RoundedCornerShape(4.dp)),
-                    color      = Color.White,
-                    trackColor = Color.White.copy(alpha = 0.28f)
-                )
             }
         }
     }

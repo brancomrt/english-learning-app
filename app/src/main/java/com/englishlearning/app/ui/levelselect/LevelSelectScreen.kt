@@ -1,5 +1,6 @@
 package com.englishlearning.app.ui.levelselect
 
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -14,8 +15,10 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
+import androidx.compose.material.icons.filled.CheckCircle
 import androidx.compose.material.icons.filled.Lock
 import androidx.compose.material.icons.filled.LockOpen
 import androidx.compose.material.icons.filled.Refresh
@@ -29,6 +32,7 @@ import androidx.compose.material3.IconButton
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
+import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
@@ -37,10 +41,14 @@ import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.alpha
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.englishlearning.app.domain.model.Level
@@ -195,15 +203,35 @@ private fun LevelWithProgress.resolveStatus(): LevelStatus = when {
     else -> LevelStatus.UNLOCKED
 }
 
+private data class LevelVisualTheme(
+    val cefrCode: String,
+    val emoji: String,
+    val subtitle: String,
+    val gradientColors: List<Color>
+)
+
+private fun resolveLevelTheme(levelId: Int): LevelVisualTheme = when (levelId) {
+    1 -> LevelVisualTheme("A1", "🌱", "Fundamentos e primeiras conversas", listOf(Color(0xFF059669), Color(0xFF10B981)))
+    2 -> LevelVisualTheme("A2", "🚀", "Rotina diária, TI básica e saúde", listOf(Color(0xFF0D9488), Color(0xFF14B8A6)))
+    3 -> LevelVisualTheme("A2+", "💬", "Dev, cloud, finanças e situações reais", listOf(Color(0xFF2563EB), Color(0xFF3B82F6)))
+    4 -> LevelVisualTheme("B1", "🎯", "DevOps, segurança e relações", listOf(Color(0xFF4F46E5), Color(0xFF6366F1)))
+    5 -> LevelVisualTheme("B2", "⚡", "Arquitetura ágil, SRE e cultura", listOf(Color(0xFF7C3AED), Color(0xFF8B5CF6)))
+    else -> LevelVisualTheme("C1", "👑", "Liderança técnica e fluência avançada", listOf(Color(0xFFD97706), Color(0xFFF59E0B)))
+}
+
+private fun formatLevelTitle(nameKey: String): String =
+    if (nameKey.startsWith("level_")) {
+        nameKey.removePrefix("level_")
+            .replace("_", " ")
+            .split(" ")
+            .joinToString(" ") { word -> word.replaceFirstChar { it.uppercase() } }
+    } else {
+        nameKey
+    }
+
 /**
- * Card de nível exibindo nome (em inglês — Req. 12.5), status, barra de progresso e
+ * Card de nível exibindo trilha CEFR, badge gradiente, status, barra de progresso e
  * contagem de exercícios concluídos.
- *
- * Requisito 6.3: indicador visual de desbloqueado/em progresso/bloqueado.
- * Requisito 6.5: barra de progresso com percentual de exercícios concluídos.
- *
- * @param levelWithProgress Dados do nível com progresso calculado.
- * @param onLevelSelected   Callback ao tocar no card (ignorado quando bloqueado).
  */
 @Composable
 fun LevelCard(
@@ -212,12 +240,15 @@ fun LevelCard(
 ) {
     val status = levelWithProgress.resolveStatus()
     val isLocked = status == LevelStatus.LOCKED
+    val theme = resolveLevelTheme(levelWithProgress.level.id)
+    val accentColor = theme.gradientColors.first()
+    val titleText = formatLevelTitle(levelWithProgress.level.nameKey)
 
-    // Cards bloqueados ficam levemente transparentes para indicar indisponibilidade
     Card(
         modifier = Modifier
             .fillMaxWidth()
-            .alpha(if (isLocked) 0.55f else 1f),
+            .alpha(if (isLocked) 0.65f else 1f),
+        shape = RoundedCornerShape(20.dp),
         onClick = {
             if (!isLocked) {
                 onLevelSelected(levelWithProgress.level.id)
@@ -225,14 +256,13 @@ fun LevelCard(
         },
         enabled = !isLocked,
         elevation = CardDefaults.cardElevation(
-            defaultElevation = if (isLocked) 0.dp else 2.dp
+            defaultElevation = if (isLocked) 0.dp else 3.dp
         ),
         colors = CardDefaults.cardColors(
-            containerColor = when (status) {
-                LevelStatus.LOCKED -> MaterialTheme.colorScheme.surfaceVariant
-                LevelStatus.COMPLETED -> MaterialTheme.colorScheme.tertiaryContainer
-                LevelStatus.IN_PROGRESS -> MaterialTheme.colorScheme.secondaryContainer
-                LevelStatus.UNLOCKED -> MaterialTheme.colorScheme.primaryContainer
+            containerColor = if (isLocked) {
+                MaterialTheme.colorScheme.surfaceVariant
+            } else {
+                MaterialTheme.colorScheme.surfaceContainerLow
             },
             disabledContainerColor = MaterialTheme.colorScheme.surfaceVariant
         )
@@ -242,83 +272,171 @@ fun LevelCard(
                 .fillMaxWidth()
                 .padding(16.dp)
         ) {
-            // Linha superior: ícone de status + nome do nível
             Row(
                 modifier = Modifier.fillMaxWidth(),
                 verticalAlignment = Alignment.CenterVertically
             ) {
-                // Ícone de cadeado ou desbloqueio (Req. 6.3)
-                Icon(
-                    imageVector = if (isLocked) Icons.Default.Lock else Icons.Default.LockOpen,
-                    contentDescription = if (isLocked) "Nível bloqueado" else "Nível desbloqueado",
-                    modifier = Modifier.size(24.dp),
-                    tint = when (status) {
-                        LevelStatus.LOCKED -> MaterialTheme.colorScheme.outline
-                        LevelStatus.COMPLETED -> MaterialTheme.colorScheme.tertiary
-                        else -> MaterialTheme.colorScheme.primary
+                // Badge CEFR com gradiente colorido
+                Box(
+                    modifier = Modifier
+                        .size(60.dp)
+                        .clip(RoundedCornerShape(16.dp))
+                        .background(
+                            if (isLocked) {
+                                Brush.linearGradient(
+                                    listOf(
+                                        MaterialTheme.colorScheme.outline.copy(alpha = 0.45f),
+                                        MaterialTheme.colorScheme.outline.copy(alpha = 0.65f)
+                                    )
+                                )
+                            } else {
+                                Brush.linearGradient(theme.gradientColors)
+                            }
+                        ),
+                    contentAlignment = Alignment.Center
+                ) {
+                    Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                        Text(
+                            text = if (isLocked) "🔒" else theme.emoji,
+                            fontSize = 16.sp
+                        )
+                        Text(
+                            text = theme.cefrCode,
+                            style = MaterialTheme.typography.labelLarge,
+                            fontWeight = FontWeight.ExtraBold,
+                            color = Color.White
+                        )
                     }
-                )
-                Spacer(modifier = Modifier.width(12.dp))
-                Column(modifier = Modifier.weight(1f)) {
-                    // Nome do nível em inglês (Req. 12.5)
-                    Text(
-                        text = levelWithProgress.level.nameKey,
-                        style = MaterialTheme.typography.titleMedium,
-                        fontWeight = FontWeight.SemiBold,
-                        color = if (isLocked) {
-                            MaterialTheme.colorScheme.onSurfaceVariant
-                        } else {
-                            MaterialTheme.colorScheme.onSurface
+                }
+
+                Spacer(modifier = Modifier.width(14.dp))
+
+                Column(
+                    modifier = Modifier.weight(1f),
+                    verticalArrangement = Arrangement.spacedBy(4.dp)
+                ) {
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.SpaceBetween,
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        Text(
+                            text = titleText,
+                            style = MaterialTheme.typography.titleMedium,
+                            fontWeight = FontWeight.Bold,
+                            color = if (isLocked) {
+                                MaterialTheme.colorScheme.onSurfaceVariant
+                            } else {
+                                MaterialTheme.colorScheme.onSurface
+                            },
+                            modifier = Modifier.weight(1f)
+                        )
+                        Spacer(modifier = Modifier.width(8.dp))
+                        // Pill de status
+                        val (pillBg, pillFg, pillText) = when (status) {
+                            LevelStatus.LOCKED -> Triple(
+                                MaterialTheme.colorScheme.outline.copy(alpha = 0.15f),
+                                MaterialTheme.colorScheme.outline,
+                                "Bloqueado"
+                            )
+                            LevelStatus.COMPLETED -> Triple(
+                                Color(0xFF10B981).copy(alpha = 0.16f),
+                                Color(0xFF047857),
+                                "Concluído ✓"
+                            )
+                            LevelStatus.IN_PROGRESS -> Triple(
+                                accentColor.copy(alpha = 0.14f),
+                                accentColor,
+                                "Em progresso"
+                            )
+                            LevelStatus.UNLOCKED -> Triple(
+                                accentColor.copy(alpha = 0.14f),
+                                accentColor,
+                                "Disponível"
+                            )
                         }
-                    )
-                    // Rótulo de status em português (Req. 12.4)
+                        Surface(
+                            shape = RoundedCornerShape(8.dp),
+                            color = pillBg
+                        ) {
+                            Text(
+                                text = pillText,
+                                modifier = Modifier.padding(horizontal = 8.dp, vertical = 3.dp),
+                                style = MaterialTheme.typography.labelSmall,
+                                fontWeight = FontWeight.SemiBold,
+                                color = pillFg
+                            )
+                        }
+                    }
+
                     Text(
-                        text = when (status) {
-                            LevelStatus.LOCKED -> "Bloqueado"
-                            LevelStatus.UNLOCKED -> "Disponível"
-                            LevelStatus.IN_PROGRESS -> "Em progresso"
-                            LevelStatus.COMPLETED -> "Concluído ✓"
-                        },
+                        text = theme.subtitle,
                         style = MaterialTheme.typography.bodySmall,
-                        color = when (status) {
-                            LevelStatus.LOCKED -> MaterialTheme.colorScheme.outline
-                            LevelStatus.COMPLETED -> MaterialTheme.colorScheme.tertiary
-                            LevelStatus.IN_PROGRESS -> MaterialTheme.colorScheme.secondary
-                            LevelStatus.UNLOCKED -> MaterialTheme.colorScheme.primary
-                        }
+                        color = MaterialTheme.colorScheme.onSurfaceVariant
                     )
                 }
             }
 
-            // Barra de progresso — apenas quando o nível está desbloqueado (Req. 6.5)
             if (!isLocked) {
-                Spacer(modifier = Modifier.height(12.dp))
+                Spacer(modifier = Modifier.height(14.dp))
                 LinearProgressIndicator(
-                    progress = { levelWithProgress.progressPercent },
-                    modifier = Modifier.fillMaxWidth(),
-                    color = when (status) {
-                        LevelStatus.COMPLETED -> MaterialTheme.colorScheme.tertiary
-                        else -> MaterialTheme.colorScheme.primary
-                    },
-                    trackColor = MaterialTheme.colorScheme.surfaceVariant
+                    progress = { levelWithProgress.progressPercent.coerceIn(0f, 1f) },
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .height(8.dp)
+                        .clip(RoundedCornerShape(4.dp)),
+                    color = if (status == LevelStatus.COMPLETED) Color(0xFF10B981) else accentColor,
+                    trackColor = accentColor.copy(alpha = 0.15f)
                 )
-                Spacer(modifier = Modifier.height(6.dp))
+                Spacer(modifier = Modifier.height(8.dp))
                 Row(
                     modifier = Modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.SpaceBetween
+                    horizontalArrangement = Arrangement.SpaceBetween,
+                    verticalAlignment = Alignment.CenterVertically
                 ) {
-                    // Contagem de exercícios concluídos (Req. 6.5)
-                    Text(
-                        text = "${levelWithProgress.completedExercises}/${levelWithProgress.totalExercises} exercícios",
-                        style = MaterialTheme.typography.bodySmall,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant
-                    )
-                    // Percentual de progresso
+                    Row(
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(4.dp)
+                    ) {
+                        Icon(
+                            imageVector = if (status == LevelStatus.COMPLETED) {
+                                Icons.Default.CheckCircle
+                            } else {
+                                Icons.Default.LockOpen
+                            },
+                            contentDescription = null,
+                            modifier = Modifier.size(14.dp),
+                            tint = if (status == LevelStatus.COMPLETED) Color(0xFF10B981) else accentColor
+                        )
+                        Text(
+                            text = "${levelWithProgress.completedExercises} / ${levelWithProgress.totalExercises} exercícios",
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                        )
+                    }
                     Text(
                         text = "${(levelWithProgress.progressPercent * 100).toInt()}%",
-                        style = MaterialTheme.typography.bodySmall,
-                        fontWeight = FontWeight.Medium,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                        style = MaterialTheme.typography.labelMedium,
+                        fontWeight = FontWeight.Bold,
+                        color = if (status == LevelStatus.COMPLETED) Color(0xFF10B981) else accentColor
+                    )
+                }
+            } else {
+                Spacer(modifier = Modifier.height(8.dp))
+                Row(
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(4.dp)
+                ) {
+                    Icon(
+                        imageVector = Icons.Default.Lock,
+                        contentDescription = "Nível bloqueado",
+                        modifier = Modifier.size(14.dp),
+                        tint = MaterialTheme.colorScheme.outline
+                    )
+                    Text(
+                        text = "Conclua os exercícios do nível anterior para desbloquear",
+                        style = MaterialTheme.typography.labelSmall,
+                        color = MaterialTheme.colorScheme.outline
                     )
                 }
             }

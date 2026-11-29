@@ -802,7 +802,7 @@ private fun StageSelectionCard(
         Spacer(modifier = Modifier.height(16.dp))
         
         Text(
-            "Callan Method Dictation",
+            "Direct Method Dictation",
             style = MaterialTheme.typography.headlineSmall,
             fontWeight = FontWeight.Bold
         )

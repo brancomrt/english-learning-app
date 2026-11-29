@@ -30,10 +30,22 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.automirrored.filled.VolumeUp
+import androidx.compose.material.icons.filled.Calculate
 import androidx.compose.material.icons.filled.Check
+import androidx.compose.material.icons.filled.Checkroom
 import androidx.compose.material.icons.filled.Close
+import androidx.compose.material.icons.filled.Computer
+import androidx.compose.material.icons.filled.Favorite
+import androidx.compose.material.icons.filled.Groups
+import androidx.compose.material.icons.filled.MenuBook
+import androidx.compose.material.icons.filled.Palette
+import androidx.compose.material.icons.filled.Pets
+import androidx.compose.material.icons.filled.Public
 import androidx.compose.material.icons.filled.QuestionMark
 import androidx.compose.material.icons.filled.Refresh
+import androidx.compose.material.icons.filled.Restaurant
+import androidx.compose.material.icons.filled.SportsSoccer
+import androidx.compose.material.icons.filled.WbSunny
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Card
@@ -48,15 +60,19 @@ import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Scaffold
+import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.text.font.FontStyle
@@ -416,29 +432,122 @@ private fun FlippableCard(
     }
 }
 
+private data class VocabVisual(
+    val gradientColors: List<Color>,
+    val icon: ImageVector,
+    val emojis: String,
+    val label: String
+)
+
+private fun resolveVocabVisual(word: String, example: String, categoryId: Int): VocabVisual {
+    val text = "$word $example".lowercase()
+    fun hasAny(vararg keys: String) = keys.any { text.contains(it) }
+    return when {
+        hasAny("dog", "cat", "bird", "animal", "horse", "cow", "sheep", "elephant", "mouse", "monkey", "fish", "tree", "flower", "garden", "lion", "tiger") ->
+            VocabVisual(listOf(Color(0xFF1B5E20), Color(0xFF43A047)), Icons.Filled.Pets, "🐶 🐱 🌳", "Nature & Animals")
+        hasAny("family", "mother", "father", "son", "daughter", "wife", "husband", "friend", "boy", "girl", "child", "baby", "people", "teacher", "student") ->
+            VocabVisual(listOf(Color(0xFF0D47A1), Color(0xFF1E88E5)), Icons.Filled.Groups, "👨‍👩‍👧‍👦 🎓 👋", "People & Family")
+        hasAny("colour", "color", "black", "white", "red", "green", "blue", "yellow", "purple", "grey", "pink", "brown", "orange") ->
+            VocabVisual(listOf(Color(0xFF4A148C), Color(0xFF8E24AA)), Icons.Filled.Palette, "🎨 🌈 🖍️", "Colours & Arts")
+        hasAny("shirt", "trousers", "shorts", "jacket", "shoe", "boot", "sock", "hat", "dress", "skirt", "suit", "tie", "coat", "clothes", "wear") ->
+            VocabVisual(listOf(Color(0xFF880E4F), Color(0xFFD81B60)), Icons.Filled.Checkroom, "👗 👔 👟", "Clothes & Style")
+        hasAny("plus", "minus", "number", "count", "hundred", "million", "first", "second", "third", "money", "price", "cost", "pay") ->
+            VocabVisual(listOf(Color(0xFF283593), Color(0xFF3949AB)), Icons.Filled.Calculate, "🔢 💳 📊", "Numbers & Value")
+        hasAny("head", "face", "hand", "eye", "ear", "mouth", "nose", "hair", "body", "heart", "doctor", "nurse", "hospital", "health", "medicine") ->
+            VocabVisual(listOf(Color(0xFFB71C1C), Color(0xFFE53935)), Icons.Filled.Favorite, "❤️ 🩺 🖐️", "Body & Health")
+        hasAny("server", "code", "deploy", "database", "cloud", "network", "bug", "api", "software", "hardware", "computer", "screen", "keyboard", "git") ->
+            VocabVisual(listOf(Color(0xFF0F172A), Color(0xFF2563EB)), Icons.Filled.Computer, "💻 ☁️ ⚙️", "Tech & Computing")
+        hasAny("country", "world", "city", "travel", "airport", "flight", "hotel", "train", "bus", "car", "plane", "brazil", "england", "sea", "mountain") ->
+            VocabVisual(listOf(Color(0xFF004D40), Color(0xFF00897B)), Icons.Filled.Public, "🌍 ✈️ 🗺️", "World & Travel")
+        hasAny("food", "eat", "drink", "cake", "sugar", "sweet", "bread", "milk", "water", "coffee", "tea", "apple", "fruit", "breakfast", "lunch", "dinner", "cook") ->
+            VocabVisual(listOf(Color(0xFFE65100), Color(0xFFFB8C00)), Icons.Filled.Restaurant, "🍎 ☕ 🎂", "Food & Drinks")
+        hasAny("rain", "wind", "snow", "sun", "weather", "winter", "summer", "spring", "autumn", "morning", "evening", "week", "month", "year") ->
+            VocabVisual(listOf(Color(0xFF01579B), Color(0xFF039BE5)), Icons.Filled.WbSunny, "☀️ 🌧️ 📅", "Time & Weather")
+        hasAny("football", "tennis", "sport", "swim", "music", "guitar", "piano", "game", "play", "toy", "ball") ->
+            VocabVisual(listOf(Color(0xFF33691E), Color(0xFF7CB342)), Icons.Filled.SportsSoccer, "⚽ 🎸 🎮", "Sports & Games")
+        else ->
+            VocabVisual(
+                listOf(Color(0xFF312E81), Color(0xFF4F46E5)),
+                Icons.Filled.MenuBook,
+                "📖 ✨ ✏️",
+                "Vocabulary • Cat #$categoryId"
+            )
+    }
+}
+
 @Composable
 private fun CardFront(card: VocabularyCardEntity, onReveal: () -> Unit) {
+    val visual = remember(card.id) { resolveVocabVisual(card.word, card.exampleSentence, card.categoryId) }
     Card(
         modifier = Modifier.fillMaxSize(),
         shape = RoundedCornerShape(24.dp),
         elevation = CardDefaults.cardElevation(8.dp),
-        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.primaryContainer),
+        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainerLow),
         onClick = onReveal
     ) {
-        Box(
-            modifier = Modifier.fillMaxSize().padding(24.dp),
-            contentAlignment = Alignment.Center
-        ) {
+        Column(modifier = Modifier.fillMaxSize()) {
+            // Banner visual temático no topo do card
+            Box(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .background(Brush.horizontalGradient(visual.gradientColors))
+                    .padding(horizontal = 20.dp, vertical = 16.dp)
+            ) {
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.SpaceBetween,
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    Row(
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(12.dp)
+                    ) {
+                        Box(
+                            modifier = Modifier
+                                .size(44.dp)
+                                .background(Color.White.copy(alpha = 0.22f), CircleShape),
+                            contentAlignment = Alignment.Center
+                        ) {
+                            Icon(
+                                imageVector = visual.icon,
+                                contentDescription = visual.label,
+                                modifier = Modifier.size(24.dp),
+                                tint = Color.White
+                            )
+                        }
+                        Column {
+                            Text(
+                                text = "NÍVEL ${card.levelId}",
+                                style = MaterialTheme.typography.labelSmall,
+                                fontWeight = FontWeight.Bold,
+                                color = Color.White.copy(alpha = 0.85f)
+                            )
+                            Text(
+                                text = visual.label,
+                                style = MaterialTheme.typography.titleSmall,
+                                fontWeight = FontWeight.Bold,
+                                color = Color.White
+                            )
+                        }
+                    }
+                    Text(text = visual.emojis, fontSize = 20.sp)
+                }
+            }
+
+            // Conteúdo central de desafio
             Column(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .weight(1f)
+                    .padding(24.dp),
                 horizontalAlignment = Alignment.CenterHorizontally,
                 verticalArrangement = Arrangement.Center
             ) {
-                // Ícone de interrogação
                 Box(
                     modifier = Modifier
-                        .size(80.dp)
+                        .size(64.dp)
                         .background(
-                            MaterialTheme.colorScheme.primary.copy(alpha = 0.15f),
+                            visual.gradientColors.first().copy(alpha = 0.12f),
                             CircleShape
                         ),
                     contentAlignment = Alignment.Center
@@ -446,36 +555,43 @@ private fun CardFront(card: VocabularyCardEntity, onReveal: () -> Unit) {
                     Icon(
                         imageVector = Icons.Default.QuestionMark,
                         contentDescription = null,
-                        modifier = Modifier.size(40.dp),
-                        tint = MaterialTheme.colorScheme.primary
+                        modifier = Modifier.size(32.dp),
+                        tint = visual.gradientColors.first()
                     )
                 }
 
-                Spacer(Modifier.height(32.dp))
+                Spacer(Modifier.height(24.dp))
 
                 // Definição como dica
                 Text(
                     text = card.definition,
-                    style = MaterialTheme.typography.titleLarge,
-                    fontWeight = FontWeight.Medium,
+                    style = MaterialTheme.typography.headlineSmall,
+                    fontWeight = FontWeight.SemiBold,
                     textAlign = TextAlign.Center,
-                    color = MaterialTheme.colorScheme.onPrimaryContainer
+                    color = MaterialTheme.colorScheme.onSurface
                 )
 
-                Spacer(Modifier.height(48.dp))
+                Spacer(Modifier.height(32.dp))
+
+                Surface(
+                    shape = RoundedCornerShape(12.dp),
+                    color = MaterialTheme.colorScheme.primaryContainer.copy(alpha = 0.6f)
+                ) {
+                    Text(
+                        "Qual é a palavra em inglês?",
+                        modifier = Modifier.padding(horizontal = 14.dp, vertical = 6.dp),
+                        style = MaterialTheme.typography.bodyMedium,
+                        fontWeight = FontWeight.Medium,
+                        color = MaterialTheme.colorScheme.onPrimaryContainer
+                    )
+                }
+
+                Spacer(Modifier.height(10.dp))
 
                 Text(
-                    "Qual é a palavra em inglês?",
-                    style = MaterialTheme.typography.bodyMedium,
-                    color = MaterialTheme.colorScheme.onPrimaryContainer.copy(alpha = 0.7f)
-                )
-
-                Spacer(Modifier.height(8.dp))
-
-                Text(
-                    "Toque para revelar",
+                    "Toque no card para revelar",
                     style = MaterialTheme.typography.labelSmall,
-                    color = MaterialTheme.colorScheme.onPrimaryContainer.copy(alpha = 0.5f)
+                    color = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.7f)
                 )
             }
         }
@@ -489,6 +605,7 @@ private fun CardBack(
     ttsState: TtsState,
     onRate: (SrsRating) -> Unit
 ) {
+    val visual = remember(card.id) { resolveVocabVisual(card.word, card.exampleSentence, card.categoryId) }
     Card(
         modifier = Modifier.fillMaxSize(),
         shape = RoundedCornerShape(24.dp),
@@ -496,135 +613,180 @@ private fun CardBack(
         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface)
     ) {
         Column(
-            modifier = Modifier.fillMaxSize().padding(24.dp),
+            modifier = Modifier.fillMaxSize(),
             horizontalAlignment = Alignment.CenterHorizontally
         ) {
-            // Palavra principal com áudio
-            Row(
-                verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.Center
+            // Cabeçalho compacto com tema e áudio
+            Box(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .background(Brush.horizontalGradient(visual.gradientColors))
+                    .padding(horizontal = 18.dp, vertical = 12.dp)
             ) {
-                Text(
-                    text = card.word,
-                    style = MaterialTheme.typography.headlineLarge,
-                    fontWeight = FontWeight.Bold,
-                    color = MaterialTheme.colorScheme.primary
-                )
-                if (ttsManager != null) {
-                    Spacer(Modifier.width(12.dp))
-                    IconButton(
-                        onClick = { ttsManager.speak(card.word) },
-                        modifier = Modifier
-                            .size(40.dp)
-                            .background(
-                                MaterialTheme.colorScheme.primaryContainer,
-                                CircleShape
-                            )
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.SpaceBetween,
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    Row(
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(8.dp)
                     ) {
                         Icon(
-                            imageVector = Icons.AutoMirrored.Filled.VolumeUp,
-                            contentDescription = "Ouvir pronúncia",
-                            tint = MaterialTheme.colorScheme.primary
+                            imageVector = visual.icon,
+                            contentDescription = null,
+                            modifier = Modifier.size(18.dp),
+                            tint = Color.White
+                        )
+                        Text(
+                            text = visual.label,
+                            style = MaterialTheme.typography.labelMedium,
+                            fontWeight = FontWeight.Bold,
+                            color = Color.White
                         )
                     }
+                    Text(text = visual.emojis, fontSize = 18.sp)
                 }
             }
 
-            Spacer(Modifier.height(8.dp))
-
-            // Definição
-            Text(
-                text = card.definition,
-                style = MaterialTheme.typography.bodyLarge,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-                textAlign = TextAlign.Center
-            )
-
-            Spacer(Modifier.height(24.dp))
-
-            // Frase de exemplo
-            Card(
-                colors = CardDefaults.cardColors(
-                    containerColor = MaterialTheme.colorScheme.surfaceVariant
-                ),
-                shape = RoundedCornerShape(16.dp)
+            Column(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .weight(1f)
+                    .padding(22.dp),
+                horizontalAlignment = Alignment.CenterHorizontally
             ) {
-                Column(
-                    modifier = Modifier.padding(16.dp),
-                    horizontalAlignment = Alignment.CenterHorizontally
+                // Palavra principal com áudio
+                Row(
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.Center
                 ) {
                     Text(
-                        text = "\"${card.exampleSentence}\"",
-                        style = MaterialTheme.typography.bodyMedium.copy(fontStyle = FontStyle.Italic),
-                        color = MaterialTheme.colorScheme.onSurfaceVariant,
-                        textAlign = TextAlign.Center,
-                        lineHeight = 22.sp
+                        text = card.word,
+                        style = MaterialTheme.typography.headlineLarge,
+                        fontWeight = FontWeight.Bold,
+                        color = visual.gradientColors.first(),
+                        textAlign = TextAlign.Center
                     )
                     if (ttsManager != null) {
-                        Spacer(Modifier.height(8.dp))
+                        Spacer(Modifier.width(12.dp))
                         IconButton(
-                            onClick = { ttsManager.speak(card.exampleSentence, slow = true) },
-                            modifier = Modifier.size(32.dp)
+                            onClick = { ttsManager.speak(card.word) },
+                            modifier = Modifier
+                                .size(40.dp)
+                                .background(
+                                    visual.gradientColors.first().copy(alpha = 0.14f),
+                                    CircleShape
+                                )
                         ) {
                             Icon(
                                 imageVector = Icons.AutoMirrored.Filled.VolumeUp,
-                                contentDescription = "Ouvir frase",
-                                modifier = Modifier.size(20.dp),
-                                tint = MaterialTheme.colorScheme.primary
+                                contentDescription = "Ouvir pronúncia",
+                                tint = visual.gradientColors.first()
                             )
                         }
                     }
                 }
-            }
 
-            Spacer(Modifier.weight(1f))
+                Spacer(Modifier.height(8.dp))
 
-            // Pergunta de avaliação
-            Text(
-                "Você lembrou?",
-                style = MaterialTheme.typography.labelLarge,
-                color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.7f)
-            )
+                // Definição
+                Text(
+                    text = card.definition,
+                    style = MaterialTheme.typography.bodyLarge,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    textAlign = TextAlign.Center
+                )
 
-            Spacer(Modifier.height(12.dp))
+                Spacer(Modifier.height(20.dp))
 
-            // Botões de avaliação
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.spacedBy(8.dp)
-            ) {
-                RatingButton(
-                    icon = Icons.Default.Close,
-                    label = "Não",
-                    containerColor = MaterialTheme.colorScheme.errorContainer,
-                    contentColor = MaterialTheme.colorScheme.onErrorContainer,
-                    modifier = Modifier.weight(1f),
-                    onClick = { onRate(SrsRating.AGAIN) }
+                // Frase de exemplo
+                Card(
+                    modifier = Modifier.fillMaxWidth(),
+                    colors = CardDefaults.cardColors(
+                        containerColor = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.7f)
+                    ),
+                    shape = RoundedCornerShape(14.dp)
+                ) {
+                    Column(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(16.dp),
+                        horizontalAlignment = Alignment.CenterHorizontally
+                    ) {
+                        Text(
+                            text = "\"${card.exampleSentence}\"",
+                            style = MaterialTheme.typography.bodyMedium.copy(fontStyle = FontStyle.Italic),
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            textAlign = TextAlign.Center,
+                            lineHeight = 22.sp
+                        )
+                        if (ttsManager != null) {
+                            Spacer(Modifier.height(8.dp))
+                            IconButton(
+                                onClick = { ttsManager.speak(card.exampleSentence, slow = true) },
+                                modifier = Modifier.size(32.dp)
+                            ) {
+                                Icon(
+                                    imageVector = Icons.AutoMirrored.Filled.VolumeUp,
+                                    contentDescription = "Ouvir frase",
+                                    modifier = Modifier.size(20.dp),
+                                    tint = visual.gradientColors.first()
+                                )
+                            }
+                        }
+                    }
+                }
+
+                Spacer(Modifier.weight(1f))
+
+                // Pergunta de avaliação
+                Text(
+                    "Você lembrou?",
+                    style = MaterialTheme.typography.labelLarge,
+                    color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.7f)
                 )
-                RatingButton(
-                    icon = Icons.Default.Refresh,
-                    label = "Difícil",
-                    containerColor = MaterialTheme.colorScheme.tertiaryContainer,
-                    contentColor = MaterialTheme.colorScheme.onTertiaryContainer,
-                    modifier = Modifier.weight(1f),
-                    onClick = { onRate(SrsRating.HARD) }
-                )
-                RatingButton(
-                    icon = Icons.Default.Check,
-                    label = "Bom",
-                    containerColor = MaterialTheme.colorScheme.secondaryContainer,
-                    contentColor = MaterialTheme.colorScheme.onSecondaryContainer,
-                    modifier = Modifier.weight(1f),
-                    onClick = { onRate(SrsRating.GOOD) }
-                )
-                RatingButton(
-                    icon = Icons.Default.Check,
-                    label = "Fácil",
-                    containerColor = MaterialTheme.colorScheme.primary,
-                    contentColor = MaterialTheme.colorScheme.onPrimary,
-                    modifier = Modifier.weight(1f),
-                    onClick = { onRate(SrsRating.EASY) }
-                )
+
+                Spacer(Modifier.height(12.dp))
+
+                // Botões de avaliação
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
+                    RatingButton(
+                        icon = Icons.Default.Close,
+                        label = "Não",
+                        containerColor = MaterialTheme.colorScheme.errorContainer,
+                        contentColor = MaterialTheme.colorScheme.onErrorContainer,
+                        modifier = Modifier.weight(1f),
+                        onClick = { onRate(SrsRating.AGAIN) }
+                    )
+                    RatingButton(
+                        icon = Icons.Default.Refresh,
+                        label = "Difícil",
+                        containerColor = MaterialTheme.colorScheme.tertiaryContainer,
+                        contentColor = MaterialTheme.colorScheme.onTertiaryContainer,
+                        modifier = Modifier.weight(1f),
+                        onClick = { onRate(SrsRating.HARD) }
+                    )
+                    RatingButton(
+                        icon = Icons.Default.Check,
+                        label = "Bom",
+                        containerColor = MaterialTheme.colorScheme.secondaryContainer,
+                        contentColor = MaterialTheme.colorScheme.onSecondaryContainer,
+                        modifier = Modifier.weight(1f),
+                        onClick = { onRate(SrsRating.GOOD) }
+                    )
+                    RatingButton(
+                        icon = Icons.Default.Check,
+                        label = "Fácil",
+                        containerColor = MaterialTheme.colorScheme.primary,
+                        contentColor = MaterialTheme.colorScheme.onPrimary,
+                        modifier = Modifier.weight(1f),
+                        onClick = { onRate(SrsRating.EASY) }
+                    )
+                }
             }
         }
     }

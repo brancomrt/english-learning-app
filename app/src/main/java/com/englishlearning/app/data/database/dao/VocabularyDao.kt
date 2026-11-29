@@ -64,4 +64,7 @@ interface VocabularyDao {
      */
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun insertAll(cards: List<VocabularyCardEntity>)
+
+    @Query("UPDATE vocabulary_cards SET definition = :definition, example_sentence = :exampleSentence WHERE level_id = :levelId AND LOWER(word) = LOWER(:word)")
+    suspend fun updateCardContent(levelId: Int, word: String, definition: String, exampleSentence: String)
 }

@@ -66,7 +66,7 @@ fun DrillingScreen(
     Scaffold(
         topBar = {
             TopAppBar(
-                title = { Text("⚡ Callan Drilling") },
+                title = { Text("⚡ Fast Q&A Drilling") },
                 navigationIcon = {
                     IconButton(onClick = { navController.popBackStack() }) {
                         Icon(Icons.AutoMirrored.Filled.ArrowBack, "Voltar")
@@ -420,11 +420,11 @@ private fun resolveDrillVisual(drill: Drill): DrillVisual {
                 themeTitle = "Animals & Nature",
                 gradientColors = listOf(Color(0xFF1B5E20), Color(0xFF43A047))
             )
-        combined.containsAny("best", "charlie", "kate", "family", "mother", "father", "mum", "dad", "son", "daughter", "wife", "husband", "married", "single", "grandma", "grandpa", "grandmother", "grandfather", "teenager", "boy", "girl", "man", "woman", "people") ->
+        combined.containsAny("best", "charlie", "kate", "miller", "leo", "emma", "family", "mother", "father", "mum", "dad", "son", "daughter", "wife", "husband", "married", "single", "grandma", "grandpa", "grandmother", "grandfather", "teenager", "boy", "girl", "man", "woman", "people") ->
             DrillVisual(
                 icon = Icons.Filled.Groups,
                 sceneEmojis = "👨‍👩‍👧‍👦 👦 👧",
-                themeTitle = "People & The Best Family",
+                themeTitle = "People & Family",
                 gradientColors = listOf(Color(0xFF0D47A1), Color(0xFF1E88E5))
             )
         combined.containsAny("colour", "color", "black", "white", "red", "green", "blue", "yellow", "purple", "grey", "pink", "brown") ->
@@ -487,7 +487,7 @@ private fun resolveDrillVisual(drill: Drill): DrillVisual {
             DrillVisual(
                 icon = Icons.Filled.MenuBook,
                 sceneEmojis = "📖 ✏️ 🪑 🏫",
-                themeTitle = "Classroom & Callan Objects",
+                themeTitle = "Classroom & Everyday Objects",
                 gradientColors = listOf(Color(0xFF1A237E), Color(0xFF3F51B5))
             )
     }
@@ -603,7 +603,7 @@ private fun ResultCard(
                 verticalAlignment = Alignment.CenterVertically
             ) {
                 Text(
-                    text = if (wasCorrect) "✅ Excellent! Full sentence:" else "❌ Expected Callan response:",
+                    text = if (wasCorrect) "✅ Excellent! Full sentence:" else "❌ Expected full response:",
                     style = MaterialTheme.typography.titleMedium,
                     fontWeight = FontWeight.Bold,
                     color = contentColor
@@ -690,9 +690,9 @@ private fun DoneScreen(
         Spacer(Modifier.height(8.dp))
         Text(
             when {
-                state.percentage >= 80 -> "Excellent! 🏆 Fast & accurate Callan reflex!"
+                state.percentage >= 80 -> "Excellent! 🏆 Fast & accurate Q&A reflex!"
                 state.percentage >= 50 -> "Good progress! Keep practising full sentences."
-                else -> "Keep going! Repetition is the key in the Callan Method."
+                else -> "Keep going! Active repetition is the key to fluency."
             },
             style = MaterialTheme.typography.bodyMedium,
             color = MaterialTheme.colorScheme.onSurfaceVariant,

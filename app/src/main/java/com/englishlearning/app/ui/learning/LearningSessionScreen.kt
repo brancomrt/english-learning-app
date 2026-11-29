@@ -1,5 +1,6 @@
 package com.englishlearning.app.ui.learning
 
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -12,17 +13,30 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.KeyboardActions
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Calculate
+import androidx.compose.material.icons.filled.Checkroom
 import androidx.compose.material.icons.filled.Close
+import androidx.compose.material.icons.filled.Favorite
+import androidx.compose.material.icons.filled.Groups
 import androidx.compose.material.icons.filled.HelpOutline
 import androidx.compose.material.icons.filled.Info
 import androidx.compose.material.icons.filled.LightbulbCircle
 import androidx.compose.material.icons.filled.MenuBook
 import androidx.compose.material.icons.filled.Mic
+import androidx.compose.material.icons.filled.Palette
+import androidx.compose.material.icons.filled.Pets
+import androidx.compose.material.icons.filled.Public
+import androidx.compose.material.icons.filled.RecordVoiceOver
+import androidx.compose.material.icons.filled.Restaurant
+import androidx.compose.material.icons.filled.SportsSoccer
 import androidx.compose.material.icons.filled.Visibility
+import androidx.compose.material.icons.filled.WbSunny
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.Card
@@ -32,6 +46,7 @@ import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
+import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.Surface
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
@@ -50,14 +65,19 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.focus.focusRequester
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.navigation.NavBackStackEntry
@@ -222,6 +242,7 @@ private fun ExerciseContent(
             ExerciseTopBar(
                 currentIndex = state.currentIndex + 1,
                 totalExercises = state.totalExercises,
+                sessionXp = state.sessionXp,
                 onAbandon = { showAbandonDialog = true }
             )
         }
@@ -384,29 +405,64 @@ private fun ExerciseContent(
 private fun ExerciseTopBar(
     currentIndex: Int,
     totalExercises: Int,
+    sessionXp: Int = 0,
     onAbandon: () -> Unit = {}
 ) {
-    TopAppBar(
-        title = {
-            Text(
-                text = "Exercício $currentIndex de $totalExercises",
-                style = MaterialTheme.typography.titleMedium
+    val progress = (currentIndex.toFloat() / totalExercises.coerceAtLeast(1).toFloat()).coerceIn(0f, 1f)
+    Column {
+        TopAppBar(
+            title = {
+                Row(
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(10.dp)
+                ) {
+                    Text(
+                        text = "Exercício $currentIndex de $totalExercises",
+                        style = MaterialTheme.typography.titleMedium,
+                        fontWeight = FontWeight.Bold
+                    )
+                    if (sessionXp > 0) {
+                        Surface(
+                            shape = RoundedCornerShape(12.dp),
+                            color = MaterialTheme.colorScheme.tertiaryContainer
+                        ) {
+                            Text(
+                                text = "⭐ +$sessionXp XP",
+                                modifier = Modifier.padding(horizontal = 8.dp, vertical = 2.dp),
+                                style = MaterialTheme.typography.labelSmall,
+                                fontWeight = FontWeight.Bold,
+                                color = MaterialTheme.colorScheme.onTertiaryContainer
+                            )
+                        }
+                    }
+                }
+            },
+            navigationIcon = {
+                IconButton(onClick = onAbandon) {
+                    Icon(
+                        imageVector = Icons.Filled.Close,
+                        contentDescription = "Abandonar sessão"
+                    )
+                }
+            },
+            colors = TopAppBarDefaults.topAppBarColors(
+                containerColor = MaterialTheme.colorScheme.surface,
+                titleContentColor = MaterialTheme.colorScheme.onSurface,
+                navigationIconContentColor = MaterialTheme.colorScheme.onSurface
             )
-        },
-        navigationIcon = {
-            IconButton(onClick = onAbandon) {
-                Icon(
-                    imageVector = Icons.Filled.Close,
-                    contentDescription = "Abandonar sessão"
-                )
-            }
-        },
-        colors = TopAppBarDefaults.topAppBarColors(
-            containerColor = MaterialTheme.colorScheme.primaryContainer,
-            titleContentColor = MaterialTheme.colorScheme.onPrimaryContainer,
-            navigationIconContentColor = MaterialTheme.colorScheme.onPrimaryContainer
         )
-    )
+        LinearProgressIndicator(
+            progress = { progress },
+            modifier = Modifier
+                .fillMaxWidth()
+                .height(6.dp)
+                .padding(horizontal = 16.dp)
+                .clip(RoundedCornerShape(3.dp)),
+            color = MaterialTheme.colorScheme.primary,
+            trackColor = MaterialTheme.colorScheme.primary.copy(alpha = 0.16f)
+        )
+        Spacer(modifier = Modifier.height(4.dp))
+    }
 }
 
 @Composable
@@ -446,6 +502,42 @@ private fun ContextCard(contextText: String) {
     }
 }
 
+private data class SessionCardVisual(
+    val icon: ImageVector,
+    val emojis: String,
+    val themeLabel: String,
+    val gradientColors: List<Color>
+)
+
+private fun resolveSessionVisual(text: String): SessionCardVisual {
+    val t = text.lowercase()
+    fun hasAny(vararg words: String) = words.any { t.contains(it) }
+    return when {
+        hasAny("dog", "cat", "bird", "animal", "horse", "cow", "sheep", "elephant", "mouse", "monkey", "fish", "tree", "flower", "garden") ->
+            SessionCardVisual(Icons.Filled.Pets, "🐶 🐱 🌳", "Nature & Animals", listOf(Color(0xFF1B5E20), Color(0xFF43A047)))
+        hasAny("best", "charlie", "kate", "family", "mother", "father", "son", "daughter", "wife", "husband", "friend", "work", "office", "team", "meeting", "boss") ->
+            SessionCardVisual(Icons.Filled.Groups, "👨‍👩‍👧‍👦 💼 💬", "People & Work", listOf(Color(0xFF0D47A1), Color(0xFF1E88E5)))
+        hasAny("colour", "color", "black", "white", "red", "green", "blue", "yellow", "purple", "pink", "brown") ->
+            SessionCardVisual(Icons.Filled.Palette, "🎨 🌈 🖍️", "Colours & Style", listOf(Color(0xFF4A148C), Color(0xFF8E24AA)))
+        hasAny("shirt", "trousers", "jacket", "shoe", "hat", "dress", "suit", "tie", "clothes", "wear") ->
+            SessionCardVisual(Icons.Filled.Checkroom, "👗 👔 👟", "Clothes & Wearing", listOf(Color(0xFF880E4F), Color(0xFFD81B60)))
+        hasAny("number", "plus", "minus", "hundred", "million", "money", "price", "cost", "pay", "salary", "budget") ->
+            SessionCardVisual(Icons.Filled.Calculate, "🔢 💳 📊", "Numbers & Finance", listOf(Color(0xFF283593), Color(0xFF3949AB)))
+        hasAny("head", "hand", "eye", "doctor", "hospital", "health", "sick", "medicine", "body") ->
+            SessionCardVisual(Icons.Filled.Favorite, "❤️ 🩺 🖐️", "Body & Health", listOf(Color(0xFFB71C1C), Color(0xFFE53935)))
+        hasAny("travel", "airport", "flight", "hotel", "train", "bus", "car", "city", "country", "brazil", "england", "world") ->
+            SessionCardVisual(Icons.Filled.Public, "✈️ 🌍 🗺️", "Travel & Places", listOf(Color(0xFF004D40), Color(0xFF00897B)))
+        hasAny("food", "eat", "drink", "coffee", "tea", "breakfast", "lunch", "dinner", "restaurant", "cake", "cook") ->
+            SessionCardVisual(Icons.Filled.Restaurant, "🍽️ ☕ 🎂", "Food & Dining", listOf(Color(0xFFE65100), Color(0xFFFB8C00)))
+        hasAny("sun", "rain", "weather", "winter", "summer", "morning", "tomorrow", "yesterday", "week", "month") ->
+            SessionCardVisual(Icons.Filled.WbSunny, "☀️ 📅 🌧️", "Time & Weather", listOf(Color(0xFF01579B), Color(0xFF039BE5)))
+        hasAny("football", "sport", "music", "guitar", "piano", "movie", "game", "play") ->
+            SessionCardVisual(Icons.Filled.SportsSoccer, "⚽ 🎸 🎮", "Leisure & Sports", listOf(Color(0xFF33691E), Color(0xFF7CB342)))
+        else ->
+            SessionCardVisual(Icons.Filled.RecordVoiceOver, "🗣️ 💬 ✨", "Active Conversation", listOf(Color(0xFF312E81), Color(0xFF4F46E5)))
+    }
+}
+
 @Composable
 private fun AnswerCard(
     displayText: String,
@@ -454,38 +546,104 @@ private fun AnswerCard(
     ttsManager: com.englishlearning.app.ui.components.TtsManager? = null,
     ttsState: com.englishlearning.app.ui.components.TtsState = com.englishlearning.app.ui.components.TtsState.IDLE
 ) {
+    val visual = remember(displayText) { resolveSessionVisual(displayText) }
+    val modeBadge = if (label == "Pergunta") "💬 Formule a RESPOSTA" else "🗣️ Formule a PERGUNTA"
+
     Card(
         modifier = Modifier.fillMaxWidth(),
-        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.primaryContainer),
-        elevation = CardDefaults.cardElevation(defaultElevation = 2.dp)
+        shape = RoundedCornerShape(20.dp),
+        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainerHigh),
+        elevation = CardDefaults.cardElevation(defaultElevation = 4.dp)
     ) {
-        Column(
-            modifier = Modifier.fillMaxWidth().padding(16.dp),
-            horizontalAlignment = Alignment.CenterHorizontally
-        ) {
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.Center,
-                verticalAlignment = Alignment.CenterVertically
+        Column(modifier = Modifier.fillMaxWidth()) {
+            // Cabeçalho temático com gradiente e ícone
+            Box(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .background(Brush.horizontalGradient(visual.gradientColors))
+                    .padding(horizontal = 16.dp, vertical = 12.dp)
             ) {
-                Text(text = label, style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onPrimaryContainer)
-                if (ttsManager != null) {
-                    Spacer(modifier = Modifier.width(4.dp))
-                    TtsButton(
-                        text = displayText,
-                        manager = ttsManager,
-                        state = ttsState,
-                        size = 18.dp
-                    )
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.SpaceBetween,
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    Row(
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(10.dp),
+                        modifier = Modifier.weight(1f)
+                    ) {
+                        Surface(
+                            shape = CircleShape,
+                            color = Color.White.copy(alpha = 0.2f),
+                            modifier = Modifier.size(40.dp)
+                        ) {
+                            Box(contentAlignment = Alignment.Center, modifier = Modifier.fillMaxSize()) {
+                                Icon(
+                                    imageVector = visual.icon,
+                                    contentDescription = visual.themeLabel,
+                                    tint = Color.White,
+                                    modifier = Modifier.size(22.dp)
+                                )
+                            }
+                        }
+                        Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                            Text(
+                                text = visual.themeLabel,
+                                style = MaterialTheme.typography.labelSmall,
+                                fontWeight = FontWeight.Bold,
+                                color = Color.White.copy(alpha = 0.9f)
+                            )
+                            Surface(
+                                shape = RoundedCornerShape(6.dp),
+                                color = Color.White.copy(alpha = 0.22f)
+                            ) {
+                                Text(
+                                    text = modeBadge,
+                                    modifier = Modifier.padding(horizontal = 8.dp, vertical = 2.dp),
+                                    style = MaterialTheme.typography.labelSmall,
+                                    fontWeight = FontWeight.SemiBold,
+                                    color = Color.White
+                                )
+                            }
+                        }
+                    }
+                    Row(
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(6.dp)
+                    ) {
+                        Text(text = visual.emojis, fontSize = 18.sp)
+                        if (ttsManager != null) {
+                            Surface(
+                                shape = CircleShape,
+                                color = Color.White.copy(alpha = 0.85f)
+                            ) {
+                                TtsButton(
+                                    text = displayText,
+                                    manager = ttsManager,
+                                    state = ttsState,
+                                    size = 18.dp
+                                )
+                            }
+                        }
+                    }
                 }
             }
-            Spacer(modifier = Modifier.height(8.dp))
-            Text(
-                text = displayText,
-                style = MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.Bold),
-                color = MaterialTheme.colorScheme.onPrimaryContainer,
-                textAlign = TextAlign.Center
-            )
+
+            // Corpo do texto principal
+            Column(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(horizontal = 20.dp, vertical = 20.dp),
+                horizontalAlignment = Alignment.CenterHorizontally
+            ) {
+                Text(
+                    text = displayText,
+                    style = MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.Bold),
+                    color = MaterialTheme.colorScheme.onSurface,
+                    textAlign = TextAlign.Center
+                )
+            }
         }
     }
 }
