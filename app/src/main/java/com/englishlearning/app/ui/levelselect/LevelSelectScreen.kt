@@ -1,6 +1,10 @@
 package com.englishlearning.app.ui.levelselect
 
+import androidx.compose.animation.core.Spring
+import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.animation.core.spring
 import androidx.compose.foundation.background
+import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -38,6 +42,7 @@ import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.alpha
@@ -52,6 +57,8 @@ import androidx.compose.ui.unit.sp
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.englishlearning.app.domain.model.Level
+import com.englishlearning.app.ui.components.expressivePressMotion
+import com.englishlearning.app.ui.components.rememberMorphingCornerShape
 
 // ---------------------------------------------------------------------------
 // LevelSelectScreen — Ponto de entrada
@@ -243,12 +250,19 @@ fun LevelCard(
     val theme = resolveLevelTheme(levelWithProgress.level.id)
     val accentColor = theme.gradientColors.first()
     val titleText = formatLevelTitle(levelWithProgress.level.nameKey)
+    val interactionSource = remember { MutableInteractionSource() }
 
     Card(
+        interactionSource = interactionSource,
         modifier = Modifier
             .fillMaxWidth()
-            .alpha(if (isLocked) 0.65f else 1f),
-        shape = RoundedCornerShape(20.dp),
+            .alpha(if (isLocked) 0.65f else 1f)
+            .then(if (!isLocked) Modifier.expressivePressMotion(interactionSource) else Modifier),
+        shape = if (isLocked) {
+            RoundedCornerShape(22.dp)
+        } else {
+            rememberMorphingCornerShape(interactionSource, restingRadius = 22.dp, pressedRadius = 32.dp)
+        },
         onClick = {
             if (!isLocked) {
                 onLevelSelected(levelWithProgress.level.id)
@@ -379,8 +393,16 @@ fun LevelCard(
 
             if (!isLocked) {
                 Spacer(modifier = Modifier.height(14.dp))
+                val animatedProgress by animateFloatAsState(
+                    targetValue = levelWithProgress.progressPercent.coerceIn(0f, 1f),
+                    animationSpec = spring(
+                        dampingRatio = Spring.DampingRatioNoBouncy,
+                        stiffness = Spring.StiffnessLow
+                    ),
+                    label = "level_progress_spring"
+                )
                 LinearProgressIndicator(
-                    progress = { levelWithProgress.progressPercent.coerceIn(0f, 1f) },
+                    progress = { animatedProgress },
                     modifier = Modifier
                         .fillMaxWidth()
                         .height(8.dp)

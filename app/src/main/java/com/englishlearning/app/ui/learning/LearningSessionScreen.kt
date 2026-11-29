@@ -1,9 +1,14 @@
 package com.englishlearning.app.ui.learning
 
+import androidx.compose.animation.core.Spring
+import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.animation.core.spring
 import androidx.compose.foundation.background
+import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
@@ -20,6 +25,7 @@ import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Calculate
+import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.Checkroom
 import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.Favorite
@@ -43,6 +49,7 @@ import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.FilledTonalIconButton
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -90,8 +97,11 @@ import com.englishlearning.app.domain.model.Hint
 import com.englishlearning.app.domain.model.HintType
 import com.englishlearning.app.domain.model.QuestionType
 import com.englishlearning.app.ui.components.AchievementUnlockDialog
+import com.englishlearning.app.ui.components.ExpressiveFloatingToolbar
 import com.englishlearning.app.ui.components.LevelUnlockedDialog
+import com.englishlearning.app.ui.components.expressivePressMotion
 import com.englishlearning.app.ui.components.parseLevelNumberFromKey
+import com.englishlearning.app.ui.components.rememberMorphingCornerShape
 
 const val LEARNING_SESSION_ROUTE = "learning_session/{levelId}/{categoryId}"
 
@@ -296,53 +306,30 @@ private fun ExerciseContent(
                     }
                 }
 
-                // Campo de texto + botão de microfone lado a lado
-                Row(
-                    modifier = Modifier.fillMaxWidth(),
-                    verticalAlignment = Alignment.CenterVertically
-                ) {
-                    val inputLabel = if (isAnswerMode) "Digite ou fale a resposta em inglês" else "Digite ou fale a pergunta em inglês"
-                    val inputPlaceholder = if (isAnswerMode) "Ex.: Yes, I do. / No, I don't." else "Ex.: What is your name?"
-                    OutlinedTextField(
-                        value = questionInput,
-                        onValueChange = { questionInput = it },
-                        modifier = Modifier
-                            .weight(1f)
-                            .focusRequester(focusRequester),
-                        label = { Text(inputLabel) },
-                        placeholder = { Text(inputPlaceholder) },
-                        enabled = !hasResult,
-                        singleLine = false,
-                        maxLines = 3,
-                        keyboardOptions = KeyboardOptions(imeAction = ImeAction.Done),
-                        keyboardActions = KeyboardActions(
-                            onDone = {
-                                if (questionInput.isNotBlank() && !hasResult) {
-                                    onSubmit(questionInput)
-                                }
+                // Campo de texto em largura total
+                val inputLabel = if (isAnswerMode) "Digite ou fale a resposta em inglês" else "Digite ou fale a pergunta em inglês"
+                val inputPlaceholder = if (isAnswerMode) "Ex.: Yes, I do. / No, I don't." else "Ex.: What is your name?"
+                OutlinedTextField(
+                    value = questionInput,
+                    onValueChange = { questionInput = it },
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .focusRequester(focusRequester),
+                    shape = RoundedCornerShape(18.dp),
+                    label = { Text(inputLabel) },
+                    placeholder = { Text(inputPlaceholder) },
+                    enabled = !hasResult,
+                    singleLine = false,
+                    maxLines = 3,
+                    keyboardOptions = KeyboardOptions(imeAction = ImeAction.Done),
+                    keyboardActions = KeyboardActions(
+                        onDone = {
+                            if (questionInput.isNotBlank() && !hasResult) {
+                                onSubmit(questionInput)
                             }
-                        )
+                        }
                     )
-
-                    Spacer(modifier = Modifier.width(8.dp))
-
-                    // Botão de microfone — desativado durante feedback
-                    IconButton(
-                        onClick = launchSpeech,
-                        enabled = !hasResult,
-                        modifier = Modifier.size(48.dp)
-                    ) {
-                        Icon(
-                            imageVector = Icons.Filled.Mic,
-                            contentDescription = "Responder por voz",
-                            tint = if (!hasResult)
-                                MaterialTheme.colorScheme.primary
-                            else
-                                MaterialTheme.colorScheme.onSurface.copy(alpha = 0.38f),
-                            modifier = Modifier.size(28.dp)
-                        )
-                    }
-                }
+                )
 
                 Spacer(modifier = Modifier.height(4.dp))
 
@@ -351,6 +338,7 @@ private fun ExerciseContent(
                         canSubmit = questionInput.isNotBlank(),
                         canShowHint = canRequestMoreHints,
                         canRevealAnswer = !state.answerRevealed,
+                        onVoice = launchSpeech,
                         onSubmit = { onSubmit(questionInput) },
                         onHint = onHint,
                         onRevealAnswer = onRevealAnswer
@@ -451,8 +439,16 @@ private fun ExerciseTopBar(
                 navigationIconContentColor = MaterialTheme.colorScheme.onSurface
             )
         )
+        val animatedProgress by animateFloatAsState(
+            targetValue = progress,
+            animationSpec = spring(
+                dampingRatio = Spring.DampingRatioNoBouncy,
+                stiffness = Spring.StiffnessLow
+            ),
+            label = "session_progress_spring"
+        )
         LinearProgressIndicator(
-            progress = { progress },
+            progress = { animatedProgress },
             modifier = Modifier
                 .fillMaxWidth()
                 .height(6.dp)
@@ -653,37 +649,74 @@ private fun SubmitHintButtons(
     canSubmit: Boolean,
     canShowHint: Boolean,
     canRevealAnswer: Boolean,
+    onVoice: () -> Unit = {},
     onSubmit: () -> Unit,
     onHint: () -> Unit,
     onRevealAnswer: () -> Unit
 ) {
-    Column(modifier = Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-        Button(onClick = onSubmit, enabled = canSubmit, modifier = Modifier.fillMaxWidth()) {
-            Text(text = "Verificar", style = MaterialTheme.typography.labelLarge)
+    val micInteraction = remember { MutableInteractionSource() }
+    val submitInteraction = remember { MutableInteractionSource() }
+
+    ExpressiveFloatingToolbar {
+        FilledTonalIconButton(
+            onClick = onVoice,
+            interactionSource = micInteraction,
+            modifier = Modifier
+                .size(48.dp)
+                .expressivePressMotion(micInteraction, pressedScale = 0.9f)
+        ) {
+            Icon(
+                imageVector = Icons.Filled.Mic,
+                contentDescription = "Responder por voz"
+            )
         }
+
         if (canShowHint) {
-            OutlinedButton(onClick = onHint, modifier = Modifier.fillMaxWidth()) {
-                Icon(imageVector = Icons.Filled.LightbulbCircle, contentDescription = null, modifier = Modifier.size(18.dp))
-                Spacer(modifier = Modifier.width(6.dp))
-                Text(text = "Dica", style = MaterialTheme.typography.labelLarge)
+            FilledTonalIconButton(
+                onClick = onHint,
+                modifier = Modifier.size(48.dp)
+            ) {
+                Icon(
+                    imageVector = Icons.Filled.LightbulbCircle,
+                    contentDescription = "Dica"
+                )
             }
         }
+
         if (canRevealAnswer) {
-            OutlinedButton(
+            FilledTonalIconButton(
                 onClick = onRevealAnswer,
-                modifier = Modifier.fillMaxWidth(),
-                colors = androidx.compose.material3.ButtonDefaults.outlinedButtonColors(
-                    contentColor = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.6f)
-                )
+                modifier = Modifier.size(48.dp)
             ) {
                 Icon(
                     imageVector = Icons.Filled.Visibility,
-                    contentDescription = "Ver resposta",
-                    modifier = Modifier.size(18.dp)
+                    contentDescription = "Ver resposta"
                 )
-                Spacer(modifier = Modifier.width(6.dp))
-                Text(text = "Ver resposta", style = MaterialTheme.typography.labelLarge)
             }
+        }
+
+        Button(
+            onClick = onSubmit,
+            enabled = canSubmit,
+            interactionSource = submitInteraction,
+            shape = rememberMorphingCornerShape(
+                interactionSource = submitInteraction,
+                restingRadius = 26.dp,
+                pressedRadius = 14.dp
+            ),
+            contentPadding = PaddingValues(horizontal = 16.dp, vertical = 12.dp),
+            modifier = Modifier
+                .weight(1f)
+                .height(50.dp)
+                .expressivePressMotion(submitInteraction)
+        ) {
+            Icon(
+                imageVector = Icons.Filled.Check,
+                contentDescription = null,
+                modifier = Modifier.size(18.dp)
+            )
+            Spacer(modifier = Modifier.width(6.dp))
+            Text(text = "Verificar", style = MaterialTheme.typography.labelLarge)
         }
     }
 }

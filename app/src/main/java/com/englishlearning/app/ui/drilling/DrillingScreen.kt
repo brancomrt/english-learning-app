@@ -1,13 +1,18 @@
 package com.englishlearning.app.ui.drilling
 
 import androidx.compose.animation.AnimatedContent
+import androidx.compose.animation.core.Spring
 import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.animation.core.spring
 import androidx.compose.animation.core.tween
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
+import androidx.compose.animation.slideInHorizontally
+import androidx.compose.animation.slideOutHorizontally
 import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.background
 import androidx.compose.foundation.horizontalScroll
+import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
@@ -17,7 +22,9 @@ import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
+import androidx.compose.material.icons.automirrored.filled.VolumeUp
 import androidx.compose.material.icons.filled.Calculate
+import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.Checkroom
 import androidx.compose.material.icons.filled.Favorite
 import androidx.compose.material.icons.filled.Groups
@@ -49,8 +56,11 @@ import androidx.compose.ui.unit.sp
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.navigation.NavController
+import com.englishlearning.app.ui.components.ExpressiveFloatingToolbar
 import com.englishlearning.app.ui.components.TtsManager
 import com.englishlearning.app.ui.components.TtsState
+import com.englishlearning.app.ui.components.expressivePressMotion
+import com.englishlearning.app.ui.components.rememberMorphingCornerShape
 import com.englishlearning.app.ui.components.rememberTtsManager
 import com.englishlearning.app.ui.learning.rememberSpeechLauncher
 
@@ -260,11 +270,21 @@ private fun QuestionScreen(
             }
         }
 
-        // Card Visual do Exercício Callan
+        // Card Visual do Exercício com Spring Motion
         AnimatedContent(
             targetState = state.index,
             transitionSpec = {
-                fadeIn(tween(220)) togetherWith fadeOut(tween(120))
+                (slideInHorizontally(
+                    animationSpec = spring(
+                        dampingRatio = Spring.DampingRatioLowBouncy,
+                        stiffness = Spring.StiffnessMediumLow
+                    ),
+                    initialOffsetX = { it / 3 }
+                ) + fadeIn(spring(stiffness = Spring.StiffnessMedium))) togetherWith
+                    (slideOutHorizontally(
+                        animationSpec = spring(stiffness = Spring.StiffnessMedium),
+                        targetOffsetX = { -it / 3 }
+                    ) + fadeOut(spring(stiffness = Spring.StiffnessMedium)))
             },
             label = "question"
         ) {
@@ -357,47 +377,76 @@ private fun QuestionScreen(
             val launchSpeech = rememberSpeechLauncher { transcribed ->
                 input = transcribed
             }
+            val micInteraction = remember { MutableInteractionSource() }
+            val checkInteraction = remember { MutableInteractionSource() }
 
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                verticalAlignment = Alignment.CenterVertically
-            ) {
-                OutlinedTextField(
-                    value = input,
-                    onValueChange = { input = it },
-                    modifier = Modifier.weight(1f).focusRequester(focusRequester),
-                    shape = RoundedCornerShape(14.dp),
-                    label = { Text(if (state.isReverse) "Ask the question in English" else "Answer in English") },
-                    placeholder = { Text(if (state.isReverse) "Type or speak the question!" else "Full sentence!") },
-                    singleLine = false,
-                    maxLines = 3,
-                    keyboardOptions = KeyboardOptions(imeAction = ImeAction.Done),
-                    keyboardActions = KeyboardActions(
-                        onDone = {
-                            if (input.isNotBlank()) onSubmit(input)
-                        }
-                    )
+            OutlinedTextField(
+                value = input,
+                onValueChange = { input = it },
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .focusRequester(focusRequester),
+                shape = RoundedCornerShape(18.dp),
+                label = { Text(if (state.isReverse) "Ask the question in English" else "Answer in English") },
+                placeholder = { Text(if (state.isReverse) "Type or speak the question!" else "Full sentence!") },
+                singleLine = false,
+                maxLines = 3,
+                keyboardOptions = KeyboardOptions(imeAction = ImeAction.Done),
+                keyboardActions = KeyboardActions(
+                    onDone = {
+                        if (input.isNotBlank()) onSubmit(input)
+                    }
                 )
-                Spacer(Modifier.width(8.dp))
+            )
+
+            // Floating Toolbar ergonômica para uso com uma só mão (Material 3 Expressive)
+            ExpressiveFloatingToolbar {
+                FilledTonalIconButton(
+                    onClick = { ttsManager?.speak(displayedPrompt) },
+                    modifier = Modifier.size(48.dp)
+                ) {
+                    Icon(
+                        imageVector = Icons.AutoMirrored.Filled.VolumeUp,
+                        contentDescription = "Ouvir"
+                    )
+                }
+
                 FilledIconButton(
                     onClick = { launchSpeech() },
-                    modifier = Modifier.size(50.dp)
+                    interactionSource = micInteraction,
+                    modifier = Modifier
+                        .size(50.dp)
+                        .expressivePressMotion(micInteraction, pressedScale = 0.9f)
                 ) {
                     Icon(
                         Icons.Filled.Mic,
                         contentDescription = "Voice",
-                        modifier = Modifier.size(26.dp)
+                        modifier = Modifier.size(24.dp)
                     )
                 }
-            }
 
-            Button(
-                onClick = { if (input.isNotBlank()) onSubmit(input) },
-                enabled = input.isNotBlank(),
-                shape = RoundedCornerShape(14.dp),
-                modifier = Modifier.fillMaxWidth().height(48.dp)
-            ) {
-                Text("Check ✓", style = MaterialTheme.typography.titleMedium)
+                Button(
+                    onClick = { if (input.isNotBlank()) onSubmit(input) },
+                    enabled = input.isNotBlank(),
+                    interactionSource = checkInteraction,
+                    shape = rememberMorphingCornerShape(
+                        interactionSource = checkInteraction,
+                        restingRadius = 26.dp,
+                        pressedRadius = 14.dp
+                    ),
+                    modifier = Modifier
+                        .weight(1f)
+                        .height(50.dp)
+                        .expressivePressMotion(checkInteraction)
+                ) {
+                    Icon(
+                        imageVector = Icons.Filled.Check,
+                        contentDescription = null,
+                        modifier = Modifier.size(18.dp)
+                    )
+                    Spacer(Modifier.width(6.dp))
+                    Text("Check", style = MaterialTheme.typography.titleMedium)
+                }
             }
         }
     }

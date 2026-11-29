@@ -3,7 +3,9 @@ package com.englishlearning.app.ui.vocabulary
 import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.EnterTransition
 import androidx.compose.animation.ExitTransition
+import androidx.compose.animation.core.Spring
 import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.animation.core.spring
 import androidx.compose.animation.core.tween
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
@@ -11,6 +13,7 @@ import androidx.compose.animation.slideInHorizontally
 import androidx.compose.animation.slideOutHorizontally
 import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.background
+import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -87,6 +90,8 @@ import com.englishlearning.app.data.database.entity.VocabularyCardEntity
 import com.englishlearning.app.domain.gamification.SrsRating
 import com.englishlearning.app.ui.components.TtsManager
 import com.englishlearning.app.ui.components.TtsState
+import com.englishlearning.app.ui.components.expressivePressMotion
+import com.englishlearning.app.ui.components.rememberMorphingCornerShape
 import com.englishlearning.app.ui.components.rememberTtsManager
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -336,11 +341,22 @@ private fun ReviewScreen(
         modifier = Modifier.fillMaxSize().padding(16.dp),
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
-        // Barra de progresso
+        // Barra de progresso com Spring Motion
         val progress = if (state.total > 0) state.reviewed.toFloat() / state.total else 0f
+        val animatedProgress by animateFloatAsState(
+            targetValue = progress,
+            animationSpec = spring(
+                dampingRatio = Spring.DampingRatioNoBouncy,
+                stiffness = Spring.StiffnessLow
+            ),
+            label = "vocab_progress_spring"
+        )
         LinearProgressIndicator(
-            progress = { progress },
-            modifier = Modifier.fillMaxWidth().clip(RoundedCornerShape(4.dp))
+            progress = { animatedProgress },
+            modifier = Modifier
+                .fillMaxWidth()
+                .height(8.dp)
+                .clip(RoundedCornerShape(4.dp))
         )
         Spacer(Modifier.height(4.dp))
         Text(
@@ -352,22 +368,20 @@ private fun ReviewScreen(
 
         Spacer(Modifier.weight(1f))
 
-        // Animação estilo "carta de baralho":
-        // - Card atual sai deslizando para a ESQUERDA (como se fosse descartado)
-        // - Próximo card entra deslizando da DIREITA
-        // - O novo card SEMPRE entra mostrando a FRENTE (isRevealed=false)
+        // Transição elástica baseada em física de molas (Spring Motion - M3 Expressive)
         AnimatedContent(
             targetState = state.card,
             transitionSpec = {
-                // Card sai pela esquerda com rotação + fade
-                // Card novo entra pela direita
                 (slideInHorizontally(
-                    initialOffsetX = { fullWidth -> fullWidth }, // Entra da direita
-                    animationSpec = tween(300)
-                ) + fadeIn(tween(300))) togetherWith (slideOutHorizontally(
-                    targetOffsetX = { fullWidth -> -fullWidth }, // Sai pela esquerda
-                    animationSpec = tween(300)
-                ) + fadeOut(tween(200)))
+                    initialOffsetX = { fullWidth -> fullWidth },
+                    animationSpec = spring(
+                        dampingRatio = Spring.DampingRatioLowBouncy,
+                        stiffness = Spring.StiffnessMediumLow
+                    )
+                ) + fadeIn(spring(stiffness = Spring.StiffnessMedium))) togetherWith (slideOutHorizontally(
+                    targetOffsetX = { fullWidth -> -fullWidth },
+                    animationSpec = spring(stiffness = Spring.StiffnessMedium)
+                ) + fadeOut(spring(stiffness = Spring.StiffnessMedium)))
             },
             contentKey = { it.id },
             label = "card_deck_transition"
@@ -400,7 +414,10 @@ private fun FlippableCard(
 ) {
     val rotation by animateFloatAsState(
         targetValue = if (isRevealed) 180f else 0f,
-        animationSpec = tween(400),
+        animationSpec = spring(
+            dampingRatio = Spring.DampingRatioLowBouncy,
+            stiffness = Spring.StiffnessLow
+        ),
         label = "flip"
     )
     
@@ -801,10 +818,18 @@ private fun RatingButton(
     modifier: Modifier = Modifier,
     onClick: () -> Unit
 ) {
+    val interactionSource = remember { MutableInteractionSource() }
     Button(
         onClick = onClick,
-        modifier = modifier.height(56.dp),
-        shape = RoundedCornerShape(16.dp),
+        interactionSource = interactionSource,
+        modifier = modifier
+            .height(56.dp)
+            .expressivePressMotion(interactionSource, pressedScale = 0.92f),
+        shape = rememberMorphingCornerShape(
+            interactionSource = interactionSource,
+            restingRadius = 16.dp,
+            pressedRadius = 26.dp
+        ),
         colors = ButtonDefaults.buttonColors(
             containerColor = containerColor,
             contentColor = contentColor

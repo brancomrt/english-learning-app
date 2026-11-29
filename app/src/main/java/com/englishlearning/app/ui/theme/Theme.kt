@@ -2,7 +2,9 @@ package com.englishlearning.app.ui.theme
 
 import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Shapes
 import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.dynamicDarkColorScheme
 import androidx.compose.material3.dynamicLightColorScheme
@@ -10,6 +12,7 @@ import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.unit.dp
 
 // ---------------------------------------------------------------------------
 // Color palette — Modern Educational (Indigo · Emerald · Amber)
@@ -84,11 +87,19 @@ private val DarkColorScheme = darkColorScheme(
  * @param dynamicColor   Habilita dynamic color no Android 12+ (padrão: true).
  * @param content        Conteúdo Compose a ser exibido dentro do tema.
  */
+val ExpressiveShapes = Shapes(
+    extraSmall = RoundedCornerShape(10.dp),
+    small = RoundedCornerShape(14.dp),
+    medium = RoundedCornerShape(22.dp),
+    large = RoundedCornerShape(28.dp),
+    extraLarge = RoundedCornerShape(36.dp)
+)
+
 @Composable
 fun EnglishLearningTheme(
     darkTheme: Boolean = isSystemInDarkTheme(),
-    // false = sempre usa a paleta customizada (não depende do wallpaper do Android 12+)
-    dynamicColor: Boolean = false,
+    // Material 3 Expressive: usa Dynamic Color (Monet) no Android 12+ e mantém fallback customizado
+    dynamicColor: Boolean = true,
     content: @Composable () -> Unit
 ) {
     val colorScheme = when {
@@ -103,6 +114,7 @@ fun EnglishLearningTheme(
     MaterialTheme(
         colorScheme = colorScheme,
         typography = AppTypography,
+        shapes = ExpressiveShapes,
         content = content
     )
 }

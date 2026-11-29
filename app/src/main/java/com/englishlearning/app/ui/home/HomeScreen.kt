@@ -1,6 +1,10 @@
 package com.englishlearning.app.ui.home
 
+import androidx.compose.animation.core.Spring
+import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.animation.core.spring
 import androidx.compose.foundation.background
+import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -63,6 +67,9 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.navigation.NavController
 import androidx.navigation.compose.rememberNavController
 import com.englishlearning.app.domain.model.Level
+import com.englishlearning.app.ui.components.ExpressiveOrganicBadge
+import com.englishlearning.app.ui.components.expressivePressMotion
+import com.englishlearning.app.ui.components.rememberMorphingCornerShape
 import com.englishlearning.app.domain.model.UserStats
 import com.englishlearning.app.ui.components.ErrorState
 import com.englishlearning.app.ui.components.HapticType
@@ -285,14 +292,23 @@ fun HomeContent(
                 )
             }
 
-            // Botão principal "Continuar Estudando" com feedback háptico
+            // Botão principal "Continuar Estudando" com Shape Morphing + Spring Motion
+            val studyButtonInteraction = remember { MutableInteractionSource() }
             Button(
                 onClick = {
                     haptic.perform(HapticType.MEDIUM)
                     onStudyClick()
                 },
-                modifier = Modifier.fillMaxWidth(),
-                shape = RoundedCornerShape(16.dp)
+                interactionSource = studyButtonInteraction,
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .height(54.dp)
+                    .expressivePressMotion(studyButtonInteraction),
+                shape = rememberMorphingCornerShape(
+                    interactionSource = studyButtonInteraction,
+                    restingRadius = 18.dp,
+                    pressedRadius = 28.dp
+                )
             ) {
                 Text(
                     text = "📖  Continuar Estudando",
@@ -436,20 +452,16 @@ fun HeroCard(currentStreak: Int, stats: UserStats) {
                     horizontalArrangement = Arrangement.SpaceBetween,
                     verticalAlignment = Alignment.CenterVertically
                 ) {
-                    // Badge de nível CEFR
-                    Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
-                        Surface(
-                            shape = RoundedCornerShape(14.dp),
-                            color = Color.White.copy(alpha = 0.18f)
-                        ) {
-                            Text(
-                                text  = cefr,
-                                style = MaterialTheme.typography.displaySmall,
-                                fontWeight = FontWeight.ExtraBold,
-                                color = Color.White,
-                                modifier = Modifier.padding(horizontal = 20.dp, vertical = 6.dp)
-                            )
-                        }
+                    // Badge de nível CEFR com forma orgânica Material 3 Expressive
+                    Column(
+                        verticalArrangement = Arrangement.spacedBy(4.dp),
+                        horizontalAlignment = Alignment.CenterHorizontally
+                    ) {
+                        ExpressiveOrganicBadge(
+                            text = cefr,
+                            containerColor = Color.White.copy(alpha = 0.22f),
+                            contentColor = Color.White
+                        )
                         Text(
                             text  = levelName,
                             style = MaterialTheme.typography.labelMedium,
@@ -492,8 +504,16 @@ fun HeroCard(currentStreak: Int, stats: UserStats) {
                             color = Color.White.copy(alpha = 0.78f)
                         )
                     }
+                    val animatedProgress by animateFloatAsState(
+                        targetValue = progress,
+                        animationSpec = spring(
+                            dampingRatio = Spring.DampingRatioNoBouncy,
+                            stiffness = Spring.StiffnessLow
+                        ),
+                        label = "xp_spring"
+                    )
                     LinearProgressIndicator(
-                        progress = { progress },
+                        progress = { animatedProgress },
                         modifier = Modifier
                             .fillMaxWidth()
                             .height(8.dp)
@@ -852,9 +872,18 @@ fun StatItem(
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun DailyChallengeEntryCard(onClick: () -> Unit) {
+    val interactionSource = remember { MutableInteractionSource() }
     Card(
         onClick = onClick,
-        modifier = Modifier.fillMaxWidth(),
+        interactionSource = interactionSource,
+        modifier = Modifier
+            .fillMaxWidth()
+            .expressivePressMotion(interactionSource),
+        shape = rememberMorphingCornerShape(
+            interactionSource = interactionSource,
+            restingRadius = 20.dp,
+            pressedRadius = 30.dp
+        ),
         colors = CardDefaults.cardColors(
             containerColor = MaterialTheme.colorScheme.secondaryContainer
         ),
@@ -1082,10 +1111,16 @@ private fun StudyModeCard(
     containerColor: Color,
     modifier: Modifier = Modifier
 ) {
+    val interactionSource = remember { MutableInteractionSource() }
     Card(
         onClick = item.onClick,
-        modifier = modifier,
-        shape = RoundedCornerShape(16.dp),
+        interactionSource = interactionSource,
+        modifier = modifier.expressivePressMotion(interactionSource),
+        shape = rememberMorphingCornerShape(
+            interactionSource = interactionSource,
+            restingRadius = 20.dp,
+            pressedRadius = 30.dp
+        ),
         colors = CardDefaults.cardColors(containerColor = containerColor),
         elevation = CardDefaults.cardElevation(defaultElevation = 0.dp)
     ) {
