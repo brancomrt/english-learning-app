@@ -2332,5 +2332,1281 @@
         "hint_type": "answer"
       }
     ]
+  },
+  {
+    "id": 719,
+    "level_id": 2,
+    "category_id": 32,
+    "answer_text": "No, my shoes aren't the same as your shoes; they're different from your shoes.",
+    "context_text": "Stage 2 (Lesson 14): Ask if their shoes are the same as yours.",
+    "question_type": "YES_NO",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "the same ... as / different ... from",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 39,
+    "accepted_answers": [
+      {
+        "id": 1234,
+        "question_text": "Are your shoes the same as my shoes?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1235,
+        "question_text": "Are your shoes the same as mine?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1355,
+        "hint_order": 1,
+        "hint_text": "Use 'Are your shoes the same as...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1356,
+        "hint_order": 2,
+        "hint_text": "Compare with 'my shoes'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1357,
+        "hint_order": 3,
+        "hint_text": "Are your shoes the same as my shoes?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 720,
+    "level_id": 2,
+    "category_id": 32,
+    "answer_text": "No, there isn't anybody in the corridor.",
+    "context_text": "Stage 2 (Lesson 14): Answer negatively using 'not anybody'.",
+    "question_type": "YES_NO",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "anybody vs somebody / not anybody",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 40,
+    "accepted_answers": [
+      {
+        "id": 1236,
+        "question_text": "No, there isn't anybody in the corridor.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1237,
+        "question_text": "No, there is not anybody in the corridor.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1358,
+        "hint_order": 1,
+        "hint_text": "Use negative form of 'there is' + 'anybody'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1359,
+        "hint_order": 2,
+        "hint_text": "Start with 'No, there isn't...'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1360,
+        "hint_order": 3,
+        "hint_text": "No, there isn't anybody in the corridor.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Is there anybody in the corridor?"
+  },
+  {
+    "id": 721,
+    "level_id": 2,
+    "category_id": 31,
+    "answer_text": "I come to school on foot.",
+    "context_text": "Stage 2 (Lesson 15): Ask how the person comes to school.",
+    "question_type": "WH_HOW",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "how / by / on foot",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 41,
+    "accepted_answers": [
+      {
+        "id": 1238,
+        "question_text": "How do you come to school?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      }
+    ],
+    "hints": [
+      {
+        "id": 1361,
+        "hint_order": 1,
+        "hint_text": "Start with 'How do you...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1362,
+        "hint_order": 2,
+        "hint_text": "Verb: 'come to school'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1363,
+        "hint_order": 3,
+        "hint_text": "How do you come to school?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 722,
+    "level_id": 2,
+    "category_id": 32,
+    "answer_text": "The plural of 'child' is 'children'.",
+    "context_text": "Stage 2 (Lesson 15): Answer with a full sentence.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "irregular plural - child/children",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 42,
+    "accepted_answers": [
+      {
+        "id": 1239,
+        "question_text": "The plural of 'child' is 'children'.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1240,
+        "question_text": "The plural of child is children.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1364,
+        "hint_order": 1,
+        "hint_text": "State 'The plural of child is...'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1365,
+        "hint_order": 2,
+        "hint_text": "Irregular plural is 'children'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1366,
+        "hint_order": 3,
+        "hint_text": "The plural of 'child' is 'children'.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "What's the plural of 'child'?"
+  },
+  {
+    "id": 723,
+    "level_id": 2,
+    "category_id": 32,
+    "answer_text": "I come from Brazil.",
+    "context_text": "Stage 2 (Lesson 16): Put the preposition at the end of the question.",
+    "question_type": "WH_WHERE",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "preposition at the end of questions",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 43,
+    "accepted_answers": [
+      {
+        "id": 1241,
+        "question_text": "Where do you come from?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      }
+    ],
+    "hints": [
+      {
+        "id": 1367,
+        "hint_order": 1,
+        "hint_text": "Start with 'Where do you...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1368,
+        "hint_order": 2,
+        "hint_text": "Place 'from' at the very end.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1369,
+        "hint_order": 3,
+        "hint_text": "Where do you come from?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 724,
+    "level_id": 2,
+    "category_id": 32,
+    "answer_text": "No, we can't speak without opening our mouths.",
+    "context_text": "Stage 2 (Lesson 16): Answer negatively with 'without + -ing'.",
+    "question_type": "YES_NO",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "without + gerund",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 44,
+    "accepted_answers": [
+      {
+        "id": 1242,
+        "question_text": "No, we can't speak without opening our mouths.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1243,
+        "question_text": "No, we cannot speak without opening our mouths.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1370,
+        "hint_order": 1,
+        "hint_text": "Start with 'No, we can't...'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1371,
+        "hint_order": 2,
+        "hint_text": "Keep 'without opening our mouths'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1372,
+        "hint_order": 3,
+        "hint_text": "No, we can't speak without opening our mouths.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Can we speak without opening our mouths?"
+  },
+  {
+    "id": 725,
+    "level_id": 2,
+    "category_id": 32,
+    "answer_text": "Yes, there's something on the table.",
+    "context_text": "Stage 2 (Lesson 17): Ask if there is anything on the table.",
+    "question_type": "YES_NO",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "anything vs something",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 45,
+    "accepted_answers": [
+      {
+        "id": 1244,
+        "question_text": "Is there anything on the table?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      }
+    ],
+    "hints": [
+      {
+        "id": 1373,
+        "hint_order": 1,
+        "hint_text": "Use 'anything' in questions.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1374,
+        "hint_order": 2,
+        "hint_text": "Start with 'Is there anything...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1375,
+        "hint_order": 3,
+        "hint_text": "Is there anything on the table?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 726,
+    "level_id": 2,
+    "category_id": 32,
+    "answer_text": "No, there aren't many people in a small village; there are few people in a small village.",
+    "context_text": "Stage 2 (Lesson 17): Answer using 'many' and 'few'.",
+    "question_type": "YES_NO",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "many vs few",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 46,
+    "accepted_answers": [
+      {
+        "id": 1245,
+        "question_text": "No, there aren't many people in a small village; there are few people in a small village.",
+        "is_primary": true,
+        "match_threshold": 0.78
+      },
+      {
+        "id": 1246,
+        "question_text": "No, there are few people in a small village.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1376,
+        "hint_order": 1,
+        "hint_text": "Use 'there aren't many...' then 'there are few...'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1377,
+        "hint_order": 2,
+        "hint_text": "Countable plural: people.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1378,
+        "hint_order": 3,
+        "hint_text": "No, there aren't many people in a small village; there are few people in a small village.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Are there many people in a small village?"
+  },
+  {
+    "id": 727,
+    "level_id": 2,
+    "category_id": 31,
+    "answer_text": "Your pen's in your pocket now.",
+    "context_text": "Stage 2 (Lesson 18): Ask where the pen is now.",
+    "question_type": "WH_WHERE",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "into vs in",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 47,
+    "accepted_answers": [
+      {
+        "id": 1247,
+        "question_text": "Where's my pen now?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1248,
+        "question_text": "Where is my pen now?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1379,
+        "hint_order": 1,
+        "hint_text": "Use 'Where's' or 'Where is'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1380,
+        "hint_order": 2,
+        "hint_text": "Subject: 'my pen'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1381,
+        "hint_order": 3,
+        "hint_text": "Where's my pen now?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 728,
+    "level_id": 2,
+    "category_id": 32,
+    "answer_text": "Because the ceiling's too high for me to touch.",
+    "context_text": "Stage 2 (Lesson 18): Explain using 'because' and 'too high'.",
+    "question_type": "WH_WHY",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "why / because / too",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 48,
+    "accepted_answers": [
+      {
+        "id": 1249,
+        "question_text": "Because the ceiling's too high for me to touch.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1250,
+        "question_text": "Because the ceiling is too high for me to touch.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1382,
+        "hint_order": 1,
+        "hint_text": "Start with 'Because the ceiling...'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1383,
+        "hint_order": 2,
+        "hint_text": "Use 'too high for me to touch'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1384,
+        "hint_order": 3,
+        "hint_text": "Because the ceiling's too high for me to touch.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Why can't you touch the ceiling?"
+  },
+  {
+    "id": 729,
+    "level_id": 2,
+    "category_id": 32,
+    "answer_text": "The word 'uncle' means your mother's brother, or your father's brother.",
+    "context_text": "Stage 2 (Lesson 19): Ask for the meaning of 'uncle'.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "family vocabulary - uncle",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 49,
+    "accepted_answers": [
+      {
+        "id": 1251,
+        "question_text": "What does the word 'uncle' mean?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1252,
+        "question_text": "What does uncle mean?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1385,
+        "hint_order": 1,
+        "hint_text": "Use 'What does ... mean?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1386,
+        "hint_order": 2,
+        "hint_text": "Word: 'the word uncle'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1387,
+        "hint_order": 3,
+        "hint_text": "What does the word 'uncle' mean?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 730,
+    "level_id": 2,
+    "category_id": 19,
+    "answer_text": "We put butter on our bread.",
+    "context_text": "Stage 2 (Lesson 19): Answer with a complete sentence.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "food - bread and butter",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 50,
+    "accepted_answers": [
+      {
+        "id": 1253,
+        "question_text": "We put butter on our bread.",
+        "is_primary": true,
+        "match_threshold": 0.85
+      }
+    ],
+    "hints": [
+      {
+        "id": 1388,
+        "hint_order": 1,
+        "hint_text": "Start with 'We put...'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1389,
+        "hint_order": 2,
+        "hint_text": "Food item: 'butter'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1390,
+        "hint_order": 3,
+        "hint_text": "We put butter on our bread.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "What do we put on our bread?"
+  },
+  {
+    "id": 731,
+    "level_id": 2,
+    "category_id": 31,
+    "answer_text": "The difference between 'wear' and 'carry' is that we use 'wear' for a thing on the body and 'carry' for a thing not on the body.",
+    "context_text": "Stage 2 (Lesson 20): Ask the difference between 'wear' and 'carry'.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "wear vs carry",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 51,
+    "accepted_answers": [
+      {
+        "id": 1254,
+        "question_text": "What's the difference between 'wear' and 'carry'?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1255,
+        "question_text": "What is the difference between wear and carry?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1391,
+        "hint_order": 1,
+        "hint_text": "Start with 'What's the difference between...'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1392,
+        "hint_order": 2,
+        "hint_text": "Compare 'wear' and 'carry'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1393,
+        "hint_order": 3,
+        "hint_text": "What's the difference between 'wear' and 'carry'?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 732,
+    "level_id": 2,
+    "category_id": 20,
+    "answer_text": "We hear with our ears.",
+    "context_text": "Stage 2 (Lesson 20): Answer using 'with our ears'.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "hear with + preposition at end",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 52,
+    "accepted_answers": [
+      {
+        "id": 1256,
+        "question_text": "We hear with our ears.",
+        "is_primary": true,
+        "match_threshold": 0.85
+      }
+    ],
+    "hints": [
+      {
+        "id": 1394,
+        "hint_order": 1,
+        "hint_text": "Start with 'We hear...'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1395,
+        "hint_order": 2,
+        "hint_text": "Use 'with our ears'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1396,
+        "hint_order": 3,
+        "hint_text": "We hear with our ears.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "What do we hear with?"
+  },
+  {
+    "id": 733,
+    "level_id": 2,
+    "category_id": 32,
+    "answer_text": "No, that ear isn't mine; it's yours.",
+    "context_text": "Stage 2 (Lesson 21): Ask using a possessive pronoun.",
+    "question_type": "YES_NO",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "possessive pronouns - mine/yours",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 53,
+    "accepted_answers": [
+      {
+        "id": 1257,
+        "question_text": "Is this ear yours?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      }
+    ],
+    "hints": [
+      {
+        "id": 1397,
+        "hint_order": 1,
+        "hint_text": "Use 'Is this ear...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1398,
+        "hint_order": 2,
+        "hint_text": "Use possessive pronoun 'yours'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1399,
+        "hint_order": 3,
+        "hint_text": "Is this ear yours?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 734,
+    "level_id": 2,
+    "category_id": 32,
+    "answer_text": "The word 'do' is the auxiliary verb in that sentence.",
+    "context_text": "Stage 2 (Lesson 21): Identify the auxiliary verb.",
+    "question_type": "WH_WHICH",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "auxiliary verb do",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 54,
+    "accepted_answers": [
+      {
+        "id": 1258,
+        "question_text": "The word 'do' is the auxiliary verb in that sentence.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1259,
+        "question_text": "The word do is the auxiliary verb.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1400,
+        "hint_order": 1,
+        "hint_text": "Identify 'do'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1401,
+        "hint_order": 2,
+        "hint_text": "Say 'The word do is the auxiliary verb...'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1402,
+        "hint_order": 3,
+        "hint_text": "The word 'do' is the auxiliary verb in that sentence.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Which word is the auxiliary verb in this sentence: 'Do they come to school on foot?'"
+  },
+  {
+    "id": 735,
+    "level_id": 2,
+    "category_id": 19,
+    "answer_text": "No, we don't drink coffee from a glass; we drink it from a cup.",
+    "context_text": "Stage 2 (Lesson 22): Ask if we drink coffee from a glass.",
+    "question_type": "YES_NO",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "drink from - glass vs cup",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 55,
+    "accepted_answers": [
+      {
+        "id": 1260,
+        "question_text": "Do we drink coffee from a glass?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      }
+    ],
+    "hints": [
+      {
+        "id": 1403,
+        "hint_order": 1,
+        "hint_text": "Use 'Do we drink...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1404,
+        "hint_order": 2,
+        "hint_text": "End with 'from a glass'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1405,
+        "hint_order": 3,
+        "hint_text": "Do we drink coffee from a glass?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 736,
+    "level_id": 2,
+    "category_id": 32,
+    "answer_text": "No, a Rolls Royce isn't cheap; it's expensive.",
+    "context_text": "Stage 2 (Lesson 22): Answer with cheap vs expensive.",
+    "question_type": "YES_NO",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "adjectives - cheap vs expensive",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 56,
+    "accepted_answers": [
+      {
+        "id": 1261,
+        "question_text": "No, a Rolls Royce isn't cheap; it's expensive.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1262,
+        "question_text": "No, it isn't cheap; it's expensive.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1406,
+        "hint_order": 1,
+        "hint_text": "Start with 'No, a Rolls Royce isn't cheap...'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1407,
+        "hint_order": 2,
+        "hint_text": "Contrast with 'it's expensive'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1408,
+        "hint_order": 3,
+        "hint_text": "No, a Rolls Royce isn't cheap; it's expensive.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Is a Rolls Royce cheap?"
+  },
+  {
+    "id": 737,
+    "level_id": 2,
+    "category_id": 32,
+    "answer_text": "The plural of 'a' is 'some'.",
+    "context_text": "Stage 2 (Lesson 23): Ask for the plural of 'a'.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "singular a -> plural some",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 57,
+    "accepted_answers": [
+      {
+        "id": 1263,
+        "question_text": "What's the plural of 'a'?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1264,
+        "question_text": "What is the plural of a?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1409,
+        "hint_order": 1,
+        "hint_text": "Use 'What's the plural of...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1410,
+        "hint_order": 2,
+        "hint_text": "Target word: 'a'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1411,
+        "hint_order": 3,
+        "hint_text": "What's the plural of 'a'?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 738,
+    "level_id": 2,
+    "category_id": 19,
+    "answer_text": "We eat our food from a plate or a bowl.",
+    "context_text": "Stage 2 (Lesson 23): Answer mentioning plate or bowl.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "meals & tableware",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 58,
+    "accepted_answers": [
+      {
+        "id": 1265,
+        "question_text": "We eat our food from a plate or a bowl.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1266,
+        "question_text": "We eat our food from a plate.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1412,
+        "hint_order": 1,
+        "hint_text": "Start with 'We eat our food from...'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1413,
+        "hint_order": 2,
+        "hint_text": "Words: 'plate' and 'bowl'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1414,
+        "hint_order": 3,
+        "hint_text": "We eat our food from a plate or a bowl.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "What do we eat our food from?"
+  },
+  {
+    "id": 739,
+    "level_id": 2,
+    "category_id": 32,
+    "answer_text": "Yes, I drink a lot of water.",
+    "context_text": "Stage 2 (Lesson 24): Ask using 'much water'.",
+    "question_type": "YES_NO",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "much vs a lot of",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 59,
+    "accepted_answers": [
+      {
+        "id": 1267,
+        "question_text": "Do you drink much water?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      }
+    ],
+    "hints": [
+      {
+        "id": 1415,
+        "hint_order": 1,
+        "hint_text": "Use 'much' in the question.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1416,
+        "hint_order": 2,
+        "hint_text": "Start with 'Do you drink...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1417,
+        "hint_order": 3,
+        "hint_text": "Do you drink much water?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 740,
+    "level_id": 2,
+    "category_id": 19,
+    "answer_text": "We call the room at home where we cook meals the kitchen.",
+    "context_text": "Stage 2 (Lesson 24): Answer naming the kitchen.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "rooms in a house - kitchen",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 60,
+    "accepted_answers": [
+      {
+        "id": 1268,
+        "question_text": "We call the room at home where we cook meals the kitchen.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1269,
+        "question_text": "We call it the kitchen.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1418,
+        "hint_order": 1,
+        "hint_text": "Follow the pattern 'We call the room...'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1419,
+        "hint_order": 2,
+        "hint_text": "Room name: 'the kitchen'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1420,
+        "hint_order": 3,
+        "hint_text": "We call the room at home where we cook meals the kitchen.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "What do we call the room at home where we cook meals?"
+  },
+  {
+    "id": 741,
+    "level_id": 2,
+    "category_id": 32,
+    "answer_text": "No, the table isn't made of plastic; it's made of wood.",
+    "context_text": "Stage 2 (Lesson 25): Ask if the table is made of plastic.",
+    "question_type": "YES_NO",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "materials - made of",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 61,
+    "accepted_answers": [
+      {
+        "id": 1270,
+        "question_text": "Is the table made of plastic?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      }
+    ],
+    "hints": [
+      {
+        "id": 1421,
+        "hint_order": 1,
+        "hint_text": "Use 'Is the table...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1422,
+        "hint_order": 2,
+        "hint_text": "Expression: 'made of plastic'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1423,
+        "hint_order": 3,
+        "hint_text": "Is the table made of plastic?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 742,
+    "level_id": 2,
+    "category_id": 32,
+    "answer_text": "No, I'm not tall enough to touch the ceiling; I'm too short.",
+    "context_text": "Stage 2 (Lesson 25): Contrast 'tall enough' and 'too short'.",
+    "question_type": "YES_NO",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "enough vs too",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 62,
+    "accepted_answers": [
+      {
+        "id": 1271,
+        "question_text": "No, I'm not tall enough to touch the ceiling; I'm too short.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1272,
+        "question_text": "No, I am not tall enough; I am too short.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1424,
+        "hint_order": 1,
+        "hint_text": "Start with 'No, I'm not tall enough...'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1425,
+        "hint_order": 2,
+        "hint_text": "End with 'I'm too short'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1426,
+        "hint_order": 3,
+        "hint_text": "No, I'm not tall enough to touch the ceiling; I'm too short.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Are you tall enough to touch the ceiling?"
+  },
+  {
+    "id": 743,
+    "level_id": 2,
+    "category_id": 32,
+    "answer_text": "The comparative of 'beautiful' is 'more beautiful than'.",
+    "context_text": "Stage 2 (Lesson 26): Ask for the comparative of 'beautiful'.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "comparatives - 3 syllables",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 63,
+    "accepted_answers": [
+      {
+        "id": 1273,
+        "question_text": "What's the comparative of 'beautiful'?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1274,
+        "question_text": "What is the comparative of beautiful?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1427,
+        "hint_order": 1,
+        "hint_text": "Use 'What's the comparative of...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1428,
+        "hint_order": 2,
+        "hint_text": "Adjective: 'beautiful'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1429,
+        "hint_order": 3,
+        "hint_text": "What's the comparative of 'beautiful'?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 744,
+    "level_id": 2,
+    "category_id": 32,
+    "answer_text": "No, we don't say 'twenty to four a.m.'; we say 'three forty a.m.'.",
+    "context_text": "Stage 2 (Lesson 26): Answer with the correct a.m. format.",
+    "question_type": "YES_NO",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "telling time - a.m. and p.m.",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 64,
+    "accepted_answers": [
+      {
+        "id": 1275,
+        "question_text": "No, we don't say 'twenty to four a.m.'; we say 'three forty a.m.'.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1276,
+        "question_text": "No, we say three forty a.m.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1430,
+        "hint_order": 1,
+        "hint_text": "Deny 'twenty to four a.m.'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1431,
+        "hint_order": 2,
+        "hint_text": "Say 'three forty a.m.'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1432,
+        "hint_order": 3,
+        "hint_text": "No, we don't say 'twenty to four a.m.'; we say 'three forty a.m.'.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Do we say 'twenty to four a.m.'?"
+  },
+  {
+    "id": 745,
+    "level_id": 2,
+    "category_id": 32,
+    "answer_text": "The difference between 'a country' and 'the country' is that a country is a nation, whereas the country is the opposite of the town.",
+    "context_text": "Stage 2 (Lesson 27): Ask the difference between 'a country' and 'the country'.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "a country vs the country",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 65,
+    "accepted_answers": [
+      {
+        "id": 1277,
+        "question_text": "What's the difference between 'a country' and 'the country'?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1278,
+        "question_text": "What is the difference between a country and the country?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1433,
+        "hint_order": 1,
+        "hint_text": "Start with 'What's the difference between...'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1434,
+        "hint_order": 2,
+        "hint_text": "Compare 'a country' and 'the country'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1435,
+        "hint_order": 3,
+        "hint_text": "What's the difference between 'a country' and 'the country'?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 746,
+    "level_id": 2,
+    "category_id": 32,
+    "answer_text": "Mt Everest is the highest mountain in the world.",
+    "context_text": "Stage 2 (Lesson 27): Answer with the superlative.",
+    "question_type": "WH_WHICH",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "superlative - the highest",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 66,
+    "accepted_answers": [
+      {
+        "id": 1279,
+        "question_text": "Mt Everest is the highest mountain in the world.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1280,
+        "question_text": "Mount Everest is the highest mountain in the world.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1436,
+        "hint_order": 1,
+        "hint_text": "Subject: 'Mt Everest' or 'Mount Everest'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1437,
+        "hint_order": 2,
+        "hint_text": "Use 'is the highest mountain in the world'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1438,
+        "hint_order": 3,
+        "hint_text": "Mt Everest is the highest mountain in the world.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Which is the highest mountain in the world?"
   }
 ]

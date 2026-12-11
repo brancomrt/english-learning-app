@@ -6,6 +6,7 @@ import androidx.room.OnConflictStrategy
 import androidx.room.Query
 import androidx.room.Transaction
 import androidx.room.Update
+import androidx.room.Upsert
 import com.englishlearning.app.data.database.entity.GrammarExampleEntity
 import com.englishlearning.app.data.database.entity.GrammarLessonEntity
 import com.englishlearning.app.data.database.entity.GrammarProgressEntity
@@ -26,6 +27,9 @@ interface GrammarLessonDao {
     
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun insertLessons(lessons: List<GrammarLessonEntity>)
+
+    @Upsert
+    suspend fun upsertLessons(lessons: List<GrammarLessonEntity>)
     
     @Update
     suspend fun updateLesson(lesson: GrammarLessonEntity)
@@ -60,6 +64,9 @@ interface GrammarLessonDao {
     
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun insertExamples(examples: List<GrammarExampleEntity>)
+
+    @Upsert
+    suspend fun upsertExamples(examples: List<GrammarExampleEntity>)
     
     @Query("SELECT * FROM grammar_examples WHERE lessonId = :lessonId ORDER BY sortOrder")
     suspend fun getExamplesByLesson(lessonId: Long): List<GrammarExampleEntity>

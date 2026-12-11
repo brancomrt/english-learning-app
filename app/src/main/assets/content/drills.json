@@ -12101,6 +12101,5006 @@
         "You mustn't be naughty."
       ],
       "grammar": "mustn't vs don't have to"
+    },
+    {
+      "id": 1005,
+      "level": 2,
+      "lesson": 14,
+      "prompt": "Are your shoes the same as my shoes?",
+      "context": "the same ... as | different ... from",
+      "answer": "No, my shoes aren't the same as your shoes; they're different from your shoes.",
+      "alt_answers": [
+        "Yes, my shoes are the same as your shoes."
+      ],
+      "grammar": "the same ... as / different ... from"
+    },
+    {
+      "id": 1006,
+      "level": 2,
+      "lesson": 14,
+      "prompt": "Are the French the same as the Russians?",
+      "context": "the same ... as | different ... from",
+      "answer": "No, the French aren't the same as the Russians; they're different from the Russians.",
+      "alt_answers": [],
+      "grammar": "Nationalities with different ... from"
+    },
+    {
+      "id": 1007,
+      "level": 2,
+      "lesson": 14,
+      "prompt": "Are your eyes the same colour as my eyes?",
+      "context": "the same ... as | different ... from",
+      "answer": "Yes, my eyes are the same colour as your eyes.",
+      "alt_answers": [
+        "No, my eyes aren't the same colour as your eyes; they're a different colour from your eyes."
+      ],
+      "grammar": "the same colour as / a different colour from"
+    },
+    {
+      "id": 1008,
+      "level": 2,
+      "lesson": 14,
+      "prompt": "Do the people in Brazil speak the same language as the people in Japan?",
+      "context": "Brazil | Japan",
+      "answer": "No, the people in Brazil don't speak the same language as the people in Japan; they speak a different language from the people in Japan.",
+      "alt_answers": [],
+      "grammar": "Present simple comparison"
+    },
+    {
+      "id": 1009,
+      "level": 2,
+      "lesson": 14,
+      "prompt": "What's the difference between 'anybody' and 'somebody'?",
+      "context": "anybody | somebody",
+      "answer": "The difference between 'anybody' and 'somebody' is that we use 'anybody' in questions and negative sentences, whereas we use 'somebody' in positive sentences.",
+      "alt_answers": [],
+      "grammar": "anybody vs somebody"
+    },
+    {
+      "id": 1010,
+      "level": 2,
+      "lesson": 14,
+      "prompt": "Is there anybody speaking to you?",
+      "context": "anybody",
+      "answer": "Yes, there's somebody speaking to me.",
+      "alt_answers": [
+        "Yes, there is somebody speaking to me."
+      ],
+      "grammar": "Present continuous with anybody/somebody"
+    },
+    {
+      "id": 1011,
+      "level": 2,
+      "lesson": 14,
+      "prompt": "Is there anybody sitting there on that chair?",
+      "context": "anybody",
+      "answer": "Yes, there's somebody sitting there on that chair.",
+      "alt_answers": [],
+      "grammar": "there is somebody sitting"
+    },
+    {
+      "id": 1012,
+      "level": 2,
+      "lesson": 14,
+      "prompt": "Is there anybody sitting on the floor?",
+      "context": "not anybody",
+      "answer": "No, there isn't anybody sitting on the floor.",
+      "alt_answers": [],
+      "grammar": "Negative sentence with not anybody"
+    },
+    {
+      "id": 1013,
+      "level": 2,
+      "lesson": 14,
+      "prompt": "Is there anybody in this room wearing a yellow hat?",
+      "context": "not anybody",
+      "answer": "No, there isn't anybody in this room wearing a yellow hat.",
+      "alt_answers": [
+        "No, there isn't anybody in this room wearing a hat."
+      ],
+      "grammar": "not anybody + present continuous"
+    },
+    {
+      "id": 1014,
+      "level": 2,
+      "lesson": 14,
+      "prompt": "Is there anybody in the corridor?",
+      "context": "not anybody | corridor",
+      "answer": "No, there isn't anybody in the corridor.",
+      "alt_answers": [],
+      "grammar": "corridor + not anybody"
+    },
+    {
+      "id": 1015,
+      "level": 2,
+      "lesson": 14,
+      "prompt": "Who's speaking English in this room?",
+      "context": "who? -> nobody / specific person",
+      "answer": "We're speaking English in this room.",
+      "alt_answers": [
+        "We are speaking English in this room."
+      ],
+      "grammar": "Who's = Who is"
+    },
+    {
+      "id": 1016,
+      "level": 2,
+      "lesson": 14,
+      "prompt": "Who's speaking French in this room?",
+      "context": "nobody",
+      "answer": "Nobody's speaking French in this room.",
+      "alt_answers": [
+        "Nobody is speaking French in this room."
+      ],
+      "grammar": "nobody with singular verb"
+    },
+    {
+      "id": 1017,
+      "level": 2,
+      "lesson": 14,
+      "prompt": "Who's wearing clothes in this room?",
+      "context": "nobody / who?",
+      "answer": "We're wearing clothes in this room.",
+      "alt_answers": [],
+      "grammar": "Who + present continuous"
+    },
+    {
+      "id": 1018,
+      "level": 2,
+      "lesson": 14,
+      "prompt": "Who's wearing a yellow hat in this room?",
+      "context": "nobody",
+      "answer": "Nobody's wearing a yellow hat in this room.",
+      "alt_answers": [
+        "Nobody is wearing a yellow hat in this room."
+      ],
+      "grammar": "nobody + singular verb"
+    },
+    {
+      "id": 1019,
+      "level": 2,
+      "lesson": 14,
+      "prompt": "Who's giving you an English lesson?",
+      "context": "who?",
+      "answer": "You're giving me an English lesson.",
+      "alt_answers": [
+        "You are giving me an English lesson."
+      ],
+      "grammar": "Direct Method Q&A"
+    },
+    {
+      "id": 1020,
+      "level": 2,
+      "lesson": 14,
+      "prompt": "Who's in the corridor?",
+      "context": "nobody | corridor",
+      "answer": "Nobody's in the corridor.",
+      "alt_answers": [
+        "Nobody is in the corridor."
+      ],
+      "grammar": "nobody"
+    },
+    {
+      "id": 1021,
+      "level": 2,
+      "lesson": 14,
+      "prompt": "What am I doing?",
+      "context": "walk",
+      "answer": "You're walking.",
+      "alt_answers": [
+        "You are walking."
+      ],
+      "grammar": "Present continuous: walk -> walking"
+    },
+    {
+      "id": 1022,
+      "level": 2,
+      "lesson": 14,
+      "prompt": "Where am I walking to?",
+      "context": "walk",
+      "answer": "You're walking to the window.",
+      "alt_answers": [],
+      "grammar": "Preposition 'to' at the end of question"
+    },
+    {
+      "id": 1023,
+      "level": 2,
+      "lesson": 14,
+      "prompt": "Do you like walking?",
+      "context": "walk",
+      "answer": "Yes, I like walking.",
+      "alt_answers": [
+        "No, I don't like walking; I dislike walking."
+      ],
+      "grammar": "like / dislike + gerund"
+    },
+    {
+      "id": 1024,
+      "level": 2,
+      "lesson": 14,
+      "prompt": "Does he or she like walking?",
+      "context": "walk",
+      "answer": "Yes, he likes walking.",
+      "alt_answers": [
+        "Yes, she likes walking.",
+        "No, he doesn't like walking; he dislikes walking.",
+        "No, she doesn't like walking; she dislikes walking."
+      ],
+      "grammar": "3rd person singular present simple"
+    },
+    {
+      "id": 1025,
+      "level": 2,
+      "lesson": 14,
+      "prompt": "Is this Mr Brown's shirt?",
+      "context": "Mr Brown's",
+      "answer": "Yes, it's Mr Brown's shirt.",
+      "alt_answers": [
+        "Yes, it is Mr Brown's shirt."
+      ],
+      "grammar": "Possessive 's"
+    },
+    {
+      "id": 1026,
+      "level": 2,
+      "lesson": 14,
+      "prompt": "Is this Anna Brown's dress?",
+      "context": "Mr Brown's",
+      "answer": "No, it isn't Anna Brown's dress; it's Mrs Brown's dress.",
+      "alt_answers": [],
+      "grammar": "Possessive 's contrast"
+    },
+    {
+      "id": 1027,
+      "level": 2,
+      "lesson": 14,
+      "prompt": "Is this Jack Brown's arm?",
+      "context": "Mr Brown's",
+      "answer": "No, it isn't Jack Brown's arm; it's Mr Brown's arm.",
+      "alt_answers": [],
+      "grammar": "Possessive 's"
+    },
+    {
+      "id": 1028,
+      "level": 2,
+      "lesson": 14,
+      "prompt": "Is this Mr Smith's ear?",
+      "context": "Mr Brown's",
+      "answer": "No, it isn't Mr Smith's ear; it's Jack Brown's ear.",
+      "alt_answers": [],
+      "grammar": "Possessive 's"
+    },
+    {
+      "id": 1029,
+      "level": 2,
+      "lesson": 14,
+      "prompt": "What's my right hand doing?",
+      "context": "stand up | sit down | up | down",
+      "answer": "Your right hand's moving up and down.",
+      "alt_answers": [],
+      "grammar": "up and down"
+    },
+    {
+      "id": 1030,
+      "level": 2,
+      "lesson": 14,
+      "prompt": "What am I doing? (sitting)",
+      "context": "sit down",
+      "answer": "You're sitting down.",
+      "alt_answers": [
+        "You are sitting down."
+      ],
+      "grammar": "Present continuous: sitting down"
+    },
+    {
+      "id": 1031,
+      "level": 2,
+      "lesson": 14,
+      "prompt": "What am I doing? (standing)",
+      "context": "stand up",
+      "answer": "You're standing up.",
+      "alt_answers": [
+        "You are standing up."
+      ],
+      "grammar": "Present continuous: standing up"
+    },
+    {
+      "id": 1032,
+      "level": 2,
+      "lesson": 14,
+      "prompt": "Do you sit down after the lesson?",
+      "context": "stand up | sit down",
+      "answer": "No, I don't sit down after the lesson; I stand up after the lesson.",
+      "alt_answers": [],
+      "grammar": "Present simple: stand up / sit down"
+    },
+    {
+      "id": 1033,
+      "level": 2,
+      "lesson": 14,
+      "prompt": "How much is a quarter of forty?",
+      "context": "quarter",
+      "answer": "Ten's a quarter of forty.",
+      "alt_answers": [
+        "Ten is a quarter of forty."
+      ],
+      "grammar": "Fractions: a quarter of"
+    },
+    {
+      "id": 1034,
+      "level": 2,
+      "lesson": 14,
+      "prompt": "How much is a quarter of a thousand?",
+      "context": "quarter",
+      "answer": "250 is a quarter of a thousand.",
+      "alt_answers": [
+        "Two hundred and fifty is a quarter of a thousand."
+      ],
+      "grammar": "Numbers and quarters"
+    },
+    {
+      "id": 1035,
+      "level": 2,
+      "lesson": 14,
+      "prompt": "What's a quarter of ten?",
+      "context": "quarter",
+      "answer": "Two and a half is a quarter of ten.",
+      "alt_answers": [],
+      "grammar": "quarter / half"
+    },
+    {
+      "id": 1036,
+      "level": 2,
+      "lesson": 14,
+      "prompt": "What's a quarter of five?",
+      "context": "quarter",
+      "answer": "One and a quarter is a quarter of five.",
+      "alt_answers": [],
+      "grammar": "quarter"
+    },
+    {
+      "id": 1037,
+      "level": 2,
+      "lesson": 14,
+      "prompt": "Do you learn Spanish?",
+      "context": "teach | learn | Spanish",
+      "answer": "No, I don't learn Spanish; I learn English.",
+      "alt_answers": [],
+      "grammar": "Present simple negative & positive"
+    },
+    {
+      "id": 1038,
+      "level": 2,
+      "lesson": 14,
+      "prompt": "Do you like learning a language?",
+      "context": "teach | learn",
+      "answer": "Yes, I like learning a language.",
+      "alt_answers": [],
+      "grammar": "like + verb-ing"
+    },
+    {
+      "id": 1039,
+      "level": 2,
+      "lesson": 14,
+      "prompt": "Does he or she like learning a language?",
+      "context": "teach | learn",
+      "answer": "Yes, he likes learning a language.",
+      "alt_answers": [
+        "Yes, she likes learning a language."
+      ],
+      "grammar": "3rd person singular + like learning"
+    },
+    {
+      "id": 1040,
+      "level": 2,
+      "lesson": 15,
+      "prompt": "Is English grammar difficult?",
+      "context": "easy | difficult | grammar",
+      "answer": "No, English grammar isn't difficult; it's easy.",
+      "alt_answers": [],
+      "grammar": "Opposites: easy / difficult"
+    },
+    {
+      "id": 1041,
+      "level": 2,
+      "lesson": 15,
+      "prompt": "Is it difficult for you to speak your language?",
+      "context": "easy | difficult",
+      "answer": "No, it isn't difficult for me to speak my language; it's easy.",
+      "alt_answers": [],
+      "grammar": "difficult for me to + infinitive"
+    },
+    {
+      "id": 1042,
+      "level": 2,
+      "lesson": 15,
+      "prompt": "Is it generally easy for people to write with their left hand?",
+      "context": "easy | difficult",
+      "answer": "No, it isn't generally easy for people to write with their left hand; it's difficult.",
+      "alt_answers": [],
+      "grammar": "with their left hand"
+    },
+    {
+      "id": 1043,
+      "level": 2,
+      "lesson": 15,
+      "prompt": "What's my pen doing?",
+      "context": "hang | map",
+      "answer": "Your pen's hanging between your finger and your thumb.",
+      "alt_answers": [],
+      "grammar": "hang + between"
+    },
+    {
+      "id": 1044,
+      "level": 2,
+      "lesson": 15,
+      "prompt": "Is there a light hanging from the ceiling?",
+      "context": "hang",
+      "answer": "Yes, there's a light hanging from the ceiling.",
+      "alt_answers": [
+        "No, there isn't a light hanging from the ceiling."
+      ],
+      "grammar": "hanging from"
+    },
+    {
+      "id": 1045,
+      "level": 2,
+      "lesson": 15,
+      "prompt": "Is there a map hanging on that wall?",
+      "context": "hang | map",
+      "answer": "Yes, there's a map hanging on that wall.",
+      "alt_answers": [
+        "No, there isn't a map hanging on that wall."
+      ],
+      "grammar": "hanging on"
+    },
+    {
+      "id": 1046,
+      "level": 2,
+      "lesson": 15,
+      "prompt": "Are you doing a course at this school?",
+      "context": "course | at",
+      "answer": "Yes, I'm doing a course at this school.",
+      "alt_answers": [],
+      "grammar": "doing a course at"
+    },
+    {
+      "id": 1047,
+      "level": 2,
+      "lesson": 15,
+      "prompt": "Is it an Italian course?",
+      "context": "course | at",
+      "answer": "No, it isn't an Italian course; it's an English course.",
+      "alt_answers": [],
+      "grammar": "an Italian course vs an English course"
+    },
+    {
+      "id": 1048,
+      "level": 2,
+      "lesson": 15,
+      "prompt": "How can a person learn English?",
+      "context": "how | by",
+      "answer": "A person can learn English by doing a course at a school.",
+      "alt_answers": [],
+      "grammar": "by + verb-ing"
+    },
+    {
+      "id": 1049,
+      "level": 2,
+      "lesson": 15,
+      "prompt": "How do you come to school: by car, by bus, by train, or on foot?",
+      "context": "car | bus | train | on foot",
+      "answer": "I come to school by bus.",
+      "alt_answers": [
+        "I come to school by car.",
+        "I come to school by train.",
+        "I come to school on foot."
+      ],
+      "grammar": "by + transport / on foot"
+    },
+    {
+      "id": 1050,
+      "level": 2,
+      "lesson": 15,
+      "prompt": "How does he or she come to school?",
+      "context": "car | bus | train | on foot",
+      "answer": "He comes to school by bus.",
+      "alt_answers": [
+        "She comes to school by bus.",
+        "He comes to school by car.",
+        "She comes to school on foot."
+      ],
+      "grammar": "3rd person transport"
+    },
+    {
+      "id": 1051,
+      "level": 2,
+      "lesson": 15,
+      "prompt": "How do you go home after the lesson?",
+      "context": "by | on foot",
+      "answer": "I go home after the lesson by bus.",
+      "alt_answers": [
+        "I go home after the lesson by car.",
+        "I go home after the lesson by train.",
+        "I go home after the lesson on foot."
+      ],
+      "grammar": "go home by / on foot"
+    },
+    {
+      "id": 1052,
+      "level": 2,
+      "lesson": 15,
+      "prompt": "Are you married?",
+      "context": "married | single | Miss",
+      "answer": "No, I'm not married; I'm single.",
+      "alt_answers": [
+        "Yes, I'm married."
+      ],
+      "grammar": "married vs single"
+    },
+    {
+      "id": 1053,
+      "level": 2,
+      "lesson": 15,
+      "prompt": "Is Mr Brown single?",
+      "context": "married | single",
+      "answer": "No, Mr Brown isn't single; he's married.",
+      "alt_answers": [],
+      "grammar": "Mr Brown is married"
+    },
+    {
+      "id": 1054,
+      "level": 2,
+      "lesson": 15,
+      "prompt": "Is Miss Brown married?",
+      "context": "married | single | Miss",
+      "answer": "No, Miss Brown isn't married; she's single.",
+      "alt_answers": [],
+      "grammar": "Miss indicates single"
+    },
+    {
+      "id": 1055,
+      "level": 2,
+      "lesson": 15,
+      "prompt": "Has Mr Brown got a wife?",
+      "context": "husband | wife",
+      "answer": "Yes, Mr Brown's got a wife.",
+      "alt_answers": [],
+      "grammar": "has got"
+    },
+    {
+      "id": 1056,
+      "level": 2,
+      "lesson": 15,
+      "prompt": "Has Mrs Brown got a husband?",
+      "context": "husband | wife",
+      "answer": "Yes, Mrs Brown's got a husband.",
+      "alt_answers": [],
+      "grammar": "has got"
+    },
+    {
+      "id": 1057,
+      "level": 2,
+      "lesson": 15,
+      "prompt": "Is Mrs Brown's husband standing behind the house?",
+      "context": "husband | wife",
+      "answer": "No, Mrs Brown's husband isn't standing behind the house; he's standing in front of the house.",
+      "alt_answers": [],
+      "grammar": "behind vs in front of"
+    },
+    {
+      "id": 1058,
+      "level": 2,
+      "lesson": 15,
+      "prompt": "What's your mother's name?",
+      "context": "mother | father",
+      "answer": "My mother's name is Maria.",
+      "alt_answers": [],
+      "grammar": "Possessive 's with family"
+    },
+    {
+      "id": 1059,
+      "level": 2,
+      "lesson": 15,
+      "prompt": "What's your father's name?",
+      "context": "mother | father",
+      "answer": "My father's name is John.",
+      "alt_answers": [],
+      "grammar": "Possessive 's with family"
+    },
+    {
+      "id": 1060,
+      "level": 2,
+      "lesson": 15,
+      "prompt": "What's your father's mother's name?",
+      "context": "mother | father",
+      "answer": "My father's mother's name is Anna.",
+      "alt_answers": [],
+      "grammar": "Double possessive 's"
+    },
+    {
+      "id": 1061,
+      "level": 2,
+      "lesson": 15,
+      "prompt": "What's the plural of 'child'?",
+      "context": "child | children | only child",
+      "answer": "The plural of 'child' is 'children'.",
+      "alt_answers": [],
+      "grammar": "Irregular plural: child -> children"
+    },
+    {
+      "id": 1062,
+      "level": 2,
+      "lesson": 15,
+      "prompt": "How many children have your mother and father got?",
+      "context": "child | children",
+      "answer": "My mother and father have got two children.",
+      "alt_answers": [
+        "My mother and father have got one child.",
+        "My mother and father have got three children."
+      ],
+      "grammar": "have got + children"
+    },
+    {
+      "id": 1063,
+      "level": 2,
+      "lesson": 15,
+      "prompt": "Are you an only child?",
+      "context": "only child",
+      "answer": "No, I'm not an only child.",
+      "alt_answers": [
+        "Yes, I'm an only child."
+      ],
+      "grammar": "an only child"
+    },
+    {
+      "id": 1064,
+      "level": 2,
+      "lesson": 15,
+      "prompt": "What do we call this?",
+      "context": "call",
+      "answer": "We call this an arm.",
+      "alt_answers": [
+        "We call this a ceiling.",
+        "We call this a leg."
+      ],
+      "grammar": "What do we call...?"
+    },
+    {
+      "id": 1065,
+      "level": 2,
+      "lesson": 15,
+      "prompt": "What do we call the people in Brazil?",
+      "context": "call | Brazilian",
+      "answer": "We call the people in Brazil Brazilian.",
+      "alt_answers": [],
+      "grammar": "Nationality: Brazilian"
+    },
+    {
+      "id": 1066,
+      "level": 2,
+      "lesson": 15,
+      "prompt": "What do people generally call their mother and father?",
+      "context": "call | mum | dad",
+      "answer": "People generally call their mother and father 'Mum' and 'Dad'.",
+      "alt_answers": [
+        "People generally call their mother and father Mum and Dad."
+      ],
+      "grammar": "Mum and Dad"
+    },
+    {
+      "id": 1067,
+      "level": 2,
+      "lesson": 15,
+      "prompt": "Are my hands both on the table?",
+      "context": "one ... the other",
+      "answer": "No, your hands aren't both on the table; one's on the table and the other's on your arm.",
+      "alt_answers": [],
+      "grammar": "one ... the other"
+    },
+    {
+      "id": 1068,
+      "level": 2,
+      "lesson": 15,
+      "prompt": "Are my hands both closed?",
+      "context": "one ... the other",
+      "answer": "No, your hands aren't both closed; one's closed and the other's open.",
+      "alt_answers": [],
+      "grammar": "one's closed and the other's open"
+    },
+    {
+      "id": 1069,
+      "level": 2,
+      "lesson": 15,
+      "prompt": "Are these pencils both red?",
+      "context": "one ... the other",
+      "answer": "No, these pencils aren't both red; one's red and the other's grey.",
+      "alt_answers": [],
+      "grammar": "one's ... and the other's ..."
+    },
+    {
+      "id": 1070,
+      "level": 2,
+      "lesson": 15,
+      "prompt": "What kind of book is this?",
+      "context": "kind",
+      "answer": "It's an English book.",
+      "alt_answers": [],
+      "grammar": "What kind of ...?"
+    },
+    {
+      "id": 1071,
+      "level": 2,
+      "lesson": 15,
+      "prompt": "What kind of room is this?",
+      "context": "kind",
+      "answer": "It's a classroom.",
+      "alt_answers": [],
+      "grammar": "What kind of ...?"
+    },
+    {
+      "id": 1072,
+      "level": 2,
+      "lesson": 15,
+      "prompt": "What kind of car do you prefer?",
+      "context": "kind",
+      "answer": "I prefer a small car.",
+      "alt_answers": [
+        "I prefer a large car.",
+        "I prefer an electric car."
+      ],
+      "grammar": "What kind of ... do you prefer?"
+    },
+    {
+      "id": 1073,
+      "level": 2,
+      "lesson": 16,
+      "prompt": "Give me some examples of prepositions, please.",
+      "context": "Preposition",
+      "answer": "Some examples of prepositions are 'on', 'under', 'in' and 'from'.",
+      "alt_answers": [
+        "Some examples of prepositions are on, under, in and from."
+      ],
+      "grammar": "Prepositions"
+    },
+    {
+      "id": 1074,
+      "level": 2,
+      "lesson": 16,
+      "prompt": "Where do you come from?",
+      "context": "Preposition",
+      "answer": "I come from Brazil.",
+      "alt_answers": [],
+      "grammar": "Preposition 'from' at end of question"
+    },
+    {
+      "id": 1075,
+      "level": 2,
+      "lesson": 16,
+      "prompt": "Where do I come from?",
+      "context": "Preposition",
+      "answer": "You come from England.",
+      "alt_answers": [],
+      "grammar": "Preposition 'from' at end of question"
+    },
+    {
+      "id": 1076,
+      "level": 2,
+      "lesson": 16,
+      "prompt": "What do we speak with?",
+      "context": "Preposition",
+      "answer": "We speak with our mouths.",
+      "alt_answers": [],
+      "grammar": "Preposition 'with' at end of question"
+    },
+    {
+      "id": 1077,
+      "level": 2,
+      "lesson": 16,
+      "prompt": "Where am I taking the book from?",
+      "context": "Preposition",
+      "answer": "You're taking the book from the table.",
+      "alt_answers": [],
+      "grammar": "Preposition 'from' at end of question"
+    },
+    {
+      "id": 1078,
+      "level": 2,
+      "lesson": 16,
+      "prompt": "What am I putting the pen under?",
+      "context": "Preposition",
+      "answer": "You're putting the pen under the book.",
+      "alt_answers": [],
+      "grammar": "Preposition 'under' at end of question"
+    },
+    {
+      "id": 1079,
+      "level": 2,
+      "lesson": 16,
+      "prompt": "What are you sitting on?",
+      "context": "Preposition",
+      "answer": "I'm sitting on a chair.",
+      "alt_answers": [],
+      "grammar": "Preposition 'on' at end of question"
+    },
+    {
+      "id": 1080,
+      "level": 2,
+      "lesson": 16,
+      "prompt": "Tell me the names of the four cardinal points, please.",
+      "context": "north | south | east | west | cardinal point",
+      "answer": "The names of the four cardinal points are north, south, east and west.",
+      "alt_answers": [],
+      "grammar": "Cardinal points"
+    },
+    {
+      "id": 1081,
+      "level": 2,
+      "lesson": 16,
+      "prompt": "Is Portugal east of Spain?",
+      "context": "Portugal | west | east",
+      "answer": "No, Portugal isn't east of Spain; it's west of Spain.",
+      "alt_answers": [],
+      "grammar": "Geography + east/west of"
+    },
+    {
+      "id": 1082,
+      "level": 2,
+      "lesson": 16,
+      "prompt": "Is Paris in the south of France?",
+      "context": "Paris | north | south",
+      "answer": "No, Paris isn't in the south of France; it's in the north of France.",
+      "alt_answers": [],
+      "grammar": "in the north/south of"
+    },
+    {
+      "id": 1083,
+      "level": 2,
+      "lesson": 16,
+      "prompt": "Is Germany east or west of Italy?",
+      "context": "north | east | west",
+      "answer": "No, Germany isn't east or west of Italy; it's north of Italy.",
+      "alt_answers": [],
+      "grammar": "Directions contrast"
+    },
+    {
+      "id": 1084,
+      "level": 2,
+      "lesson": 16,
+      "prompt": "How many places are there in this room?",
+      "context": "place | some of",
+      "answer": "There are ten places in this room.",
+      "alt_answers": [
+        "There are twelve places in this room."
+      ],
+      "grammar": "places in this room"
+    },
+    {
+      "id": 1085,
+      "level": 2,
+      "lesson": 16,
+      "prompt": "Is there anybody sitting in that place?",
+      "context": "place",
+      "answer": "Yes, there's somebody sitting in that place.",
+      "alt_answers": [],
+      "grammar": "anybody / somebody"
+    },
+    {
+      "id": 1086,
+      "level": 2,
+      "lesson": 16,
+      "prompt": "Tell me the names of some of the places you like in this country.",
+      "context": "some of | place",
+      "answer": "The names of some of the places I like in this country are Rio and São Paulo.",
+      "alt_answers": [],
+      "grammar": "some of the places"
+    },
+    {
+      "id": 1087,
+      "level": 2,
+      "lesson": 16,
+      "prompt": "What's the opposite of 'high'?",
+      "context": "opposite",
+      "answer": "The opposite of 'high' is 'low'.",
+      "alt_answers": [],
+      "grammar": "Opposites: high / low"
+    },
+    {
+      "id": 1088,
+      "level": 2,
+      "lesson": 16,
+      "prompt": "What's the opposite of 'behind'?",
+      "context": "opposite",
+      "answer": "The opposite of 'behind' is 'in front of'.",
+      "alt_answers": [],
+      "grammar": "Opposites: behind / in front of"
+    },
+    {
+      "id": 1089,
+      "level": 2,
+      "lesson": 16,
+      "prompt": "What's the opposite of 'tall'?",
+      "context": "opposite",
+      "answer": "The opposite of 'tall' is 'short'.",
+      "alt_answers": [],
+      "grammar": "Opposites: tall / short"
+    },
+    {
+      "id": 1090,
+      "level": 2,
+      "lesson": 16,
+      "prompt": "What's the opposite of the verb 'to teach'?",
+      "context": "opposite",
+      "answer": "The opposite of the verb 'to teach' is 'to learn'.",
+      "alt_answers": [],
+      "grammar": "Opposites: to teach / to learn"
+    },
+    {
+      "id": 1091,
+      "level": 2,
+      "lesson": 16,
+      "prompt": "What's the opposite of 'with'?",
+      "context": "without",
+      "answer": "The opposite of 'with' is 'without'.",
+      "alt_answers": [],
+      "grammar": "Opposites: with / without"
+    },
+    {
+      "id": 1092,
+      "level": 2,
+      "lesson": 16,
+      "prompt": "Can you read without glasses?",
+      "context": "without",
+      "answer": "Yes, I can read without glasses.",
+      "alt_answers": [
+        "No, I can't read without glasses."
+      ],
+      "grammar": "can + without"
+    },
+    {
+      "id": 1093,
+      "level": 2,
+      "lesson": 16,
+      "prompt": "Can we walk without moving our legs?",
+      "context": "without",
+      "answer": "No, we can't walk without moving our legs.",
+      "alt_answers": [],
+      "grammar": "without + verb-ing"
+    },
+    {
+      "id": 1094,
+      "level": 2,
+      "lesson": 16,
+      "prompt": "What's the difference between a verb and a noun?",
+      "context": "Verb | Noun | translation",
+      "answer": "The difference between a verb and a noun is that a verb is a word we use for an action, whereas a noun is the name of a thing.",
+      "alt_answers": [],
+      "grammar": "Verb vs Noun"
+    },
+    {
+      "id": 1095,
+      "level": 2,
+      "lesson": 16,
+      "prompt": "Give me an example of a noun.",
+      "context": "Noun",
+      "answer": "'Book' is a noun.",
+      "alt_answers": [
+        "Book is a noun.",
+        "'Table' is a noun."
+      ],
+      "grammar": "Examples of nouns"
+    },
+    {
+      "id": 1096,
+      "level": 2,
+      "lesson": 16,
+      "prompt": "Do you walk about the room during the lesson?",
+      "context": "during | about",
+      "answer": "No, I don't walk about the room during the lesson; I sit on my chair.",
+      "alt_answers": [],
+      "grammar": "walk about / during"
+    },
+    {
+      "id": 1097,
+      "level": 2,
+      "lesson": 16,
+      "prompt": "Does he or she walk about the room during the lesson?",
+      "context": "during | about",
+      "answer": "No, he doesn't walk about the room during the lesson; he sits on his chair.",
+      "alt_answers": [
+        "No, she doesn't walk about the room during the lesson; she sits on her chair."
+      ],
+      "grammar": "3rd person singular"
+    },
+    {
+      "id": 1098,
+      "level": 2,
+      "lesson": 16,
+      "prompt": "About how many questions do you answer during the lesson?",
+      "context": "during | about",
+      "answer": "I answer about fifty questions during the lesson.",
+      "alt_answers": [],
+      "grammar": "about = approximately"
+    },
+    {
+      "id": 1099,
+      "level": 2,
+      "lesson": 16,
+      "prompt": "Are all the people in this town men?",
+      "context": "some ... some",
+      "answer": "No, not all the people in this town are men; some are men and some are women.",
+      "alt_answers": [],
+      "grammar": "some ... some"
+    },
+    {
+      "id": 1100,
+      "level": 2,
+      "lesson": 16,
+      "prompt": "Are all the cars in Europe Fords?",
+      "context": "some ... some",
+      "answer": "No, not all the cars in Europe are Fords; some are Fords and some are Fiats, Renaults, Volkswagens, Volvos etc.",
+      "alt_answers": [],
+      "grammar": "some ... some"
+    },
+    {
+      "id": 1101,
+      "level": 2,
+      "lesson": 16,
+      "prompt": "Are all the people in this school married?",
+      "context": "some ... some",
+      "answer": "No, not all the people in this school are married; some are married and some are single.",
+      "alt_answers": [],
+      "grammar": "some ... some"
+    },
+    {
+      "id": 1102,
+      "level": 2,
+      "lesson": 16,
+      "prompt": "Do all the people in Europe speak Spanish?",
+      "context": "some ... some",
+      "answer": "No, not all the people in Europe speak Spanish; some speak Spanish, some speak French, some speak German etc.",
+      "alt_answers": [],
+      "grammar": "some ... some"
+    },
+    {
+      "id": 1103,
+      "level": 2,
+      "lesson": 17,
+      "prompt": "What have I got in my right hand?",
+      "context": "what? -> specific thing",
+      "answer": "You've got a pen in your right hand.",
+      "alt_answers": [],
+      "grammar": "Specific thing with What"
+    },
+    {
+      "id": 1104,
+      "level": 2,
+      "lesson": 17,
+      "prompt": "What's on the table?",
+      "context": "what? -> specific thing",
+      "answer": "There are some books, some pens etc. on the table.",
+      "alt_answers": [
+        "There are some books and pens on the table."
+      ],
+      "grammar": "There are some..."
+    },
+    {
+      "id": 1105,
+      "level": 2,
+      "lesson": 17,
+      "prompt": "What's here on the floor?",
+      "context": "nothing",
+      "answer": "There's nothing there on the floor.",
+      "alt_answers": [],
+      "grammar": "There's nothing"
+    },
+    {
+      "id": 1106,
+      "level": 2,
+      "lesson": 17,
+      "prompt": "Have I got anything in my hand?",
+      "context": "Only one negative",
+      "answer": "Yes, you've got something in your hand.",
+      "alt_answers": [],
+      "grammar": "Positive answer"
+    },
+    {
+      "id": 1107,
+      "level": 2,
+      "lesson": 17,
+      "prompt": "Have I got nothing in my hand?",
+      "context": "Only one negative",
+      "answer": "No, you haven't got nothing in your hand; you've got something in your hand.",
+      "alt_answers": [],
+      "grammar": "Single negative rule"
+    },
+    {
+      "id": 1108,
+      "level": 2,
+      "lesson": 17,
+      "prompt": "What does this sentence mean: 'I'm not writing nothing'?",
+      "context": "Only one negative",
+      "answer": "'I'm not writing nothing' means 'I'm writing something'.",
+      "alt_answers": [],
+      "grammar": "Double negative becomes positive"
+    },
+    {
+      "id": 1109,
+      "level": 2,
+      "lesson": 17,
+      "prompt": "What part of the book is this?",
+      "context": "front | back | top | bottom | side",
+      "answer": "It's the front of the book.",
+      "alt_answers": [
+        "It's the back of the book.",
+        "It's the top of the book.",
+        "It's the bottom of the book.",
+        "It's the side of the book."
+      ],
+      "grammar": "Parts of an object"
+    },
+    {
+      "id": 1110,
+      "level": 2,
+      "lesson": 17,
+      "prompt": "Is this the front part of my body?",
+      "context": "front | back",
+      "answer": "No, it isn't the front part of your body; it's the back part of your body.",
+      "alt_answers": [],
+      "grammar": "front vs back"
+    },
+    {
+      "id": 1111,
+      "level": 2,
+      "lesson": 17,
+      "prompt": "Where's the pen?",
+      "context": "top",
+      "answer": "The pen's on the top of the book.",
+      "alt_answers": [],
+      "grammar": "on the top of"
+    },
+    {
+      "id": 1112,
+      "level": 2,
+      "lesson": 17,
+      "prompt": "What's on the top of my head?",
+      "context": "top",
+      "answer": "Your hair's on the top of your head.",
+      "alt_answers": [],
+      "grammar": "on the top of your head"
+    },
+    {
+      "id": 1113,
+      "level": 2,
+      "lesson": 17,
+      "prompt": "Are you sitting on my left-hand side or on my right-hand side?",
+      "context": "side",
+      "answer": "I'm sitting on your left-hand side.",
+      "alt_answers": [
+        "I'm sitting on your right-hand side."
+      ],
+      "grammar": "left-hand side / right-hand side"
+    },
+    {
+      "id": 1114,
+      "level": 2,
+      "lesson": 17,
+      "prompt": "What am I doing? (smelling)",
+      "context": "smell",
+      "answer": "You're smelling the back of your hand.",
+      "alt_answers": [],
+      "grammar": "Present continuous: smelling"
+    },
+    {
+      "id": 1115,
+      "level": 2,
+      "lesson": 17,
+      "prompt": "Has the table got any smell?",
+      "context": "smell",
+      "answer": "No, the table hasn't got any smell.",
+      "alt_answers": [],
+      "grammar": "hasn't got any smell"
+    },
+    {
+      "id": 1116,
+      "level": 2,
+      "lesson": 17,
+      "prompt": "What's the address of this school?",
+      "context": "address",
+      "answer": "The address of this school is 12 Oxford Street.",
+      "alt_answers": [],
+      "grammar": "What's the address of...?"
+    },
+    {
+      "id": 1117,
+      "level": 2,
+      "lesson": 17,
+      "prompt": "What's your address?",
+      "context": "address",
+      "answer": "My address is 10 Main Street.",
+      "alt_answers": [],
+      "grammar": "My address is..."
+    },
+    {
+      "id": 1118,
+      "level": 2,
+      "lesson": 17,
+      "prompt": "Is there a pen on the book?",
+      "context": "another",
+      "answer": "Yes, there's a pen on the book.",
+      "alt_answers": [],
+      "grammar": "there is a pen"
+    },
+    {
+      "id": 1119,
+      "level": 2,
+      "lesson": 17,
+      "prompt": "Is there another pen on the book now?",
+      "context": "another",
+      "answer": "Yes, there's another pen on the book now.",
+      "alt_answers": [],
+      "grammar": "another = one more"
+    },
+    {
+      "id": 1120,
+      "level": 2,
+      "lesson": 17,
+      "prompt": "What's another word for 'mother'?",
+      "context": "another",
+      "answer": "Another word for 'mother' is 'mum'.",
+      "alt_answers": [],
+      "grammar": "another word for"
+    },
+    {
+      "id": 1121,
+      "level": 2,
+      "lesson": 17,
+      "prompt": "Am I a teacher or a student?",
+      "context": "another",
+      "answer": "You're a teacher.",
+      "alt_answers": [],
+      "grammar": "Alternative question"
+    },
+    {
+      "id": 1122,
+      "level": 2,
+      "lesson": 17,
+      "prompt": "Is there another teacher in the room?",
+      "context": "another",
+      "answer": "No, there isn't another teacher in the room; you're the only teacher.",
+      "alt_answers": [],
+      "grammar": "the only teacher"
+    },
+    {
+      "id": 1123,
+      "level": 2,
+      "lesson": 17,
+      "prompt": "Are there many people in a small village?",
+      "context": "many | few",
+      "answer": "No, there aren't many people in a small village; there are few people in a small village.",
+      "alt_answers": [],
+      "grammar": "many vs few (countable)"
+    },
+    {
+      "id": 1124,
+      "level": 2,
+      "lesson": 17,
+      "prompt": "Are there few people in a large city?",
+      "context": "many | few",
+      "answer": "No, there aren't few people in a large city; there are many people in a large city.",
+      "alt_answers": [],
+      "grammar": "few vs many"
+    },
+    {
+      "id": 1125,
+      "level": 2,
+      "lesson": 17,
+      "prompt": "Has this book got few pages?",
+      "context": "many | few",
+      "answer": "No, that book hasn't got few pages; it's got many pages.",
+      "alt_answers": [],
+      "grammar": "many pages vs few pages"
+    },
+    {
+      "id": 1126,
+      "level": 2,
+      "lesson": 17,
+      "prompt": "Are there many rooms in a small house?",
+      "context": "many | few",
+      "answer": "No, there aren't many rooms in a small house; there are few rooms in a small house.",
+      "alt_answers": [],
+      "grammar": "few rooms vs many rooms"
+    },
+    {
+      "id": 1127,
+      "level": 2,
+      "lesson": 18,
+      "prompt": "Have you got any friends?",
+      "context": "friend | friendly",
+      "answer": "Yes, I've got some friends.",
+      "alt_answers": [],
+      "grammar": "some in positive answers"
+    },
+    {
+      "id": 1128,
+      "level": 2,
+      "lesson": 18,
+      "prompt": "Are the people in your town friendly?",
+      "context": "friend | friendly",
+      "answer": "Yes, the people in my town are friendly.",
+      "alt_answers": [
+        "No, the people in my town aren't friendly; they're unfriendly."
+      ],
+      "grammar": "friendly vs unfriendly"
+    },
+    {
+      "id": 1129,
+      "level": 2,
+      "lesson": 18,
+      "prompt": "Are the countries of Europe generally friends now?",
+      "context": "friend",
+      "answer": "Yes, the countries of Europe are generally friends now.",
+      "alt_answers": [],
+      "grammar": "Plural noun friends"
+    },
+    {
+      "id": 1130,
+      "level": 2,
+      "lesson": 18,
+      "prompt": "What am I doing? (pocket)",
+      "context": "Into | In",
+      "answer": "You're putting your pen into your pocket.",
+      "alt_answers": [],
+      "grammar": "into = movement"
+    },
+    {
+      "id": 1131,
+      "level": 2,
+      "lesson": 18,
+      "prompt": "Where's my pen now?",
+      "context": "Into | In",
+      "answer": "Your pen's in your pocket now.",
+      "alt_answers": [],
+      "grammar": "in = static location"
+    },
+    {
+      "id": 1132,
+      "level": 2,
+      "lesson": 18,
+      "prompt": "What am I doing? (coming)",
+      "context": "Into | In",
+      "answer": "You're coming into the classroom.",
+      "alt_answers": [],
+      "grammar": "into = movement"
+    },
+    {
+      "id": 1133,
+      "level": 2,
+      "lesson": 18,
+      "prompt": "Where am I now?",
+      "context": "Into | In",
+      "answer": "You're in the classroom now.",
+      "alt_answers": [],
+      "grammar": "in = static location"
+    },
+    {
+      "id": 1134,
+      "level": 2,
+      "lesson": 18,
+      "prompt": "What's the difference between 'into' and 'in'?",
+      "context": "Into | In",
+      "answer": "The difference between 'into' and 'in' is that we use 'into' for a thing that moves from one place to another, and 'in' for a thing that stays in one place.",
+      "alt_answers": [],
+      "grammar": "into vs in"
+    },
+    {
+      "id": 1135,
+      "level": 2,
+      "lesson": 18,
+      "prompt": "What can you see in this room?",
+      "context": "see | such as",
+      "answer": "I can see many things in this room, such as some students, a table, a clock etc.",
+      "alt_answers": [],
+      "grammar": "such as + examples"
+    },
+    {
+      "id": 1136,
+      "level": 2,
+      "lesson": 18,
+      "prompt": "Can you see him or her?",
+      "context": "see",
+      "answer": "Yes, I can see him.",
+      "alt_answers": [
+        "Yes, I can see her."
+      ],
+      "grammar": "can see + object pronoun"
+    },
+    {
+      "id": 1137,
+      "level": 2,
+      "lesson": 18,
+      "prompt": "Can you see any trees from where you're sitting?",
+      "context": "see | tree",
+      "answer": "Yes, I can see some trees from where I'm sitting.",
+      "alt_answers": [
+        "No, I can't see any trees from where I'm sitting."
+      ],
+      "grammar": "any vs some"
+    },
+    {
+      "id": 1138,
+      "level": 2,
+      "lesson": 18,
+      "prompt": "Can you see anything in my left hand?",
+      "context": "see",
+      "answer": "No, I can't see anything in your left hand.",
+      "alt_answers": [],
+      "grammar": "can't see anything"
+    },
+    {
+      "id": 1139,
+      "level": 2,
+      "lesson": 18,
+      "prompt": "What's the difference between 'why' and 'because'?",
+      "context": "why | because | similar",
+      "answer": "The difference between 'why' and 'because' is that we generally use 'why' in questions and 'because' in answers.",
+      "alt_answers": [],
+      "grammar": "why vs because"
+    },
+    {
+      "id": 1140,
+      "level": 2,
+      "lesson": 18,
+      "prompt": "Why can't you touch the ceiling?",
+      "context": "why | because | too",
+      "answer": "Because the ceiling's too high for me to touch.",
+      "alt_answers": [],
+      "grammar": "too + adjective + for me to"
+    },
+    {
+      "id": 1141,
+      "level": 2,
+      "lesson": 18,
+      "prompt": "Can you put this book into your pocket?",
+      "context": "too",
+      "answer": "No, I can't put that book into my pocket.",
+      "alt_answers": [],
+      "grammar": "can't put"
+    },
+    {
+      "id": 1142,
+      "level": 2,
+      "lesson": 18,
+      "prompt": "Why can't you put this book into your pocket?",
+      "context": "why | because | too",
+      "answer": "Because that book's too large to go into my pocket.",
+      "alt_answers": [],
+      "grammar": "too large to go into"
+    },
+    {
+      "id": 1143,
+      "level": 2,
+      "lesson": 18,
+      "prompt": "Why do we do dictations in our lessons?",
+      "context": "why | because",
+      "answer": "We do dictations in our lessons because learning to write in English is important.",
+      "alt_answers": [],
+      "grammar": "learning to write"
+    },
+    {
+      "id": 1144,
+      "level": 2,
+      "lesson": 18,
+      "prompt": "Why don't we call Grantchester a city?",
+      "context": "why | because | too",
+      "answer": "We don't call Grantchester a city because it's too small; Grantchester's a village.",
+      "alt_answers": [],
+      "grammar": "too small"
+    },
+    {
+      "id": 1145,
+      "level": 2,
+      "lesson": 18,
+      "prompt": "How many seconds make a minute?",
+      "context": "second | minute",
+      "answer": "Sixty seconds make a minute.",
+      "alt_answers": [
+        "60 seconds make a minute."
+      ],
+      "grammar": "Time units"
+    },
+    {
+      "id": 1146,
+      "level": 2,
+      "lesson": 18,
+      "prompt": "How many minutes make an hour?",
+      "context": "minute | hour",
+      "answer": "Sixty minutes make an hour.",
+      "alt_answers": [
+        "60 minutes make an hour."
+      ],
+      "grammar": "Time units"
+    },
+    {
+      "id": 1147,
+      "level": 2,
+      "lesson": 18,
+      "prompt": "Can you make a cup of coffee?",
+      "context": "make | cup",
+      "answer": "Yes, I can make a cup of coffee.",
+      "alt_answers": [],
+      "grammar": "make a cup of coffee"
+    },
+    {
+      "id": 1148,
+      "level": 2,
+      "lesson": 18,
+      "prompt": "Can you make a suit?",
+      "context": "make",
+      "answer": "No, I can't make a suit.",
+      "alt_answers": [
+        "Yes, I can make a suit."
+      ],
+      "grammar": "can you make...?"
+    },
+    {
+      "id": 1149,
+      "level": 2,
+      "lesson": 18,
+      "prompt": "Give me some examples of adjectives, please.",
+      "context": "Adjective",
+      "answer": "Some examples of adjectives are black, white, large etc.",
+      "alt_answers": [
+        "Some examples of adjectives are black, white, large."
+      ],
+      "grammar": "Adjectives"
+    },
+    {
+      "id": 1150,
+      "level": 2,
+      "lesson": 18,
+      "prompt": "Is the word 'book' an adjective?",
+      "context": "Adjective",
+      "answer": "No, the word 'book' isn't an adjective; it's a noun.",
+      "alt_answers": [],
+      "grammar": "Adjective vs Noun"
+    },
+    {
+      "id": 1151,
+      "level": 2,
+      "lesson": 18,
+      "prompt": "Which word is the adjective in this sentence: 'The green pen is on the floor'?",
+      "context": "Adjective",
+      "answer": "The word 'green' is the adjective in this sentence.",
+      "alt_answers": [],
+      "grammar": "Identifying adjectives"
+    },
+    {
+      "id": 1152,
+      "level": 2,
+      "lesson": 18,
+      "prompt": "In English, do we put an adjective before or after a noun?",
+      "context": "Adjective",
+      "answer": "In English, we put an adjective before a noun.",
+      "alt_answers": [],
+      "grammar": "Adjective position before noun"
+    },
+    {
+      "id": 1153,
+      "level": 2,
+      "lesson": 18,
+      "prompt": "What am I doing? (eating)",
+      "context": "eat | food",
+      "answer": "You're eating.",
+      "alt_answers": [
+        "You are eating."
+      ],
+      "grammar": "Present continuous: eating"
+    },
+    {
+      "id": 1154,
+      "level": 2,
+      "lesson": 18,
+      "prompt": "What am I eating?",
+      "context": "eat | food",
+      "answer": "You're eating food.",
+      "alt_answers": [],
+      "grammar": "eating food"
+    },
+    {
+      "id": 1155,
+      "level": 2,
+      "lesson": 18,
+      "prompt": "Do you eat all food?",
+      "context": "eat | food",
+      "answer": "No, I don't eat all food; some I eat and some I don't eat.",
+      "alt_answers": [],
+      "grammar": "some ... and some ..."
+    },
+    {
+      "id": 1156,
+      "level": 2,
+      "lesson": 18,
+      "prompt": "Do people generally dislike the smell of food?",
+      "context": "eat | food",
+      "answer": "No, people don't generally dislike the smell of food; they like the smell of food.",
+      "alt_answers": [],
+      "grammar": "dislike vs like"
+    },
+    {
+      "id": 1157,
+      "level": 2,
+      "lesson": 18,
+      "prompt": "In the sentence 'There are no cinemas in my town', what's the meaning of the word 'no'?",
+      "context": "no = not any",
+      "answer": "In the sentence 'There are no cinemas in my town', the meaning of the word 'no' is 'not any' - 'There aren't any cinemas in my town'.",
+      "alt_answers": [
+        "The meaning of the word 'no' is 'not any'."
+      ],
+      "grammar": "no = not any"
+    },
+    {
+      "id": 1158,
+      "level": 2,
+      "lesson": 18,
+      "prompt": "Make another sentence with the word 'no', please.",
+      "context": "no = not any",
+      "answer": "We have no friends in London.",
+      "alt_answers": [],
+      "grammar": "no + noun"
+    },
+    {
+      "id": 1159,
+      "level": 2,
+      "lesson": 19,
+      "prompt": "How many sons has your dad got?",
+      "context": "son | daughter",
+      "answer": "My dad's got one son.",
+      "alt_answers": [
+        "My dad's got two sons."
+      ],
+      "grammar": "has got + son(s)"
+    },
+    {
+      "id": 1160,
+      "level": 2,
+      "lesson": 19,
+      "prompt": "How many daughters has your mum got?",
+      "context": "son | daughter",
+      "answer": "My mum's got one daughter.",
+      "alt_answers": [
+        "My mum's got two daughters."
+      ],
+      "grammar": "has got + daughter(s)"
+    },
+    {
+      "id": 1161,
+      "level": 2,
+      "lesson": 19,
+      "prompt": "Are you a son or a daughter?",
+      "context": "son | daughter",
+      "answer": "I'm a son.",
+      "alt_answers": [
+        "I'm a daughter."
+      ],
+      "grammar": "son / daughter"
+    },
+    {
+      "id": 1162,
+      "level": 2,
+      "lesson": 19,
+      "prompt": "Have you got any brothers?",
+      "context": "brother | sister",
+      "answer": "Yes, I've got a brother.",
+      "alt_answers": [
+        "No, I haven't got any brothers.",
+        "Yes, I've got some brothers."
+      ],
+      "grammar": "brothers"
+    },
+    {
+      "id": 1163,
+      "level": 2,
+      "lesson": 19,
+      "prompt": "Have you got any sisters?",
+      "context": "brother | sister",
+      "answer": "Yes, I've got a sister.",
+      "alt_answers": [
+        "No, I haven't got any sisters.",
+        "Yes, I've got some sisters."
+      ],
+      "grammar": "sisters"
+    },
+    {
+      "id": 1164,
+      "level": 2,
+      "lesson": 19,
+      "prompt": "What's the difference between parents and relatives?",
+      "context": "parent | relative | relation",
+      "answer": "The difference between parents and relatives is that parents are mother and father, whereas relatives are all the other people in the family, such as brothers, sisters, uncles, aunts, cousins etc.",
+      "alt_answers": [],
+      "grammar": "parents vs relatives"
+    },
+    {
+      "id": 1165,
+      "level": 2,
+      "lesson": 19,
+      "prompt": "What does the word 'uncle' mean?",
+      "context": "uncle",
+      "answer": "The word 'uncle' means your mother's brother, or your father's brother.",
+      "alt_answers": [],
+      "grammar": "Family vocabulary: uncle"
+    },
+    {
+      "id": 1166,
+      "level": 2,
+      "lesson": 19,
+      "prompt": "What does the word 'aunt' mean?",
+      "context": "aunt",
+      "answer": "The word 'aunt' means your mother's sister, or your father's sister.",
+      "alt_answers": [],
+      "grammar": "Family vocabulary: aunt"
+    },
+    {
+      "id": 1167,
+      "level": 2,
+      "lesson": 19,
+      "prompt": "What does the word 'cousin' mean?",
+      "context": "cousin",
+      "answer": "The word 'cousin' means your uncle's child, or your aunt's child.",
+      "alt_answers": [],
+      "grammar": "Family vocabulary: cousin"
+    },
+    {
+      "id": 1168,
+      "level": 2,
+      "lesson": 19,
+      "prompt": "Have you got more fingers than thumbs on your hands?",
+      "context": "more ... than",
+      "answer": "Yes, I've got more fingers than thumbs on my hands.",
+      "alt_answers": [],
+      "grammar": "more ... than"
+    },
+    {
+      "id": 1169,
+      "level": 2,
+      "lesson": 19,
+      "prompt": "Are there more people in a town than in a village?",
+      "context": "more ... than",
+      "answer": "Yes, there are more people in a town than in a village.",
+      "alt_answers": [],
+      "grammar": "more people ... than"
+    },
+    {
+      "id": 1170,
+      "level": 2,
+      "lesson": 19,
+      "prompt": "Are there more pages in the red book than in the blue book?",
+      "context": "more ... than",
+      "answer": "Yes, there are more pages in the red book than in the blue book.",
+      "alt_answers": [],
+      "grammar": "more pages ... than"
+    },
+    {
+      "id": 1171,
+      "level": 2,
+      "lesson": 19,
+      "prompt": "What am I doing? (breaking)",
+      "context": "break",
+      "answer": "You're breaking your pen.",
+      "alt_answers": [],
+      "grammar": "Present continuous: breaking"
+    },
+    {
+      "id": 1172,
+      "level": 2,
+      "lesson": 19,
+      "prompt": "Can you break the window with a chair?",
+      "context": "break",
+      "answer": "Yes, I can break the window with a chair.",
+      "alt_answers": [],
+      "grammar": "break ... with ..."
+    },
+    {
+      "id": 1173,
+      "level": 2,
+      "lesson": 19,
+      "prompt": "Can you break the table with your hands?",
+      "context": "break",
+      "answer": "No, I can't break the table with my hands.",
+      "alt_answers": [],
+      "grammar": "can't break ... with ..."
+    },
+    {
+      "id": 1174,
+      "level": 2,
+      "lesson": 19,
+      "prompt": "What am I doing? (taking pen out of pocket)",
+      "context": "out of",
+      "answer": "You're taking your pen out of your pocket.",
+      "alt_answers": [],
+      "grammar": "into vs out of"
+    },
+    {
+      "id": 1175,
+      "level": 2,
+      "lesson": 19,
+      "prompt": "What am I doing? (going out of classroom)",
+      "context": "out of",
+      "answer": "You're going out of the classroom.",
+      "alt_answers": [],
+      "grammar": "going out of"
+    },
+    {
+      "id": 1176,
+      "level": 2,
+      "lesson": 19,
+      "prompt": "What am I doing? (putting hands into pockets)",
+      "context": "into / out of",
+      "answer": "You're putting your hands into your pockets.",
+      "alt_answers": [],
+      "grammar": "putting ... into"
+    },
+    {
+      "id": 1177,
+      "level": 2,
+      "lesson": 19,
+      "prompt": "What am I doing? (taking hands out of pockets)",
+      "context": "out of",
+      "answer": "You're taking your hands out of your pockets.",
+      "alt_answers": [],
+      "grammar": "taking ... out of"
+    },
+    {
+      "id": 1178,
+      "level": 2,
+      "lesson": 19,
+      "prompt": "Do you go out of the classroom before the lesson?",
+      "context": "out of",
+      "answer": "No, I don't go out of the classroom before the lesson; I come into the classroom before the lesson.",
+      "alt_answers": [],
+      "grammar": "go out of vs come into"
+    },
+    {
+      "id": 1179,
+      "level": 2,
+      "lesson": 19,
+      "prompt": "About how many people do you think there are in Italy?",
+      "context": "think",
+      "answer": "I think there are about sixty million people in Italy.",
+      "alt_answers": [],
+      "grammar": "I think there are about..."
+    },
+    {
+      "id": 1180,
+      "level": 2,
+      "lesson": 19,
+      "prompt": "Do you think there's anybody in the other room?",
+      "context": "think",
+      "answer": "Yes, I think there's somebody in the other room.",
+      "alt_answers": [
+        "No, I don't think there's anybody in the other room."
+      ],
+      "grammar": "think + anybody/somebody"
+    },
+    {
+      "id": 1181,
+      "level": 2,
+      "lesson": 19,
+      "prompt": "What do you think I've got in my pocket?",
+      "context": "think",
+      "answer": "I think you've got a pen in your pocket.",
+      "alt_answers": [
+        "I think you've got some money in your pocket."
+      ],
+      "grammar": "What do you think...?"
+    },
+    {
+      "id": 1182,
+      "level": 2,
+      "lesson": 19,
+      "prompt": "When you speak English, do you think in English or in your language?",
+      "context": "think",
+      "answer": "When I speak English, I think in my language.",
+      "alt_answers": [
+        "When I speak English, I think in English."
+      ],
+      "grammar": "think in English"
+    },
+    {
+      "id": 1183,
+      "level": 2,
+      "lesson": 19,
+      "prompt": "Is this a bad pen?",
+      "context": "good | bad",
+      "answer": "No, it isn't a bad pen; it's a good pen.",
+      "alt_answers": [],
+      "grammar": "good vs bad"
+    },
+    {
+      "id": 1184,
+      "level": 2,
+      "lesson": 19,
+      "prompt": "Do you think that's a good picture?",
+      "context": "good | bad",
+      "answer": "Yes, I think that's a good picture.",
+      "alt_answers": [
+        "No, I don't think that's a good picture; I think it's a bad picture."
+      ],
+      "grammar": "good picture vs bad picture"
+    },
+    {
+      "id": 1185,
+      "level": 2,
+      "lesson": 19,
+      "prompt": "Are all children good children?",
+      "context": "good | bad",
+      "answer": "No, not all children are good children; some are good and some are bad.",
+      "alt_answers": [],
+      "grammar": "some are good and some are bad"
+    },
+    {
+      "id": 1186,
+      "level": 2,
+      "lesson": 19,
+      "prompt": "Are all students good at learning languages?",
+      "context": "good at | bad at",
+      "answer": "No, not all students are good at learning languages; some are good at learning languages and some are bad at learning languages.",
+      "alt_answers": [],
+      "grammar": "good at / bad at + verb-ing"
+    },
+    {
+      "id": 1187,
+      "level": 2,
+      "lesson": 19,
+      "prompt": "Do you prefer tea instead of coffee?",
+      "context": "instead of",
+      "answer": "No, I don't prefer tea instead of coffee; I prefer coffee instead of tea.",
+      "alt_answers": [
+        "Yes, I prefer tea instead of coffee."
+      ],
+      "grammar": "instead of"
+    },
+    {
+      "id": 1188,
+      "level": 2,
+      "lesson": 19,
+      "prompt": "Can we use the word 'relations' instead of 'relatives'?",
+      "context": "instead of",
+      "answer": "Yes, we can use the word 'relations' instead of 'relatives'.",
+      "alt_answers": [],
+      "grammar": "relations instead of relatives"
+    },
+    {
+      "id": 1189,
+      "level": 2,
+      "lesson": 19,
+      "prompt": "Do you prefer walking instead of going by car?",
+      "context": "instead of",
+      "answer": "No, I don't prefer walking instead of going by car; I prefer going by car instead of walking.",
+      "alt_answers": [
+        "Yes, I prefer walking instead of going by car."
+      ],
+      "grammar": "prefer + verb-ing + instead of"
+    },
+    {
+      "id": 1190,
+      "level": 2,
+      "lesson": 19,
+      "prompt": "What do we put on our bread?",
+      "context": "bread | butter | rice",
+      "answer": "We put butter on our bread.",
+      "alt_answers": [],
+      "grammar": "butter on bread"
+    },
+    {
+      "id": 1191,
+      "level": 2,
+      "lesson": 19,
+      "prompt": "Do you prefer eating bread with or without butter?",
+      "context": "bread | butter",
+      "answer": "I prefer eating bread with butter.",
+      "alt_answers": [
+        "I prefer eating bread without butter."
+      ],
+      "grammar": "with or without butter"
+    },
+    {
+      "id": 1192,
+      "level": 2,
+      "lesson": 19,
+      "prompt": "What colour's butter?",
+      "context": "butter",
+      "answer": "Butter's yellow or white.",
+      "alt_answers": [],
+      "grammar": "colour of butter"
+    },
+    {
+      "id": 1193,
+      "level": 2,
+      "lesson": 19,
+      "prompt": "Do you generally eat white rice or brown rice?",
+      "context": "rice",
+      "answer": "I generally eat white rice.",
+      "alt_answers": [
+        "I generally eat brown rice."
+      ],
+      "grammar": "white rice or brown rice"
+    },
+    {
+      "id": 1194,
+      "level": 2,
+      "lesson": 20,
+      "prompt": "What am I doing? (carrying chair)",
+      "context": "carry",
+      "answer": "You're carrying your chair to the window.",
+      "alt_answers": [],
+      "grammar": "Present continuous: carrying"
+    },
+    {
+      "id": 1195,
+      "level": 2,
+      "lesson": 20,
+      "prompt": "Do you think you can carry this table on your back?",
+      "context": "carry",
+      "answer": "No, I don't think I can carry this table on my back.",
+      "alt_answers": [
+        "Yes, I think I can carry this table on my back."
+      ],
+      "grammar": "carry on your back"
+    },
+    {
+      "id": 1196,
+      "level": 2,
+      "lesson": 20,
+      "prompt": "What are you carrying in your pocket or bag?",
+      "context": "carry",
+      "answer": "I'm carrying my phone in my pocket.",
+      "alt_answers": [
+        "I'm carrying a pen in my pocket.",
+        "I'm carrying some books in my bag."
+      ],
+      "grammar": "carrying in pocket/bag"
+    },
+    {
+      "id": 1197,
+      "level": 2,
+      "lesson": 20,
+      "prompt": "What's the difference between 'wear' and 'carry'?",
+      "context": "wear | carry",
+      "answer": "The difference between 'wear' and 'carry' is that we use 'wear' for a thing that is on the body, whereas we use 'carry' for a thing that is not on the body.",
+      "alt_answers": [],
+      "grammar": "wear vs carry"
+    },
+    {
+      "id": 1198,
+      "level": 2,
+      "lesson": 20,
+      "prompt": "Am I carrying my shoes?",
+      "context": "wear | carry",
+      "answer": "No, you aren't carrying your shoes; you're wearing them.",
+      "alt_answers": [],
+      "grammar": "wearing shoes"
+    },
+    {
+      "id": 1199,
+      "level": 2,
+      "lesson": 20,
+      "prompt": "Am I wearing a pen?",
+      "context": "wear | carry",
+      "answer": "No, you aren't wearing a pen; you're carrying a pen.",
+      "alt_answers": [],
+      "grammar": "carrying a pen"
+    },
+    {
+      "id": 1200,
+      "level": 2,
+      "lesson": 20,
+      "prompt": "Can you hear me speaking to you?",
+      "context": "hear",
+      "answer": "Yes, I can hear you speaking to me.",
+      "alt_answers": [],
+      "grammar": "hear + object + -ing"
+    },
+    {
+      "id": 1201,
+      "level": 2,
+      "lesson": 20,
+      "prompt": "Can you hear anybody in the other room?",
+      "context": "hear",
+      "answer": "No, I can't hear anybody in the other room.",
+      "alt_answers": [
+        "Yes, I can hear somebody in the other room."
+      ],
+      "grammar": "hear + anybody/somebody"
+    },
+    {
+      "id": 1202,
+      "level": 2,
+      "lesson": 20,
+      "prompt": "What do we hear with?",
+      "context": "hear",
+      "answer": "We hear with our ears.",
+      "alt_answers": [],
+      "grammar": "hear with our ears"
+    },
+    {
+      "id": 1203,
+      "level": 2,
+      "lesson": 20,
+      "prompt": "Can you drive a car?",
+      "context": "drive",
+      "answer": "Yes, I can drive a car.",
+      "alt_answers": [
+        "No, I can't drive a car."
+      ],
+      "grammar": "can drive a car"
+    },
+    {
+      "id": 1204,
+      "level": 2,
+      "lesson": 20,
+      "prompt": "Is there anybody in your family who can't drive a car?",
+      "context": "drive",
+      "answer": "Yes, there's somebody in my family who can't drive a car.",
+      "alt_answers": [
+        "No, there isn't anybody in my family who can't drive a car."
+      ],
+      "grammar": "anybody who can't"
+    },
+    {
+      "id": 1205,
+      "level": 2,
+      "lesson": 20,
+      "prompt": "Have you got any money in your pocket or bag?",
+      "context": "money",
+      "answer": "Yes, I've got some money in my pocket.",
+      "alt_answers": [
+        "No, I haven't got any money in my pocket."
+      ],
+      "grammar": "uncountable noun money"
+    },
+    {
+      "id": 1206,
+      "level": 2,
+      "lesson": 20,
+      "prompt": "How many pence make a pound?",
+      "context": "money | pence | pound",
+      "answer": "A hundred pence make a pound.",
+      "alt_answers": [
+        "100 pence make a pound."
+      ],
+      "grammar": "Currency: pence / pound"
+    },
+    {
+      "id": 1207,
+      "level": 2,
+      "lesson": 20,
+      "prompt": "How many euros or dollars make a pound?",
+      "context": "dollar | euro | pound",
+      "answer": "About one euro and twenty cents make a pound.",
+      "alt_answers": [
+        "About one dollar and thirty cents make a pound."
+      ],
+      "grammar": "Currency conversion"
+    },
+    {
+      "id": 1208,
+      "level": 2,
+      "lesson": 20,
+      "prompt": "Have I got more thumbs than fingers on my hands?",
+      "context": "fewer ... than",
+      "answer": "No, you haven't got more thumbs than fingers on your hands; you've got fewer thumbs than fingers on your hands.",
+      "alt_answers": [],
+      "grammar": "fewer ... than (countable)"
+    },
+    {
+      "id": 1209,
+      "level": 2,
+      "lesson": 20,
+      "prompt": "Has the red book got more pages than the black book?",
+      "context": "fewer ... than",
+      "answer": "No, the red book hasn't got more pages than the black book; it's got fewer pages than the black book.",
+      "alt_answers": [],
+      "grammar": "fewer pages than"
+    },
+    {
+      "id": 1210,
+      "level": 2,
+      "lesson": 20,
+      "prompt": "Are there more people in Europe than in Asia?",
+      "context": "fewer ... than",
+      "answer": "No, there aren't more people in Europe than in Asia; there are fewer people in Europe than in Asia.",
+      "alt_answers": [],
+      "grammar": "fewer people than"
+    },
+    {
+      "id": 1211,
+      "level": 2,
+      "lesson": 20,
+      "prompt": "Are there more tables in this school than chairs?",
+      "context": "fewer ... than",
+      "answer": "No, there aren't more tables in this school than chairs; there are fewer tables in this school than chairs.",
+      "alt_answers": [],
+      "grammar": "fewer tables than"
+    },
+    {
+      "id": 1212,
+      "level": 2,
+      "lesson": 20,
+      "prompt": "What's the difference between a watch and a clock?",
+      "context": "watch | wrist",
+      "answer": "The difference between a watch and a clock is that we wear a watch on our wrist, whereas we hang a clock on the wall or put it on a table.",
+      "alt_answers": [],
+      "grammar": "watch vs clock"
+    },
+    {
+      "id": 1213,
+      "level": 2,
+      "lesson": 20,
+      "prompt": "Is there a clock in this room?",
+      "context": "watch | clock",
+      "answer": "Yes, there's a clock in this room.",
+      "alt_answers": [
+        "No, there isn't a clock in this room."
+      ],
+      "grammar": "clock in this room"
+    },
+    {
+      "id": 1214,
+      "level": 2,
+      "lesson": 20,
+      "prompt": "Am I carrying a watch?",
+      "context": "watch | carry | wear",
+      "answer": "No, you aren't carrying a watch; you're wearing a watch.",
+      "alt_answers": [],
+      "grammar": "wearing a watch"
+    },
+    {
+      "id": 1215,
+      "level": 2,
+      "lesson": 20,
+      "prompt": "What's the time by this clock?",
+      "context": "time | o'clock | past | to",
+      "answer": "It's 3 o'clock.",
+      "alt_answers": [
+        "It's a quarter to 4.",
+        "It's 2 minutes past 4.",
+        "It's 28 minutes to 12."
+      ],
+      "grammar": "Telling time"
+    },
+    {
+      "id": 1216,
+      "level": 2,
+      "lesson": 20,
+      "prompt": "How many hours make a day?",
+      "context": "day",
+      "answer": "24 hours make a day.",
+      "alt_answers": [
+        "Twenty-four hours make a day."
+      ],
+      "grammar": "24 hours"
+    },
+    {
+      "id": 1217,
+      "level": 2,
+      "lesson": 20,
+      "prompt": "How many days make a week?",
+      "context": "week",
+      "answer": "7 days make a week.",
+      "alt_answers": [
+        "Seven days make a week."
+      ],
+      "grammar": "7 days"
+    },
+    {
+      "id": 1218,
+      "level": 2,
+      "lesson": 20,
+      "prompt": "How many weeks make a month?",
+      "context": "month",
+      "answer": "About 4 weeks make a month.",
+      "alt_answers": [
+        "About four weeks make a month."
+      ],
+      "grammar": "About 4 weeks"
+    },
+    {
+      "id": 1219,
+      "level": 2,
+      "lesson": 20,
+      "prompt": "How many months make a year?",
+      "context": "year",
+      "answer": "12 months make a year.",
+      "alt_answers": [
+        "Twelve months make a year."
+      ],
+      "grammar": "12 months"
+    },
+    {
+      "id": 1220,
+      "level": 2,
+      "lesson": 20,
+      "prompt": "Am I touching my chin?",
+      "context": "also",
+      "answer": "Yes, you're touching your chin.",
+      "alt_answers": [],
+      "grammar": "touching chin"
+    },
+    {
+      "id": 1221,
+      "level": 2,
+      "lesson": 20,
+      "prompt": "Am I also touching the table?",
+      "context": "also",
+      "answer": "Yes, you're also touching the table.",
+      "alt_answers": [],
+      "grammar": "also before main verb"
+    },
+    {
+      "id": 1222,
+      "level": 2,
+      "lesson": 20,
+      "prompt": "Give me another example of the word 'also', please.",
+      "context": "also",
+      "answer": "I can speak my language and I can also speak English.",
+      "alt_answers": [],
+      "grammar": "can also + verb"
+    },
+    {
+      "id": 1223,
+      "level": 2,
+      "lesson": 20,
+      "prompt": "Do you eat meat?",
+      "context": "meat | sugar",
+      "answer": "Yes, I eat meat.",
+      "alt_answers": [
+        "No, I don't eat meat."
+      ],
+      "grammar": "uncountable noun meat"
+    },
+    {
+      "id": 1224,
+      "level": 2,
+      "lesson": 20,
+      "prompt": "What colour's sugar?",
+      "context": "meat | sugar",
+      "answer": "Sugar's white or brown.",
+      "alt_answers": [],
+      "grammar": "colour of sugar"
+    },
+    {
+      "id": 1225,
+      "level": 2,
+      "lesson": 20,
+      "prompt": "Do we put sugar on meat?",
+      "context": "meat | sugar",
+      "answer": "No, we don't put sugar on meat; we put it in tea or coffee.",
+      "alt_answers": [],
+      "grammar": "put sugar in tea or coffee"
+    },
+    {
+      "id": 1226,
+      "level": 2,
+      "lesson": 21,
+      "prompt": "What are the possessive adjectives?",
+      "context": "Possessive adjectives",
+      "answer": "The possessive adjectives are 'my', 'your', 'his', 'her', 'its', 'our', 'your' and 'their'.",
+      "alt_answers": [
+        "The possessive adjectives are my, your, his, her, its, our, your, their."
+      ],
+      "grammar": "Possessive adjectives list"
+    },
+    {
+      "id": 1227,
+      "level": 2,
+      "lesson": 21,
+      "prompt": "What are the possessive pronouns?",
+      "context": "Possessive pronouns",
+      "answer": "The possessive pronouns are 'mine', 'yours', 'his', 'hers', 'ours', 'yours' and 'theirs'.",
+      "alt_answers": [
+        "The possessive pronouns are mine, yours, his, hers, ours, yours, theirs."
+      ],
+      "grammar": "Possessive pronouns list"
+    },
+    {
+      "id": 1228,
+      "level": 2,
+      "lesson": 21,
+      "prompt": "What's the difference between a possessive adjective and a possessive pronoun?",
+      "context": "Possessive adjectives | Possessive pronouns",
+      "answer": "The difference between a possessive adjective and a possessive pronoun is that we put a possessive adjective in front of a noun, whereas we use a possessive pronoun instead of a noun.",
+      "alt_answers": [],
+      "grammar": "Possessive adjective vs pronoun"
+    },
+    {
+      "id": 1229,
+      "level": 2,
+      "lesson": 21,
+      "prompt": "Give me an example of possessive adjective and possessive pronoun, please.",
+      "context": "Possessive pronouns",
+      "answer": "This is my book. This book is mine. This is mine.",
+      "alt_answers": [],
+      "grammar": "my book vs mine"
+    },
+    {
+      "id": 1230,
+      "level": 2,
+      "lesson": 21,
+      "prompt": "Is this your ear?",
+      "context": "mine | yours",
+      "answer": "No, that isn't my ear; it's your ear.",
+      "alt_answers": [],
+      "grammar": "your vs my"
+    },
+    {
+      "id": 1231,
+      "level": 2,
+      "lesson": 21,
+      "prompt": "Is that nose mine?",
+      "context": "mine | yours",
+      "answer": "No, this nose isn't yours; it's mine.",
+      "alt_answers": [],
+      "grammar": "mine vs yours"
+    },
+    {
+      "id": 1232,
+      "level": 2,
+      "lesson": 21,
+      "prompt": "Is that suit hers?",
+      "context": "his | hers",
+      "answer": "No, that suit isn't hers; it's his.",
+      "alt_answers": [],
+      "grammar": "hers vs his"
+    },
+    {
+      "id": 1233,
+      "level": 2,
+      "lesson": 21,
+      "prompt": "Are those hands his?",
+      "context": "his | hers",
+      "answer": "No, those hands aren't his; they're hers.",
+      "alt_answers": [],
+      "grammar": "Plural + his / hers"
+    },
+    {
+      "id": 1234,
+      "level": 2,
+      "lesson": 21,
+      "prompt": "Are those arms hers?",
+      "context": "his | hers",
+      "answer": "No, those arms aren't hers; they're his.",
+      "alt_answers": [],
+      "grammar": "Plural + hers / his"
+    },
+    {
+      "id": 1235,
+      "level": 2,
+      "lesson": 21,
+      "prompt": "Are those legs ours?",
+      "context": "ours | theirs",
+      "answer": "No, those legs aren't ours; they're theirs.",
+      "alt_answers": [],
+      "grammar": "ours vs theirs"
+    },
+    {
+      "id": 1236,
+      "level": 2,
+      "lesson": 21,
+      "prompt": "Are these their clothes?",
+      "context": "ours | theirs",
+      "answer": "No, these aren't their clothes; they're our clothes.",
+      "alt_answers": [],
+      "grammar": "their + noun vs our + noun"
+    },
+    {
+      "id": 1237,
+      "level": 2,
+      "lesson": 21,
+      "prompt": "Are these clothes theirs?",
+      "context": "ours | theirs",
+      "answer": "No, these clothes aren't theirs; they're ours.",
+      "alt_answers": [],
+      "grammar": "theirs vs ours"
+    },
+    {
+      "id": 1238,
+      "level": 2,
+      "lesson": 21,
+      "prompt": "1, 2, 3, 4, 5 - What am I doing?",
+      "context": "count | from ... to",
+      "answer": "You're counting.",
+      "alt_answers": [],
+      "grammar": "Present continuous: counting"
+    },
+    {
+      "id": 1239,
+      "level": 2,
+      "lesson": 21,
+      "prompt": "6, 7, 8, 9, 10 - What am I doing?",
+      "context": "count | from ... to",
+      "answer": "You're counting the numbers from six to ten.",
+      "alt_answers": [],
+      "grammar": "from ... to"
+    },
+    {
+      "id": 1240,
+      "level": 2,
+      "lesson": 21,
+      "prompt": "Count the numbers from 100 to 105, please.",
+      "context": "count | from ... to",
+      "answer": "One hundred, one hundred and one, one hundred and two, one hundred and three, one hundred and four, one hundred and five.",
+      "alt_answers": [
+        "100, 101, 102, 103, 104, 105"
+      ],
+      "grammar": "Counting above 100"
+    },
+    {
+      "id": 1241,
+      "level": 2,
+      "lesson": 21,
+      "prompt": "What's he or she doing? (counting 100-105)",
+      "context": "count | from ... to",
+      "answer": "He's counting the numbers from 100 to 105.",
+      "alt_answers": [
+        "She's counting the numbers from 100 to 105."
+      ],
+      "grammar": "3rd person present continuous"
+    },
+    {
+      "id": 1242,
+      "level": 2,
+      "lesson": 21,
+      "prompt": "Give me some examples of verbs in the infinitive, please.",
+      "context": "Infinitive",
+      "answer": "Some examples of verbs in the infinitive are 'to smell', 'to learn', 'to take' etc.",
+      "alt_answers": [
+        "Some examples of verbs in the infinitive are to smell, to learn, to take."
+      ],
+      "grammar": "to + base verb"
+    },
+    {
+      "id": 1243,
+      "level": 2,
+      "lesson": 21,
+      "prompt": "Which word is the auxiliary verb in this sentence: 'They can open the window'?",
+      "context": "Auxiliary verb",
+      "answer": "The word 'can' is the auxiliary verb in that sentence.",
+      "alt_answers": [],
+      "grammar": "can as auxiliary verb"
+    },
+    {
+      "id": 1244,
+      "level": 2,
+      "lesson": 21,
+      "prompt": "Which word is the auxiliary verb in this sentence: 'Do they come to school on foot?'",
+      "context": "Auxiliary verb | do",
+      "answer": "The word 'do' is the auxiliary verb in that sentence.",
+      "alt_answers": [],
+      "grammar": "do as auxiliary verb"
+    },
+    {
+      "id": 1245,
+      "level": 2,
+      "lesson": 21,
+      "prompt": "What am I doing? (going out)",
+      "context": "Auxiliary verb | do",
+      "answer": "You're going out of the room.",
+      "alt_answers": [],
+      "grammar": "Present continuous"
+    },
+    {
+      "id": 1246,
+      "level": 2,
+      "lesson": 21,
+      "prompt": "What do I do after the lesson?",
+      "context": "Auxiliary verb | do",
+      "answer": "You go out of the room after the lesson.",
+      "alt_answers": [],
+      "grammar": "Present simple habit vs continuous"
+    },
+    {
+      "id": 1247,
+      "level": 2,
+      "lesson": 21,
+      "prompt": "What do you do before the lesson?",
+      "context": "do",
+      "answer": "I sit down before the lesson.",
+      "alt_answers": [],
+      "grammar": "Present simple habit"
+    },
+    {
+      "id": 1248,
+      "level": 2,
+      "lesson": 21,
+      "prompt": "What do you do after the lesson?",
+      "context": "do",
+      "answer": "I stand up after the lesson.",
+      "alt_answers": [],
+      "grammar": "Present simple habit"
+    },
+    {
+      "id": 1249,
+      "level": 2,
+      "lesson": 21,
+      "prompt": "Of these three books, which book has the most pages?",
+      "context": "the most",
+      "answer": "Of those three books, the black book has the most pages.",
+      "alt_answers": [],
+      "grammar": "Superlative: the most"
+    },
+    {
+      "id": 1250,
+      "level": 2,
+      "lesson": 21,
+      "prompt": "Which city in this country has the most people?",
+      "context": "the most",
+      "answer": "São Paulo is the city in this country which has the most people.",
+      "alt_answers": [
+        "London is the city in this country which has the most people."
+      ],
+      "grammar": "the most people"
+    },
+    {
+      "id": 1251,
+      "level": 2,
+      "lesson": 21,
+      "prompt": "Which person in your family reads the most books?",
+      "context": "the most",
+      "answer": "My mother is the person in my family who reads the most books.",
+      "alt_answers": [
+        "My sister is the person in my family who reads the most books."
+      ],
+      "grammar": "who reads the most"
+    },
+    {
+      "id": 1252,
+      "level": 2,
+      "lesson": 21,
+      "prompt": "Which school in this town has the most students?",
+      "context": "the most",
+      "answer": "This school is the school in this town which has the most students.",
+      "alt_answers": [],
+      "grammar": "the most students"
+    },
+    {
+      "id": 1253,
+      "level": 2,
+      "lesson": 21,
+      "prompt": "Do you think Paris is an ugly city?",
+      "context": "beautiful | handsome | ugly",
+      "answer": "No, I don't think Paris is an ugly city; I think it's a beautiful city.",
+      "alt_answers": [],
+      "grammar": "ugly vs beautiful"
+    },
+    {
+      "id": 1254,
+      "level": 2,
+      "lesson": 21,
+      "prompt": "Do parents generally think their children are ugly?",
+      "context": "beautiful | ugly",
+      "answer": "No, parents don't generally think their children are ugly; they think they're beautiful.",
+      "alt_answers": [],
+      "grammar": "parents + children"
+    },
+    {
+      "id": 1255,
+      "level": 2,
+      "lesson": 21,
+      "prompt": "Do you think he or she is ugly?",
+      "context": "beautiful | handsome | ugly",
+      "answer": "No, I don't think she's ugly; I think she's beautiful.",
+      "alt_answers": [
+        "No, I don't think he's ugly; I think he's handsome."
+      ],
+      "grammar": "beautiful (women) vs handsome (men)"
+    },
+    {
+      "id": 1256,
+      "level": 2,
+      "lesson": 22,
+      "prompt": "What am I doing? (drinking)",
+      "context": "drink | glass | water | wine | milk",
+      "answer": "You're drinking.",
+      "alt_answers": [
+        "You are drinking."
+      ],
+      "grammar": "Present continuous: drinking"
+    },
+    {
+      "id": 1257,
+      "level": 2,
+      "lesson": 22,
+      "prompt": "What do we drink wine from?",
+      "context": "drink | glass | wine",
+      "answer": "We drink wine from a glass.",
+      "alt_answers": [],
+      "grammar": "drink ... from a glass"
+    },
+    {
+      "id": 1258,
+      "level": 2,
+      "lesson": 22,
+      "prompt": "Do we drink coffee from a glass?",
+      "context": "glass | cup",
+      "answer": "No, we don't drink coffee from a glass; we drink it from a cup.",
+      "alt_answers": [],
+      "grammar": "glass vs cup"
+    },
+    {
+      "id": 1259,
+      "level": 2,
+      "lesson": 22,
+      "prompt": "Can we drink meat?",
+      "context": "drink | meat",
+      "answer": "No, we can't drink meat; we eat meat.",
+      "alt_answers": [],
+      "grammar": "drink vs eat"
+    },
+    {
+      "id": 1260,
+      "level": 2,
+      "lesson": 22,
+      "prompt": "Tell me the names of some drinks, please.",
+      "context": "drink | water | wine | milk",
+      "answer": "The names of some drinks are water, wine, milk, tea, coffee etc.",
+      "alt_answers": [
+        "The names of some drinks are water, wine, milk, tea, coffee."
+      ],
+      "grammar": "Uncountable drinks"
+    },
+    {
+      "id": 1261,
+      "level": 2,
+      "lesson": 22,
+      "prompt": "What colour's water?",
+      "context": "water",
+      "answer": "Water has no colour.",
+      "alt_answers": [],
+      "grammar": "has no colour"
+    },
+    {
+      "id": 1262,
+      "level": 2,
+      "lesson": 22,
+      "prompt": "Is there a drink on the table?",
+      "context": "drink",
+      "answer": "No, there isn't a drink on the table.",
+      "alt_answers": [
+        "Yes, there's a drink on the table."
+      ],
+      "grammar": "there is/isn't a drink"
+    },
+    {
+      "id": 1263,
+      "level": 2,
+      "lesson": 22,
+      "prompt": "Which drink do children generally prefer: milk or tea?",
+      "context": "milk",
+      "answer": "Children generally prefer milk.",
+      "alt_answers": [
+        "Children generally prefer tea."
+      ],
+      "grammar": "prefer + noun"
+    },
+    {
+      "id": 1264,
+      "level": 2,
+      "lesson": 22,
+      "prompt": "Is your watch made of plastic?",
+      "context": "made of | plastic",
+      "answer": "No, my watch isn't made of plastic; it's made of steel.",
+      "alt_answers": [
+        "Yes, my watch is made of plastic."
+      ],
+      "grammar": "be made of"
+    },
+    {
+      "id": 1265,
+      "level": 2,
+      "lesson": 22,
+      "prompt": "Are you wearing anything made of silver?",
+      "context": "made of | silver",
+      "answer": "No, I'm not wearing anything made of silver.",
+      "alt_answers": [
+        "Yes, I'm wearing something made of silver."
+      ],
+      "grammar": "anything/something made of"
+    },
+    {
+      "id": 1266,
+      "level": 2,
+      "lesson": 22,
+      "prompt": "How much do you think this pen costs?",
+      "context": "cost",
+      "answer": "I think that pen costs about two pounds.",
+      "alt_answers": [
+        "I think that pen costs about one dollar."
+      ],
+      "grammar": "3rd person singular: costs"
+    },
+    {
+      "id": 1267,
+      "level": 2,
+      "lesson": 22,
+      "prompt": "Do your shoes cost more than your socks?",
+      "context": "cost",
+      "answer": "Yes, my shoes cost more than my socks.",
+      "alt_answers": [],
+      "grammar": "cost more than"
+    },
+    {
+      "id": 1268,
+      "level": 2,
+      "lesson": 22,
+      "prompt": "How much does the cinema cost in this town?",
+      "context": "cost",
+      "answer": "The cinema costs about ten pounds in this town.",
+      "alt_answers": [
+        "The cinema costs about thirty reais in this town."
+      ],
+      "grammar": "How much does ... cost?"
+    },
+    {
+      "id": 1269,
+      "level": 2,
+      "lesson": 22,
+      "prompt": "What does the word 'like' mean (not the verb)?",
+      "context": "like",
+      "answer": "The word 'like' means 'similar to' or 'such as'.",
+      "alt_answers": [],
+      "grammar": "Preposition like = similar to / such as"
+    },
+    {
+      "id": 1270,
+      "level": 2,
+      "lesson": 22,
+      "prompt": "Is this book like that book?",
+      "context": "like",
+      "answer": "Yes, this book is like that book.",
+      "alt_answers": [],
+      "grammar": "be like = be similar to"
+    },
+    {
+      "id": 1271,
+      "level": 2,
+      "lesson": 22,
+      "prompt": "Is your face the same as your father's?",
+      "context": "like | the same as",
+      "answer": "No, my face isn't the same as my father's; it's like my father's.",
+      "alt_answers": [],
+      "grammar": "the same as vs like"
+    },
+    {
+      "id": 1272,
+      "level": 2,
+      "lesson": 22,
+      "prompt": "Do you eat different kinds of food, like Chinese, Indian, Spanish etc.?",
+      "context": "like",
+      "answer": "Yes, I eat different kinds of food, like Chinese, Indian, Spanish etc.",
+      "alt_answers": [
+        "No, I don't eat different kinds of food, like Chinese, Indian, Spanish etc."
+      ],
+      "grammar": "like = such as"
+    },
+    {
+      "id": 1273,
+      "level": 2,
+      "lesson": 22,
+      "prompt": "What do we call Saturday and Sunday?",
+      "context": "weekend",
+      "answer": "We call Saturday and Sunday the weekend.",
+      "alt_answers": [],
+      "grammar": "the weekend"
+    },
+    {
+      "id": 1274,
+      "level": 2,
+      "lesson": 22,
+      "prompt": "What's today?",
+      "context": "today",
+      "answer": "Today's Friday.",
+      "alt_answers": [
+        "Today's Monday.",
+        "Today's Tuesday.",
+        "Today's Wednesday.",
+        "Today's Thursday.",
+        "Today's Saturday.",
+        "Today's Sunday."
+      ],
+      "grammar": "Present to be: is"
+    },
+    {
+      "id": 1275,
+      "level": 2,
+      "lesson": 22,
+      "prompt": "What was yesterday?",
+      "context": "yesterday | was",
+      "answer": "Yesterday was Thursday.",
+      "alt_answers": [
+        "Yesterday was Sunday.",
+        "Yesterday was Monday.",
+        "Yesterday was Tuesday.",
+        "Yesterday was Wednesday.",
+        "Yesterday was Friday.",
+        "Yesterday was Saturday."
+      ],
+      "grammar": "Past to be: was"
+    },
+    {
+      "id": 1276,
+      "level": 2,
+      "lesson": 22,
+      "prompt": "What will tomorrow be?",
+      "context": "tomorrow | will be",
+      "answer": "Tomorrow will be Saturday.",
+      "alt_answers": [
+        "Tomorrow will be Sunday.",
+        "Tomorrow will be Monday.",
+        "Tomorrow will be Tuesday.",
+        "Tomorrow will be Wednesday.",
+        "Tomorrow will be Thursday.",
+        "Tomorrow will be Friday."
+      ],
+      "grammar": "Future to be: will be"
+    },
+    {
+      "id": 1277,
+      "level": 2,
+      "lesson": 22,
+      "prompt": "What will the day after tomorrow be?",
+      "context": "will be",
+      "answer": "The day after tomorrow will be Sunday.",
+      "alt_answers": [
+        "The day after tomorrow will be Monday.",
+        "The day after tomorrow will be Tuesday.",
+        "The day after tomorrow will be Wednesday."
+      ],
+      "grammar": "the day after tomorrow"
+    },
+    {
+      "id": 1278,
+      "level": 2,
+      "lesson": 22,
+      "prompt": "What was the day before yesterday?",
+      "context": "was",
+      "answer": "The day before yesterday was Wednesday.",
+      "alt_answers": [
+        "The day before yesterday was Monday.",
+        "The day before yesterday was Tuesday.",
+        "The day before yesterday was Thursday."
+      ],
+      "grammar": "the day before yesterday"
+    },
+    {
+      "id": 1279,
+      "level": 2,
+      "lesson": 22,
+      "prompt": "Do you want to break the window?",
+      "context": "want",
+      "answer": "No, I don't want to break the window.",
+      "alt_answers": [],
+      "grammar": "want + to + infinitive"
+    },
+    {
+      "id": 1280,
+      "level": 2,
+      "lesson": 22,
+      "prompt": "Do you want to go home now?",
+      "context": "want",
+      "answer": "No, I don't want to go home now; I want to stay here and learn English.",
+      "alt_answers": [],
+      "grammar": "want to stay and learn"
+    },
+    {
+      "id": 1281,
+      "level": 2,
+      "lesson": 22,
+      "prompt": "Do you want anything to drink at the moment?",
+      "context": "want | at the moment",
+      "answer": "No, I don't want anything to drink at the moment.",
+      "alt_answers": [
+        "Yes, I want something to drink at the moment."
+      ],
+      "grammar": "want anything/something to drink"
+    },
+    {
+      "id": 1282,
+      "level": 2,
+      "lesson": 22,
+      "prompt": "Do you have anything in your pocket or bag?",
+      "context": "do you have ...?",
+      "answer": "Yes, I have something in my pocket.",
+      "alt_answers": [
+        "Yes, I have something in my bag."
+      ],
+      "grammar": "do you have = have you got"
+    },
+    {
+      "id": 1283,
+      "level": 2,
+      "lesson": 22,
+      "prompt": "What do they have on their feet?",
+      "context": "do you have ...?",
+      "answer": "They have shoes on their feet.",
+      "alt_answers": [],
+      "grammar": "have + shoes"
+    },
+    {
+      "id": 1284,
+      "level": 2,
+      "lesson": 22,
+      "prompt": "Do you have any relatives in this town?",
+      "context": "you don't have ...",
+      "answer": "Yes, I have some relatives in this town.",
+      "alt_answers": [
+        "No, I don't have any relatives in this town."
+      ],
+      "grammar": "do you have / don't have"
+    },
+    {
+      "id": 1285,
+      "level": 2,
+      "lesson": 22,
+      "prompt": "At what time does the lesson begin?",
+      "context": "begin",
+      "answer": "The lesson begins at 9 o'clock.",
+      "alt_answers": [],
+      "grammar": "Present simple: begins at"
+    },
+    {
+      "id": 1286,
+      "level": 2,
+      "lesson": 22,
+      "prompt": "At what time does the lesson end?",
+      "context": "end",
+      "answer": "The lesson ends at 10 o'clock.",
+      "alt_answers": [],
+      "grammar": "Present simple: ends at"
+    },
+    {
+      "id": 1287,
+      "level": 2,
+      "lesson": 22,
+      "prompt": "How long does the lesson last?",
+      "context": "last | how long",
+      "answer": "The lesson lasts 50 minutes.",
+      "alt_answers": [
+        "The lesson lasts one hour."
+      ],
+      "grammar": "How long does ... last?"
+    },
+    {
+      "id": 1288,
+      "level": 2,
+      "lesson": 22,
+      "prompt": "Is this pen expensive?",
+      "context": "cheap | expensive",
+      "answer": "No, that pen isn't expensive; it's cheap.",
+      "alt_answers": [],
+      "grammar": "cheap vs expensive"
+    },
+    {
+      "id": 1289,
+      "level": 2,
+      "lesson": 22,
+      "prompt": "Is a Rolls Royce cheap?",
+      "context": "cheap | expensive | Rolls Royce",
+      "answer": "No, a Rolls Royce isn't cheap; it's expensive.",
+      "alt_answers": [],
+      "grammar": "cheap vs expensive"
+    },
+    {
+      "id": 1290,
+      "level": 2,
+      "lesson": 22,
+      "prompt": "Are our socks expensive?",
+      "context": "cheap | expensive",
+      "answer": "No, our socks aren't expensive; they're cheap.",
+      "alt_answers": [],
+      "grammar": "Plural: they're cheap"
+    },
+    {
+      "id": 1291,
+      "level": 2,
+      "lesson": 23,
+      "prompt": "Of these three books, has this book got the most pages?",
+      "context": "the fewest",
+      "answer": "No, of those three books, that book hasn't got the most pages; it's got the fewest pages.",
+      "alt_answers": [],
+      "grammar": "the most vs the fewest"
+    },
+    {
+      "id": 1292,
+      "level": 2,
+      "lesson": 23,
+      "prompt": "Which person in your family reads the fewest books?",
+      "context": "the fewest",
+      "answer": "My brother is the person in my family who reads the fewest books.",
+      "alt_answers": [],
+      "grammar": "who reads the fewest"
+    },
+    {
+      "id": 1293,
+      "level": 2,
+      "lesson": 23,
+      "prompt": "Of these three countries, Germany, France and Greece, has Greece got the most people?",
+      "context": "the fewest",
+      "answer": "No, of those three countries, Greece hasn't got the most people; it's got the fewest people.",
+      "alt_answers": [],
+      "grammar": "the fewest people"
+    },
+    {
+      "id": 1294,
+      "level": 2,
+      "lesson": 23,
+      "prompt": "About how many rooms are there in this building?",
+      "context": "building",
+      "answer": "There are about ten rooms in this building.",
+      "alt_answers": [
+        "There are about twenty rooms in this building."
+      ],
+      "grammar": "about + number of rooms"
+    },
+    {
+      "id": 1295,
+      "level": 2,
+      "lesson": 23,
+      "prompt": "Is this building high or low?",
+      "context": "building",
+      "answer": "No, this building isn't low; it's high.",
+      "alt_answers": [
+        "No, this building isn't high; it's low."
+      ],
+      "grammar": "high vs low"
+    },
+    {
+      "id": 1296,
+      "level": 2,
+      "lesson": 23,
+      "prompt": "What part of the box is this? (inside)",
+      "context": "inside",
+      "answer": "It's the inside of the box.",
+      "alt_answers": [],
+      "grammar": "the inside of"
+    },
+    {
+      "id": 1297,
+      "level": 2,
+      "lesson": 23,
+      "prompt": "What part of the box is this? (outside)",
+      "context": "outside",
+      "answer": "It's the outside of the box.",
+      "alt_answers": [],
+      "grammar": "the outside of"
+    },
+    {
+      "id": 1298,
+      "level": 2,
+      "lesson": 23,
+      "prompt": "What can you see outside this window?",
+      "context": "outside",
+      "answer": "I can see a building outside this window.",
+      "alt_answers": [
+        "I can see some trees outside this window."
+      ],
+      "grammar": "outside this window"
+    },
+    {
+      "id": 1299,
+      "level": 2,
+      "lesson": 23,
+      "prompt": "Are we sitting outside in the corridor?",
+      "context": "inside | outside",
+      "answer": "No, we aren't sitting outside in the corridor; we're sitting inside the classroom.",
+      "alt_answers": [],
+      "grammar": "outside vs inside"
+    },
+    {
+      "id": 1300,
+      "level": 2,
+      "lesson": 23,
+      "prompt": "Is there any food inside our stomachs after eating?",
+      "context": "inside | stomach",
+      "answer": "Yes, there's some food inside our stomachs after eating.",
+      "alt_answers": [],
+      "grammar": "inside our stomachs"
+    },
+    {
+      "id": 1301,
+      "level": 2,
+      "lesson": 23,
+      "prompt": "What's the plural of 'a'?",
+      "context": "a | some",
+      "answer": "The plural of 'a' is 'some'.",
+      "alt_answers": [],
+      "grammar": "a (singular) -> some (plural)"
+    },
+    {
+      "id": 1302,
+      "level": 2,
+      "lesson": 23,
+      "prompt": "What's the plural of 'a book'?",
+      "context": "a | some",
+      "answer": "The plural of 'a book' is 'some books'.",
+      "alt_answers": [],
+      "grammar": "a book -> some books"
+    },
+    {
+      "id": 1303,
+      "level": 2,
+      "lesson": 23,
+      "prompt": "What can you see in this classroom?",
+      "context": "a | some",
+      "answer": "I can see some books, some pens, a teacher, a door etc. in this classroom.",
+      "alt_answers": [],
+      "grammar": "a + singular, some + plural"
+    },
+    {
+      "id": 1304,
+      "level": 2,
+      "lesson": 23,
+      "prompt": "Have I got a thumb on my left hand?",
+      "context": "a | some",
+      "answer": "Yes, you've got a thumb on your left hand.",
+      "alt_answers": [],
+      "grammar": "singular with a"
+    },
+    {
+      "id": 1305,
+      "level": 2,
+      "lesson": 23,
+      "prompt": "Have I got any fingers on my left hand?",
+      "context": "a | some",
+      "answer": "Yes, you've got some fingers on your left hand.",
+      "alt_answers": [],
+      "grammar": "plural with some"
+    },
+    {
+      "id": 1306,
+      "level": 2,
+      "lesson": 23,
+      "prompt": "Can you hear well?",
+      "context": "well",
+      "answer": "Yes, I can hear well.",
+      "alt_answers": [],
+      "grammar": "Adverb: well"
+    },
+    {
+      "id": 1307,
+      "level": 2,
+      "lesson": 23,
+      "prompt": "Can you see well?",
+      "context": "well",
+      "answer": "Yes, I can see well.",
+      "alt_answers": [],
+      "grammar": "see well"
+    },
+    {
+      "id": 1308,
+      "level": 2,
+      "lesson": 23,
+      "prompt": "Can you speak your language well?",
+      "context": "well",
+      "answer": "Yes, I can speak my language well.",
+      "alt_answers": [],
+      "grammar": "speak ... well"
+    },
+    {
+      "id": 1309,
+      "level": 2,
+      "lesson": 23,
+      "prompt": "Do you like the smell of flowers?",
+      "context": "flower | plant | garden",
+      "answer": "Yes, I like the smell of flowers.",
+      "alt_answers": [],
+      "grammar": "smell of flowers"
+    },
+    {
+      "id": 1310,
+      "level": 2,
+      "lesson": 23,
+      "prompt": "Have you got any plants inside your home?",
+      "context": "plant",
+      "answer": "Yes, I've got some plants inside my home.",
+      "alt_answers": [
+        "No, I haven't got any plants inside my home."
+      ],
+      "grammar": "plants inside"
+    },
+    {
+      "id": 1311,
+      "level": 2,
+      "lesson": 23,
+      "prompt": "In your country, do people's gardens generally have many plants and flowers in them?",
+      "context": "garden | plant | flower",
+      "answer": "Yes, in my country, people's gardens generally have many plants and flowers in them.",
+      "alt_answers": [
+        "No, in my country, people's gardens don't generally have many plants and flowers in them."
+      ],
+      "grammar": "gardens + plants and flowers"
+    },
+    {
+      "id": 1312,
+      "level": 2,
+      "lesson": 23,
+      "prompt": "Do children generally love going to school?",
+      "context": "love | hate",
+      "answer": "No, children don't generally love going to school; they generally hate going to school.",
+      "alt_answers": [],
+      "grammar": "love vs hate"
+    },
+    {
+      "id": 1313,
+      "level": 2,
+      "lesson": 23,
+      "prompt": "Do children hate their mothers?",
+      "context": "love | hate",
+      "answer": "No, children don't hate their mothers; they love their mothers.",
+      "alt_answers": [],
+      "grammar": "love vs hate"
+    },
+    {
+      "id": 1314,
+      "level": 2,
+      "lesson": 23,
+      "prompt": "Do you love eating bad food?",
+      "context": "love | hate",
+      "answer": "No, I don't love eating bad food; I hate eating bad food.",
+      "alt_answers": [],
+      "grammar": "hate eating"
+    },
+    {
+      "id": 1315,
+      "level": 2,
+      "lesson": 23,
+      "prompt": "Do you hate all food?",
+      "context": "love | hate",
+      "answer": "No, I don't hate all food; some I hate and some I love.",
+      "alt_answers": [],
+      "grammar": "some I hate and some I love"
+    },
+    {
+      "id": 1316,
+      "level": 2,
+      "lesson": 23,
+      "prompt": "Which is right to say: 'There are three waters on that table' or 'There is some water on that table'?",
+      "context": "Nouns with no plural | singular",
+      "answer": "It's right to say 'There is some water on that table'.",
+      "alt_answers": [],
+      "grammar": "Uncountable nouns are singular"
+    },
+    {
+      "id": 1317,
+      "level": 2,
+      "lesson": 23,
+      "prompt": "Why do we say 'There is some water on that table' instead of 'three waters'?",
+      "context": "Nouns with no plural | singular",
+      "answer": "Because we cannot count water. The noun 'water' has no plural; it is singular.",
+      "alt_answers": [],
+      "grammar": "Uncountable nouns have no plural"
+    },
+    {
+      "id": 1318,
+      "level": 2,
+      "lesson": 23,
+      "prompt": "Tell me some other nouns for things we cannot count.",
+      "context": "Nouns with no plural",
+      "answer": "Some other nouns for things we cannot count are 'wine', 'silver', 'meat', 'rice' etc.",
+      "alt_answers": [
+        "Some other nouns for things we cannot count are wine, silver, meat, rice."
+      ],
+      "grammar": "Uncountable nouns list"
+    },
+    {
+      "id": 1319,
+      "level": 2,
+      "lesson": 23,
+      "prompt": "What do we call the four parts of the day?",
+      "context": "morning | afternoon | evening | night",
+      "answer": "We call the four parts of the day morning, afternoon, evening and night.",
+      "alt_answers": [],
+      "grammar": "Parts of the day"
+    },
+    {
+      "id": 1320,
+      "level": 2,
+      "lesson": 23,
+      "prompt": "Tell me the names of the three meals that people generally eat a day.",
+      "context": "meal | breakfast | lunch | dinner",
+      "answer": "The names of the three meals that people generally eat a day are breakfast, lunch and dinner.",
+      "alt_answers": [],
+      "grammar": "Three daily meals"
+    },
+    {
+      "id": 1321,
+      "level": 2,
+      "lesson": 23,
+      "prompt": "What time do you have your breakfast?",
+      "context": "breakfast",
+      "answer": "I have my breakfast at 7 o'clock in the morning.",
+      "alt_answers": [
+        "I have my breakfast at 8 o'clock in the morning."
+      ],
+      "grammar": "in the morning"
+    },
+    {
+      "id": 1322,
+      "level": 2,
+      "lesson": 23,
+      "prompt": "What time do you have your lunch?",
+      "context": "lunch",
+      "answer": "I have my lunch at 1 o'clock in the afternoon.",
+      "alt_answers": [
+        "I have my lunch at 12 o'clock in the afternoon."
+      ],
+      "grammar": "in the afternoon"
+    },
+    {
+      "id": 1323,
+      "level": 2,
+      "lesson": 23,
+      "prompt": "What time does your dinner begin?",
+      "context": "dinner",
+      "answer": "My dinner begins at 8 o'clock in the evening.",
+      "alt_answers": [],
+      "grammar": "in the evening"
+    },
+    {
+      "id": 1324,
+      "level": 2,
+      "lesson": 23,
+      "prompt": "What time does your dinner end?",
+      "context": "dinner",
+      "answer": "My dinner ends at 9 o'clock in the evening.",
+      "alt_answers": [],
+      "grammar": "in the evening"
+    },
+    {
+      "id": 1325,
+      "level": 2,
+      "lesson": 23,
+      "prompt": "How long does his or her dinner last?",
+      "context": "dinner | last",
+      "answer": "His dinner lasts one hour.",
+      "alt_answers": [
+        "Her dinner lasts one hour.",
+        "His dinner lasts 30 minutes."
+      ],
+      "grammar": "lasts + duration"
+    },
+    {
+      "id": 1326,
+      "level": 2,
+      "lesson": 23,
+      "prompt": "What do we eat our food from?",
+      "context": "plate | bowl",
+      "answer": "We eat our food from a plate or a bowl.",
+      "alt_answers": [],
+      "grammar": "from a plate or a bowl"
+    },
+    {
+      "id": 1327,
+      "level": 2,
+      "lesson": 23,
+      "prompt": "What do we eat our food with?",
+      "context": "knife | fork | spoon | chopsticks",
+      "answer": "We eat our food with a knife, a fork and a spoon, or with chopsticks.",
+      "alt_answers": [],
+      "grammar": "Cutlery"
+    },
+    {
+      "id": 1328,
+      "level": 2,
+      "lesson": 24,
+      "prompt": "What's the difference between 'many' and 'much'?",
+      "context": "many | much",
+      "answer": "The difference between 'many' and 'much' is that we use 'many' with things we can count, and 'much' with things we cannot count.",
+      "alt_answers": [],
+      "grammar": "many (countable) vs much (uncountable)"
+    },
+    {
+      "id": 1329,
+      "level": 2,
+      "lesson": 24,
+      "prompt": "Give me a sentence with 'many' in it, please.",
+      "context": "many",
+      "answer": "There are many cars in a large city.",
+      "alt_answers": [],
+      "grammar": "many + countable plural"
+    },
+    {
+      "id": 1330,
+      "level": 2,
+      "lesson": 24,
+      "prompt": "Give me a sentence with 'much' in it.",
+      "context": "much",
+      "answer": "I don't put much sugar in my coffee.",
+      "alt_answers": [],
+      "grammar": "much + uncountable"
+    },
+    {
+      "id": 1331,
+      "level": 2,
+      "lesson": 24,
+      "prompt": "What's the difference between 'few' and 'little'?",
+      "context": "few | little",
+      "answer": "The difference between 'few' and 'little' is that we use 'few' with things we can count, and 'little' with things we cannot count.",
+      "alt_answers": [],
+      "grammar": "few (countable) vs little (uncountable)"
+    },
+    {
+      "id": 1332,
+      "level": 2,
+      "lesson": 24,
+      "prompt": "Give me a sentence with 'few' in it, please.",
+      "context": "few",
+      "answer": "There are few tables in this school.",
+      "alt_answers": [],
+      "grammar": "few + countable plural"
+    },
+    {
+      "id": 1333,
+      "level": 2,
+      "lesson": 24,
+      "prompt": "Give me a sentence with 'little' in it.",
+      "context": "little",
+      "answer": "I drink little milk.",
+      "alt_answers": [],
+      "grammar": "little + uncountable"
+    },
+    {
+      "id": 1334,
+      "level": 2,
+      "lesson": 24,
+      "prompt": "Do you drink much water?",
+      "context": "much | a lot of",
+      "answer": "Yes, I drink a lot of water.",
+      "alt_answers": [],
+      "grammar": "a lot of in positive sentences"
+    },
+    {
+      "id": 1335,
+      "level": 2,
+      "lesson": 24,
+      "prompt": "Do you eat little bread?",
+      "context": "little | a lot of",
+      "answer": "No, I don't eat little bread; I eat a lot of bread.",
+      "alt_answers": [],
+      "grammar": "little vs a lot of"
+    },
+    {
+      "id": 1336,
+      "level": 2,
+      "lesson": 24,
+      "prompt": "Do you eat much salt?",
+      "context": "much | little | salt",
+      "answer": "No, I don't eat much salt; I eat little salt.",
+      "alt_answers": [],
+      "grammar": "not much -> little"
+    },
+    {
+      "id": 1337,
+      "level": 2,
+      "lesson": 24,
+      "prompt": "Do you put much pepper on your plate?",
+      "context": "much | little | pepper",
+      "answer": "No, I don't put much pepper on my plate; I put little pepper on my plate.",
+      "alt_answers": [],
+      "grammar": "salt and pepper"
+    },
+    {
+      "id": 1338,
+      "level": 2,
+      "lesson": 24,
+      "prompt": "What's the difference between 'fewer ... than' and 'less ... than'?",
+      "context": "fewer ... than | less ... than",
+      "answer": "The difference between 'fewer ... than' and 'less ... than' is that we use 'fewer ... than' with things we can count, and 'less ... than' with things we cannot count.",
+      "alt_answers": [],
+      "grammar": "fewer ... than vs less ... than"
+    },
+    {
+      "id": 1339,
+      "level": 2,
+      "lesson": 24,
+      "prompt": "Give me a sentence with 'fewer ... than' in it, please.",
+      "context": "fewer ... than",
+      "answer": "There are fewer pictures in this room than chairs.",
+      "alt_answers": [],
+      "grammar": "fewer + countable"
+    },
+    {
+      "id": 1340,
+      "level": 2,
+      "lesson": 24,
+      "prompt": "Give me a sentence with 'less ... than' in it.",
+      "context": "less ... than | pasta",
+      "answer": "I eat less rice than pasta.",
+      "alt_answers": [],
+      "grammar": "less + uncountable"
+    },
+    {
+      "id": 1341,
+      "level": 2,
+      "lesson": 24,
+      "prompt": "Is there more milk in the small glass than in the large glass?",
+      "context": "less ... than",
+      "answer": "No, there isn't more milk in the small glass than in the large glass; there's less milk in the small glass than in the large glass.",
+      "alt_answers": [],
+      "grammar": "less milk ... than"
+    },
+    {
+      "id": 1342,
+      "level": 2,
+      "lesson": 24,
+      "prompt": "Have you got more money than the Bank of England?",
+      "context": "less ... than | bank",
+      "answer": "No, I haven't got more money than the Bank of England; I've got less money than the Bank of England.",
+      "alt_answers": [],
+      "grammar": "less money than"
+    },
+    {
+      "id": 1343,
+      "level": 2,
+      "lesson": 24,
+      "prompt": "Do you eat more meat than bread?",
+      "context": "less ... than",
+      "answer": "No, I don't eat more meat than bread; I eat less meat than bread.",
+      "alt_answers": [],
+      "grammar": "less meat than bread"
+    },
+    {
+      "id": 1344,
+      "level": 2,
+      "lesson": 24,
+      "prompt": "What's the difference between 'the fewest' and 'the least'?",
+      "context": "the fewest | the least",
+      "answer": "The difference between 'the fewest' and 'the least' is that we use 'the fewest' with things we can count, whereas we use 'the least' with things we cannot count.",
+      "alt_answers": [],
+      "grammar": "the fewest vs the least"
+    },
+    {
+      "id": 1345,
+      "level": 2,
+      "lesson": 24,
+      "prompt": "Give me a sentence with 'the fewest' in it, please.",
+      "context": "the fewest | the one",
+      "answer": "In my family, my brother is the one who reads the fewest books.",
+      "alt_answers": [],
+      "grammar": "the fewest + countable"
+    },
+    {
+      "id": 1346,
+      "level": 2,
+      "lesson": 24,
+      "prompt": "Give me a sentence with 'the least' in it.",
+      "context": "the least | the one",
+      "answer": "In my family, my sister is the one who eats the least bread.",
+      "alt_answers": [],
+      "grammar": "the least + uncountable"
+    },
+    {
+      "id": 1347,
+      "level": 2,
+      "lesson": 24,
+      "prompt": "Of these three books, has the blue book got the most pages?",
+      "context": "the fewest",
+      "answer": "No, of those three books, the blue book hasn't got the most pages; it's got the fewest pages.",
+      "alt_answers": [],
+      "grammar": "the most vs the fewest"
+    },
+    {
+      "id": 1348,
+      "level": 2,
+      "lesson": 24,
+      "prompt": "Which of these three glasses has the least milk in it?",
+      "context": "the least",
+      "answer": "The small glass has the least milk in it.",
+      "alt_answers": [],
+      "grammar": "the least milk"
+    },
+    {
+      "id": 1349,
+      "level": 2,
+      "lesson": 24,
+      "prompt": "Who drinks the least coffee in your family?",
+      "context": "the least",
+      "answer": "My sister drinks the least coffee in my family.",
+      "alt_answers": [
+        "My brother drinks the least coffee in my family."
+      ],
+      "grammar": "who drinks the least"
+    },
+    {
+      "id": 1350,
+      "level": 2,
+      "lesson": 24,
+      "prompt": "Of these three foods, bread, pasta and salt, do you eat salt the most?",
+      "context": "the least",
+      "answer": "No, of those three foods, bread, pasta and salt, I don't eat salt the most; I eat it the least.",
+      "alt_answers": [],
+      "grammar": "the most vs the least"
+    },
+    {
+      "id": 1351,
+      "level": 2,
+      "lesson": 24,
+      "prompt": "Of these three drinks, water, milk and wine, do you drink wine the most?",
+      "context": "the least",
+      "answer": "No, of those three drinks, water, milk and wine, I don't drink wine the most; I drink it the least.",
+      "alt_answers": [],
+      "grammar": "the most vs the least"
+    },
+    {
+      "id": 1352,
+      "level": 2,
+      "lesson": 24,
+      "prompt": "Who's sitting opposite you?",
+      "context": "opposite | next to",
+      "answer": "Nobody is sitting opposite me.",
+      "alt_answers": [
+        "John is sitting opposite me."
+      ],
+      "grammar": "opposite vs next to"
+    },
+    {
+      "id": 1353,
+      "level": 2,
+      "lesson": 24,
+      "prompt": "What can you see opposite this building?",
+      "context": "opposite",
+      "answer": "I can see another building opposite this building.",
+      "alt_answers": [],
+      "grammar": "opposite this building"
+    },
+    {
+      "id": 1354,
+      "level": 2,
+      "lesson": 24,
+      "prompt": "What do we call the room at home where we cook meals?",
+      "context": "cook | kitchen",
+      "answer": "We call the room at home where we cook meals the kitchen.",
+      "alt_answers": [],
+      "grammar": "kitchen"
+    },
+    {
+      "id": 1355,
+      "level": 2,
+      "lesson": 24,
+      "prompt": "Do you think you're a good cook?",
+      "context": "cook",
+      "answer": "Yes, I think I'm a good cook.",
+      "alt_answers": [
+        "No, I don't think I'm a good cook; I think I'm a bad cook."
+      ],
+      "grammar": "cook (noun)"
+    },
+    {
+      "id": 1356,
+      "level": 2,
+      "lesson": 24,
+      "prompt": "Whose book's this?",
+      "context": "whose",
+      "answer": "It's your book.",
+      "alt_answers": [],
+      "grammar": "whose = possessive question"
+    },
+    {
+      "id": 1357,
+      "level": 2,
+      "lesson": 24,
+      "prompt": "Whose hand's that?",
+      "context": "whose",
+      "answer": "It's his hand.",
+      "alt_answers": [
+        "It's her hand."
+      ],
+      "grammar": "whose"
+    },
+    {
+      "id": 1358,
+      "level": 2,
+      "lesson": 24,
+      "prompt": "Whose trousers are those?",
+      "context": "whose",
+      "answer": "They're his trousers.",
+      "alt_answers": [
+        "They're her trousers."
+      ],
+      "grammar": "whose + plural noun"
+    },
+    {
+      "id": 1359,
+      "level": 2,
+      "lesson": 24,
+      "prompt": "Do most people rest from Monday to Friday?",
+      "context": "work | rest | most people",
+      "answer": "No, most people don't rest from Monday to Friday; they work.",
+      "alt_answers": [],
+      "grammar": "work vs rest"
+    },
+    {
+      "id": 1360,
+      "level": 2,
+      "lesson": 24,
+      "prompt": "Do you think most people like working?",
+      "context": "work",
+      "answer": "No, I don't think most people like working; I think they dislike working.",
+      "alt_answers": [],
+      "grammar": "most people + dislike working"
+    },
+    {
+      "id": 1361,
+      "level": 2,
+      "lesson": 24,
+      "prompt": "Do you generally do any work at the weekend?",
+      "context": "work",
+      "answer": "No, I don't generally do any work at the weekend.",
+      "alt_answers": [
+        "Yes, I generally do some work at the weekend."
+      ],
+      "grammar": "at the weekend"
+    },
+    {
+      "id": 1362,
+      "level": 2,
+      "lesson": 25,
+      "prompt": "15 plus 50 equals 65. What am I doing?",
+      "context": "add",
+      "answer": "You're adding 15 and 50.",
+      "alt_answers": [],
+      "grammar": "Present continuous: adding"
+    },
+    {
+      "id": 1363,
+      "level": 2,
+      "lesson": 25,
+      "prompt": "Is it difficult to add the numbers 15 and 30?",
+      "context": "add",
+      "answer": "No, it isn't difficult to add the numbers 15 and 30; it's easy.",
+      "alt_answers": [],
+      "grammar": "easy vs difficult"
+    },
+    {
+      "id": 1364,
+      "level": 2,
+      "lesson": 25,
+      "prompt": "What do some people add to their tea and coffee?",
+      "context": "add",
+      "answer": "Some people add milk and sugar to their tea and coffee.",
+      "alt_answers": [],
+      "grammar": "add ... to ..."
+    },
+    {
+      "id": 1365,
+      "level": 2,
+      "lesson": 25,
+      "prompt": "Which letter do we add to a singular noun to make a plural noun?",
+      "context": "add",
+      "answer": "We add the letter 's' to a singular noun to make a plural noun.",
+      "alt_answers": [
+        "We add the letter s to a singular noun to make a plural noun."
+      ],
+      "grammar": "Plural rule with 's'"
+    },
+    {
+      "id": 1366,
+      "level": 2,
+      "lesson": 25,
+      "prompt": "What's the window made of?",
+      "context": "glass | wood",
+      "answer": "The window's made of glass.",
+      "alt_answers": [],
+      "grammar": "made of glass"
+    },
+    {
+      "id": 1367,
+      "level": 2,
+      "lesson": 25,
+      "prompt": "Is the table made of plastic?",
+      "context": "glass | wood",
+      "answer": "No, the table isn't made of plastic; it's made of wood.",
+      "alt_answers": [],
+      "grammar": "made of wood"
+    },
+    {
+      "id": 1368,
+      "level": 2,
+      "lesson": 25,
+      "prompt": "What's this book made of?",
+      "context": "paper | stone",
+      "answer": "This book's made of paper.",
+      "alt_answers": [
+        "That book's made of paper."
+      ],
+      "grammar": "made of paper"
+    },
+    {
+      "id": 1369,
+      "level": 2,
+      "lesson": 25,
+      "prompt": "What's the wall of the house behind Mr and Mrs Brown made of?",
+      "context": "paper | stone",
+      "answer": "The wall of the house behind Mr and Mrs Brown is made of stone.",
+      "alt_answers": [],
+      "grammar": "made of stone"
+    },
+    {
+      "id": 1370,
+      "level": 2,
+      "lesson": 25,
+      "prompt": "Are you tall enough to touch the ceiling?",
+      "context": "enough",
+      "answer": "No, I'm not tall enough to touch the ceiling; I'm too short.",
+      "alt_answers": [],
+      "grammar": "adjective + enough vs too + adjective"
+    },
+    {
+      "id": 1371,
+      "level": 2,
+      "lesson": 25,
+      "prompt": "Is my pocket large enough to put this book into?",
+      "context": "enough",
+      "answer": "No, your pocket isn't large enough to put that book into; it's too small.",
+      "alt_answers": [],
+      "grammar": "large enough vs too small"
+    },
+    {
+      "id": 1372,
+      "level": 2,
+      "lesson": 25,
+      "prompt": "Do you think you have enough money?",
+      "context": "enough",
+      "answer": "Yes, I think I have enough money.",
+      "alt_answers": [
+        "No, I don't think I have enough money."
+      ],
+      "grammar": "enough + noun"
+    },
+    {
+      "id": 1373,
+      "level": 2,
+      "lesson": 25,
+      "prompt": "Do you speak English well?",
+      "context": "enough",
+      "answer": "No, I don't speak English well, but I speak it well enough.",
+      "alt_answers": [],
+      "grammar": "adverb + enough"
+    },
+    {
+      "id": 1374,
+      "level": 2,
+      "lesson": 25,
+      "prompt": "What colour's this pencil? (black)",
+      "context": "that one",
+      "answer": "That pencil's black.",
+      "alt_answers": [],
+      "grammar": "noun pencil"
+    },
+    {
+      "id": 1375,
+      "level": 2,
+      "lesson": 25,
+      "prompt": "What colour's this one?",
+      "context": "that one | the red one | the other one",
+      "answer": "That one's white.",
+      "alt_answers": [],
+      "grammar": "one replacing singular noun"
+    },
+    {
+      "id": 1376,
+      "level": 2,
+      "lesson": 25,
+      "prompt": "Is this box open or closed?",
+      "context": "that one",
+      "answer": "That box is open.",
+      "alt_answers": [],
+      "grammar": "open or closed"
+    },
+    {
+      "id": 1377,
+      "level": 2,
+      "lesson": 25,
+      "prompt": "Is the other one open?",
+      "context": "the other one",
+      "answer": "Yes, the other one's open.",
+      "alt_answers": [],
+      "grammar": "the other one"
+    },
+    {
+      "id": 1378,
+      "level": 2,
+      "lesson": 25,
+      "prompt": "Is the yellow book closed?",
+      "context": "the red one",
+      "answer": "Yes, the yellow book's closed.",
+      "alt_answers": [],
+      "grammar": "the yellow book"
+    },
+    {
+      "id": 1379,
+      "level": 2,
+      "lesson": 25,
+      "prompt": "And is the red one closed?",
+      "context": "the red one",
+      "answer": "No, the red one isn't closed; it's open.",
+      "alt_answers": [],
+      "grammar": "the red one"
+    },
+    {
+      "id": 1380,
+      "level": 2,
+      "lesson": 25,
+      "prompt": "About how many eggs do you eat a week?",
+      "context": "egg",
+      "answer": "I eat about four eggs a week.",
+      "alt_answers": [
+        "I eat about six eggs a week."
+      ],
+      "grammar": "a week frequency"
+    },
+    {
+      "id": 1381,
+      "level": 2,
+      "lesson": 25,
+      "prompt": "Can you hear well with your fingers in your ears?",
+      "context": "badly",
+      "answer": "No, I can't hear well with my fingers in your ears; I hear badly.",
+      "alt_answers": [
+        "No, I can't hear well with my fingers in my ears; I hear badly."
+      ],
+      "grammar": "well vs badly"
+    },
+    {
+      "id": 1382,
+      "level": 2,
+      "lesson": 25,
+      "prompt": "Do you see badly?",
+      "context": "badly",
+      "answer": "No, I don't see badly; I see well.",
+      "alt_answers": [
+        "Yes, I see badly."
+      ],
+      "grammar": "see well / badly"
+    },
+    {
+      "id": 1383,
+      "level": 2,
+      "lesson": 25,
+      "prompt": "Does this pen write badly?",
+      "context": "badly",
+      "answer": "No, that pen doesn't write badly; it writes well.",
+      "alt_answers": [],
+      "grammar": "writes well vs badly"
+    },
+    {
+      "id": 1384,
+      "level": 2,
+      "lesson": 25,
+      "prompt": "Do you speak your language badly?",
+      "context": "badly",
+      "answer": "No, I don't speak my language badly; I speak it well.",
+      "alt_answers": [],
+      "grammar": "speak well vs badly"
+    },
+    {
+      "id": 1385,
+      "level": 2,
+      "lesson": 25,
+      "prompt": "What's the telephone number for this school?",
+      "context": "telephone | phone",
+      "answer": "The telephone number for this school is 555-1234.",
+      "alt_answers": [],
+      "grammar": "telephone number for"
+    },
+    {
+      "id": 1386,
+      "level": 2,
+      "lesson": 25,
+      "prompt": "Have you got a mobile phone in your pocket?",
+      "context": "mobile phone",
+      "answer": "Yes, I've got a mobile phone in my pocket.",
+      "alt_answers": [
+        "No, I haven't got a mobile phone in my pocket."
+      ],
+      "grammar": "mobile phone"
+    },
+    {
+      "id": 1387,
+      "level": 2,
+      "lesson": 25,
+      "prompt": "How many phone calls do you make a day?",
+      "context": "make a phone call",
+      "answer": "I make about three phone calls a day.",
+      "alt_answers": [
+        "I make about five phone calls a day."
+      ],
+      "grammar": "make phone calls"
+    },
+    {
+      "id": 1388,
+      "level": 2,
+      "lesson": 25,
+      "prompt": "What can we use instead of 'I'm not', 'you aren't', 'he isn't' etc.?",
+      "context": "Contraction of to be",
+      "answer": "Instead of 'I'm not', 'you aren't', 'he isn't' etc., we can use 'I'm not', 'you're not', 'he's not', 'she's not', 'it's not', 'we're not', 'you're not', 'they're not'.",
+      "alt_answers": [],
+      "grammar": "Alternative negative contractions"
+    },
+    {
+      "id": 1389,
+      "level": 2,
+      "lesson": 25,
+      "prompt": "Do you know me?",
+      "context": "know",
+      "answer": "Yes, I know you.",
+      "alt_answers": [],
+      "grammar": "know + person"
+    },
+    {
+      "id": 1390,
+      "level": 2,
+      "lesson": 25,
+      "prompt": "Do I know your family?",
+      "context": "know",
+      "answer": "No, you don't know my family.",
+      "alt_answers": [
+        "Yes, you know my family."
+      ],
+      "grammar": "know"
+    },
+    {
+      "id": 1391,
+      "level": 2,
+      "lesson": 25,
+      "prompt": "Do you know what time it is?",
+      "context": "know",
+      "answer": "Yes, I know what time it is; it's two o'clock.",
+      "alt_answers": [
+        "No, I don't know what time it is."
+      ],
+      "grammar": "know what time it is"
+    },
+    {
+      "id": 1392,
+      "level": 2,
+      "lesson": 25,
+      "prompt": "Do you know how to cook rice?",
+      "context": "know how to",
+      "answer": "Yes, I know how to cook rice.",
+      "alt_answers": [
+        "No, I don't know how to cook rice."
+      ],
+      "grammar": "know how to + verb"
+    },
+    {
+      "id": 1393,
+      "level": 2,
+      "lesson": 25,
+      "prompt": "Are your socks more expensive than your shoes?",
+      "context": "cheaper ... than | more expensive ... than",
+      "answer": "No, my socks aren't more expensive than my shoes; they're cheaper than my shoes.",
+      "alt_answers": [],
+      "grammar": "Comparative: cheaper vs more expensive"
+    },
+    {
+      "id": 1394,
+      "level": 2,
+      "lesson": 25,
+      "prompt": "Is your town a more expensive place than London?",
+      "context": "cheaper ... than | more expensive ... than",
+      "answer": "No, my town isn't a more expensive place than London; it's a cheaper place than London.",
+      "alt_answers": [],
+      "grammar": "a cheaper place than"
+    },
+    {
+      "id": 1395,
+      "level": 2,
+      "lesson": 25,
+      "prompt": "Is it cheaper for you to go home from here by taxi than by bus?",
+      "context": "cheaper ... than | taxi",
+      "answer": "No, it isn't cheaper for me to go home from here by taxi than by bus; it's more expensive.",
+      "alt_answers": [],
+      "grammar": "taxi vs bus"
+    },
+    {
+      "id": 1396,
+      "level": 2,
+      "lesson": 25,
+      "prompt": "Is the Fiat the most expensive car in this country?",
+      "context": "the cheapest | the most expensive",
+      "answer": "No, the Fiat isn't the most expensive car in this country; it's the cheapest car in this country.",
+      "alt_answers": [],
+      "grammar": "Superlative: cheapest vs most expensive"
+    },
+    {
+      "id": 1397,
+      "level": 2,
+      "lesson": 25,
+      "prompt": "What's the cheapest thing in this room?",
+      "context": "the cheapest",
+      "answer": "A piece of paper is the cheapest thing in this room.",
+      "alt_answers": [
+        "This pen is the cheapest thing in this room."
+      ],
+      "grammar": "the cheapest thing"
+    },
+    {
+      "id": 1398,
+      "level": 2,
+      "lesson": 25,
+      "prompt": "What's the most expensive thing you're wearing?",
+      "context": "the most expensive",
+      "answer": "My watch is the most expensive thing I'm wearing.",
+      "alt_answers": [
+        "My shoes are the most expensive things I'm wearing."
+      ],
+      "grammar": "the most expensive thing"
+    },
+    {
+      "id": 1399,
+      "level": 2,
+      "lesson": 26,
+      "prompt": "What's the comparative of 'long'?",
+      "context": "syllable | comparative",
+      "answer": "The comparative of 'long' is 'longer than'.",
+      "alt_answers": [],
+      "grammar": "1-syllable comparative (-er than)"
+    },
+    {
+      "id": 1400,
+      "level": 2,
+      "lesson": 26,
+      "prompt": "What's the comparative of 'beautiful'?",
+      "context": "syllable | comparative",
+      "answer": "The comparative of 'beautiful' is 'more beautiful than'.",
+      "alt_answers": [],
+      "grammar": "3-syllable comparative (more ... than)"
+    },
+    {
+      "id": 1401,
+      "level": 2,
+      "lesson": 26,
+      "prompt": "What's the superlative of 'small'?",
+      "context": "syllable | superlative",
+      "answer": "The superlative of 'small' is 'the smallest'.",
+      "alt_answers": [],
+      "grammar": "1-syllable superlative (the -est)"
+    },
+    {
+      "id": 1402,
+      "level": 2,
+      "lesson": 26,
+      "prompt": "What's the superlative of 'expensive'?",
+      "context": "syllable | superlative",
+      "answer": "The superlative of 'expensive' is 'the most expensive'.",
+      "alt_answers": [],
+      "grammar": "3-syllable superlative (the most ...)"
+    },
+    {
+      "id": 1403,
+      "level": 2,
+      "lesson": 26,
+      "prompt": "Why do we say 'cheaper than' but not 'expensiver than'?",
+      "context": "syllable | comparative",
+      "answer": "We say 'cheaper than', but not 'expensiver than', because the adjective 'cheap' has only one syllable, whereas the adjective 'expensive' has three syllables.",
+      "alt_answers": [],
+      "grammar": "Syllable rule for comparatives"
+    },
+    {
+      "id": 1404,
+      "level": 2,
+      "lesson": 26,
+      "prompt": "Where's my nose?",
+      "context": "above | below",
+      "answer": "Your nose is above your mouth.",
+      "alt_answers": [],
+      "grammar": "above vs below"
+    },
+    {
+      "id": 1405,
+      "level": 2,
+      "lesson": 26,
+      "prompt": "Where's my chin?",
+      "context": "above | below",
+      "answer": "Your chin's below your mouth.",
+      "alt_answers": [],
+      "grammar": "below"
+    },
+    {
+      "id": 1406,
+      "level": 2,
+      "lesson": 26,
+      "prompt": "Is the ceiling above our heads?",
+      "context": "above",
+      "answer": "Yes, the ceiling's above our heads.",
+      "alt_answers": [],
+      "grammar": "above our heads"
+    },
+    {
+      "id": 1407,
+      "level": 2,
+      "lesson": 26,
+      "prompt": "Are my feet above the chair?",
+      "context": "above | below",
+      "answer": "No, your feet aren't above the chair; they're below the chair.",
+      "alt_answers": [],
+      "grammar": "below the chair"
+    },
+    {
+      "id": 1408,
+      "level": 2,
+      "lesson": 26,
+      "prompt": "Tell me the names of the months of the year, please.",
+      "context": "Months of the year",
+      "answer": "The names of the months of the year are January, February, March, April, May, June, July, August, September, October, November and December.",
+      "alt_answers": [],
+      "grammar": "Twelve months"
+    },
+    {
+      "id": 1409,
+      "level": 2,
+      "lesson": 26,
+      "prompt": "What's this month?",
+      "context": "last | next",
+      "answer": "This month's December.",
+      "alt_answers": [
+        "This month's January.",
+        "This month's May."
+      ],
+      "grammar": "this month"
+    },
+    {
+      "id": 1410,
+      "level": 2,
+      "lesson": 26,
+      "prompt": "What was last month?",
+      "context": "last | next",
+      "answer": "Last month was November.",
+      "alt_answers": [
+        "Last month was April."
+      ],
+      "grammar": "last month + was"
+    },
+    {
+      "id": 1411,
+      "level": 2,
+      "lesson": 26,
+      "prompt": "What will next month be?",
+      "context": "last | next",
+      "answer": "Next month will be January.",
+      "alt_answers": [
+        "Next month will be June."
+      ],
+      "grammar": "next month + will be"
+    },
+    {
+      "id": 1412,
+      "level": 2,
+      "lesson": 26,
+      "prompt": "What will the month after next be?",
+      "context": "next",
+      "answer": "The month after next will be February.",
+      "alt_answers": [
+        "The month after next will be July."
+      ],
+      "grammar": "the month after next"
+    },
+    {
+      "id": 1413,
+      "level": 2,
+      "lesson": 26,
+      "prompt": "What was the month before last?",
+      "context": "last",
+      "answer": "The month before last was October.",
+      "alt_answers": [
+        "The month before last was March."
+      ],
+      "grammar": "the month before last"
+    },
+    {
+      "id": 1414,
+      "level": 2,
+      "lesson": 26,
+      "prompt": "What's the difference between a.m. and p.m.?",
+      "context": "a.m. | p.m. | midday",
+      "answer": "The difference between a.m. and p.m. is that we use a.m. for the time before midday (12 o'clock), and p.m. for the time after midday.",
+      "alt_answers": [],
+      "grammar": "a.m. vs p.m."
+    },
+    {
+      "id": 1415,
+      "level": 2,
+      "lesson": 26,
+      "prompt": "Do we say 'twenty to four a.m.'?",
+      "context": "a.m. | p.m.",
+      "answer": "No, we don't say 'twenty to four a.m.'; we say 'three forty a.m.'.",
+      "alt_answers": [],
+      "grammar": "Digital format with a.m./p.m."
+    },
+    {
+      "id": 1416,
+      "level": 2,
+      "lesson": 26,
+      "prompt": "What time do you eat breakfast?",
+      "context": "a.m.",
+      "answer": "I eat breakfast at 7:30 a.m.",
+      "alt_answers": [
+        "I eat breakfast at 8 a.m."
+      ],
+      "grammar": "Morning with a.m."
+    },
+    {
+      "id": 1417,
+      "level": 2,
+      "lesson": 26,
+      "prompt": "Is midday 12 a.m. or 12 p.m.?",
+      "context": "midday | p.m.",
+      "answer": "Midday is 12 p.m.",
+      "alt_answers": [],
+      "grammar": "Midday = 12 p.m."
+    },
+    {
+      "id": 1418,
+      "level": 2,
+      "lesson": 26,
+      "prompt": "And what do we call 12 a.m.?",
+      "context": "midnight | a.m.",
+      "answer": "We call 12 a.m. midnight.",
+      "alt_answers": [],
+      "grammar": "Midnight = 12 a.m."
+    },
+    {
+      "id": 1419,
+      "level": 2,
+      "lesson": 26,
+      "prompt": "What time do you eat dinner?",
+      "context": "p.m.",
+      "answer": "I eat dinner at 8 p.m.",
+      "alt_answers": [
+        "I eat dinner at 7:30 p.m."
+      ],
+      "grammar": "Evening with p.m."
+    },
+    {
+      "id": 1420,
+      "level": 2,
+      "lesson": 26,
+      "prompt": "What can we say instead of 'OK'?",
+      "context": "OK | all right",
+      "answer": "Instead of 'OK', we can say 'all right'.",
+      "alt_answers": [],
+      "grammar": "OK = all right"
+    },
+    {
+      "id": 1421,
+      "level": 2,
+      "lesson": 26,
+      "prompt": "Do you think your English is good, bad, or OK?",
+      "context": "OK | all right",
+      "answer": "I think my English is OK.",
+      "alt_answers": [
+        "I think my English is good."
+      ],
+      "grammar": "good, bad or OK"
+    },
+    {
+      "id": 1422,
+      "level": 2,
+      "lesson": 26,
+      "prompt": "What can we use instead of 'many' and 'much'?",
+      "context": "a lot of | both ... and",
+      "answer": "We can use 'a lot of' instead of 'many' and 'much'.",
+      "alt_answers": [],
+      "grammar": "a lot of = many/much"
+    },
+    {
+      "id": 1423,
+      "level": 2,
+      "lesson": 26,
+      "prompt": "Can we use 'a lot of' both for things we can count and for things we cannot count?",
+      "context": "a lot of | both ... and",
+      "answer": "Yes, we can use 'a lot of' both for things we can count and for things we cannot count.",
+      "alt_answers": [],
+      "grammar": "both ... and"
+    },
+    {
+      "id": 1424,
+      "level": 2,
+      "lesson": 26,
+      "prompt": "Are there a lot of people in a small village?",
+      "context": "a lot of",
+      "answer": "No, there aren't a lot of people in a small village; there are few people in a small village.",
+      "alt_answers": [],
+      "grammar": "a lot of vs few"
+    },
+    {
+      "id": 1425,
+      "level": 2,
+      "lesson": 26,
+      "prompt": "Do the English drink a lot of coffee?",
+      "context": "a lot of",
+      "answer": "No, the English don't drink a lot of coffee; they drink a lot of tea.",
+      "alt_answers": [],
+      "grammar": "a lot of + tea"
+    },
+    {
+      "id": 1426,
+      "level": 2,
+      "lesson": 26,
+      "prompt": "Do you like to see a room with a lot of flowers in it?",
+      "context": "a lot of",
+      "answer": "Yes, I like to see a room with a lot of flowers in it.",
+      "alt_answers": [
+        "No, I don't like to see a room with a lot of flowers in it."
+      ],
+      "grammar": "a lot of flowers"
+    },
+    {
+      "id": 1427,
+      "level": 2,
+      "lesson": 26,
+      "prompt": "Do you put a lot of butter on your bread?",
+      "context": "a lot of",
+      "answer": "No, I don't put a lot of butter on my bread; I put little butter on my bread.",
+      "alt_answers": [
+        "Yes, I put a lot of butter on my bread."
+      ],
+      "grammar": "a lot of vs little"
+    },
+    {
+      "id": 1428,
+      "level": 2,
+      "lesson": 26,
+      "prompt": "Do you know if he or she wants anything to eat at the moment?",
+      "context": "if",
+      "answer": "No, I don't know if he wants anything to eat at the moment.",
+      "alt_answers": [
+        "No, I don't know if she wants anything to eat at the moment."
+      ],
+      "grammar": "if = whether"
+    },
+    {
+      "id": 1429,
+      "level": 2,
+      "lesson": 26,
+      "prompt": "If he or she wants something to eat, where must he or she go?",
+      "context": "if | must | either ... or | restaurant",
+      "answer": "If he wants something to eat, he must go either home or to a restaurant.",
+      "alt_answers": [
+        "If she wants something to eat, she must go either home or to a restaurant."
+      ],
+      "grammar": "either ... or + must"
+    },
+    {
+      "id": 1430,
+      "level": 2,
+      "lesson": 26,
+      "prompt": "Do you know if he or she wants anything to drink at the moment?",
+      "context": "if",
+      "answer": "No, I don't know if he wants anything to drink at the moment.",
+      "alt_answers": [
+        "No, I don't know if she wants anything to drink at the moment."
+      ],
+      "grammar": "if + anything"
+    },
+    {
+      "id": 1431,
+      "level": 2,
+      "lesson": 26,
+      "prompt": "If he or she wants something to drink, where must he or she go?",
+      "context": "either ... or | bar | pub",
+      "answer": "If he wants something to drink, he must go either home or to a bar or a pub.",
+      "alt_answers": [
+        "If she wants something to drink, she must go either home or to a bar or a pub."
+      ],
+      "grammar": "either ... or"
+    },
+    {
+      "id": 1432,
+      "level": 2,
+      "lesson": 26,
+      "prompt": "If you want to eat in a restaurant, about how much money must you have?",
+      "context": "if | must | restaurant",
+      "answer": "If I want to eat in a restaurant, I must have about twenty pounds.",
+      "alt_answers": [],
+      "grammar": "If + must"
+    },
+    {
+      "id": 1433,
+      "level": 2,
+      "lesson": 26,
+      "prompt": "If you want to hear people speaking Spanish, which country must you go to?",
+      "context": "if | must",
+      "answer": "If I want to hear people speaking Spanish, I must go to Spain.",
+      "alt_answers": [],
+      "grammar": "If + must"
+    },
+    {
+      "id": 1434,
+      "level": 2,
+      "lesson": 26,
+      "prompt": "What's the noun of the verb 'pronounce'?",
+      "context": "pronunciation",
+      "answer": "The noun of the verb 'pronounce' is 'pronunciation'.",
+      "alt_answers": [],
+      "grammar": "pronounce -> pronunciation"
+    },
+    {
+      "id": 1435,
+      "level": 2,
+      "lesson": 26,
+      "prompt": "What's the pronunciation of this word: S-T-O-M-A-C-H?",
+      "context": "pronunciation",
+      "answer": "The pronunciation of that word is 'stomach'.",
+      "alt_answers": [],
+      "grammar": "Word pronunciation"
+    },
+    {
+      "id": 1436,
+      "level": 2,
+      "lesson": 27,
+      "prompt": "Do you read a lot?",
+      "context": "a lot",
+      "answer": "Yes, I read a lot.",
+      "alt_answers": [
+        "No, I don't read a lot."
+      ],
+      "grammar": "a lot (adverb, without 'of')"
+    },
+    {
+      "id": 1437,
+      "level": 2,
+      "lesson": 27,
+      "prompt": "Do you eat a lot?",
+      "context": "a lot",
+      "answer": "Yes, I eat a lot.",
+      "alt_answers": [
+        "No, I don't eat a lot."
+      ],
+      "grammar": "eat a lot"
+    },
+    {
+      "id": 1438,
+      "level": 2,
+      "lesson": 27,
+      "prompt": "Does he or she eat a lot?",
+      "context": "a lot",
+      "answer": "Yes, he eats a lot.",
+      "alt_answers": [
+        "Yes, she eats a lot.",
+        "No, he doesn't eat a lot.",
+        "No, she doesn't eat a lot."
+      ],
+      "grammar": "3rd person + a lot"
+    },
+    {
+      "id": 1439,
+      "level": 2,
+      "lesson": 27,
+      "prompt": "Do you use your mobile phone a lot?",
+      "context": "a lot",
+      "answer": "Yes, I use my mobile phone a lot.",
+      "alt_answers": [
+        "No, I don't use my mobile phone a lot."
+      ],
+      "grammar": "use mobile phone a lot"
+    },
+    {
+      "id": 1440,
+      "level": 2,
+      "lesson": 27,
+      "prompt": "Do most people in your country go to bars a lot?",
+      "context": "a lot",
+      "answer": "Yes, most people in my country go to bars a lot.",
+      "alt_answers": [
+        "No, most people in my country don't go to bars a lot."
+      ],
+      "grammar": "most people + a lot"
+    },
+    {
+      "id": 1441,
+      "level": 2,
+      "lesson": 27,
+      "prompt": "Can you play the piano or the guitar?",
+      "context": "play | guitar | piano",
+      "answer": "No, I can't play the piano.",
+      "alt_answers": [
+        "Yes, I can play the piano.",
+        "Yes, I can play the guitar.",
+        "No, I can't play the guitar."
+      ],
+      "grammar": "play THE + musical instrument"
+    },
+    {
+      "id": 1442,
+      "level": 2,
+      "lesson": 27,
+      "prompt": "Can you play football or tennis?",
+      "context": "play | football | tennis",
+      "answer": "Yes, I can play football.",
+      "alt_answers": [
+        "Yes, I can play tennis.",
+        "No, I can't play football.",
+        "No, I can't play tennis."
+      ],
+      "grammar": "play + sport (no 'the')"
+    },
+    {
+      "id": 1443,
+      "level": 2,
+      "lesson": 27,
+      "prompt": "Do small children love playing with toys?",
+      "context": "toy",
+      "answer": "Yes, small children love playing with toys.",
+      "alt_answers": [],
+      "grammar": "playing with toys"
+    },
+    {
+      "id": 1444,
+      "level": 2,
+      "lesson": 27,
+      "prompt": "What do we say to people between about 6 a.m. and 12 p.m.?",
+      "context": "good morning",
+      "answer": "We say 'Good morning' to people between about 6 a.m. and 12 p.m.",
+      "alt_answers": [],
+      "grammar": "Greetings by time"
+    },
+    {
+      "id": 1445,
+      "level": 2,
+      "lesson": 27,
+      "prompt": "What do we say to people between about 12 p.m. and 6 p.m.?",
+      "context": "good afternoon",
+      "answer": "We say 'Good afternoon' to people between about 12 p.m. and 6 p.m.",
+      "alt_answers": [],
+      "grammar": "Greetings by time"
+    },
+    {
+      "id": 1446,
+      "level": 2,
+      "lesson": 27,
+      "prompt": "What do we say to people between about 6 p.m. and 10 p.m.?",
+      "context": "good evening",
+      "answer": "We say 'Good evening' to people between about 6 p.m. and 10 p.m.",
+      "alt_answers": [],
+      "grammar": "Greetings by time"
+    },
+    {
+      "id": 1447,
+      "level": 2,
+      "lesson": 27,
+      "prompt": "And what do we say when we say goodbye after about 10 p.m. or when we go to bed?",
+      "context": "good night | bed | go to bed",
+      "answer": "We say 'Good night' when we say goodbye after about 10 p.m. or when we go to bed.",
+      "alt_answers": [],
+      "grammar": "Good evening vs Good night"
+    },
+    {
+      "id": 1448,
+      "level": 2,
+      "lesson": 27,
+      "prompt": "Do you come here in the morning, in the afternoon, in the evening, or at night?",
+      "context": "in the morning / at night",
+      "answer": "I come here in the evening, not in the morning, afternoon or at night.",
+      "alt_answers": [
+        "I come here in the morning, not in the afternoon, evening or at night."
+      ],
+      "grammar": "in the morning/afternoon/evening vs at night"
+    },
+    {
+      "id": 1449,
+      "level": 2,
+      "lesson": 27,
+      "prompt": "What's this? (piece of paper)",
+      "context": "piece",
+      "answer": "It's a piece of paper.",
+      "alt_answers": [],
+      "grammar": "a piece of paper"
+    },
+    {
+      "id": 1450,
+      "level": 2,
+      "lesson": 27,
+      "prompt": "Are there any pieces of paper on the table?",
+      "context": "piece",
+      "answer": "Yes, there are some pieces of paper on the table.",
+      "alt_answers": [
+        "No, there aren't any pieces of paper on the table."
+      ],
+      "grammar": "pieces of paper"
+    },
+    {
+      "id": 1451,
+      "level": 2,
+      "lesson": 27,
+      "prompt": "About how many pieces of bread do you eat with your lunch?",
+      "context": "piece",
+      "answer": "I eat about two pieces of bread with my lunch.",
+      "alt_answers": [
+        "I don't eat any pieces of bread with my lunch."
+      ],
+      "grammar": "pieces of bread"
+    },
+    {
+      "id": 1452,
+      "level": 2,
+      "lesson": 27,
+      "prompt": "Do most children live with their parents?",
+      "context": "live | for",
+      "answer": "Yes, most children live with their parents.",
+      "alt_answers": [],
+      "grammar": "live with"
+    },
+    {
+      "id": 1453,
+      "level": 2,
+      "lesson": 27,
+      "prompt": "Do you want to live for a hundred years?",
+      "context": "live | for",
+      "answer": "Yes, I want to live for a hundred years.",
+      "alt_answers": [
+        "No, I don't want to live for a hundred years."
+      ],
+      "grammar": "live for + duration"
+    },
+    {
+      "id": 1454,
+      "level": 2,
+      "lesson": 27,
+      "prompt": "What's the difference between 'a country' and 'the country'?",
+      "context": "a country | the country | nation",
+      "answer": "The difference between 'a country' and 'the country' is that a country is a nation, whereas the country is the opposite of the town.",
+      "alt_answers": [],
+      "grammar": "a country vs the country"
+    },
+    {
+      "id": 1455,
+      "level": 2,
+      "lesson": 27,
+      "prompt": "Do you live in the country?",
+      "context": "the country",
+      "answer": "No, I don't live in the country; I live in a town.",
+      "alt_answers": [
+        "No, I don't live in the country; I live in a city.",
+        "Yes, I live in the country."
+      ],
+      "grammar": "live in the country vs town/city"
+    },
+    {
+      "id": 1456,
+      "level": 2,
+      "lesson": 27,
+      "prompt": "What's your nationality?",
+      "context": "nationality",
+      "answer": "My nationality is Brazilian.",
+      "alt_answers": [],
+      "grammar": "nationality"
+    },
+    {
+      "id": 1457,
+      "level": 2,
+      "lesson": 27,
+      "prompt": "What nationality are people from England?",
+      "context": "nationality | British",
+      "answer": "People from England are British.",
+      "alt_answers": [],
+      "grammar": "British"
+    },
+    {
+      "id": 1458,
+      "level": 2,
+      "lesson": 27,
+      "prompt": "Does gas smell pleasant?",
+      "context": "pleasant | unpleasant | gas",
+      "answer": "No, gas doesn't smell pleasant; it smells unpleasant.",
+      "alt_answers": [],
+      "grammar": "pleasant vs unpleasant"
+    },
+    {
+      "id": 1459,
+      "level": 2,
+      "lesson": 27,
+      "prompt": "Do flowers smell unpleasant?",
+      "context": "pleasant | unpleasant",
+      "answer": "No, flowers don't smell unpleasant; they smell pleasant.",
+      "alt_answers": [],
+      "grammar": "smell pleasant"
+    },
+    {
+      "id": 1460,
+      "level": 2,
+      "lesson": 27,
+      "prompt": "Do most people think work is a pleasant thing?",
+      "context": "pleasant | unpleasant",
+      "answer": "No, most people don't think work is a pleasant thing; they think it's an unpleasant thing.",
+      "alt_answers": [],
+      "grammar": "pleasant vs unpleasant"
+    },
+    {
+      "id": 1461,
+      "level": 2,
+      "lesson": 27,
+      "prompt": "Is Paris an unpleasant city?",
+      "context": "pleasant | unpleasant",
+      "answer": "No, Paris isn't an unpleasant city; it's a pleasant city.",
+      "alt_answers": [],
+      "grammar": "pleasant city"
+    },
+    {
+      "id": 1462,
+      "level": 2,
+      "lesson": 27,
+      "prompt": "Is the table longer than the room?",
+      "context": "longer ... than | shorter ... than",
+      "answer": "No, the table isn't longer than the room; it's shorter than the room.",
+      "alt_answers": [],
+      "grammar": "longer vs shorter"
+    },
+    {
+      "id": 1463,
+      "level": 2,
+      "lesson": 27,
+      "prompt": "Is the table higher than the door?",
+      "context": "higher ... than | lower ... than",
+      "answer": "No, the table isn't higher than the door; it's lower than the door.",
+      "alt_answers": [],
+      "grammar": "higher vs lower"
+    },
+    {
+      "id": 1464,
+      "level": 2,
+      "lesson": 27,
+      "prompt": "Is a village larger than a city?",
+      "context": "larger ... than | smaller ... than",
+      "answer": "No, a village isn't larger than a city; it's smaller than a city.",
+      "alt_answers": [],
+      "grammar": "larger vs smaller"
+    },
+    {
+      "id": 1465,
+      "level": 2,
+      "lesson": 27,
+      "prompt": "Which is the longest street in this town?",
+      "context": "the longest | street",
+      "answer": "Paulista Avenue is the longest street in this town.",
+      "alt_answers": [
+        "Oxford Street is the longest street in this town."
+      ],
+      "grammar": "the longest street"
+    },
+    {
+      "id": 1466,
+      "level": 2,
+      "lesson": 27,
+      "prompt": "Which is the longest river in the world?",
+      "context": "the longest | river | Nile | world",
+      "answer": "The Nile's the longest river in the world.",
+      "alt_answers": [],
+      "grammar": "the longest river"
+    },
+    {
+      "id": 1467,
+      "level": 2,
+      "lesson": 27,
+      "prompt": "Which is the highest mountain in the world?",
+      "context": "the highest | mountain | Everest",
+      "answer": "Mt Everest is the highest mountain in the world.",
+      "alt_answers": [
+        "Mount Everest is the highest mountain in the world."
+      ],
+      "grammar": "the highest mountain"
+    },
+    {
+      "id": 1468,
+      "level": 2,
+      "lesson": 27,
+      "prompt": "Which is the largest city in Japan?",
+      "context": "the largest | Tokyo",
+      "answer": "Tokyo's the largest city in Japan.",
+      "alt_answers": [],
+      "grammar": "the largest city"
     }
   ]
 }

@@ -415,5 +415,467 @@
         "isCorrect": true
       }
     ]
+  },
+  {
+    "id": 13,
+    "levelId": 2,
+    "grammarTopic": "the same as and different from",
+    "title": "The Same ... As / Different ... From (Lição 14)",
+    "explanation": "Para comparar igualdade ou semelhança, usamos 'the same ... as' (igual a). Para indicar diferença, usamos 'different ... from' (diferente de).",
+    "formula": "A + be + the same (+ noun) + as + B | A + be + different + from + B",
+    "sortOrder": 3,
+    "iconEmoji": "⚖️",
+    "examples": [
+      {
+        "sentence": "My shoes aren't the same as your shoes; they're different from your shoes.",
+        "translation": "Meus sapatos não são iguais aos seus; são diferentes dos seus.",
+        "highlight": "different from",
+        "note": "Sempre use 'from' após 'different'.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "My eyes are the same colour as your eyes.",
+        "translation": "Meus olhos são da mesma cor que os seus.",
+        "highlight": "the same colour as",
+        "note": "Podemos inserir um substantivo entre 'the same' e 'as'.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "The people in Brazil speak a different language from the people in Japan.",
+        "translation": "As pessoas no Brasil falam um idioma diferente das pessoas no Japão.",
+        "highlight": "a different language from",
+        "note": "Use 'from' mesmo quando há substantivo após 'different'.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "levelId": 2,
+    "grammarTopic": "anybody somebody nobody",
+    "title": "Anybody, Somebody & Nobody (Lição 14)",
+    "explanation": "Usamos 'anybody' em perguntas e frases negativas, e 'somebody' em frases afirmativas, quando a pessoa específica não importa. Quando a identidade importa, perguntamos com 'Who' e respondemos com o nome ou 'nobody' (com verbo no singular).",
+    "formula": "Q/Neg: anybody | Pos: somebody | Who? -> Mrs Brown / nobody",
+    "sortOrder": 4,
+    "iconEmoji": "👥",
+    "examples": [
+      {
+        "sentence": "Is there anybody sitting here? Yes, there's somebody sitting here.",
+        "translation": "Há alguém sentado aqui? Sim, há alguém sentado aqui.",
+        "highlight": "anybody / somebody",
+        "note": "'anybody' na pergunta e 'somebody' na afirmativa.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "No, there isn't anybody in the corridor.",
+        "translation": "Não, não há ninguém no corredor.",
+        "highlight": "isn't anybody",
+        "note": "Em frases negativas com 'not', use 'anybody'.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Nobody's wearing a yellow hat in this room.",
+        "translation": "Ninguém está usando chapéu amarelo nesta sala.",
+        "highlight": "Nobody's",
+        "note": "'Nobody' pede verbo no singular (Nobody is).",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "levelId": 2,
+    "grammarTopic": "possessive 's",
+    "title": "Caso Genitivo: Possessive 's (Lição 14)",
+    "explanation": "Em inglês preferimos usar o apóstrofo + s ('s) após pessoas para indicar posse, em vez de usar 'of'. Por exemplo: 'Mr Brown's suit', e não 'the suit of Mr Brown'.",
+    "formula": "Owner + 's + Object (Ex.: Mr Brown's shirt)",
+    "sortOrder": 5,
+    "iconEmoji": "🏷️",
+    "examples": [
+      {
+        "sentence": "We prefer to say Mr Brown's suit, not the suit of Mr Brown.",
+        "translation": "Preferimos dizer o terno do Sr. Brown, não 'the suit of Mr Brown'.",
+        "highlight": "Mr Brown's",
+        "note": "Mais natural para possuidores humanos.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "No, it isn't Anna Brown's dress; it's Mrs Brown's dress.",
+        "translation": "Não, não é o vestido da Anna Brown; é o vestido da Sra. Brown.",
+        "highlight": "Mrs Brown's",
+        "note": "Indica posse com 's.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "My father's mother's name is Anna.",
+        "translation": "O nome da mãe do meu pai é Anna.",
+        "highlight": "father's mother's",
+        "note": "É possível encadear dois genitivos em relações familiares.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "levelId": 2,
+    "grammarTopic": "prepositions at the end",
+    "title": "Preposições no Final da Pergunta (Lição 16)",
+    "explanation": "Ao usar pronomes interrogativos como 'what', 'which' e 'where', colocamos a preposição no final da frase em vez do início.",
+    "formula": "What/Where/Which + aux + subject + verb + preposition?",
+    "sortOrder": 6,
+    "iconEmoji": "🔚",
+    "examples": [
+      {
+        "sentence": "Where do you come from?",
+        "translation": "De onde você vem?",
+        "highlight": "from",
+        "note": "Evite 'From where do you come?'.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "What are you putting the pen under?",
+        "translation": "Debaixo do que você está colocando a caneta?",
+        "highlight": "under",
+        "note": "Preposição vai para o fim da pergunta.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "What do we speak with?",
+        "translation": "Com o que nós falamos?",
+        "highlight": "with",
+        "note": "Resposta: We speak with our mouths.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "levelId": 2,
+    "grammarTopic": "verbs nouns and adjectives",
+    "title": "Verbos, Substantivos e Adjetivos (Lições 16 & 18)",
+    "explanation": "Um verbo indica uma ação ('take', 'put', 'translate'). Um substantivo nomeia uma coisa ('book', 'translation'). Um adjetivo descreve um substantivo ('black', 'green') e vem SEMPRE antes do substantivo em inglês.",
+    "formula": "Adjective + Noun (Ex.: a blue book, a high ceiling)",
+    "sortOrder": 7,
+    "iconEmoji": "🔤",
+    "examples": [
+      {
+        "sentence": "'Translate' is a verb, whereas 'translation' is a noun.",
+        "translation": "'Translate' é um verbo, enquanto 'translation' é um substantivo.",
+        "highlight": "translate / translation",
+        "note": "Ação vs Nome da coisa.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "The green pen is on the floor.",
+        "translation": "A caneta verde está no chão.",
+        "highlight": "green pen",
+        "note": "O adjetivo 'green' vem antes do substantivo 'pen'.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "An easy language; a high ceiling.",
+        "translation": "Um idioma fácil; um teto alto.",
+        "highlight": "easy / high",
+        "note": "Adjetivo sempre precede o substantivo.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "levelId": 2,
+    "grammarTopic": "anything something nothing and single negative",
+    "title": "Anything, Something, Nothing & Negativa Única (Lição 17)",
+    "explanation": "Use 'anything' em perguntas e negativas, e 'something' em afirmativas quando o objeto não importa. Use 'What' + objeto específico ou 'nothing'. Em inglês usamos apenas UMA palavra negativa por frase (duas negativas geram sentido positivo).",
+    "formula": "isn't + anything (correto) | isn't + nothing (sentido positivo!)",
+    "sortOrder": 8,
+    "iconEmoji": "🚫",
+    "examples": [
+      {
+        "sentence": "Have I got anything in my left hand? No, you haven't got anything.",
+        "translation": "Tenho algo na mão esquerda? Não, você não tem nada.",
+        "highlight": "anything",
+        "note": "'anything' após verbo negativo.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "There's nothing on the floor.",
+        "translation": "Não há nada no chão.",
+        "highlight": "There's nothing",
+        "note": "Com 'nothing', o verbo fica na forma positiva.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "I'm not writing nothing.",
+        "translation": "Significa literalmente 'Estou escrevendo algo' (dupla negativa proibida).",
+        "highlight": "not ... nothing",
+        "note": "Duas negativas se anulam — prefira 'I'm not writing anything'.",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "levelId": 2,
+    "grammarTopic": "into in and out of",
+    "title": "Into vs. In & Out Of (Lições 18 & 19)",
+    "explanation": "Usamos 'into' para algo que se move de fora para dentro (movimento), 'out of' para movimento de dentro para fora, e 'in' para algo que permanece dentro de um lugar (posição estática).",
+    "formula": "Movement: into / out of | Static place: in",
+    "sortOrder": 9,
+    "iconEmoji": "📦",
+    "examples": [
+      {
+        "sentence": "You're putting your pen into your pocket.",
+        "translation": "Você está colocando sua caneta dentro do bolso.",
+        "highlight": "into",
+        "note": "Ação em movimento para dentro.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Your pen's in your pocket now.",
+        "translation": "Sua caneta está no seu bolso agora.",
+        "highlight": "in",
+        "note": "Parada dentro de um lugar.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "You're taking your pen out of your pocket.",
+        "translation": "Você está tirando sua caneta de dentro do bolso.",
+        "highlight": "out of",
+        "note": "Movimento de dentro para fora.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "levelId": 2,
+    "grammarTopic": "why because and no equals not any",
+    "title": "Why vs. Because & No = Not Any (Lição 18)",
+    "explanation": "Usamos 'why' em perguntas e 'because' nas respostas para explicar motivos (muitas vezes com 'too + adjetivo + to'). Além disso, 'no' antes de substantivo equivale a 'not any'.",
+    "formula": "Why ...? -> Because ... | We have no friends = We don't have any friends",
+    "sortOrder": 10,
+    "iconEmoji": "❓",
+    "examples": [
+      {
+        "sentence": "Why can't you touch the ceiling? Because the ceiling's too high for me to touch.",
+        "translation": "Por que você não pode tocar o teto? Porque o teto é alto demais para eu tocar.",
+        "highlight": "Why / Because / too high",
+        "note": "Pergunta com why, resposta com because.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "There are no cinemas in my town.",
+        "translation": "Não há nenhum cinema na minha cidade (= There aren't any cinemas).",
+        "highlight": "no cinemas",
+        "note": "'no' = 'not any'.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "We have no friends in London.",
+        "translation": "Não temos amigos em Londres.",
+        "highlight": "no friends",
+        "note": "Verbo na afirmativa com 'no'.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "levelId": 2,
+    "grammarTopic": "possessive adjectives vs pronouns",
+    "title": "Possessive Adjectives vs. Pronouns (Lição 21)",
+    "explanation": "Colocamos um adjetivo possessivo ('my, your, his, her, its, our, their') ANTES de um substantivo. Já o pronome possessivo ('mine, yours, his, hers, ours, theirs') substitui o substantivo.",
+    "formula": "my/your/his/her/our/their + Noun | mine/yours/his/hers/ours/theirs (alone)",
+    "sortOrder": 11,
+    "iconEmoji": "🪪",
+    "examples": [
+      {
+        "sentence": "This is my pen and that is hers.",
+        "translation": "Esta é a minha caneta e aquela é a dela.",
+        "highlight": "my pen / hers",
+        "note": "'my' acompanha 'pen'; 'hers' substitui 'her pen'.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Is this ear yours? No, it isn't mine; it's yours.",
+        "translation": "Esta orelha é sua? Não, não é minha; é sua.",
+        "highlight": "yours / mine",
+        "note": "Sem substantivo depois.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Are these clothes theirs? No, they're ours.",
+        "translation": "Estas roupas são deles? Não, são nossas.",
+        "highlight": "theirs / ours",
+        "note": "Plural também não recebe 's' extra além de ours/theirs.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "levelId": 2,
+    "grammarTopic": "infinitive and auxiliary do",
+    "title": "Infinitivo (to) & Verbo Auxiliar Do (Lição 21)",
+    "explanation": "Verbos no infinitivo geralmente trazem 'to' na frente ('to smell', 'to learn'). Verbos auxiliares ('are', 'can', 'do') ajudam a formar perguntas e negativas sem indicar a ação principal. No Present Simple usamos o auxiliar 'do'.",
+    "formula": "Infinitive: to + verb | Aux: Do/Can + subject + main verb?",
+    "sortOrder": 12,
+    "iconEmoji": "⚙️",
+    "examples": [
+      {
+        "sentence": "Some examples of verbs in the infinitive are 'to smell', 'to learn' and 'to take'.",
+        "translation": "Alguns exemplos no infinitivo são cheirar, aprender e pegar.",
+        "highlight": "to smell / to learn",
+        "note": "Partícula 'to' marca o infinitivo.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Do they come to school on foot?",
+        "translation": "Eles vêm para a escola a pé?",
+        "highlight": "Do",
+        "note": "'Do' atua como verbo auxiliar no presente simples.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "What do you do after the lesson?",
+        "translation": "O que você faz depois da aula?",
+        "highlight": "do ... do",
+        "note": "Primeiro 'do' é auxiliar; o segundo é o verbo principal 'fazer'.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "levelId": 2,
+    "grammarTopic": "do you have vs have you got",
+    "title": "Do You Have vs. Have You Got (Lição 22)",
+    "explanation": "Em vez de usar 'have got' para posse, podemos usar o verbo 'have' com o auxiliar 'do' no Present Simple ('Do you have a pen?' = 'Have you got a pen?'). O significado é o mesmo.",
+    "formula": "Have you got ...? = Do you have ...? | haven't got = don't have",
+    "sortOrder": 13,
+    "iconEmoji": "🔄",
+    "examples": [
+      {
+        "sentence": "Do you have anything in your pocket?",
+        "translation": "Você tem alguma coisa no bolso?",
+        "highlight": "Do you have",
+        "note": "Equivale a 'Have you got anything...?'.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "No, I don't have any relatives in this town.",
+        "translation": "Não, não tenho parentes nesta cidade.",
+        "highlight": "don't have",
+        "note": "Equivale a 'haven't got'.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "They have shoes on their feet.",
+        "translation": "Eles estão com sapatos nos pés.",
+        "highlight": "have",
+        "note": "Afirmativa simples sem 'got'.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "levelId": 2,
+    "grammarTopic": "countable vs uncountable quantifiers",
+    "title": "Contáveis vs. Incontáveis: Many/Much, Few/Little, A Lot Of (Lições 23, 24 & 26)",
+    "explanation": "Substantivos que não podemos contar ('water, milk, sugar, bread, rice, meat, salt, money') não têm plural e usam verbo no singular. Para contáveis: many, few, fewer than, the fewest. Para incontáveis: much, little, less than, the least. 'A lot of' serve para ambos em afirmativas!",
+    "formula": "Count: many / few / fewer / fewest | Uncount: much / little / less / least | Both: a lot of",
+    "sortOrder": 14,
+    "iconEmoji": "🥛",
+    "examples": [
+      {
+        "sentence": "There is some water on that table.",
+        "translation": "Há um pouco de água naquela mesa (nunca 'three waters').",
+        "highlight": "is some water",
+        "note": "'water' não tem plural.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "There are fewer pictures in this room than chairs, and less milk in this glass.",
+        "translation": "Há menos quadros do que cadeiras, e menos leite neste copo.",
+        "highlight": "fewer / less",
+        "note": "'fewer' para contáveis; 'less' para incontáveis.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "We can use 'a lot of' both for things we can count and cannot count.",
+        "translation": "Podemos usar 'a lot of' tanto para contáveis quanto incontáveis.",
+        "highlight": "a lot of",
+        "note": "Preferido em frases afirmativas.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "levelId": 2,
+    "grammarTopic": "to be contractions and substitution one",
+    "title": "Contrações de To Be & Substituição com 'One' (Lição 25)",
+    "explanation": "Podemos contrair as negativas do verbo 'to be' de duas formas: 'you aren't' = 'you're not', 'he isn't' = 'he's not'. Também usamos 'one' ('that one', 'the red one', 'the other one') para evitar repetir um substantivo singular.",
+    "formula": "isn't = 's not | aren't = 're not | that pencil -> that one",
+    "sortOrder": 15,
+    "iconEmoji": "1️⃣",
+    "examples": [
+      {
+        "sentence": "Instead of 'he isn't', we can say 'he's not'; instead of 'they aren't', 'they're not'.",
+        "translation": "Em vez de 'he isn't', podemos dizer 'he's not'.",
+        "highlight": "he's not / they're not",
+        "note": "Mesmo significado.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "This pencil is black and that one is white.",
+        "translation": "Este lápis é preto e aquele ali é branco.",
+        "highlight": "that one",
+        "note": "'one' evita repetir 'pencil'.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "The yellow book's closed, and the red one's open.",
+        "translation": "O livro amarelo está fechado, e o vermelho está aberto.",
+        "highlight": "the red one",
+        "note": "'the red one' = 'the red book'.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "levelId": 2,
+    "grammarTopic": "comparatives superlatives and time am pm",
+    "title": "Comparativos, Superlativos & Horas (a.m./p.m.) (Lições 20, 26 & 27)",
+    "explanation": "Adjetivos curtos (1 sílaba, ex: cheap) formam comparativo com '-er than' e superlativo com 'the -est'. Adjetivos longos (3+ sílabas, ex: expensive) usam 'more ... than' e 'the most ...'. Nas horas com a.m. (antes do meio-dia) e p.m. (depois do meio-dia), lemos hora + minutos (ex: 3:40 a.m. = three forty a.m.).",
+    "formula": "1 syl: -er than / the -est | 3+ syl: more ... than / the most ... | 12 p.m. = midday, 12 a.m. = midnight",
+    "sortOrder": 16,
+    "iconEmoji": "🏔️",
+    "examples": [
+      {
+        "sentence": "We say 'cheaper than' and 'the cheapest', because 'cheap' has one syllable.",
+        "translation": "Dizemos mais barato e o mais barato porque 'cheap' tem 1 sílaba.",
+        "highlight": "cheaper / the cheapest",
+        "note": "Adjetivo curto recebe -er / -est.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "The superlative of 'expensive' is 'the most expensive'.",
+        "translation": "O superlativo de 'caro' é 'o mais caro'.",
+        "highlight": "the most expensive",
+        "note": "3 sílabas -> more / the most.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "We don't say 'twenty to four a.m.'; we say 'three forty a.m.'.",
+        "translation": "Não dizemos 'vinte para as quatro a.m.'; dizemos 'três e quarenta a.m.'.",
+        "highlight": "three forty a.m.",
+        "note": "Com a.m./p.m. falamos número por extenso direto.",
+        "isCorrect": true
+      }
+    ]
   }
 ]

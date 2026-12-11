@@ -2515,6 +2515,1118 @@
       "level_id": 2,
       "category_id": 20,
       "image_url": "local:book.jpg"
+    },
+    {
+      "word": "the same ... as",
+      "definition": "igual a / o mesmo que",
+      "example_sentence": "My eyes are the same colour as your eyes.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "different ... from",
+      "definition": "diferente de",
+      "example_sentence": "They speak a different language from the people in Japan.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "anybody",
+      "definition": "alguém (em perguntas) / ninguém (com not)",
+      "example_sentence": "Is there anybody in this room?",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "somebody",
+      "definition": "alguém (em frases afirmativas)",
+      "example_sentence": "Yes, there's somebody in this room.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "nobody",
+      "definition": "ninguém",
+      "example_sentence": "Nobody's speaking French in this room.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "corridor",
+      "definition": "corredor",
+      "example_sentence": "There isn't anybody in the corridor.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "walk",
+      "definition": "andar / caminhar",
+      "example_sentence": "You're walking to the window.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "stand up",
+      "definition": "levantar-se",
+      "example_sentence": "I stand up after the lesson.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "sit down",
+      "definition": "sentar-se",
+      "example_sentence": "You're sitting down.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "teach",
+      "definition": "ensinar",
+      "example_sentence": "Are you teaching me English?",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "learn",
+      "definition": "aprender",
+      "example_sentence": "I'm learning English from you.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "easy",
+      "definition": "fácil",
+      "example_sentence": "English grammar isn't difficult; it's easy.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "difficult",
+      "definition": "difícil",
+      "example_sentence": "Chinese is a difficult language to learn.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "grammar",
+      "definition": "gramática",
+      "example_sentence": "English grammar is easy.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "hang",
+      "definition": "pendurar / ficar pendurado",
+      "example_sentence": "There's a light hanging from the ceiling.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "map",
+      "definition": "mapa",
+      "example_sentence": "There's a map hanging on that wall.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "course",
+      "definition": "curso",
+      "example_sentence": "I'm doing an English course at this school.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "on foot",
+      "definition": "a pé",
+      "example_sentence": "I come to school on foot.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "married",
+      "definition": "casado(a)",
+      "example_sentence": "Mr Brown isn't single; he's married.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "husband",
+      "definition": "marido",
+      "example_sentence": "Mrs Brown's got a husband.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "wife",
+      "definition": "esposa",
+      "example_sentence": "Mr Brown's got a wife.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "only child",
+      "definition": "filho único / filha única",
+      "example_sentence": "When your parents have one child, you are an only child.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "call",
+      "definition": "chamar / ligar",
+      "example_sentence": "People generally call their mother and father Mum and Dad.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "one ... the other",
+      "definition": "um ... o outro",
+      "example_sentence": "One hand's closed and the other's open.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "kind",
+      "definition": "tipo / espécie",
+      "example_sentence": "What kind of book is this?",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "preposition",
+      "definition": "preposição",
+      "example_sentence": "Some examples of prepositions are on, under, in and from.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "north",
+      "definition": "norte",
+      "example_sentence": "Paris is in the north of France.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "south",
+      "definition": "sul",
+      "example_sentence": "Paris isn't in the south of France.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "east",
+      "definition": "leste",
+      "example_sentence": "Portugal isn't east of Spain.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "west",
+      "definition": "oeste",
+      "example_sentence": "Portugal is west of Spain.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "cardinal point",
+      "definition": "ponto cardeal",
+      "example_sentence": "The four cardinal points are north, south, east and west.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "opposite",
+      "definition": "oposto / em frente a",
+      "example_sentence": "The opposite of high is low.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "without",
+      "definition": "sem",
+      "example_sentence": "We can't speak without opening our mouths.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "verb",
+      "definition": "verbo",
+      "example_sentence": "A verb is a word we use for an action.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "noun",
+      "definition": "substantivo",
+      "example_sentence": "A noun is the name of a thing.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "translation",
+      "definition": "tradução",
+      "example_sentence": "The word 'translation' is a noun.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "during",
+      "definition": "durante",
+      "example_sentence": "We speak English during the lesson.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "anything",
+      "definition": "alguma coisa (perguntas) / nada (negativas)",
+      "example_sentence": "Have I got anything in my right hand?",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "something",
+      "definition": "algo / alguma coisa (afirmativa)",
+      "example_sentence": "Yes, there's something on the table.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "nothing",
+      "definition": "nada",
+      "example_sentence": "There's nothing there on the floor.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "front",
+      "definition": "frente / parte da frente",
+      "example_sentence": "It's the front of the book.",
+      "level_id": 2,
+      "category_id": 20,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "top",
+      "definition": "topo / parte de cima",
+      "example_sentence": "Your hair's on the top of your head.",
+      "level_id": 2,
+      "category_id": 20,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "bottom",
+      "definition": "fundo / parte de baixo",
+      "example_sentence": "It's the bottom of the book.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "side",
+      "definition": "lado",
+      "example_sentence": "Your ears are on the sides of your head.",
+      "level_id": 2,
+      "category_id": 20,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "address",
+      "definition": "endereço",
+      "example_sentence": "What's the address of this school?",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "another",
+      "definition": "outro / outra",
+      "example_sentence": "Another word for mother is mum.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "many",
+      "definition": "muitos / muitas (contável)",
+      "example_sentence": "There are many people in a large city.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "few",
+      "definition": "poucos / poucas (contável)",
+      "example_sentence": "There are few people in a small village.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "into",
+      "definition": "para dentro de",
+      "example_sentence": "You're putting your pen into your pocket.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "such as",
+      "definition": "tais como / como por exemplo",
+      "example_sentence": "I can see many things, such as a table and a clock.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "because",
+      "definition": "porque (em respostas)",
+      "example_sentence": "We use 'why' in questions and 'because' in answers.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "adjective",
+      "definition": "adjetivo",
+      "example_sentence": "In English, we put an adjective before a noun.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "relative",
+      "definition": "parente / familiar",
+      "example_sentence": "Relatives are uncles, aunts, cousins and brothers.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "uncle",
+      "definition": "tio",
+      "example_sentence": "An uncle is your mother's or father's brother.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "aunt",
+      "definition": "tia",
+      "example_sentence": "An aunt is your mother's or father's sister.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "cousin",
+      "definition": "primo / prima",
+      "example_sentence": "Your cousin is your uncle's or aunt's child.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "break",
+      "definition": "quebrar",
+      "example_sentence": "I can't break the table with my hands.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "out of",
+      "definition": "para fora de",
+      "example_sentence": "You're taking your pen out of your pocket.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "instead of",
+      "definition": "em vez de",
+      "example_sentence": "Do you prefer tea instead of coffee?",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "carry",
+      "definition": "carregar / levar",
+      "example_sentence": "We use 'carry' for a thing that is not on the body.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "hear",
+      "definition": "ouvir / escutar",
+      "example_sentence": "We hear with our ears.",
+      "level_id": 2,
+      "category_id": 20,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "drive",
+      "definition": "dirigir",
+      "example_sentence": "Can you drive a car?",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "money",
+      "definition": "dinheiro",
+      "example_sentence": "Have you got any money in your pocket?",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "pound",
+      "definition": "libra esterlina",
+      "example_sentence": "A hundred pence make a pound.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "fewer ... than",
+      "definition": "menos ... do que (contável)",
+      "example_sentence": "You've got fewer thumbs than fingers.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "watch",
+      "definition": "relógio de pulso",
+      "example_sentence": "We wear a watch on our wrist.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "wrist",
+      "definition": "pulso",
+      "example_sentence": "We wear a watch on our wrist.",
+      "level_id": 2,
+      "category_id": 20,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "meat",
+      "definition": "carne",
+      "example_sentence": "We eat meat, we don't drink it.",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "mine",
+      "definition": "meu / minha (pronome possessivo)",
+      "example_sentence": "This book is mine.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "yours",
+      "definition": "seu / sua (pronome possessivo)",
+      "example_sentence": "Is this ear yours?",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "theirs",
+      "definition": "deles / delas (pronome possessivo)",
+      "example_sentence": "Are these clothes theirs?",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "count",
+      "definition": "contar (números)",
+      "example_sentence": "You're counting the numbers from six to ten.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "infinitive",
+      "definition": "infinitivo",
+      "example_sentence": "Examples of infinitive verbs are to smell, to learn and to take.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "auxiliary verb",
+      "definition": "verbo auxiliar",
+      "example_sentence": "The auxiliary verb for the present simple is 'do'.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "the most",
+      "definition": "o mais / a maior quantidade",
+      "example_sentence": "The black book has the most pages.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "handsome",
+      "definition": "bonito / boa pinta (para homens)",
+      "example_sentence": "She's beautiful and he's handsome.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "wine",
+      "definition": "vinho",
+      "example_sentence": "We drink wine from a glass.",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "metal",
+      "definition": "metal",
+      "example_sentence": "Four metals are gold, silver, steel and iron.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "gold",
+      "definition": "ouro",
+      "example_sentence": "Gold, silver, steel and iron are metals.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "silver",
+      "definition": "prata",
+      "example_sentence": "Are you wearing anything made of silver?",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "steel",
+      "definition": "aço",
+      "example_sentence": "A key's generally made of steel.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "iron",
+      "definition": "ferro",
+      "example_sentence": "Iron is a strong metal.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "made of",
+      "definition": "feito de",
+      "example_sentence": "This table is made of wood.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "plastic",
+      "definition": "plástico",
+      "example_sentence": "Is your watch made of plastic?",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "cost",
+      "definition": "custar",
+      "example_sentence": "My shoes cost more than my socks.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "weekend",
+      "definition": "fim de semana",
+      "example_sentence": "We call Saturday and Sunday the weekend.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "yesterday",
+      "definition": "ontem",
+      "example_sentence": "Yesterday was Thursday.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "tomorrow",
+      "definition": "amanhã",
+      "example_sentence": "Tomorrow will be Saturday.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "begin",
+      "definition": "começar / iniciar",
+      "example_sentence": "At what time does the lesson begin?",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "end",
+      "definition": "terminar / acabar",
+      "example_sentence": "At what time does the lesson end?",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "last",
+      "definition": "durar",
+      "example_sentence": "How long does the lesson last?",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "cheap",
+      "definition": "barato",
+      "example_sentence": "That pen isn't expensive; it's cheap.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "expensive",
+      "definition": "caro",
+      "example_sentence": "A Rolls Royce isn't cheap; it's expensive.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "the fewest",
+      "definition": "o menor número de (contável)",
+      "example_sentence": "Greece has the fewest people of those three countries.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "inside",
+      "definition": "dentro / parte interna",
+      "example_sentence": "We're sitting inside the classroom.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "outside",
+      "definition": "fora / parte externa",
+      "example_sentence": "What can you see outside this window?",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "flower",
+      "definition": "flor",
+      "example_sentence": "Do you like the smell of flowers?",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "garden",
+      "definition": "jardim",
+      "example_sentence": "People's gardens often have many flowers in them.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "love",
+      "definition": "amar / adorar",
+      "example_sentence": "Children love their mothers.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "hate",
+      "definition": "odiar / detestar",
+      "example_sentence": "Children don't love bad food; they hate it.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "breakfast",
+      "definition": "café da manhã",
+      "example_sentence": "I have my breakfast at 7 o'clock in the morning.",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "lunch",
+      "definition": "almoço",
+      "example_sentence": "I have my lunch at 1 o'clock in the afternoon.",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "dinner",
+      "definition": "jantar",
+      "example_sentence": "My dinner begins at 8 o'clock in the evening.",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "chopsticks",
+      "definition": "hashi / palitinhos",
+      "example_sentence": "Some people eat rice with chopsticks.",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "much",
+      "definition": "muito / muita (incontável)",
+      "example_sentence": "I don't put much sugar in my coffee.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "little",
+      "definition": "pouco / pouca (incontável)",
+      "example_sentence": "I eat little salt.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "a lot of",
+      "definition": "muito(s) / muita(s) (ambos)",
+      "example_sentence": "I drink a lot of water.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "less ... than",
+      "definition": "menos ... do que (incontável)",
+      "example_sentence": "There's less milk in the small glass.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "the least",
+      "definition": "o mínimo / a menor quantidade (incontável)",
+      "example_sentence": "The small glass has the least milk in it.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "pasta",
+      "definition": "massa / macarrão",
+      "example_sentence": "I eat less rice than pasta.",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "next to",
+      "definition": "ao lado de",
+      "example_sentence": "Who's sitting next to you?",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "kitchen",
+      "definition": "cozinha",
+      "example_sentence": "The room at home where we cook meals is the kitchen.",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "whose",
+      "definition": "de quem",
+      "example_sentence": "Whose book is this?",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "add",
+      "definition": "adicionar / somar",
+      "example_sentence": "Some people add milk and sugar to their tea.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "wood",
+      "definition": "madeira",
+      "example_sentence": "The table isn't made of plastic; it's made of wood.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "stone",
+      "definition": "pedra",
+      "example_sentence": "The wall of the house behind them is made of stone.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "enough",
+      "definition": "suficiente / o bastante",
+      "example_sentence": "I'm not tall enough to touch the ceiling.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "badly",
+      "definition": "mal",
+      "example_sentence": "I can't hear well with my fingers in my ears; I hear badly.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "know",
+      "definition": "saber / conhecer",
+      "example_sentence": "Do you know what time it is?",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "syllable",
+      "definition": "sílaba",
+      "example_sentence": "The adjective 'cheap' has only one syllable.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "comparative",
+      "definition": "comparativo",
+      "example_sentence": "The comparative of 'long' is 'longer than'.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "superlative",
+      "definition": "superlativo",
+      "example_sentence": "The superlative of 'small' is 'the smallest'.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "above",
+      "definition": "acima de",
+      "example_sentence": "Your nose is above your mouth.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "below",
+      "definition": "abaixo de",
+      "example_sentence": "Your chin's below your mouth.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "midday",
+      "definition": "meio-dia (12 p.m.)",
+      "example_sentence": "Midday is 12 p.m.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "midnight",
+      "definition": "meia-noite (12 a.m.)",
+      "example_sentence": "We call 12 a.m. midnight.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "both ... and",
+      "definition": "tanto ... quanto",
+      "example_sentence": "We use 'a lot of' both for countable and uncountable nouns.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "either ... or",
+      "definition": "ou ... ou",
+      "example_sentence": "He must go either home or to a restaurant.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "pronunciation",
+      "definition": "pronúncia",
+      "example_sentence": "The noun of the verb 'pronounce' is 'pronunciation'.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "guitar",
+      "definition": "violão / guitarra",
+      "example_sentence": "We say play the guitar and play the piano.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "piano",
+      "definition": "piano",
+      "example_sentence": "Can you play the piano?",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "toy",
+      "definition": "brinquedo",
+      "example_sentence": "Small children love playing with toys.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "piece",
+      "definition": "pedaço / folha",
+      "example_sentence": "It's a piece of paper.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "countryside / the country",
+      "definition": "o interior / o campo",
+      "example_sentence": "I don't live in the country; I live in a town.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "nationality",
+      "definition": "nacionalidade",
+      "example_sentence": "People from England are British.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "pleasant",
+      "definition": "agradável",
+      "example_sentence": "Flowers smell pleasant.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "unpleasant",
+      "definition": "desagradável",
+      "example_sentence": "Gas doesn't smell pleasant; it smells unpleasant.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "river",
+      "definition": "rio",
+      "example_sentence": "The Nile's the longest river in the world.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "mountain",
+      "definition": "montanha",
+      "example_sentence": "Mt Everest is the highest mountain in the world.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:book.jpg"
     }
   ]
 }

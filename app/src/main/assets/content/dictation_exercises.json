@@ -782,5 +782,164 @@
     "translation": "Meu pai odeia açúcar. Pegue a chave do armário. A garrafa está lá dentro. Para pegar faca e garfo, abra a gaveta. Nossa casa é feita de madeira e pedra. A cada ano, sua idade muda. Não aponte para mim!",
     "wordCount": 38,
     "grammarFocus": "Callan Stage 4 (Lesson 56): Cupboard/Drawer, Made of, Point at"
+  },
+  {
+    "id": 54,
+    "stage": 2,
+    "title": "Stage 2 - Dictation 4 (Lesson 14)",
+    "text": "Who are they? They're Mr and Mrs Long. The plural of 'man' is 'men'. The plural of 'woman' is 'women'. The boots are under that chair. These windows are red and blue; those are yellow and grey. Sixteen, seventeen, eighteen, nineteen, twenty. The letters of the alphabet are: ABC DEF GHI JKL MNO PQR STU VWX YZ. A is before B and J is after I. E is between D and F.",
+    "segments": [
+      "Who are they? They're Mr and Mrs Long.",
+      "The plural of 'man' is 'men'.",
+      "The plural of 'woman' is 'women'.",
+      "The boots are under that chair.",
+      "These windows are red and blue; those are yellow and grey.",
+      "Sixteen, seventeen, eighteen, nineteen, twenty.",
+      "The letters of the alphabet are: ABC DEF GHI JKL MNO PQR STU VWX YZ.",
+      "A is before B and J is after I.",
+      "E is between D and F."
+    ],
+    "translation": "Quem são eles? Eles são o Sr. e a Sra. Long. O plural de 'man' é 'men'. O plural de 'woman' é 'women'. As botas estão embaixo daquela cadeira. Estas janelas são vermelhas e azuis; aquelas são amarelas e cinzas. Dezesseis, dezessete, dezoito, dezenove, vinte. As letras do alfabeto são: ABC DEF GHI JKL MNO PQR STU VWX YZ. A vem antes de B e J vem depois de I. E está entre D e F.",
+    "wordCount": 68,
+    "grammarFocus": "Stage 2 (Lesson 14): Plurals (men/women), Demonstratives, Numbers 16-20, Alphabet"
+  },
+  {
+    "id": 55,
+    "stage": 2,
+    "title": "Stage 2 - Dictation 5 (Lesson 16)",
+    "text": "We are in front of them, and they are behind us. There are five vowels in the English alphabet: A, E, I, O, U. I'm the teacher and you're a student. Thirty, forty, fifty, sixty, seventy, eighty, ninety, a hundred, a thousand, a million. Thirty plus thirteen equals forty-three. There's a shoe on the floor. This is not a sock or a jacket; it's a suit. Now put the book here, please.",
+    "segments": [
+      "We are in front of them, and they are behind us.",
+      "There are five vowels in the English alphabet: A, E, I, O, U.",
+      "I'm the teacher and you're a student.",
+      "Thirty, forty, fifty, sixty, seventy, eighty, ninety, a hundred, a thousand, a million.",
+      "Thirty plus thirteen equals forty-three.",
+      "There's a shoe on the floor.",
+      "This is not a sock or a jacket; it's a suit.",
+      "Now put the book here, please."
+    ],
+    "translation": "Nós estamos na frente deles, e eles estão atrás de nós. Há cinco vogais no alfabeto inglês: A, E, I, O, U. Eu sou o professor e você é um aluno. Trinta, quarenta, cinquenta, sessenta, setenta, oitenta, noventa, cem, mil, um milhão. Trinta mais treze é igual a quarenta e três. Há um sapato no chão. Isto não é uma meia nem uma jaqueta; é um terno. Agora coloque o livro aqui, por favor.",
+    "wordCount": 70,
+    "grammarFocus": "Stage 2 (Lesson 16): Object pronouns (them/us), Vowels, Large numbers, Clothes"
+  },
+  {
+    "id": 56,
+    "stage": 2,
+    "title": "Stage 2 - Dictation 6 (Lesson 17)",
+    "text": "The capital of England is not a town but a city. Greece, Italy and France are in Europe, and China and India are in Asia. Moscow's the capital of Russia, not Athens. How much is thirty minus fifteen? There are a number of shirts, ties and hats in this room. Those are her tights. The cardinal numbers are one, two, three etc. This is my coat.",
+    "segments": [
+      "The capital of England is not a town but a city.",
+      "Greece, Italy and France are in Europe, and China and India are in Asia.",
+      "Moscow's the capital of Russia, not Athens.",
+      "How much is thirty minus fifteen?",
+      "There are a number of shirts, ties and hats in this room.",
+      "Those are her tights.",
+      "The cardinal numbers are one, two, three etc.",
+      "This is my coat."
+    ],
+    "translation": "A capital da Inglaterra não é uma cidade pequena, mas uma metrópole. Grécia, Itália e França ficam na Europa, e China e Índia ficam na Ásia. Moscou é a capital da Rússia, não Atenas. Quanto é trinta menos quinze? Há vários camisas, gravatas e chapéus nesta sala. Aquelas são as meias-calças dela. Os números cardinais são um, dois, três etc. Este é o meu casaco.",
+    "wordCount": 65,
+    "grammarFocus": "Stage 2 (Lesson 17): Countries & Capitals, Subtraction, Possessive adjectives"
+  },
+  {
+    "id": 57,
+    "stage": 2,
+    "title": "Stage 2 - Dictation 7 (Lesson 19)",
+    "text": "We're reading, not writing. That's his pullover and these are her tights. These are our skirts. Those are their trousers. Your blue pen is in your pocket. Her blouse is grey. Miss Smith is not French or German; she's English. Give me your hand. We say one person, but two people. He's coming from London and going to Beijing. This is my finger, not my thumb.",
+    "segments": [
+      "We're reading, not writing.",
+      "That's his pullover and these are her tights.",
+      "These are our skirts.",
+      "Those are their trousers.",
+      "Your blue pen is in your pocket.",
+      "Her blouse is grey.",
+      "Miss Smith is not French or German; she's English.",
+      "Give me your hand.",
+      "We say one person, but two people.",
+      "He's coming from London and going to Beijing.",
+      "This is my finger, not my thumb."
+    ],
+    "translation": "Estamos lendo, não escrevendo. Aquele é o pulôver dele e estas são as meias-calças dela. Estas são nossas saias. Aquelas são as calças deles. Sua caneta azul está no seu bolso. A blusa dela é cinza. A Srta. Smith não é francesa nem alemã; ela é inglesa. Dê-me sua mão. Dizemos uma pessoa, mas duas pessoas. Ele está vindo de Londres e indo para Pequim. Este é o meu dedo, não o meu polegar.",
+    "wordCount": 67,
+    "grammarFocus": "Stage 2 (Lesson 19): Present continuous, Possessives, Irregular plural (person/people)"
+  },
+  {
+    "id": 58,
+    "stage": 2,
+    "title": "Stage 2 - Dictation 8 (Lesson 21)",
+    "text": "This part of the body is a leg and this is an arm. The plural of 'foot' is 'feet'. There aren't twelve words in this sentence. A verb is a word we use for an action. Thanks for the coffee. It's from Brazil. We're writing a dictation. We say 'the book' but 'the umbrella'. Question mark, full stop, comma. The letter A isn't a consonant, but a vowel. This answer is wrong. That is right.",
+    "segments": [
+      "This part of the body is a leg and this is an arm.",
+      "The plural of 'foot' is 'feet'.",
+      "There aren't twelve words in this sentence.",
+      "A verb is a word we use for an action.",
+      "Thanks for the coffee. It's from Brazil.",
+      "We're writing a dictation.",
+      "We say 'the book' but 'the umbrella'.",
+      "Question mark, full stop, comma.",
+      "The letter A isn't a consonant, but a vowel.",
+      "This answer is wrong. That is right."
+    ],
+    "translation": "Esta parte do corpo é uma perna e esta é um braço. O plural de 'foot' é 'feet'. Não há doze palavras nesta frase. Um verbo é uma palavra que usamos para uma ação. Obrigado pelo café. Ele é do Brasil. Estamos escrevendo um ditado. Dizemos 'the book', mas 'the umbrella'. Ponto de interrogação, ponto final, vírgula. A letra A não é uma consoante, mas uma vogal. Esta resposta está errada. Aquela está certa.",
+    "wordCount": 75,
+    "grammarFocus": "Stage 2 (Lesson 21): Body parts, foot/feet, Pronunciation of 'the', Punctuation"
+  },
+  {
+    "id": 59,
+    "stage": 2,
+    "title": "Stage 2 - Dictation 9 (Lesson 23)",
+    "text": "What is the meaning of the word 'tongue'? How many things are there here? Her hair is on her head. His chin, mouth and nose are on his face. My eyes are blue. The people of Scandinavia are tall. He's asking us a question. The name of her country is Germany. Who are you? The contraction of the verb 'to have' is 'I've, you've, he's' etc. Have you got any ears? Yes, two.",
+    "segments": [
+      "What is the meaning of the word 'tongue'?",
+      "How many things are there here?",
+      "Her hair is on her head.",
+      "His chin, mouth and nose are on his face.",
+      "My eyes are blue.",
+      "The people of Scandinavia are tall.",
+      "He's asking us a question.",
+      "The name of her country is Germany.",
+      "Who are you?",
+      "The contraction of the verb 'to have' is 'I've, you've, he's' etc.",
+      "Have you got any ears?",
+      "Yes, two."
+    ],
+    "translation": "Qual é o significado da palavra 'tongue'? Quantas coisas há aqui? O cabelo dela está na cabeça dela. O queixo, a boca e o nariz dele estão no rosto dele. Meus olhos são azuis. O povo da Escandinávia é alto. Ele está nos fazendo uma pergunta. O nome do país dela é Alemanha. Quem é você? A contração do verbo 'to have' é 'I've, you've, he's' etc. Você tem orelhas? Sim, duas.",
+    "wordCount": 74,
+    "grammarFocus": "Stage 2 (Lesson 23): Face & Head parts, Contractions of to have, Have you got any...?"
+  },
+  {
+    "id": 60,
+    "stage": 2,
+    "title": "Stage 2 - Dictation 10 (Lesson 25)",
+    "text": "The difference between 'any' and 'some' is that we generally use 'any' in questions and negative sentences, whereas we use 'some' in positive sentences. Are there any books on the table? Yes, there are some. How many books are there on the floor? There are none. The present continuous we use for an action we are doing now. For example, I am speaking English now. About how many pages are there in this book?",
+    "segments": [
+      "The difference between 'any' and 'some' is that we generally use 'any' in questions and negative sentences, whereas we use 'some' in positive sentences.",
+      "Are there any books on the table? Yes, there are some.",
+      "How many books are there on the floor? There are none.",
+      "The present continuous we use for an action we are doing now.",
+      "For example, I am speaking English now.",
+      "About how many pages are there in this book?"
+    ],
+    "translation": "A diferença entre 'any' e 'some' é que geralmente usamos 'any' em perguntas e frases negativas, enquanto usamos 'some' em frases positivas. Há alguns livros sobre a mesa? Sim, há alguns. Quantos livros há no chão? Não há nenhum. O presente contínuo nós usamos para uma ação que estamos fazendo agora. Por exemplo, estou falando inglês agora. Cerca de quantas páginas há neste livro?",
+    "wordCount": 76,
+    "grammarFocus": "Stage 2 (Lesson 25): Any vs Some, None, Present Continuous"
+  },
+  {
+    "id": 61,
+    "stage": 2,
+    "title": "Stage 2 - Dictation 11 (Lesson 27)",
+    "text": "We use the present simple for an action that we do generally. For example, I generally speak German. With the present simple, we use the auxiliary verb 'do' in questions and negative sentences, but not in positive sentences. Do you speak French? Yes, I speak French. Do you speak Japanese? No, I do not speak Japanese. She can speak Chinese. We don't stay in the language school after our lessons.",
+    "segments": [
+      "We use the present simple for an action that we do generally.",
+      "For example, I generally speak German.",
+      "With the present simple, we use the auxiliary verb 'do' in questions and negative sentences, but not in positive sentences.",
+      "Do you speak French? Yes, I speak French.",
+      "Do you speak Japanese? No, I do not speak Japanese.",
+      "She can speak Chinese.",
+      "We don't stay in the language school after our lessons."
+    ],
+    "translation": "Usamos o presente simples para uma ação que fazemos geralmente. Por exemplo, eu geralmente falo alemão. Com o presente simples, usamos o verbo auxiliar 'do' em perguntas e frases negativas, mas não em frases positivas. Você fala francês? Sim, eu falo francês. Você fala japonês? Não, eu não falo japonês. Ela sabe falar chinês. Nós não ficamos na escola de idiomas depois das nossas aulas.",
+    "wordCount": 70,
+    "grammarFocus": "Stage 2 (Lesson 27): Present Simple & Auxiliary Do, Modal Can"
   }
 ]

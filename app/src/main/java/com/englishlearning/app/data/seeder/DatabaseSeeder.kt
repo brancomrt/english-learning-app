@@ -104,7 +104,8 @@ class DatabaseSeeder @Inject constructor(
             for (fileName in exerciseFiles) {
                 seedExercisesFromFile("$EXERCISES_ASSET_DIR/$fileName", useUpsert = true)
             }
-            seedDictationExercises()
+            seedDictationExercises(ignoreExisting = true)
+            seedGrammarLessons(useUpsert = true)
             syncMissingVocabularyCards()
             prefs.edit().putInt(KEY_CONTENT_VERSION, CURRENT_CONTENT_VERSION).apply()
             Log.i(TAG, "Content sync to v$CURRENT_CONTENT_VERSION completed.")
@@ -364,7 +365,7 @@ class DatabaseSeeder @Inject constructor(
     /**
      * Lê `assets/content/grammar_lessons.json` e insere as lições de gramática no banco.
      */
-    private suspend fun seedGrammarLessons() {
+    private suspend fun seedGrammarLessons(useUpsert: Boolean = false) {
         val grammarJson = readAsset(GRAMMAR_LESSONS_ASSET_PATH) ?: run {
             Log.w(TAG, "grammar_lessons.json not found in assets — skipping grammar seeding.")
             return
@@ -377,7 +378,7 @@ class DatabaseSeeder @Inject constructor(
             return
         }
 
-        // Insert lessons
+        // Insert or upsert lessons (upsert preserves user grammar_progress)
         val lessonEntities = lessons.map { lesson ->
             GrammarLessonEntity(
                 id = lesson.id,
@@ -390,9 +391,13 @@ class DatabaseSeeder @Inject constructor(
                 iconEmoji = lesson.iconEmoji
             )
         }
-        db.grammarLessonDao().insertLessons(lessonEntities)
+        if (useUpsert) {
+            db.grammarLessonDao().upsertLessons(lessonEntities)
+        } else {
+            db.grammarLessonDao().insertLessons(lessonEntities)
+        }
 
-        // Insert examples for each lesson
+        // Insert or upsert examples for each lesson
         var exampleId = 1L
         for (lesson in lessons) {
             val exampleEntities = lesson.examples.mapIndexed { index, example ->
@@ -408,11 +413,15 @@ class DatabaseSeeder @Inject constructor(
                 )
             }
             if (exampleEntities.isNotEmpty()) {
-                db.grammarLessonDao().insertExamples(exampleEntities)
+                if (useUpsert) {
+                    db.grammarLessonDao().upsertExamples(exampleEntities)
+                } else {
+                    db.grammarLessonDao().insertExamples(exampleEntities)
+                }
             }
         }
 
-        Log.d(TAG, "Seeded ${lessonEntities.size} grammar lessons.")
+        Log.d(TAG, "Seeded ${lessonEntities.size} grammar lessons (useUpsert=$useUpsert).")
     }
 
     // -----------------------------------------------------------------------
@@ -423,7 +432,7 @@ class DatabaseSeeder @Inject constructor(
      * Lê `assets/content/dictation_exercises.json` e insere os exercícios de ditado no banco.
      * Formato Callan: textos completos organizados por Stage (1-12).
      */
-    private suspend fun seedDictationExercises() {
+    private suspend fun seedDictationExercises(ignoreExisting: Boolean = false) {
         val dictationJson = readAsset(DICTATION_EXERCISES_ASSET_PATH) ?: run {
             Log.w(TAG, "dictation_exercises.json not found in assets — skipping dictation seeding.")
             return
@@ -449,9 +458,13 @@ class DatabaseSeeder @Inject constructor(
                 completed = false
             )
         }
-        db.dictationDao().insertExercises(entities)
+        if (ignoreExisting) {
+            db.dictationDao().insertMissingExercises(entities)
+        } else {
+            db.dictationDao().insertExercises(entities)
+        }
 
-        Log.d(TAG, "Seeded ${entities.size} dictation exercises (Callan style).")
+        Log.d(TAG, "Seeded ${entities.size} dictation exercises (ignoreExisting=$ignoreExisting).")
     }
 
     // -----------------------------------------------------------------------
@@ -563,7 +576,7 @@ class DatabaseSeeder @Inject constructor(
         private const val PREFS_NAME = "app_prefs"
         private const val KEY_DB_SEEDED = "db_seeded"
         private const val KEY_CONTENT_VERSION = "content_version"
-        private const val CURRENT_CONTENT_VERSION = 5
+        private const val CURRENT_CONTENT_VERSION = 6
         private const val LEVELS_ASSET_PATH = "content/levels.json"
         private const val CATEGORIES_ASSET_PATH = "content/categories.json"
         private const val EXERCISES_ASSET_DIR = "content/exercises"

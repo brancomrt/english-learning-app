@@ -25,6 +25,9 @@ interface DictationDao {
     
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun insertExercises(exercises: List<DictationExerciseEntity>)
+
+    @Insert(onConflict = OnConflictStrategy.IGNORE)
+    suspend fun insertMissingExercises(exercises: List<DictationExerciseEntity>)
     
     @Query("SELECT * FROM dictation_exercises WHERE id = :id")
     suspend fun getExerciseById(id: Long): DictationExerciseEntity?
