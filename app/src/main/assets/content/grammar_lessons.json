@@ -877,5 +877,265 @@
         "isCorrect": true
       }
     ]
+  },
+  {
+    "id": 27,
+    "levelId": 1,
+    "grammarTopic": "to be contractions",
+    "title": "Contrações do Verbo To Be (Lições 1–3)",
+    "explanation": "Na fala e escrita informal contraímos 'to be' na afirmativa (I'm, you're, he's, she's, it's, we're, they're) e na negativa (I'm not, you aren't, he isn't, she isn't, it isn't, we aren't, they aren't).",
+    "formula": "Afirmativa: 'm / 's / 're | Negativa: 'm not / isn't / aren't",
+    "sortOrder": 4,
+    "iconEmoji": "🔗",
+    "examples": [
+      {
+        "sentence": "It's a pen. It isn't a pencil.",
+        "translation": "É uma caneta. Não é um lápis.",
+        "highlight": "It's / isn't",
+        "note": "It is -> It's; It is not -> It isn't.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "We aren't standing; we're sitting.",
+        "translation": "Não estamos de pé; estamos sentados.",
+        "highlight": "aren't / we're",
+        "note": "We are not -> We aren't.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "levelId": 1,
+    "grammarTopic": "demonstratives this that these those",
+    "title": "Demonstrativos: This, That, These, Those (Lições 3–4)",
+    "explanation": "Usamos 'this' (este/esta) para 1 coisa próxima e 'that' (aquele/aquela) para 1 coisa distante. No plural, usamos 'these' (estes/estas) para objetos próximos e 'those' (aqueles/aquelas) para objetos distantes.",
+    "formula": "Perto: this (sg) / these (pl) | Longe: that (sg) / those (pl)",
+    "sortOrder": 5,
+    "iconEmoji": "👉",
+    "examples": [
+      {
+        "sentence": "These pencils are on the chart; those pencils are on the floor.",
+        "translation": "Estes lápis estão na tabela; aqueles lápis estão no chão.",
+        "highlight": "These / those",
+        "note": "'these' e 'those' usam o verbo no plural (are).",
+        "isCorrect": true
+      },
+      {
+        "sentence": "What colour's this chair? What colour are those chairs?",
+        "translation": "De que cor é esta cadeira? De que cor são aquelas cadeiras?",
+        "highlight": "this chair / those chairs",
+        "note": "Observe 'is' no singular e 'are' no plural.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "levelId": 1,
+    "grammarTopic": "regular and irregular plurals",
+    "title": "Plurais Regulares e Irregulares (Lições 3, 4, 7 & 8)",
+    "explanation": "A maioria dos substantivos forma plural adicionando '-s' (books, clocks, walls). Porém alguns plurais comuns são irregulares e não usam '-s': man -> men, woman -> women, person -> people, foot -> feet.",
+    "formula": "Regular: +s | Irregulares: man->men, woman->women, person->people, foot->feet",
+    "sortOrder": 6,
+    "iconEmoji": "🔢",
+    "examples": [
+      {
+        "sentence": "The plural of 'man' is 'men', and the plural of 'woman' is 'women'.",
+        "translation": "O plural de 'man' é 'men', e o plural de 'woman' é 'women'.",
+        "highlight": "men / women",
+        "note": "Não existe 'mans' nem 'womans'.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "It's right to say 'people are'.",
+        "translation": "O correto é dizer 'people are'.",
+        "highlight": "people are",
+        "note": "'People' é sempre plural em inglês.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "levelId": 1,
+    "grammarTopic": "object pronouns",
+    "title": "Pronomes Objeto: Me, You, Him, Her, Us, Them (Lições 2 & 4)",
+    "explanation": "Após preposições (in front of, behind, from, with) ou verbos, usamos os pronomes objeto: me, you, him (ele), her (ela), us (nós), them (eles/elas).",
+    "formula": "Preposition + me / you / him / her / us / them",
+    "sortOrder": 7,
+    "iconEmoji": "🎯",
+    "examples": [
+      {
+        "sentence": "The house is behind him. The house is behind her.",
+        "translation": "A casa está atrás dele. A casa está atrás dela.",
+        "highlight": "him / her",
+        "note": "Não use 'he' ou 'she' depois de preposição.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "The table's in front of us; the house is behind them.",
+        "translation": "A mesa está na nossa frente; a casa está atrás deles.",
+        "highlight": "us / them",
+        "note": "Objetos de 'we' e 'they'.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "levelId": 1,
+    "grammarTopic": "cardinal and ordinal numbers",
+    "title": "Números Cardinais vs. Ordinais (Lições 1, 5 & 6)",
+    "explanation": "Os números cardinais (1, 2, 3...) servem para contar quantidades. Os números ordinais (1st, 2nd, 3rd, 4th, 5th, 12th, 20th...) indicam ordem ou posição.",
+    "formula": "Cardinal: 1, 2, 3 | Ordinal: 1st (first), 2nd (second), 3rd (third), 5th (fifth), 12th (twelfth)",
+    "sortOrder": 8,
+    "iconEmoji": "🥇",
+    "examples": [
+      {
+        "sentence": "A's the first letter of the alphabet, and Z's the last.",
+        "translation": "A é a primeira letra do alfabeto, e Z é a última.",
+        "highlight": "first / last",
+        "note": "Use 'the' antes de números ordinais.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "L's the twelfth letter of the alphabet.",
+        "translation": "L é a décima segunda letra do alfabeto.",
+        "highlight": "twelfth",
+        "note": "Atenção à grafia de fifth e twelfth.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "levelId": 1,
+    "grammarTopic": "articles a an and the pronunciation",
+    "title": "Artigos 'a' vs. 'an' e Pronúncia de 'the' (Lição 8)",
+    "explanation": "Antes de som consoante usamos 'a' (a bag) e pronunciamos 'the' como /ðə/. Antes de som vogal usamos 'an' (an umbrella) e pronunciamos 'the' como /ðiː/.",
+    "formula": "Consonant sound: a bag / the (/ðə/) bag | Vowel sound: an umbrella / the (/ðiː/) umbrella",
+    "sortOrder": 9,
+    "iconEmoji": "☂️",
+    "examples": [
+      {
+        "sentence": "We say a bag, but an umbrella.",
+        "translation": "Dizemos 'a bag', mas 'an umbrella'.",
+        "highlight": "a / an",
+        "note": "'umbrella' começa com som de vogal.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "The (/ðə/) bag's black; the (/ðiː/) umbrella's blue.",
+        "translation": "A bolsa é preta; o guarda-chuva é azul.",
+        "highlight": "The",
+        "note": "O som de 'the' muda antes de vogais.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "levelId": 1,
+    "grammarTopic": "imperative and tall vs high",
+    "title": "Imperativo & 'Tall/Short' vs. 'High/Low' (Lição 9)",
+    "explanation": "O imperativo dá instruções diretas com o verbo na forma base ('Put!', 'Touch!', 'Open!', 'Close!'). Para descrever altura: usamos 'tall' e 'short' para pessoas, e 'high' e 'low' para coisas.",
+    "formula": "Imperative: Verb + ! | People: tall / short | Things: high / low",
+    "sortOrder": 10,
+    "iconEmoji": "📏",
+    "examples": [
+      {
+        "sentence": "Put your hand on your head, please.",
+        "translation": "Coloque a mão na cabeça, por favor.",
+        "highlight": "Put",
+        "note": "Imperativo educado com 'please'.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "We use 'tall' and 'short' for people, whereas we use 'high' and 'low' for things.",
+        "translation": "Usamos 'tall/short' para pessoas e 'high/low' para coisas.",
+        "highlight": "tall / high",
+        "note": "Ex.: Mr Brown is tall; the wall is high.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "levelId": 1,
+    "grammarTopic": "verb to have and have got",
+    "title": "Verbo 'To Have' & 'Have Got' (Lição 10)",
+    "explanation": "O verbo 'to have' contrai como I've, you've, he's, she's, it's, we've, they've. No inglês britânico usamos geralmente 'got' junto ('I've got two eyes', 'Has he got two legs?').",
+    "formula": "I/you/we/they have ('ve) got | he/she/it has ('s) got",
+    "sortOrder": 11,
+    "iconEmoji": "🤲",
+    "examples": [
+      {
+        "sentence": "You've got two eyes; she's got two hands.",
+        "translation": "Você tem dois olhos; ela tem duas mãos.",
+        "highlight": "'ve got / 's got",
+        "note": "Aqui 'she's' é contração de 'she has'.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "I have two ears. She has black hair.",
+        "translation": "Eu tenho duas orelhas. Ela tem cabelo preto.",
+        "highlight": "have / has",
+        "note": "Também pode ser usado sem 'got'.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "levelId": 1,
+    "grammarTopic": "any some none and how many",
+    "title": "Any, Some, None & How Many (Lição 10)",
+    "explanation": "Usamos 'any' em perguntas e negativas, e 'some' em afirmativas quando o número exato não importa. Quando o número exato importa, perguntamos 'How many ...?' e respondemos com um número ou 'none' (nenhum).",
+    "formula": "Q/Neg: any | Pos: some | Exact count: How many? -> number / none",
+    "sortOrder": 12,
+    "iconEmoji": "📚",
+    "examples": [
+      {
+        "sentence": "Are there any books on this table? Yes, there are some.",
+        "translation": "Há livros nesta mesa? Sim, há alguns.",
+        "highlight": "any / some",
+        "note": "'any' na pergunta, 'some' na positiva.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "How many books are there on the floor? There are none.",
+        "translation": "Quantos livros há no chão? Não há nenhum.",
+        "highlight": "How many / none",
+        "note": "'none' substitui 'zero books'.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "levelId": 1,
+    "grammarTopic": "present continuous vs present simple and can",
+    "title": "Present Continuous vs. Present Simple & Can (Lições 11–12)",
+    "explanation": "O Present Continuous ('am/is/are + -ing') descreve ações acontecendo AGORA. O Present Simple descreve ações habituais/gerais e usa o auxiliar 'do / does' em perguntas e negativas ('don't / doesn't'). Já 'can' indica habilidade e sua negativa é 'cannot / can't'.",
+    "formula": "Now: am/is/are + -ing | Generally: Do/Does ...? (don't/doesn't) | Ability: can / can't",
+    "sortOrder": 13,
+    "iconEmoji": "⏱️",
+    "examples": [
+      {
+        "sentence": "Are you reading that book? No, I'm not reading it now, but I read it generally.",
+        "translation": "Está lendo agora? Não agora, mas leio geralmente.",
+        "highlight": "Are you reading / Do you read",
+        "note": "Agora vs Hábito geral.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "He doesn't stay here after the lesson; he goes home.",
+        "translation": "Ele não fica aqui depois da aula; ele vai para casa.",
+        "highlight": "doesn't stay / goes",
+        "note": "Na 3ª pessoa afirmativa o verbo ganha '-s/-es'.",
+        "isCorrect": true
+      }
+    ]
   }
 ]

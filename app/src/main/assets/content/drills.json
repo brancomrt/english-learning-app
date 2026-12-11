@@ -17101,6 +17101,3124 @@
       "answer": "Tokyo's the largest city in Japan.",
       "alt_answers": [],
       "grammar": "the largest city"
+    },
+    {
+      "id": 1469,
+      "level": 1,
+      "lesson": 1,
+      "prompt": "Are you a student?",
+      "context": "Are you ...?",
+      "answer": "Yes, I'm a student.",
+      "alt_answers": [
+        "Yes, I am a student."
+      ],
+      "grammar": "To be: I'm = I am"
+    },
+    {
+      "id": 1470,
+      "level": 1,
+      "lesson": 1,
+      "prompt": "Is he Jack?",
+      "context": "he is | he's | Jack",
+      "answer": "Yes, he's Jack.",
+      "alt_answers": [
+        "Yes, he is Jack."
+      ],
+      "grammar": "To be contraction: he's"
+    },
+    {
+      "id": 1471,
+      "level": 1,
+      "lesson": 1,
+      "prompt": "Is she Anna?",
+      "context": "she is | she's | Anna",
+      "answer": "Yes, she's Anna.",
+      "alt_answers": [
+        "Yes, she is Anna."
+      ],
+      "grammar": "To be contraction: she's"
+    },
+    {
+      "id": 1472,
+      "level": 1,
+      "lesson": 1,
+      "prompt": "What's this? (pen/pencil/book)",
+      "context": "pen | pencil | book | what's ...? | it's",
+      "answer": "It's a pen.",
+      "alt_answers": [
+        "It's a pencil.",
+        "It's a book."
+      ],
+      "grammar": "What's this? -> It's a ..."
+    },
+    {
+      "id": 1473,
+      "level": 1,
+      "lesson": 1,
+      "prompt": "What's this? (table/chair/light)",
+      "context": "table | chair | light | wall | floor | room | ceiling | window | door | clock | box | picture",
+      "answer": "It's a table.",
+      "alt_answers": [
+        "It's a chair.",
+        "It's a light."
+      ],
+      "grammar": "Classroom objects"
+    },
+    {
+      "id": 1474,
+      "level": 1,
+      "lesson": 1,
+      "prompt": "Is this a pen?",
+      "context": "is this?",
+      "answer": "Yes, it's a pen.",
+      "alt_answers": [
+        "No, it isn't a pen; it's a pencil."
+      ],
+      "grammar": "Yes/No question with is this"
+    },
+    {
+      "id": 1475,
+      "level": 1,
+      "lesson": 1,
+      "prompt": "Is this a pencil?",
+      "context": "no | it is not | it isn't",
+      "answer": "No, it isn't a pencil; it's a book.",
+      "alt_answers": [
+        "Yes, it's a pencil."
+      ],
+      "grammar": "Negative with it isn't"
+    },
+    {
+      "id": 1476,
+      "level": 1,
+      "lesson": 1,
+      "prompt": "Is the room short?",
+      "context": "long | short",
+      "answer": "No, the room isn't short; it's long.",
+      "alt_answers": [],
+      "grammar": "room's / room isn't"
+    },
+    {
+      "id": 1477,
+      "level": 1,
+      "lesson": 1,
+      "prompt": "Is the table large?",
+      "context": "large | small",
+      "answer": "Yes, the table's large.",
+      "alt_answers": [],
+      "grammar": "Adjectives: large / small"
+    },
+    {
+      "id": 1478,
+      "level": 1,
+      "lesson": 1,
+      "prompt": "Is the box small?",
+      "context": "large | small",
+      "answer": "Yes, the box is small.",
+      "alt_answers": [],
+      "grammar": "box is small"
+    },
+    {
+      "id": 1479,
+      "level": 1,
+      "lesson": 1,
+      "prompt": "Is the table small?",
+      "context": "large | small",
+      "answer": "No, the table isn't small; it's large.",
+      "alt_answers": [],
+      "grammar": "large vs small"
+    },
+    {
+      "id": 1480,
+      "level": 1,
+      "lesson": 1,
+      "prompt": "Is the box large?",
+      "context": "large | small",
+      "answer": "No, the box isn't large; it's small.",
+      "alt_answers": [],
+      "grammar": "large vs small"
+    },
+    {
+      "id": 1481,
+      "level": 1,
+      "lesson": 1,
+      "prompt": "Is the room small?",
+      "context": "large | small",
+      "answer": "No, the room isn't small; it's large.",
+      "alt_answers": [],
+      "grammar": "large vs small"
+    },
+    {
+      "id": 1482,
+      "level": 1,
+      "lesson": 1,
+      "prompt": "Is London a city?",
+      "context": "city | town | village",
+      "answer": "Yes, London's a city.",
+      "alt_answers": [],
+      "grammar": "city vs town vs village"
+    },
+    {
+      "id": 1483,
+      "level": 1,
+      "lesson": 1,
+      "prompt": "Is Windsor a town?",
+      "context": "city | town | village",
+      "answer": "Yes, Windsor's a town.",
+      "alt_answers": [],
+      "grammar": "town"
+    },
+    {
+      "id": 1484,
+      "level": 1,
+      "lesson": 1,
+      "prompt": "Is Grantchester a village?",
+      "context": "city | town | village",
+      "answer": "Yes, Grantchester's a village.",
+      "alt_answers": [],
+      "grammar": "village"
+    },
+    {
+      "id": 1485,
+      "level": 1,
+      "lesson": 1,
+      "prompt": "Is London a village?",
+      "context": "city | town | village",
+      "answer": "No, London isn't a village; it's a city.",
+      "alt_answers": [],
+      "grammar": "city vs village"
+    },
+    {
+      "id": 1486,
+      "level": 1,
+      "lesson": 1,
+      "prompt": "Is Windsor a city?",
+      "context": "city | town | village",
+      "answer": "No, Windsor isn't a city; it's a town.",
+      "alt_answers": [],
+      "grammar": "city vs town"
+    },
+    {
+      "id": 1487,
+      "level": 1,
+      "lesson": 1,
+      "prompt": "Is Grantchester a town?",
+      "context": "city | town | village",
+      "answer": "No, Grantchester isn't a town; it's a village.",
+      "alt_answers": [],
+      "grammar": "town vs village"
+    },
+    {
+      "id": 1488,
+      "level": 1,
+      "lesson": 1,
+      "prompt": "Is this a ceiling or a floor?",
+      "context": "or",
+      "answer": "It's a ceiling.",
+      "alt_answers": [
+        "It's a floor."
+      ],
+      "grammar": "Choice question with or"
+    },
+    {
+      "id": 1489,
+      "level": 1,
+      "lesson": 1,
+      "prompt": "Is this a picture or a light?",
+      "context": "or",
+      "answer": "It's a picture.",
+      "alt_answers": [
+        "It's a light."
+      ],
+      "grammar": "Choice question with or"
+    },
+    {
+      "id": 1490,
+      "level": 1,
+      "lesson": 1,
+      "prompt": "Is the table long or short?",
+      "context": "or",
+      "answer": "The table's long.",
+      "alt_answers": [
+        "The table's short."
+      ],
+      "grammar": "Choice question with or"
+    },
+    {
+      "id": 1491,
+      "level": 1,
+      "lesson": 1,
+      "prompt": "Am I a man or a woman?",
+      "context": "man | woman",
+      "answer": "Yes, you're a man.",
+      "alt_answers": [
+        "Yes, you're a woman.",
+        "You're a man.",
+        "You're a woman."
+      ],
+      "grammar": "you're a man/woman"
+    },
+    {
+      "id": 1492,
+      "level": 1,
+      "lesson": 1,
+      "prompt": "Are you a man or a woman?",
+      "context": "man | woman",
+      "answer": "Yes, I'm a man.",
+      "alt_answers": [
+        "Yes, I'm a woman.",
+        "I'm a man.",
+        "I'm a woman."
+      ],
+      "grammar": "I'm a man/woman"
+    },
+    {
+      "id": 1493,
+      "level": 1,
+      "lesson": 1,
+      "prompt": "What's this? (number)",
+      "context": "number",
+      "answer": "It's a number.",
+      "alt_answers": [],
+      "grammar": "Numbers 1-5"
+    },
+    {
+      "id": 1494,
+      "level": 1,
+      "lesson": 1,
+      "prompt": "What number's this? (1-5)",
+      "context": "one | two | three | four | five",
+      "answer": "It's the number one.",
+      "alt_answers": [
+        "It's the number two.",
+        "It's the number three.",
+        "It's the number four.",
+        "It's the number five."
+      ],
+      "grammar": "It's the number ..."
+    },
+    {
+      "id": 1495,
+      "level": 1,
+      "lesson": 2,
+      "prompt": "Is the book on the table?",
+      "context": "on | under | in",
+      "answer": "Yes, the book's on the table.",
+      "alt_answers": [],
+      "grammar": "Preposition: on"
+    },
+    {
+      "id": 1496,
+      "level": 1,
+      "lesson": 2,
+      "prompt": "Is the table in the room?",
+      "context": "on | under | in",
+      "answer": "Yes, the table's in the room.",
+      "alt_answers": [],
+      "grammar": "Preposition: in"
+    },
+    {
+      "id": 1497,
+      "level": 1,
+      "lesson": 2,
+      "prompt": "Is the pen under the book?",
+      "context": "on | under | in",
+      "answer": "No, the pen isn't under the book; it's on the book.",
+      "alt_answers": [],
+      "grammar": "under vs on"
+    },
+    {
+      "id": 1498,
+      "level": 1,
+      "lesson": 2,
+      "prompt": "Is this the Brown family?",
+      "context": "family | Mr | Mrs",
+      "answer": "Yes, it's the Brown family.",
+      "alt_answers": [],
+      "grammar": "Mr / Mrs / family"
+    },
+    {
+      "id": 1499,
+      "level": 1,
+      "lesson": 2,
+      "prompt": "Is this pencil green?",
+      "context": "black | green",
+      "answer": "No, this pencil isn't green; it's black.",
+      "alt_answers": [],
+      "grammar": "Colours contrast"
+    },
+    {
+      "id": 1500,
+      "level": 1,
+      "lesson": 2,
+      "prompt": "Is this pencil brown?",
+      "context": "white | brown",
+      "answer": "No, this pencil isn't brown; it's white.",
+      "alt_answers": [],
+      "grammar": "Colours contrast"
+    },
+    {
+      "id": 1501,
+      "level": 1,
+      "lesson": 2,
+      "prompt": "What number's this? (6-10)",
+      "context": "six | seven | eight | nine | ten",
+      "answer": "It's the number six.",
+      "alt_answers": [
+        "It's the number seven.",
+        "It's the number eight.",
+        "It's the number nine.",
+        "It's the number ten."
+      ],
+      "grammar": "Numbers 6-10"
+    },
+    {
+      "id": 1502,
+      "level": 1,
+      "lesson": 2,
+      "prompt": "Where's the pen? (on the book)",
+      "context": "where",
+      "answer": "The pen's on the book.",
+      "alt_answers": [],
+      "grammar": "Where's = Where is"
+    },
+    {
+      "id": 1503,
+      "level": 1,
+      "lesson": 2,
+      "prompt": "Where's the book?",
+      "context": "where",
+      "answer": "The book's on the table.",
+      "alt_answers": [],
+      "grammar": "Where's the book?"
+    },
+    {
+      "id": 1504,
+      "level": 1,
+      "lesson": 2,
+      "prompt": "Where's the pen? (under the table)",
+      "context": "where",
+      "answer": "The pen's under the table.",
+      "alt_answers": [],
+      "grammar": "Where's the pen?"
+    },
+    {
+      "id": 1505,
+      "level": 1,
+      "lesson": 2,
+      "prompt": "Am I Mrs Brown?",
+      "context": "I am not | you are not | you aren't",
+      "answer": "No, you aren't Mrs Brown; you're the teacher.",
+      "alt_answers": [
+        "No, you aren't Mrs Brown; you're Mr Smith."
+      ],
+      "grammar": "you aren't"
+    },
+    {
+      "id": 1506,
+      "level": 1,
+      "lesson": 2,
+      "prompt": "Are you Mr Brown?",
+      "context": "I am not | I'm not",
+      "answer": "No, I'm not Mr Brown; I'm a student.",
+      "alt_answers": [],
+      "grammar": "I'm not"
+    },
+    {
+      "id": 1507,
+      "level": 1,
+      "lesson": 2,
+      "prompt": "Is he Mr Smith?",
+      "context": "he isn't",
+      "answer": "No, he isn't Mr Smith; he's Mr Brown.",
+      "alt_answers": [],
+      "grammar": "he isn't"
+    },
+    {
+      "id": 1508,
+      "level": 1,
+      "lesson": 2,
+      "prompt": "Is she Anna Brown?",
+      "context": "she isn't",
+      "answer": "No, she isn't Anna Brown; she's Mrs Brown.",
+      "alt_answers": [],
+      "grammar": "she isn't"
+    },
+    {
+      "id": 1509,
+      "level": 1,
+      "lesson": 2,
+      "prompt": "Is the table behind me?",
+      "context": "in front of | behind | you",
+      "answer": "No, the table isn't behind you; it's in front of you.",
+      "alt_answers": [],
+      "grammar": "in front of you"
+    },
+    {
+      "id": 1510,
+      "level": 1,
+      "lesson": 2,
+      "prompt": "What's this? (house)",
+      "context": "him | her | house",
+      "answer": "It's a house.",
+      "alt_answers": [],
+      "grammar": "Vocabulary: house"
+    },
+    {
+      "id": 1511,
+      "level": 1,
+      "lesson": 2,
+      "prompt": "Where's the house? (behind him)",
+      "context": "him | house",
+      "answer": "The house is behind him.",
+      "alt_answers": [],
+      "grammar": "Object pronoun: him"
+    },
+    {
+      "id": 1512,
+      "level": 1,
+      "lesson": 2,
+      "prompt": "Where's the house? (behind her)",
+      "context": "her | house",
+      "answer": "The house is behind her.",
+      "alt_answers": [],
+      "grammar": "Object pronoun: her"
+    },
+    {
+      "id": 1513,
+      "level": 1,
+      "lesson": 2,
+      "prompt": "Are you behind her?",
+      "context": "in front of | behind | her",
+      "answer": "No, I'm not behind her; I'm in front of her.",
+      "alt_answers": [],
+      "grammar": "behind her vs in front of her"
+    },
+    {
+      "id": 1514,
+      "level": 1,
+      "lesson": 2,
+      "prompt": "Is the house in front of him?",
+      "context": "in front of | behind | him",
+      "answer": "No, the house isn't in front of him; it's behind him.",
+      "alt_answers": [],
+      "grammar": "in front of him vs behind him"
+    },
+    {
+      "id": 1515,
+      "level": 1,
+      "lesson": 2,
+      "prompt": "Am I sitting on the chair?",
+      "context": "standing | sitting",
+      "answer": "No, you aren't sitting on the chair; you're standing on the floor.",
+      "alt_answers": [],
+      "grammar": "standing vs sitting"
+    },
+    {
+      "id": 1516,
+      "level": 1,
+      "lesson": 2,
+      "prompt": "Are you standing in front of me?",
+      "context": "standing | sitting",
+      "answer": "No, I'm not standing in front of you; I'm sitting in front of you.",
+      "alt_answers": [],
+      "grammar": "sitting in front of you"
+    },
+    {
+      "id": 1517,
+      "level": 1,
+      "lesson": 2,
+      "prompt": "Am I taking the pen from the table?",
+      "context": "take | put",
+      "answer": "No, you aren't taking the pen from the table; you're putting the book on the table.",
+      "alt_answers": [],
+      "grammar": "taking vs putting"
+    },
+    {
+      "id": 1518,
+      "level": 1,
+      "lesson": 3,
+      "prompt": "Am I opening the book?",
+      "context": "open | opening | close | closing",
+      "answer": "Yes, you're opening the book.",
+      "alt_answers": [],
+      "grammar": "opening"
+    },
+    {
+      "id": 1519,
+      "level": 1,
+      "lesson": 3,
+      "prompt": "Am I closing the door?",
+      "context": "opening | closing",
+      "answer": "No, you aren't closing the door; you're opening the door.",
+      "alt_answers": [
+        "No, you aren't closing the book; you're opening the door."
+      ],
+      "grammar": "opening vs closing"
+    },
+    {
+      "id": 1520,
+      "level": 1,
+      "lesson": 3,
+      "prompt": "What am I doing? (taking the book)",
+      "context": "do | doing | what am I doing?",
+      "answer": "You're taking the book from the table.",
+      "alt_answers": [],
+      "grammar": "What am I doing?"
+    },
+    {
+      "id": 1521,
+      "level": 1,
+      "lesson": 3,
+      "prompt": "What am I doing? (opening the book)",
+      "context": "what am I doing?",
+      "answer": "You're opening the book.",
+      "alt_answers": [],
+      "grammar": "Present continuous"
+    },
+    {
+      "id": 1522,
+      "level": 1,
+      "lesson": 3,
+      "prompt": "What am I doing? (closing the book)",
+      "context": "what am I doing?",
+      "answer": "You're closing the book.",
+      "alt_answers": [],
+      "grammar": "Present continuous"
+    },
+    {
+      "id": 1523,
+      "level": 1,
+      "lesson": 3,
+      "prompt": "What am I doing? (putting the book)",
+      "context": "what am I doing?",
+      "answer": "You're putting the book on the table.",
+      "alt_answers": [],
+      "grammar": "Present continuous"
+    },
+    {
+      "id": 1524,
+      "level": 1,
+      "lesson": 3,
+      "prompt": "Which pencil's yellow?",
+      "context": "which | red | blue | yellow | grey",
+      "answer": "This pencil's yellow.",
+      "alt_answers": [],
+      "grammar": "which + singular"
+    },
+    {
+      "id": 1525,
+      "level": 1,
+      "lesson": 3,
+      "prompt": "Which pencil's white?",
+      "context": "which",
+      "answer": "This pencil's white.",
+      "alt_answers": [],
+      "grammar": "which"
+    },
+    {
+      "id": 1526,
+      "level": 1,
+      "lesson": 3,
+      "prompt": "Which pencil's green?",
+      "context": "which",
+      "answer": "This pencil's green.",
+      "alt_answers": [],
+      "grammar": "which"
+    },
+    {
+      "id": 1527,
+      "level": 1,
+      "lesson": 3,
+      "prompt": "Which pencil's grey?",
+      "context": "which",
+      "answer": "This pencil's grey.",
+      "alt_answers": [],
+      "grammar": "which"
+    },
+    {
+      "id": 1528,
+      "level": 1,
+      "lesson": 3,
+      "prompt": "Which book's closed?",
+      "context": "open | closed",
+      "answer": "This book's closed.",
+      "alt_answers": [],
+      "grammar": "Adjectives: open / closed"
+    },
+    {
+      "id": 1529,
+      "level": 1,
+      "lesson": 3,
+      "prompt": "Is the window open or closed?",
+      "context": "open | closed",
+      "answer": "The window's closed.",
+      "alt_answers": [
+        "The window's open."
+      ],
+      "grammar": "open or closed"
+    },
+    {
+      "id": 1530,
+      "level": 1,
+      "lesson": 3,
+      "prompt": "What colour's this pencil? (black)",
+      "context": "this | that | chart",
+      "answer": "This pencil's black.",
+      "alt_answers": [],
+      "grammar": "this (near)"
+    },
+    {
+      "id": 1531,
+      "level": 1,
+      "lesson": 3,
+      "prompt": "Where's that pencil?",
+      "context": "that",
+      "answer": "That pencil's on the floor.",
+      "alt_answers": [],
+      "grammar": "that pencil's on the floor"
+    },
+    {
+      "id": 1532,
+      "level": 1,
+      "lesson": 3,
+      "prompt": "Is this chair red?",
+      "context": "this | that",
+      "answer": "Yes, that chair's red.",
+      "alt_answers": [
+        "Yes, this chair's red."
+      ],
+      "grammar": "this vs that perspective"
+    },
+    {
+      "id": 1533,
+      "level": 1,
+      "lesson": 3,
+      "prompt": "Is that chair red?",
+      "context": "this | that",
+      "answer": "Yes, this chair's red.",
+      "alt_answers": [
+        "Yes, that chair's red."
+      ],
+      "grammar": "this vs that perspective"
+    },
+    {
+      "id": 1534,
+      "level": 1,
+      "lesson": 3,
+      "prompt": "What number's this? (11-15)",
+      "context": "eleven | twelve | thirteen | fourteen | fifteen",
+      "answer": "It's the number eleven.",
+      "alt_answers": [
+        "It's the number twelve.",
+        "It's the number thirteen.",
+        "It's the number fourteen.",
+        "It's the number fifteen."
+      ],
+      "grammar": "Numbers 11-15"
+    },
+    {
+      "id": 1535,
+      "level": 1,
+      "lesson": 3,
+      "prompt": "Are we (Luca and I) standing?",
+      "context": "you are | you're",
+      "answer": "Yes, you're standing.",
+      "alt_answers": [],
+      "grammar": "Plural you're"
+    },
+    {
+      "id": 1536,
+      "level": 1,
+      "lesson": 3,
+      "prompt": "Are we (Luca and I) standing on the floor?",
+      "context": "you are | you're",
+      "answer": "Yes, you're standing on the floor.",
+      "alt_answers": [],
+      "grammar": "Plural you're"
+    },
+    {
+      "id": 1537,
+      "level": 1,
+      "lesson": 3,
+      "prompt": "Are you in front of me?",
+      "context": "we're",
+      "answer": "Yes, we're in front of you.",
+      "alt_answers": [],
+      "grammar": "you -> we"
+    },
+    {
+      "id": 1538,
+      "level": 1,
+      "lesson": 3,
+      "prompt": "Are we standing?",
+      "context": "we are not | we aren't",
+      "answer": "No, we aren't standing; we're sitting.",
+      "alt_answers": [],
+      "grammar": "we aren't"
+    },
+    {
+      "id": 1539,
+      "level": 1,
+      "lesson": 3,
+      "prompt": "Are we sitting on the floor?",
+      "context": "we aren't",
+      "answer": "No, we aren't sitting on the floor; we're sitting on the chairs.",
+      "alt_answers": [],
+      "grammar": "we aren't"
+    },
+    {
+      "id": 1540,
+      "level": 1,
+      "lesson": 3,
+      "prompt": "Are we (Luca and I) sitting?",
+      "context": "you are not | you aren't",
+      "answer": "No, you aren't sitting; you're standing.",
+      "alt_answers": [],
+      "grammar": "you aren't"
+    },
+    {
+      "id": 1541,
+      "level": 1,
+      "lesson": 3,
+      "prompt": "Are you behind me?",
+      "context": "we aren't",
+      "answer": "No, we aren't behind you; we're in front of you.",
+      "alt_answers": [],
+      "grammar": "we aren't"
+    },
+    {
+      "id": 1542,
+      "level": 1,
+      "lesson": 4,
+      "prompt": "What colour's this chair?",
+      "context": "these | those",
+      "answer": "This chair's red.",
+      "alt_answers": [],
+      "grammar": "Singular: this"
+    },
+    {
+      "id": 1543,
+      "level": 1,
+      "lesson": 4,
+      "prompt": "What colour's that chair?",
+      "context": "these | those",
+      "answer": "That chair's red.",
+      "alt_answers": [],
+      "grammar": "Singular: that"
+    },
+    {
+      "id": 1544,
+      "level": 1,
+      "lesson": 4,
+      "prompt": "What colour are these pencils?",
+      "context": "these | those",
+      "answer": "These pencils are red and blue.",
+      "alt_answers": [],
+      "grammar": "Plural: these"
+    },
+    {
+      "id": 1545,
+      "level": 1,
+      "lesson": 4,
+      "prompt": "What colour are those pencils?",
+      "context": "these | those",
+      "answer": "Those pencils are yellow and grey.",
+      "alt_answers": [],
+      "grammar": "Plural: those"
+    },
+    {
+      "id": 1546,
+      "level": 1,
+      "lesson": 4,
+      "prompt": "What colour are these chairs?",
+      "context": "these",
+      "answer": "These chairs are red.",
+      "alt_answers": [],
+      "grammar": "Plural: these"
+    },
+    {
+      "id": 1547,
+      "level": 1,
+      "lesson": 4,
+      "prompt": "What colour are those chairs?",
+      "context": "those",
+      "answer": "Those chairs are red.",
+      "alt_answers": [],
+      "grammar": "Plural: those"
+    },
+    {
+      "id": 1548,
+      "level": 1,
+      "lesson": 4,
+      "prompt": "What number's this? (16-20)",
+      "context": "sixteen | seventeen | eighteen | nineteen | twenty",
+      "answer": "It's the number sixteen.",
+      "alt_answers": [
+        "It's the number seventeen.",
+        "It's the number eighteen.",
+        "It's the number nineteen.",
+        "It's the number twenty."
+      ],
+      "grammar": "Numbers 16-20"
+    },
+    {
+      "id": 1549,
+      "level": 1,
+      "lesson": 4,
+      "prompt": "What are these? (clothes)",
+      "context": "clothes",
+      "answer": "These are clothes.",
+      "alt_answers": [],
+      "grammar": "Plural-only noun: clothes"
+    },
+    {
+      "id": 1550,
+      "level": 1,
+      "lesson": 4,
+      "prompt": "What's this? (shoe/boot)",
+      "context": "shoe | boot | sock | jacket | suit | shirt | tie | hat | bag",
+      "answer": "It's a shoe.",
+      "alt_answers": [
+        "It's a boot.",
+        "It's a jacket.",
+        "It's a shirt.",
+        "It's a tie.",
+        "It's a hat.",
+        "It's a bag."
+      ],
+      "grammar": "Clothes singular"
+    },
+    {
+      "id": 1551,
+      "level": 1,
+      "lesson": 4,
+      "prompt": "What are these? (trousers)",
+      "context": "trousers",
+      "answer": "They're trousers.",
+      "alt_answers": [],
+      "grammar": "Plural noun: trousers"
+    },
+    {
+      "id": 1552,
+      "level": 1,
+      "lesson": 4,
+      "prompt": "What's this? (alphabet)",
+      "context": "alphabet | letter",
+      "answer": "It's the alphabet.",
+      "alt_answers": [],
+      "grammar": "the alphabet"
+    },
+    {
+      "id": 1553,
+      "level": 1,
+      "lesson": 4,
+      "prompt": "What are these? (letters)",
+      "context": "alphabet | letter",
+      "answer": "These are the letters of the alphabet.",
+      "alt_answers": [],
+      "grammar": "letters of the alphabet"
+    },
+    {
+      "id": 1554,
+      "level": 1,
+      "lesson": 4,
+      "prompt": "What are these? (vowels)",
+      "context": "vowel | consonant",
+      "answer": "These are the five vowels.",
+      "alt_answers": [],
+      "grammar": "five vowels"
+    },
+    {
+      "id": 1555,
+      "level": 1,
+      "lesson": 4,
+      "prompt": "What are the five vowels?",
+      "context": "vowel | consonant",
+      "answer": "The five vowels are A, E, I, O and U.",
+      "alt_answers": [],
+      "grammar": "A, E, I, O, U"
+    },
+    {
+      "id": 1556,
+      "level": 1,
+      "lesson": 4,
+      "prompt": "Which letter's after I?",
+      "context": "before | after",
+      "answer": "J's after I.",
+      "alt_answers": [],
+      "grammar": "Preposition: after"
+    },
+    {
+      "id": 1557,
+      "level": 1,
+      "lesson": 4,
+      "prompt": "Which letter's before Z?",
+      "context": "before",
+      "answer": "Y's before Z.",
+      "alt_answers": [],
+      "grammar": "before Z"
+    },
+    {
+      "id": 1558,
+      "level": 1,
+      "lesson": 4,
+      "prompt": "Which letter's after V?",
+      "context": "after",
+      "answer": "W's after V.",
+      "alt_answers": [],
+      "grammar": "after V"
+    },
+    {
+      "id": 1559,
+      "level": 1,
+      "lesson": 4,
+      "prompt": "Which letter's between Q and S?",
+      "context": "between",
+      "answer": "R's between Q and S.",
+      "alt_answers": [],
+      "grammar": "between Q and S"
+    },
+    {
+      "id": 1560,
+      "level": 1,
+      "lesson": 4,
+      "prompt": "Is the table in front of us?",
+      "context": "us",
+      "answer": "Yes, the table's in front of us.",
+      "alt_answers": [],
+      "grammar": "Object pronoun: us"
+    },
+    {
+      "id": 1561,
+      "level": 1,
+      "lesson": 4,
+      "prompt": "Are the walls in front of us?",
+      "context": "us",
+      "answer": "No, the walls aren't in front of us; they're behind us.",
+      "alt_answers": [],
+      "grammar": "behind us"
+    },
+    {
+      "id": 1562,
+      "level": 1,
+      "lesson": 4,
+      "prompt": "Is the table behind us?",
+      "context": "us",
+      "answer": "No, the table isn't behind us; it's in front of us.",
+      "alt_answers": [],
+      "grammar": "in front of us"
+    },
+    {
+      "id": 1563,
+      "level": 1,
+      "lesson": 4,
+      "prompt": "Where's the house? (behind them)",
+      "context": "them",
+      "answer": "The house is behind them.",
+      "alt_answers": [],
+      "grammar": "Object pronoun: them"
+    },
+    {
+      "id": 1564,
+      "level": 1,
+      "lesson": 4,
+      "prompt": "Are you behind them?",
+      "context": "them",
+      "answer": "No, I'm not behind them; I'm in front of them.",
+      "alt_answers": [],
+      "grammar": "in front of them"
+    },
+    {
+      "id": 1565,
+      "level": 1,
+      "lesson": 4,
+      "prompt": "Am I in front of them?",
+      "context": "them",
+      "answer": "No, you aren't in front of them; you're behind them.",
+      "alt_answers": [],
+      "grammar": "behind them"
+    },
+    {
+      "id": 1566,
+      "level": 1,
+      "lesson": 5,
+      "prompt": "Am I a student?",
+      "context": "student | teacher",
+      "answer": "No, you aren't a student; you're the teacher.",
+      "alt_answers": [],
+      "grammar": "student vs teacher"
+    },
+    {
+      "id": 1567,
+      "level": 1,
+      "lesson": 5,
+      "prompt": "Are you teachers?",
+      "context": "student | teacher",
+      "answer": "No, we aren't teachers; we're students.",
+      "alt_answers": [],
+      "grammar": "Plural: teachers / students"
+    },
+    {
+      "id": 1568,
+      "level": 1,
+      "lesson": 5,
+      "prompt": "What's this? (8 + 2 = 10)",
+      "context": "plus | minus | equals",
+      "answer": "It's 8 + 2 = 10.",
+      "alt_answers": [
+        "Eight plus two equals ten."
+      ],
+      "grammar": "Math expressions"
+    },
+    {
+      "id": 1569,
+      "level": 1,
+      "lesson": 5,
+      "prompt": "What's this? (6 - 2 = 4)",
+      "context": "plus | minus | equals",
+      "answer": "It's 6 - 2 = 4.",
+      "alt_answers": [
+        "Six minus two equals four."
+      ],
+      "grammar": "Math expressions"
+    },
+    {
+      "id": 1570,
+      "level": 1,
+      "lesson": 5,
+      "prompt": "How much is 18 plus 12?",
+      "context": "how much? | plus | equals",
+      "answer": "18 plus 12 equals 30.",
+      "alt_answers": [
+        "Eighteen plus twelve equals thirty."
+      ],
+      "grammar": "Addition"
+    },
+    {
+      "id": 1571,
+      "level": 1,
+      "lesson": 5,
+      "prompt": "How much is 20 minus 7?",
+      "context": "how much? | minus | equals",
+      "answer": "20 minus 7 equals 13.",
+      "alt_answers": [
+        "Twenty minus seven equals thirteen."
+      ],
+      "grammar": "Subtraction"
+    },
+    {
+      "id": 1572,
+      "level": 1,
+      "lesson": 5,
+      "prompt": "Is there a pen on the book now?",
+      "context": "there is not | there isn't | now",
+      "answer": "No, there isn't a pen on the book now.",
+      "alt_answers": [],
+      "grammar": "there isn't"
+    },
+    {
+      "id": 1573,
+      "level": 1,
+      "lesson": 5,
+      "prompt": "Is there a teacher in this room?",
+      "context": "there's",
+      "answer": "Yes, there's a teacher in this room.",
+      "alt_answers": [],
+      "grammar": "there's"
+    },
+    {
+      "id": 1574,
+      "level": 1,
+      "lesson": 5,
+      "prompt": "Is there a clock on the table?",
+      "context": "there isn't",
+      "answer": "No, there isn't a clock on the table.",
+      "alt_answers": [],
+      "grammar": "there isn't"
+    },
+    {
+      "id": 1575,
+      "level": 1,
+      "lesson": 5,
+      "prompt": "Are there twelve chairs in this room?",
+      "context": "there are",
+      "answer": "Yes, there are twelve chairs in this room.",
+      "alt_answers": [],
+      "grammar": "there are + number"
+    },
+    {
+      "id": 1576,
+      "level": 1,
+      "lesson": 5,
+      "prompt": "Are there two pictures on these walls?",
+      "context": "there are",
+      "answer": "Yes, there are two pictures on these walls.",
+      "alt_answers": [],
+      "grammar": "there are"
+    },
+    {
+      "id": 1577,
+      "level": 1,
+      "lesson": 5,
+      "prompt": "Are there three clocks on that wall?",
+      "context": "there are not | there aren't",
+      "answer": "No, there aren't three clocks on that wall; there's one clock on that wall.",
+      "alt_answers": [],
+      "grammar": "there aren't vs there's one"
+    },
+    {
+      "id": 1578,
+      "level": 1,
+      "lesson": 5,
+      "prompt": "Are there five teachers in this room?",
+      "context": "there aren't",
+      "answer": "No, there aren't five teachers in this room; there's one teacher in this room.",
+      "alt_answers": [],
+      "grammar": "there aren't vs there's one"
+    },
+    {
+      "id": 1579,
+      "level": 1,
+      "lesson": 5,
+      "prompt": "Are there a thousand chairs in this room?",
+      "context": "there aren't",
+      "answer": "No, there aren't a thousand chairs in this room; there are twelve chairs in this room.",
+      "alt_answers": [],
+      "grammar": "Large number negation"
+    },
+    {
+      "id": 1580,
+      "level": 1,
+      "lesson": 5,
+      "prompt": "Is the chair high?",
+      "context": "high | low",
+      "answer": "No, the chair isn't high; it's low.",
+      "alt_answers": [],
+      "grammar": "high vs low"
+    },
+    {
+      "id": 1581,
+      "level": 1,
+      "lesson": 5,
+      "prompt": "Is the table high or low?",
+      "context": "high | low",
+      "answer": "The table's low.",
+      "alt_answers": [
+        "The table's high."
+      ],
+      "grammar": "high or low"
+    },
+    {
+      "id": 1582,
+      "level": 1,
+      "lesson": 5,
+      "prompt": "Where's the pen? (here in front of me)",
+      "context": "here | there",
+      "answer": "The pen's here in front of me.",
+      "alt_answers": [],
+      "grammar": "here vs there"
+    },
+    {
+      "id": 1583,
+      "level": 1,
+      "lesson": 5,
+      "prompt": "Where's the pen now? (on the floor)",
+      "context": "here | there",
+      "answer": "The pen's there on the floor.",
+      "alt_answers": [],
+      "grammar": "there"
+    },
+    {
+      "id": 1584,
+      "level": 1,
+      "lesson": 5,
+      "prompt": "Is the pen here in front of you?",
+      "context": "here | there",
+      "answer": "No, the pen isn't here in front of me; it's there on the floor.",
+      "alt_answers": [],
+      "grammar": "here vs there"
+    },
+    {
+      "id": 1585,
+      "level": 1,
+      "lesson": 5,
+      "prompt": "Am I sitting there?",
+      "context": "there",
+      "answer": "No, you aren't sitting there; you're standing there.",
+      "alt_answers": [],
+      "grammar": "standing there"
+    },
+    {
+      "id": 1586,
+      "level": 1,
+      "lesson": 5,
+      "prompt": "What's the capital of Greece?",
+      "context": "capital | Greece | Athens",
+      "answer": "Athens is the capital of Greece.",
+      "alt_answers": [],
+      "grammar": "Capitals"
+    },
+    {
+      "id": 1587,
+      "level": 1,
+      "lesson": 5,
+      "prompt": "What's the capital of China?",
+      "context": "capital | China | Beijing",
+      "answer": "Beijing's the capital of China.",
+      "alt_answers": [],
+      "grammar": "Capitals"
+    },
+    {
+      "id": 1588,
+      "level": 1,
+      "lesson": 6,
+      "prompt": "Am I reading the book?",
+      "context": "read | reading | write | writing",
+      "answer": "Yes, you're reading the book.",
+      "alt_answers": [
+        "No, you aren't reading the book; you're writing in the book."
+      ],
+      "grammar": "reading vs writing"
+    },
+    {
+      "id": 1589,
+      "level": 1,
+      "lesson": 6,
+      "prompt": "Am I writing in the book?",
+      "context": "read | reading | write | writing",
+      "answer": "Yes, you're writing in the book.",
+      "alt_answers": [
+        "No, you aren't writing in the book; you're reading the book."
+      ],
+      "grammar": "writing vs reading"
+    },
+    {
+      "id": 1590,
+      "level": 1,
+      "lesson": 6,
+      "prompt": "What am I doing? (reading)",
+      "context": "reading",
+      "answer": "You're reading the book.",
+      "alt_answers": [],
+      "grammar": "Present continuous: reading"
+    },
+    {
+      "id": 1591,
+      "level": 1,
+      "lesson": 6,
+      "prompt": "What am I doing? (writing)",
+      "context": "writing",
+      "answer": "You're writing in the book.",
+      "alt_answers": [],
+      "grammar": "Present continuous: writing"
+    },
+    {
+      "id": 1592,
+      "level": 1,
+      "lesson": 6,
+      "prompt": "What's this? (coat/dress)",
+      "context": "coat | dress | skirt | scarf | blouse | pullover | pocket",
+      "answer": "It's a coat.",
+      "alt_answers": [
+        "It's a dress.",
+        "It's a skirt.",
+        "It's a scarf.",
+        "It's a blouse.",
+        "It's a pullover.",
+        "It's a pocket."
+      ],
+      "grammar": "Clothes vocabulary"
+    },
+    {
+      "id": 1593,
+      "level": 1,
+      "lesson": 6,
+      "prompt": "What are these? (tights)",
+      "context": "tights",
+      "answer": "They're tights.",
+      "alt_answers": [],
+      "grammar": "Plural noun: tights"
+    },
+    {
+      "id": 1594,
+      "level": 1,
+      "lesson": 6,
+      "prompt": "How many pictures are there on these walls?",
+      "context": "how many?",
+      "answer": "There are two pictures on these walls.",
+      "alt_answers": [],
+      "grammar": "How many + plural"
+    },
+    {
+      "id": 1595,
+      "level": 1,
+      "lesson": 6,
+      "prompt": "How many clocks are there in this room?",
+      "context": "how many?",
+      "answer": "There's one clock in this room.",
+      "alt_answers": [],
+      "grammar": "There's one"
+    },
+    {
+      "id": 1596,
+      "level": 1,
+      "lesson": 6,
+      "prompt": "How many chairs are there in this room?",
+      "context": "how many?",
+      "answer": "There are twelve chairs in this room.",
+      "alt_answers": [],
+      "grammar": "How many chairs"
+    },
+    {
+      "id": 1597,
+      "level": 1,
+      "lesson": 6,
+      "prompt": "How many teachers are there in this room?",
+      "context": "how many?",
+      "answer": "There's one teacher in this room.",
+      "alt_answers": [],
+      "grammar": "There's one"
+    },
+    {
+      "id": 1598,
+      "level": 1,
+      "lesson": 6,
+      "prompt": "Am I going to the window?",
+      "context": "go | going | to",
+      "answer": "Yes, you're going to the window.",
+      "alt_answers": [],
+      "grammar": "going to"
+    },
+    {
+      "id": 1599,
+      "level": 1,
+      "lesson": 6,
+      "prompt": "Am I going to the door?",
+      "context": "going to",
+      "answer": "Yes, you're going to the door.",
+      "alt_answers": [
+        "No, you aren't going to the door; you're going to the table."
+      ],
+      "grammar": "going to"
+    },
+    {
+      "id": 1600,
+      "level": 1,
+      "lesson": 6,
+      "prompt": "What am I doing? (going to the wall)",
+      "context": "going to",
+      "answer": "You're going to the wall.",
+      "alt_answers": [],
+      "grammar": "going to the wall"
+    },
+    {
+      "id": 1601,
+      "level": 1,
+      "lesson": 6,
+      "prompt": "Where am I going?",
+      "context": "going to",
+      "answer": "You're going to the wall.",
+      "alt_answers": [],
+      "grammar": "Where + going?"
+    },
+    {
+      "id": 1602,
+      "level": 1,
+      "lesson": 6,
+      "prompt": "Is Greece in Asia?",
+      "context": "Europe | Asia",
+      "answer": "No, Greece isn't in Asia; it's in Europe.",
+      "alt_answers": [],
+      "grammar": "Continents"
+    },
+    {
+      "id": 1603,
+      "level": 1,
+      "lesson": 6,
+      "prompt": "Is India in Europe?",
+      "context": "Europe | Asia | India",
+      "answer": "No, India isn't in Europe; it's in Asia.",
+      "alt_answers": [],
+      "grammar": "Continents"
+    },
+    {
+      "id": 1604,
+      "level": 1,
+      "lesson": 6,
+      "prompt": "Are France and Italy in Asia?",
+      "context": "Europe | Asia | Italy | France",
+      "answer": "No, France and Italy aren't in Asia; they're in Europe.",
+      "alt_answers": [],
+      "grammar": "Continents plural"
+    },
+    {
+      "id": 1605,
+      "level": 1,
+      "lesson": 6,
+      "prompt": "Which is the first letter of the alphabet?",
+      "context": "first",
+      "answer": "A's the first letter of the alphabet.",
+      "alt_answers": [],
+      "grammar": "Ordinal: first"
+    },
+    {
+      "id": 1606,
+      "level": 1,
+      "lesson": 6,
+      "prompt": "Which is the third letter of the alphabet?",
+      "context": "third",
+      "answer": "C's the third letter of the alphabet.",
+      "alt_answers": [],
+      "grammar": "Ordinal: third"
+    },
+    {
+      "id": 1607,
+      "level": 1,
+      "lesson": 6,
+      "prompt": "Which is the fifth letter of the alphabet?",
+      "context": "fifth",
+      "answer": "E's the fifth letter of the alphabet.",
+      "alt_answers": [],
+      "grammar": "Ordinal: fifth"
+    },
+    {
+      "id": 1608,
+      "level": 1,
+      "lesson": 6,
+      "prompt": "Which is the twelfth letter of the alphabet?",
+      "context": "twelfth",
+      "answer": "L's the twelfth letter of the alphabet.",
+      "alt_answers": [],
+      "grammar": "Ordinal: twelfth"
+    },
+    {
+      "id": 1609,
+      "level": 1,
+      "lesson": 6,
+      "prompt": "Which is the thirteenth letter?",
+      "context": "thirteenth",
+      "answer": "M's the thirteenth letter.",
+      "alt_answers": [],
+      "grammar": "Ordinal: thirteenth"
+    },
+    {
+      "id": 1610,
+      "level": 1,
+      "lesson": 6,
+      "prompt": "Which is the twentieth letter?",
+      "context": "twentieth",
+      "answer": "T's the twentieth letter.",
+      "alt_answers": [],
+      "grammar": "Ordinal: twentieth"
+    },
+    {
+      "id": 1611,
+      "level": 1,
+      "lesson": 6,
+      "prompt": "Which is the twenty-first letter?",
+      "context": "twenty-first",
+      "answer": "U's the twenty-first letter.",
+      "alt_answers": [],
+      "grammar": "Ordinal: twenty-first"
+    },
+    {
+      "id": 1612,
+      "level": 1,
+      "lesson": 6,
+      "prompt": "Which is the twenty-third letter?",
+      "context": "twenty-third",
+      "answer": "W's the twenty-third letter.",
+      "alt_answers": [],
+      "grammar": "Ordinal: twenty-third"
+    },
+    {
+      "id": 1613,
+      "level": 1,
+      "lesson": 6,
+      "prompt": "Which is the twenty-fifth letter?",
+      "context": "twenty-fifth",
+      "answer": "Y's the twenty-fifth letter.",
+      "alt_answers": [],
+      "grammar": "Ordinal: twenty-fifth"
+    },
+    {
+      "id": 1614,
+      "level": 1,
+      "lesson": 6,
+      "prompt": "Which is the last letter of the alphabet?",
+      "context": "last",
+      "answer": "Z's the last letter of the alphabet.",
+      "alt_answers": [],
+      "grammar": "last letter"
+    },
+    {
+      "id": 1615,
+      "level": 1,
+      "lesson": 6,
+      "prompt": "Are you French or German?",
+      "context": "French | German",
+      "answer": "No, I'm not French or German; I'm Brazilian.",
+      "alt_answers": [],
+      "grammar": "Nationalities"
+    },
+    {
+      "id": 1616,
+      "level": 1,
+      "lesson": 6,
+      "prompt": "Am I Italian or French?",
+      "context": "Italian | French | English",
+      "answer": "No, you aren't Italian or French; you're English.",
+      "alt_answers": [],
+      "grammar": "Nationalities"
+    },
+    {
+      "id": 1617,
+      "level": 1,
+      "lesson": 6,
+      "prompt": "Are the students English?",
+      "context": "English",
+      "answer": "No, the students aren't English; they're Brazilian.",
+      "alt_answers": [],
+      "grammar": "Nationalities"
+    },
+    {
+      "id": 1618,
+      "level": 1,
+      "lesson": 7,
+      "prompt": "Is this my book?",
+      "context": "my | your",
+      "answer": "Yes, it's your book.",
+      "alt_answers": [],
+      "grammar": "Possessive: my / your"
+    },
+    {
+      "id": 1619,
+      "level": 1,
+      "lesson": 7,
+      "prompt": "Is that your book?",
+      "context": "my | your",
+      "answer": "Yes, it's my book.",
+      "alt_answers": [],
+      "grammar": "Possessive: your / my"
+    },
+    {
+      "id": 1620,
+      "level": 1,
+      "lesson": 7,
+      "prompt": "Is this your book?",
+      "context": "my | your",
+      "answer": "No, it isn't my book; it's your book.",
+      "alt_answers": [],
+      "grammar": "Possessive contrast"
+    },
+    {
+      "id": 1621,
+      "level": 1,
+      "lesson": 7,
+      "prompt": "Is that my dress?",
+      "context": "my | your",
+      "answer": "No, it isn't your dress; it's my dress.",
+      "alt_answers": [],
+      "grammar": "Possessive contrast"
+    },
+    {
+      "id": 1622,
+      "level": 1,
+      "lesson": 7,
+      "prompt": "Are these his shoes?",
+      "context": "his | her",
+      "answer": "Yes, they're his shoes.",
+      "alt_answers": [],
+      "grammar": "Possessive: his"
+    },
+    {
+      "id": 1623,
+      "level": 1,
+      "lesson": 7,
+      "prompt": "Are these her shoes?",
+      "context": "his | her",
+      "answer": "Yes, they're her shoes.",
+      "alt_answers": [],
+      "grammar": "Possessive: her"
+    },
+    {
+      "id": 1624,
+      "level": 1,
+      "lesson": 7,
+      "prompt": "Is this her umbrella?",
+      "context": "his | her | umbrella",
+      "answer": "No, it isn't her umbrella; it's his umbrella.",
+      "alt_answers": [],
+      "grammar": "his vs her"
+    },
+    {
+      "id": 1625,
+      "level": 1,
+      "lesson": 7,
+      "prompt": "Is his umbrella open?",
+      "context": "umbrella | open | closed",
+      "answer": "No, his umbrella isn't open; it's closed.",
+      "alt_answers": [],
+      "grammar": "open vs closed"
+    },
+    {
+      "id": 1626,
+      "level": 1,
+      "lesson": 7,
+      "prompt": "Is this his bag?",
+      "context": "his | her",
+      "answer": "No, it isn't his bag; it's her bag.",
+      "alt_answers": [],
+      "grammar": "his vs her"
+    },
+    {
+      "id": 1627,
+      "level": 1,
+      "lesson": 7,
+      "prompt": "Is this her suit?",
+      "context": "his | her",
+      "answer": "No, it isn't her suit; it's his suit.",
+      "alt_answers": [],
+      "grammar": "his vs her"
+    },
+    {
+      "id": 1628,
+      "level": 1,
+      "lesson": 7,
+      "prompt": "Are these our shoes?",
+      "context": "our | their",
+      "answer": "Yes, they're our shoes.",
+      "alt_answers": [
+        "No, they aren't our shoes; they're their shoes."
+      ],
+      "grammar": "our vs their"
+    },
+    {
+      "id": 1629,
+      "level": 1,
+      "lesson": 7,
+      "prompt": "Am I your teacher?",
+      "context": "our | your",
+      "answer": "Yes, you're our teacher.",
+      "alt_answers": [],
+      "grammar": "your -> our"
+    },
+    {
+      "id": 1630,
+      "level": 1,
+      "lesson": 7,
+      "prompt": "Is that their house?",
+      "context": "their",
+      "answer": "Yes, that's their house.",
+      "alt_answers": [],
+      "grammar": "their house"
+    },
+    {
+      "id": 1631,
+      "level": 1,
+      "lesson": 7,
+      "prompt": "What colour are their shoes?",
+      "context": "their",
+      "answer": "Their shoes are black.",
+      "alt_answers": [],
+      "grammar": "their shoes"
+    },
+    {
+      "id": 1632,
+      "level": 1,
+      "lesson": 7,
+      "prompt": "Are these their books?",
+      "context": "our | their",
+      "answer": "No, these aren't their books; they're our books.",
+      "alt_answers": [],
+      "grammar": "their vs our"
+    },
+    {
+      "id": 1633,
+      "level": 1,
+      "lesson": 7,
+      "prompt": "Where are our books?",
+      "context": "our",
+      "answer": "Our books are on the table.",
+      "alt_answers": [
+        "Our books are on the tables."
+      ],
+      "grammar": "our books"
+    },
+    {
+      "id": 1634,
+      "level": 1,
+      "lesson": 7,
+      "prompt": "How many people are there in this town?",
+      "context": "person | people",
+      "answer": "There are many people in this town.",
+      "alt_answers": [],
+      "grammar": "people in this town"
+    },
+    {
+      "id": 1635,
+      "level": 1,
+      "lesson": 7,
+      "prompt": "What am I doing? (coming from door)",
+      "context": "come | coming",
+      "answer": "You're coming from the door.",
+      "alt_answers": [],
+      "grammar": "coming from"
+    },
+    {
+      "id": 1636,
+      "level": 1,
+      "lesson": 7,
+      "prompt": "Am I coming from the window?",
+      "context": "come | coming",
+      "answer": "No, you aren't coming from the window; you're coming from the door.",
+      "alt_answers": [],
+      "grammar": "coming from"
+    },
+    {
+      "id": 1637,
+      "level": 1,
+      "lesson": 7,
+      "prompt": "Am I going to the window?",
+      "context": "go | come",
+      "answer": "No, you aren't going to the window; you're coming from the window.",
+      "alt_answers": [],
+      "grammar": "going to vs coming from"
+    },
+    {
+      "id": 1638,
+      "level": 1,
+      "lesson": 7,
+      "prompt": "Am I touching the wall?",
+      "context": "touch | touching",
+      "answer": "Yes, you're touching the wall.",
+      "alt_answers": [],
+      "grammar": "touching"
+    },
+    {
+      "id": 1639,
+      "level": 1,
+      "lesson": 7,
+      "prompt": "What am I doing now? (touching picture)",
+      "context": "touch | touching",
+      "answer": "You're touching the picture now.",
+      "alt_answers": [],
+      "grammar": "touching"
+    },
+    {
+      "id": 1640,
+      "level": 1,
+      "lesson": 7,
+      "prompt": "Am I touching the window?",
+      "context": "touching",
+      "answer": "No, you aren't touching the window.",
+      "alt_answers": [],
+      "grammar": "negative touching"
+    },
+    {
+      "id": 1641,
+      "level": 1,
+      "lesson": 7,
+      "prompt": "Am I touching it now?",
+      "context": "touching",
+      "answer": "Yes, you're touching it now.",
+      "alt_answers": [],
+      "grammar": "Pronoun 'it'"
+    },
+    {
+      "id": 1642,
+      "level": 1,
+      "lesson": 7,
+      "prompt": "Is your chair touching the wall?",
+      "context": "touching",
+      "answer": "No, my chair isn't touching the wall.",
+      "alt_answers": [
+        "Yes, my chair's touching the wall."
+      ],
+      "grammar": "touching"
+    },
+    {
+      "id": 1643,
+      "level": 1,
+      "lesson": 7,
+      "prompt": "How many words are there in this sentence? ('Verbs are words we use for actions')",
+      "context": "sentence | word | verb | use | for | action",
+      "answer": "There are seven words in that sentence.",
+      "alt_answers": [],
+      "grammar": "Counting words"
+    },
+    {
+      "id": 1644,
+      "level": 1,
+      "lesson": 7,
+      "prompt": "Which is the first word of the sentence?",
+      "context": "word | sentence",
+      "answer": "'Verbs' is the first word of the sentence.",
+      "alt_answers": [
+        "Verbs is the first word of the sentence."
+      ],
+      "grammar": "Ordinal position in sentence"
+    },
+    {
+      "id": 1645,
+      "level": 1,
+      "lesson": 7,
+      "prompt": "Which is the third word of the sentence?",
+      "context": "word | sentence",
+      "answer": "'Words' is the third word of the sentence.",
+      "alt_answers": [],
+      "grammar": "Ordinal position"
+    },
+    {
+      "id": 1646,
+      "level": 1,
+      "lesson": 7,
+      "prompt": "Which is the fifth word?",
+      "context": "word",
+      "answer": "'Use' is the fifth word.",
+      "alt_answers": [],
+      "grammar": "Ordinal position"
+    },
+    {
+      "id": 1647,
+      "level": 1,
+      "lesson": 7,
+      "prompt": "Which is the sixth word?",
+      "context": "word",
+      "answer": "'For' is the sixth word.",
+      "alt_answers": [],
+      "grammar": "Ordinal position"
+    },
+    {
+      "id": 1648,
+      "level": 1,
+      "lesson": 7,
+      "prompt": "And which is the last word of the sentence?",
+      "context": "word | last",
+      "answer": "'Actions' is the last word of the sentence.",
+      "alt_answers": [],
+      "grammar": "last word"
+    },
+    {
+      "id": 1649,
+      "level": 1,
+      "lesson": 7,
+      "prompt": "What's this? (? . , : ; !)",
+      "context": "question mark | full stop | comma | colon | semi-colon | exclamation mark",
+      "answer": "It's a question mark.",
+      "alt_answers": [
+        "It's a full stop.",
+        "It's a comma.",
+        "It's a colon.",
+        "It's a semi-colon.",
+        "It's an exclamation mark."
+      ],
+      "grammar": "Punctuation marks"
+    },
+    {
+      "id": 1650,
+      "level": 1,
+      "lesson": 8,
+      "prompt": "Are all the books in this room English books?",
+      "context": "all",
+      "answer": "Yes, all the books in this room are English books.",
+      "alt_answers": [],
+      "grammar": "all the books"
+    },
+    {
+      "id": 1651,
+      "level": 1,
+      "lesson": 8,
+      "prompt": "Are all the students sitting?",
+      "context": "all",
+      "answer": "Yes, all the students are sitting.",
+      "alt_answers": [],
+      "grammar": "all the students"
+    },
+    {
+      "id": 1652,
+      "level": 1,
+      "lesson": 8,
+      "prompt": "What's this? (a bag vs an umbrella)",
+      "context": "a | an | the",
+      "answer": "It's a bag.",
+      "alt_answers": [
+        "It's an umbrella."
+      ],
+      "grammar": "Article a vs an"
+    },
+    {
+      "id": 1653,
+      "level": 1,
+      "lesson": 8,
+      "prompt": "What colour's the bag?",
+      "context": "the /ðə/",
+      "answer": "The bag's black.",
+      "alt_answers": [],
+      "grammar": "the before consonant"
+    },
+    {
+      "id": 1654,
+      "level": 1,
+      "lesson": 8,
+      "prompt": "What colour's the umbrella?",
+      "context": "the /ðiː/",
+      "answer": "The umbrella's blue.",
+      "alt_answers": [],
+      "grammar": "the before vowel"
+    },
+    {
+      "id": 1655,
+      "level": 1,
+      "lesson": 8,
+      "prompt": "What's this? (body)",
+      "context": "body",
+      "answer": "It's your body.",
+      "alt_answers": [],
+      "grammar": "body"
+    },
+    {
+      "id": 1656,
+      "level": 1,
+      "lesson": 8,
+      "prompt": "Is this her body?",
+      "context": "body",
+      "answer": "No, it isn't her body; it's your body.",
+      "alt_answers": [],
+      "grammar": "her vs your"
+    },
+    {
+      "id": 1657,
+      "level": 1,
+      "lesson": 8,
+      "prompt": "What part of the body is this? (foot)",
+      "context": "part | foot | feet",
+      "answer": "That part of the body is a foot.",
+      "alt_answers": [],
+      "grammar": "foot"
+    },
+    {
+      "id": 1658,
+      "level": 1,
+      "lesson": 8,
+      "prompt": "Is it right that 8 + 2 = 10?",
+      "context": "right | wrong",
+      "answer": "Yes, it's right that 8 + 2 = 10.",
+      "alt_answers": [],
+      "grammar": "right"
+    },
+    {
+      "id": 1659,
+      "level": 1,
+      "lesson": 8,
+      "prompt": "Is it right that 6 - 2 = 5?",
+      "context": "right | wrong",
+      "answer": "No, it isn't right that 6 - 2 = 5; it's wrong. 6 - 2 = 4.",
+      "alt_answers": [],
+      "grammar": "right vs wrong"
+    },
+    {
+      "id": 1660,
+      "level": 1,
+      "lesson": 8,
+      "prompt": "Is it wrong that the walls are high?",
+      "context": "right | wrong",
+      "answer": "No, it isn't wrong that the walls are high; it's right.",
+      "alt_answers": [],
+      "grammar": "right vs wrong"
+    },
+    {
+      "id": 1661,
+      "level": 1,
+      "lesson": 8,
+      "prompt": "Is it right that you're Mr Brown?",
+      "context": "right | wrong",
+      "answer": "No, it isn't right that I'm Mr Brown; it's wrong. I'm a student.",
+      "alt_answers": [],
+      "grammar": "right vs wrong"
+    },
+    {
+      "id": 1662,
+      "level": 1,
+      "lesson": 8,
+      "prompt": "Which is right to say: 'people are' or 'people is'?",
+      "context": "right | people",
+      "answer": "It's right to say 'people are'.",
+      "alt_answers": [],
+      "grammar": "people is always plural"
+    },
+    {
+      "id": 1663,
+      "level": 1,
+      "lesson": 8,
+      "prompt": "Is this an answer? (question)",
+      "context": "question | answer",
+      "answer": "No, it isn't an answer; it's a question.",
+      "alt_answers": [],
+      "grammar": "question vs answer"
+    },
+    {
+      "id": 1664,
+      "level": 1,
+      "lesson": 8,
+      "prompt": "What's my name?",
+      "context": "name",
+      "answer": "Your name's John.",
+      "alt_answers": [],
+      "grammar": "What's my name?"
+    },
+    {
+      "id": 1665,
+      "level": 1,
+      "lesson": 8,
+      "prompt": "What's your name?",
+      "context": "name",
+      "answer": "My name's Maria.",
+      "alt_answers": [],
+      "grammar": "What's your name?"
+    },
+    {
+      "id": 1666,
+      "level": 1,
+      "lesson": 8,
+      "prompt": "What's his name?",
+      "context": "name",
+      "answer": "His name's Mr Brown.",
+      "alt_answers": [],
+      "grammar": "His name's"
+    },
+    {
+      "id": 1667,
+      "level": 1,
+      "lesson": 8,
+      "prompt": "What's her name?",
+      "context": "name",
+      "answer": "Her name's Mrs Brown.",
+      "alt_answers": [],
+      "grammar": "Her name's"
+    },
+    {
+      "id": 1668,
+      "level": 1,
+      "lesson": 8,
+      "prompt": "What's the name of this school?",
+      "context": "name | school",
+      "answer": "The name of this school is English School.",
+      "alt_answers": [],
+      "grammar": "name of this school"
+    },
+    {
+      "id": 1669,
+      "level": 1,
+      "lesson": 8,
+      "prompt": "Am I going to the door? (staying)",
+      "context": "stay | staying",
+      "answer": "No, you aren't going to the door; you're staying behind the table.",
+      "alt_answers": [],
+      "grammar": "staying behind"
+    },
+    {
+      "id": 1670,
+      "level": 1,
+      "lesson": 8,
+      "prompt": "Are you going to the window?",
+      "context": "staying",
+      "answer": "No, I'm not going to the window; I'm staying on my chair.",
+      "alt_answers": [],
+      "grammar": "staying on my chair"
+    },
+    {
+      "id": 1671,
+      "level": 1,
+      "lesson": 8,
+      "prompt": "Am I staying behind the table?",
+      "context": "staying",
+      "answer": "No, you aren't staying behind the table; you're going to the window.",
+      "alt_answers": [],
+      "grammar": "staying vs going"
+    },
+    {
+      "id": 1672,
+      "level": 1,
+      "lesson": 9,
+      "prompt": "Put your hand on your head, please. What are you doing?",
+      "context": "Imperative | put!",
+      "answer": "I'm putting my hand on my head.",
+      "alt_answers": [],
+      "grammar": "Imperative + Present Continuous"
+    },
+    {
+      "id": 1673,
+      "level": 1,
+      "lesson": 9,
+      "prompt": "Touch your nose, please. What's he or she doing?",
+      "context": "Imperative | touch!",
+      "answer": "I'm touching my nose.",
+      "alt_answers": [
+        "He's touching his nose.",
+        "She's touching her nose."
+      ],
+      "grammar": "Imperative"
+    },
+    {
+      "id": 1674,
+      "level": 1,
+      "lesson": 9,
+      "prompt": "Put your hand on your arm, please. What's he or she doing?",
+      "context": "Imperative",
+      "answer": "He's putting his hand on his arm.",
+      "alt_answers": [
+        "She's putting her hand on her arm."
+      ],
+      "grammar": "3rd person possessive + action"
+    },
+    {
+      "id": 1675,
+      "level": 1,
+      "lesson": 9,
+      "prompt": "Close your hand, please. What are you doing?",
+      "context": "Imperative | close!",
+      "answer": "I'm closing my hand.",
+      "alt_answers": [],
+      "grammar": "closing my hand"
+    },
+    {
+      "id": 1676,
+      "level": 1,
+      "lesson": 9,
+      "prompt": "Touch your chin, please. What's he or she doing?",
+      "context": "Imperative",
+      "answer": "He's touching his chin.",
+      "alt_answers": [
+        "She's touching her chin."
+      ],
+      "grammar": "touching his/her chin"
+    },
+    {
+      "id": 1677,
+      "level": 1,
+      "lesson": 9,
+      "prompt": "Open your mouth, please. Close your mouth, please. What's he or she doing?",
+      "context": "Imperative | open! | close!",
+      "answer": "He's opening and closing his mouth.",
+      "alt_answers": [
+        "She's opening and closing her mouth."
+      ],
+      "grammar": "opening and closing"
+    },
+    {
+      "id": 1678,
+      "level": 1,
+      "lesson": 9,
+      "prompt": "What am I doing? (translating)",
+      "context": "translate | into",
+      "answer": "You're translating a sentence from English into Portuguese.",
+      "alt_answers": [],
+      "grammar": "translate from ... into ..."
+    },
+    {
+      "id": 1679,
+      "level": 1,
+      "lesson": 9,
+      "prompt": "Who are you?",
+      "context": "who",
+      "answer": "I'm Mr Rossi.",
+      "alt_answers": [
+        "I'm a student."
+      ],
+      "grammar": "Who are you?"
+    },
+    {
+      "id": 1680,
+      "level": 1,
+      "lesson": 9,
+      "prompt": "Who's he?",
+      "context": "who",
+      "answer": "He's Jack Brown.",
+      "alt_answers": [],
+      "grammar": "Who's he?"
+    },
+    {
+      "id": 1681,
+      "level": 1,
+      "lesson": 9,
+      "prompt": "Who's she?",
+      "context": "who",
+      "answer": "She's Anna Brown.",
+      "alt_answers": [],
+      "grammar": "Who's she?"
+    },
+    {
+      "id": 1682,
+      "level": 1,
+      "lesson": 9,
+      "prompt": "Who are they?",
+      "context": "who",
+      "answer": "They're Mr and Mrs Brown.",
+      "alt_answers": [],
+      "grammar": "Who are they?"
+    },
+    {
+      "id": 1683,
+      "level": 1,
+      "lesson": 9,
+      "prompt": "What's the name of this thing?",
+      "context": "thing",
+      "answer": "The name of that thing is a shirt.",
+      "alt_answers": [
+        "The name of that thing is a jacket."
+      ],
+      "grammar": "name of that thing"
+    },
+    {
+      "id": 1684,
+      "level": 1,
+      "lesson": 9,
+      "prompt": "Is Mr Brown tall?",
+      "context": "tall | short",
+      "answer": "Yes, Mr Brown's tall.",
+      "alt_answers": [],
+      "grammar": "tall for people"
+    },
+    {
+      "id": 1685,
+      "level": 1,
+      "lesson": 9,
+      "prompt": "Is Anna Brown short?",
+      "context": "tall | short",
+      "answer": "Yes, Anna Brown's short.",
+      "alt_answers": [],
+      "grammar": "short for people"
+    },
+    {
+      "id": 1686,
+      "level": 1,
+      "lesson": 9,
+      "prompt": "Is Mr Brown short?",
+      "context": "tall | short",
+      "answer": "No, Mr Brown isn't short; he's tall.",
+      "alt_answers": [],
+      "grammar": "short vs tall"
+    },
+    {
+      "id": 1687,
+      "level": 1,
+      "lesson": 9,
+      "prompt": "Is Anna Brown tall?",
+      "context": "tall | short",
+      "answer": "No, Anna Brown isn't tall; she's short.",
+      "alt_answers": [],
+      "grammar": "tall vs short"
+    },
+    {
+      "id": 1688,
+      "level": 1,
+      "lesson": 9,
+      "prompt": "Are the people of Scandinavia short?",
+      "context": "tall | short | Scandinavia",
+      "answer": "No, the people of Scandinavia aren't short; they're tall.",
+      "alt_answers": [],
+      "grammar": "Scandinavia"
+    },
+    {
+      "id": 1689,
+      "level": 1,
+      "lesson": 9,
+      "prompt": "What's the difference between 'tall' and 'short' and 'high' and 'low'?",
+      "context": "difference | whereas",
+      "answer": "The difference between 'tall' and 'short' and 'high' and 'low' is that we use 'tall' and 'short' for people, whereas we use 'high' and 'low' for things.",
+      "alt_answers": [],
+      "grammar": "tall/short vs high/low"
+    },
+    {
+      "id": 1690,
+      "level": 1,
+      "lesson": 9,
+      "prompt": "Give me the book, please. What are you doing?",
+      "context": "give",
+      "answer": "I'm giving you the book.",
+      "alt_answers": [],
+      "grammar": "giving you"
+    },
+    {
+      "id": 1691,
+      "level": 1,
+      "lesson": 10,
+      "prompt": "Is this a classroom?",
+      "context": "class | classroom",
+      "answer": "Yes, it's a classroom.",
+      "alt_answers": [],
+      "grammar": "classroom"
+    },
+    {
+      "id": 1692,
+      "level": 1,
+      "lesson": 10,
+      "prompt": "Are you a class?",
+      "context": "class | classroom",
+      "answer": "Yes, we're a class.",
+      "alt_answers": [],
+      "grammar": "class"
+    },
+    {
+      "id": 1693,
+      "level": 1,
+      "lesson": 10,
+      "prompt": "How many chairs are there in this classroom?",
+      "context": "classroom",
+      "answer": "There are twelve chairs in this classroom.",
+      "alt_answers": [],
+      "grammar": "How many"
+    },
+    {
+      "id": 1694,
+      "level": 1,
+      "lesson": 10,
+      "prompt": "How many students are there in this class?",
+      "context": "class",
+      "answer": "There are ten students in this class.",
+      "alt_answers": [],
+      "grammar": "How many"
+    },
+    {
+      "id": 1695,
+      "level": 1,
+      "lesson": 10,
+      "prompt": "What am I doing? (asking a question)",
+      "context": "ask | answer",
+      "answer": "You're asking him a question.",
+      "alt_answers": [
+        "You're asking her a question."
+      ],
+      "grammar": "ask a question"
+    },
+    {
+      "id": 1696,
+      "level": 1,
+      "lesson": 10,
+      "prompt": "Am I asking him or her a question?",
+      "context": "ask",
+      "answer": "Yes, you're asking him a question.",
+      "alt_answers": [
+        "Yes, you're asking her a question."
+      ],
+      "grammar": "asking"
+    },
+    {
+      "id": 1697,
+      "level": 1,
+      "lesson": 10,
+      "prompt": "What's he or she doing? (answering)",
+      "context": "answer",
+      "answer": "He's answering your question.",
+      "alt_answers": [
+        "She's answering your question."
+      ],
+      "grammar": "answering a question"
+    },
+    {
+      "id": 1698,
+      "level": 1,
+      "lesson": 10,
+      "prompt": "Is he or she answering my question?",
+      "context": "answer",
+      "answer": "Yes, he's answering your question.",
+      "alt_answers": [
+        "Yes, she's answering your question."
+      ],
+      "grammar": "answering"
+    },
+    {
+      "id": 1699,
+      "level": 1,
+      "lesson": 10,
+      "prompt": "Give me a sentence with the word 'have', please.",
+      "context": "To have",
+      "answer": "I have two ears.",
+      "alt_answers": [
+        "They have a large house."
+      ],
+      "grammar": "to have (I/they)"
+    },
+    {
+      "id": 1700,
+      "level": 1,
+      "lesson": 10,
+      "prompt": "Give me a sentence with the word 'has', please.",
+      "context": "To have",
+      "answer": "She has black hair.",
+      "alt_answers": [
+        "The classroom has four walls."
+      ],
+      "grammar": "has (3rd person)"
+    },
+    {
+      "id": 1701,
+      "level": 1,
+      "lesson": 10,
+      "prompt": "What's the contraction of 'I have', 'you have' etc.?",
+      "context": "To have",
+      "answer": "The contraction of 'I have', 'you have' etc. is 'I've', 'you've' etc.",
+      "alt_answers": [],
+      "grammar": "Contractions of to have"
+    },
+    {
+      "id": 1702,
+      "level": 1,
+      "lesson": 10,
+      "prompt": "Have I got two eyes?",
+      "context": "got | generally",
+      "answer": "Yes, you've got two eyes.",
+      "alt_answers": [],
+      "grammar": "have got"
+    },
+    {
+      "id": 1703,
+      "level": 1,
+      "lesson": 10,
+      "prompt": "Has he got two legs?",
+      "context": "got",
+      "answer": "Yes, he's got two legs.",
+      "alt_answers": [],
+      "grammar": "has got"
+    },
+    {
+      "id": 1704,
+      "level": 1,
+      "lesson": 10,
+      "prompt": "Has she got two hands?",
+      "context": "got",
+      "answer": "Yes, she's got two hands.",
+      "alt_answers": [],
+      "grammar": "has got"
+    },
+    {
+      "id": 1705,
+      "level": 1,
+      "lesson": 10,
+      "prompt": "Have we got two heads?",
+      "context": "got",
+      "answer": "Yes, we've got two heads.",
+      "alt_answers": [],
+      "grammar": "we've got"
+    },
+    {
+      "id": 1706,
+      "level": 1,
+      "lesson": 10,
+      "prompt": "Have they got four arms?",
+      "context": "got",
+      "answer": "Yes, they've got four arms.",
+      "alt_answers": [],
+      "grammar": "they've got"
+    },
+    {
+      "id": 1707,
+      "level": 1,
+      "lesson": 10,
+      "prompt": "What's the difference between 'any' and 'some'?",
+      "context": "any | some",
+      "answer": "The difference between 'any' and 'some' is that we use 'any' in questions and negative sentences, whereas we use 'some' in positive sentences.",
+      "alt_answers": [],
+      "grammar": "any vs some"
+    },
+    {
+      "id": 1708,
+      "level": 1,
+      "lesson": 10,
+      "prompt": "Are there any books on this table?",
+      "context": "any",
+      "answer": "Yes, there are some books on that table.",
+      "alt_answers": [
+        "Yes, there are some books on this table."
+      ],
+      "grammar": "any in question, some in positive"
+    },
+    {
+      "id": 1709,
+      "level": 1,
+      "lesson": 10,
+      "prompt": "Have you got any shoes on your feet?",
+      "context": "any",
+      "answer": "Yes, I've got some shoes on my feet.",
+      "alt_answers": [],
+      "grammar": "have got any/some"
+    },
+    {
+      "id": 1710,
+      "level": 1,
+      "lesson": 10,
+      "prompt": "How many books are there on the table?",
+      "context": "how many?",
+      "answer": "There are two books on the table.",
+      "alt_answers": [],
+      "grammar": "Specific count"
+    },
+    {
+      "id": 1711,
+      "level": 1,
+      "lesson": 10,
+      "prompt": "How many pictures are there on that chair?",
+      "context": "none",
+      "answer": "There are none.",
+      "alt_answers": [],
+      "grammar": "There are none"
+    },
+    {
+      "id": 1712,
+      "level": 1,
+      "lesson": 10,
+      "prompt": "How many students are there sitting on the floor?",
+      "context": "none",
+      "answer": "There are none.",
+      "alt_answers": [],
+      "grammar": "There are none"
+    },
+    {
+      "id": 1713,
+      "level": 1,
+      "lesson": 11,
+      "prompt": "Are you speaking English?",
+      "context": "Present continuous",
+      "answer": "Yes, I'm speaking English.",
+      "alt_answers": [],
+      "grammar": "Action happening now"
+    },
+    {
+      "id": 1714,
+      "level": 1,
+      "lesson": 11,
+      "prompt": "Is he or she sitting on a chair?",
+      "context": "Present continuous",
+      "answer": "Yes, he's sitting on a chair.",
+      "alt_answers": [
+        "Yes, she's sitting on a chair."
+      ],
+      "grammar": "Sitting"
+    },
+    {
+      "id": 1715,
+      "level": 1,
+      "lesson": 11,
+      "prompt": "Am I writing in the book? (reading)",
+      "context": "Present continuous (negative)",
+      "answer": "No, you aren't writing in the book; you're reading the book.",
+      "alt_answers": [],
+      "grammar": "Negative present continuous"
+    },
+    {
+      "id": 1716,
+      "level": 1,
+      "lesson": 11,
+      "prompt": "Are you speaking German?",
+      "context": "Present continuous (negative)",
+      "answer": "No, I'm not speaking German; I'm speaking English.",
+      "alt_answers": [],
+      "grammar": "Negative present continuous"
+    },
+    {
+      "id": 1717,
+      "level": 1,
+      "lesson": 11,
+      "prompt": "Is he standing on the floor?",
+      "context": "Present continuous (negative)",
+      "answer": "No, he isn't standing on the floor; he's sitting on the chair.",
+      "alt_answers": [],
+      "grammar": "Negative present continuous"
+    },
+    {
+      "id": 1718,
+      "level": 1,
+      "lesson": 11,
+      "prompt": "Is she speaking French?",
+      "context": "Present continuous (negative)",
+      "answer": "No, she isn't speaking French; she's speaking English.",
+      "alt_answers": [],
+      "grammar": "Negative present continuous"
+    },
+    {
+      "id": 1719,
+      "level": 1,
+      "lesson": 11,
+      "prompt": "Are we going home?",
+      "context": "Present continuous (negative)",
+      "answer": "No, we aren't going home; we're staying in the room.",
+      "alt_answers": [],
+      "grammar": "we aren't going"
+    },
+    {
+      "id": 1720,
+      "level": 1,
+      "lesson": 11,
+      "prompt": "What's the difference between the present continuous and the present simple?",
+      "context": "Present continuous | Present simple",
+      "answer": "The difference between the present continuous and the present simple is that we use the present continuous for an action we are doing now, whereas we use the present simple for an action we do generally.",
+      "alt_answers": [],
+      "grammar": "Present Continuous vs Present Simple"
+    },
+    {
+      "id": 1721,
+      "level": 1,
+      "lesson": 11,
+      "prompt": "Are you reading that book?",
+      "context": "Present continuous vs simple",
+      "answer": "No, I'm not reading this book.",
+      "alt_answers": [],
+      "grammar": "Action now"
+    },
+    {
+      "id": 1722,
+      "level": 1,
+      "lesson": 11,
+      "prompt": "Do you read that book?",
+      "context": "Present simple",
+      "answer": "Yes, I read this book.",
+      "alt_answers": [],
+      "grammar": "Action generally"
+    },
+    {
+      "id": 1723,
+      "level": 1,
+      "lesson": 11,
+      "prompt": "Am I going to the door?",
+      "context": "Present continuous",
+      "answer": "No, you aren't going to the door; you're staying behind the table.",
+      "alt_answers": [],
+      "grammar": "Action now"
+    },
+    {
+      "id": 1724,
+      "level": 1,
+      "lesson": 11,
+      "prompt": "Is he going home?",
+      "context": "Present continuous",
+      "answer": "No, he isn't going home; he's staying in the room.",
+      "alt_answers": [],
+      "grammar": "Action now"
+    },
+    {
+      "id": 1725,
+      "level": 1,
+      "lesson": 11,
+      "prompt": "Does he go home after the lesson?",
+      "context": "Present simple",
+      "answer": "Yes, he goes home after the lesson.",
+      "alt_answers": [],
+      "grammar": "3rd person singular: goes"
+    },
+    {
+      "id": 1726,
+      "level": 1,
+      "lesson": 11,
+      "prompt": "Is she speaking?",
+      "context": "Present continuous",
+      "answer": "No, she isn't speaking.",
+      "alt_answers": [],
+      "grammar": "Action now"
+    },
+    {
+      "id": 1727,
+      "level": 1,
+      "lesson": 11,
+      "prompt": "Does she speak?",
+      "context": "Present simple",
+      "answer": "Yes, she speaks.",
+      "alt_answers": [],
+      "grammar": "3rd person singular: speaks"
+    },
+    {
+      "id": 1728,
+      "level": 1,
+      "lesson": 11,
+      "prompt": "What's the negative of 'I speak'?",
+      "context": "do not | don't",
+      "answer": "The negative of 'I speak' is 'I don't speak'.",
+      "alt_answers": [],
+      "grammar": "Present simple negative"
+    },
+    {
+      "id": 1729,
+      "level": 1,
+      "lesson": 11,
+      "prompt": "Do you stay here after the lesson?",
+      "context": "Present simple (negative)",
+      "answer": "No, I don't stay here after the lesson; I go home.",
+      "alt_answers": [],
+      "grammar": "don't stay"
+    },
+    {
+      "id": 1730,
+      "level": 1,
+      "lesson": 11,
+      "prompt": "Do they speak Japanese?",
+      "context": "Present simple (negative)",
+      "answer": "No, they don't speak Japanese; they speak Portuguese.",
+      "alt_answers": [],
+      "grammar": "don't speak"
+    },
+    {
+      "id": 1731,
+      "level": 1,
+      "lesson": 11,
+      "prompt": "Do I read books in Chinese?",
+      "context": "Present simple (negative)",
+      "answer": "No, you don't read books in Chinese; you read books in English.",
+      "alt_answers": [],
+      "grammar": "don't read"
+    },
+    {
+      "id": 1732,
+      "level": 1,
+      "lesson": 11,
+      "prompt": "What's the negative of 'he speaks'?",
+      "context": "does not | doesn't",
+      "answer": "The negative of 'he speaks' is 'he doesn't speak'.",
+      "alt_answers": [],
+      "grammar": "3rd person negative: doesn't"
+    },
+    {
+      "id": 1733,
+      "level": 1,
+      "lesson": 11,
+      "prompt": "Does he or she speak Japanese?",
+      "context": "doesn't",
+      "answer": "No, he doesn't speak Japanese; he speaks English.",
+      "alt_answers": [
+        "No, she doesn't speak Japanese; she speaks English."
+      ],
+      "grammar": "doesn't speak"
+    },
+    {
+      "id": 1734,
+      "level": 1,
+      "lesson": 11,
+      "prompt": "Does he or she stay here after the lesson?",
+      "context": "doesn't",
+      "answer": "No, he doesn't stay here after the lesson; he goes home after the lesson.",
+      "alt_answers": [
+        "No, she doesn't stay here after the lesson; she goes home after the lesson."
+      ],
+      "grammar": "doesn't stay / goes"
+    },
+    {
+      "id": 1735,
+      "level": 1,
+      "lesson": 11,
+      "prompt": "Does he or she write in German?",
+      "context": "doesn't",
+      "answer": "No, he doesn't write in German; he writes in English.",
+      "alt_answers": [
+        "No, she doesn't write in German; she writes in English."
+      ],
+      "grammar": "doesn't write / writes"
+    },
+    {
+      "id": 1736,
+      "level": 1,
+      "lesson": 12,
+      "prompt": "About how many people are there in your country?",
+      "context": "about | page",
+      "answer": "There are about two hundred million people in my country.",
+      "alt_answers": [],
+      "grammar": "about = approximately"
+    },
+    {
+      "id": 1737,
+      "level": 1,
+      "lesson": 12,
+      "prompt": "About how many things are there in this room?",
+      "context": "about",
+      "answer": "There are about fifty things in this room.",
+      "alt_answers": [],
+      "grammar": "about"
+    },
+    {
+      "id": 1738,
+      "level": 1,
+      "lesson": 12,
+      "prompt": "About how many pages are there in this book?",
+      "context": "about | page",
+      "answer": "There are about eighty pages in that book.",
+      "alt_answers": [],
+      "grammar": "about"
+    },
+    {
+      "id": 1739,
+      "level": 1,
+      "lesson": 12,
+      "prompt": "Can you touch your shoes?",
+      "context": "can",
+      "answer": "Yes, I can touch my shoes.",
+      "alt_answers": [],
+      "grammar": "can touch"
+    },
+    {
+      "id": 1740,
+      "level": 1,
+      "lesson": 12,
+      "prompt": "Can you read and write?",
+      "context": "can",
+      "answer": "Yes, I can read and write.",
+      "alt_answers": [],
+      "grammar": "can read and write"
+    },
+    {
+      "id": 1741,
+      "level": 1,
+      "lesson": 12,
+      "prompt": "What's the negative of 'can'?",
+      "context": "can | cannot",
+      "answer": "The negative of 'can' is 'cannot'.",
+      "alt_answers": [],
+      "grammar": "Negative: cannot"
+    },
+    {
+      "id": 1742,
+      "level": 1,
+      "lesson": 12,
+      "prompt": "What's the contraction of 'cannot'?",
+      "context": "can't",
+      "answer": "The contraction of 'cannot' is 'can't'.",
+      "alt_answers": [],
+      "grammar": "Contraction: can't"
+    },
+    {
+      "id": 1743,
+      "level": 1,
+      "lesson": 12,
+      "prompt": "Can you speak Chinese?",
+      "context": "can't",
+      "answer": "No, I can't speak Chinese.",
+      "alt_answers": [],
+      "grammar": "can't speak"
+    },
+    {
+      "id": 1744,
+      "level": 1,
+      "lesson": 12,
+      "prompt": "Can you put the table into your pocket?",
+      "context": "can't",
+      "answer": "No, I can't put the table into my pocket.",
+      "alt_answers": [],
+      "grammar": "can't put"
+    },
+    {
+      "id": 1745,
+      "level": 1,
+      "lesson": 12,
+      "prompt": "Do you like your city?",
+      "context": "like | dislike",
+      "answer": "Yes, I like my city.",
+      "alt_answers": [
+        "No, I don't like my city."
+      ],
+      "grammar": "like / don't like"
+    },
+    {
+      "id": 1746,
+      "level": 1,
+      "lesson": 12,
+      "prompt": "Do you dislike the cinema?",
+      "context": "like | dislike | cinema",
+      "answer": "No, I don't dislike the cinema; I like the cinema.",
+      "alt_answers": [],
+      "grammar": "dislike vs like"
+    },
+    {
+      "id": 1747,
+      "level": 1,
+      "lesson": 12,
+      "prompt": "Do you like that picture?",
+      "context": "like | dislike",
+      "answer": "Yes, I like that picture.",
+      "alt_answers": [
+        "No, I don't like that picture; I dislike that picture."
+      ],
+      "grammar": "like vs dislike"
+    },
+    {
+      "id": 1748,
+      "level": 1,
+      "lesson": 12,
+      "prompt": "Do you dislike television?",
+      "context": "dislike | television | TV",
+      "answer": "No, I don't dislike television; I like television.",
+      "alt_answers": [
+        "Yes, I dislike television."
+      ],
+      "grammar": "television"
+    },
+    {
+      "id": 1749,
+      "level": 1,
+      "lesson": 12,
+      "prompt": "Does he or she dislike television?",
+      "context": "dislike | television",
+      "answer": "No, he doesn't dislike television; he likes television.",
+      "alt_answers": [
+        "Yes, he dislikes television.",
+        "No, she doesn't dislike television; she likes television."
+      ],
+      "grammar": "3rd person: dislikes / likes"
+    },
+    {
+      "id": 1750,
+      "level": 1,
+      "lesson": 12,
+      "prompt": "Which hand's this? (left)",
+      "context": "left | right",
+      "answer": "It's your left hand.",
+      "alt_answers": [],
+      "grammar": "left hand"
+    },
+    {
+      "id": 1751,
+      "level": 1,
+      "lesson": 12,
+      "prompt": "Which hand's this? (right)",
+      "context": "left | right",
+      "answer": "It's your right hand.",
+      "alt_answers": [],
+      "grammar": "right hand"
+    },
+    {
+      "id": 1752,
+      "level": 1,
+      "lesson": 12,
+      "prompt": "Am I standing still?",
+      "context": "moving | still",
+      "answer": "No, you aren't standing still; you're moving.",
+      "alt_answers": [],
+      "grammar": "moving vs still"
+    },
+    {
+      "id": 1753,
+      "level": 1,
+      "lesson": 12,
+      "prompt": "Are all the parts of your body still now?",
+      "context": "still | completely",
+      "answer": "No, not all the parts of my body are still now; my mouth and my tongue are moving.",
+      "alt_answers": [],
+      "grammar": "not all"
+    },
+    {
+      "id": 1754,
+      "level": 1,
+      "lesson": 12,
+      "prompt": "Do you generally sit completely still in the lesson?",
+      "context": "completely | still",
+      "answer": "No, I don't generally sit completely still in the lesson; I move.",
+      "alt_answers": [],
+      "grammar": "completely still"
+    },
+    {
+      "id": 1755,
+      "level": 1,
+      "lesson": 12,
+      "prompt": "Does he or she generally sit completely still in the lesson?",
+      "context": "completely | still",
+      "answer": "No, he doesn't generally sit completely still in the lesson; he moves.",
+      "alt_answers": [
+        "No, she doesn't generally sit completely still in the lesson; she moves."
+      ],
+      "grammar": "3rd person: moves"
+    },
+    {
+      "id": 1756,
+      "level": 1,
+      "lesson": 12,
+      "prompt": "What clothes are you wearing?",
+      "context": "wearing | wear",
+      "answer": "I'm wearing shoes, socks, trousers and a shirt.",
+      "alt_answers": [],
+      "grammar": "wearing right now"
+    },
+    {
+      "id": 1757,
+      "level": 1,
+      "lesson": 12,
+      "prompt": "Are you wearing glasses?",
+      "context": "wearing | glasses",
+      "answer": "No, I'm not wearing glasses.",
+      "alt_answers": [
+        "Yes, I'm wearing glasses."
+      ],
+      "grammar": "wearing glasses"
+    },
+    {
+      "id": 1758,
+      "level": 1,
+      "lesson": 12,
+      "prompt": "Are you wearing a hat?",
+      "context": "wearing",
+      "answer": "No, I'm not wearing a hat.",
+      "alt_answers": [],
+      "grammar": "Action now"
+    },
+    {
+      "id": 1759,
+      "level": 1,
+      "lesson": 12,
+      "prompt": "Do you wear a hat?",
+      "context": "wear",
+      "answer": "Yes, I wear a hat.",
+      "alt_answers": [
+        "No, I don't wear a hat."
+      ],
+      "grammar": "General habit vs now"
+    },
+    {
+      "id": 1760,
+      "level": 1,
+      "lesson": 12,
+      "prompt": "Are you wearing a coat?",
+      "context": "wearing",
+      "answer": "No, I'm not wearing a coat.",
+      "alt_answers": [],
+      "grammar": "Action now"
+    },
+    {
+      "id": 1761,
+      "level": 1,
+      "lesson": 12,
+      "prompt": "Do you wear a coat?",
+      "context": "wear",
+      "answer": "Yes, I wear a coat.",
+      "alt_answers": [
+        "No, I don't wear a coat."
+      ],
+      "grammar": "General habit"
+    },
+    {
+      "id": 1762,
+      "level": 1,
+      "lesson": 12,
+      "prompt": "What am I doing? (touching nose with finger)",
+      "context": "with",
+      "answer": "You're touching your nose with your finger.",
+      "alt_answers": [],
+      "grammar": "with = instrument"
+    },
+    {
+      "id": 1763,
+      "level": 1,
+      "lesson": 12,
+      "prompt": "Do we speak with our mouths?",
+      "context": "with",
+      "answer": "Yes, we speak with our mouths.",
+      "alt_answers": [],
+      "grammar": "with our mouths"
+    },
+    {
+      "id": 1764,
+      "level": 1,
+      "lesson": 12,
+      "prompt": "Do we read with our eyes?",
+      "context": "with",
+      "answer": "Yes, we read with our eyes.",
+      "alt_answers": [],
+      "grammar": "with our eyes"
     }
   ]
 }

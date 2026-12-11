@@ -3471,6 +3471,198 @@
       "level_id": 1,
       "category_id": 1,
       "image_url": "local:book.jpg"
+    },
+    {
+      "word": "town",
+      "definition": "cidade pequena/média",
+      "example_sentence": "Windsor is a town.",
+      "level_id": 1,
+      "category_id": 3,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "village",
+      "definition": "vila / vilarejo",
+      "example_sentence": "Grantchester is a village.",
+      "level_id": 1,
+      "category_id": 3,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "colour",
+      "definition": "cor",
+      "example_sentence": "What colour's this pencil?",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "stand",
+      "definition": "ficar em pé",
+      "example_sentence": "You're standing on the floor.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "sit",
+      "definition": "sentar",
+      "example_sentence": "I'm sitting on the chair.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "take",
+      "definition": "pegar / tirar",
+      "example_sentence": "You're taking the book from the table.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "put",
+      "definition": "colocar / pôr",
+      "example_sentence": "You're putting the book on the table.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "these",
+      "definition": "estes / estas",
+      "example_sentence": "These pencils are red and blue.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "those",
+      "definition": "aqueles / aquelas",
+      "example_sentence": "Those pencils are yellow and grey.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "high",
+      "definition": "alto (para coisas)",
+      "example_sentence": "The wall isn't low; it's high.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "low",
+      "definition": "baixo (para coisas)",
+      "example_sentence": "The chair isn't high; it's low.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "capital",
+      "definition": "capital",
+      "example_sentence": "London's the capital of England.",
+      "level_id": 1,
+      "category_id": 3,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "scarf",
+      "definition": "cachecol / lenço",
+      "example_sentence": "It's a scarf.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "pullover",
+      "definition": "pulôver / suéter",
+      "example_sentence": "That's his pullover.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "cardinal",
+      "definition": "cardinal (número)",
+      "example_sentence": "The cardinal numbers are 1, 2, 3 etc.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "ordinal",
+      "definition": "ordinal (número)",
+      "example_sentence": "The ordinal numbers are 1st, 2nd, 3rd etc.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "dictation",
+      "definition": "ditado",
+      "example_sentence": "We're writing a dictation.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "colon",
+      "definition": "dois pontos (:)",
+      "example_sentence": "It's a colon.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "semi-colon",
+      "definition": "ponto e vírgula (;)",
+      "example_sentence": "It's a semi-colon.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "translate",
+      "definition": "traduzir",
+      "example_sentence": "You're translating a sentence from English.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "whereas",
+      "definition": "enquanto que",
+      "example_sentence": "We use tall for people, whereas we use high for things.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "pronounce",
+      "definition": "pronunciar",
+      "example_sentence": "She's pronouncing the word colour.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "dislike",
+      "definition": "não gostar / desgostar",
+      "example_sentence": "No, I don't dislike the cinema; I like it.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
+    },
+    {
+      "word": "completely",
+      "definition": "completamente",
+      "example_sentence": "I don't sit completely still in the lesson.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:book.jpg"
     }
   ]
 }

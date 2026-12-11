@@ -4920,5 +4920,1097 @@
         "hint_type": "answer"
       }
     ]
+  },
+  {
+    "id": 747,
+    "level_id": 1,
+    "category_id": 29,
+    "answer_text": "No, the pen isn't short; it's long.",
+    "context_text": "Stage 1 (Lesson 1): Ask if the pen is short.",
+    "question_type": "YES_NO",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "to be - long vs short",
+    "difficulty_score": 1,
+    "xp_reward": 15,
+    "sort_order": 71,
+    "accepted_answers": [
+      {
+        "id": 1281,
+        "question_text": "Is the pen short?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      }
+    ],
+    "hints": [
+      {
+        "id": 1439,
+        "hint_order": 1,
+        "hint_text": "Start with 'Is the pen...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1440,
+        "hint_order": 2,
+        "hint_text": "Adjective: 'short'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1441,
+        "hint_order": 3,
+        "hint_text": "Is the pen short?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 748,
+    "level_id": 1,
+    "category_id": 3,
+    "answer_text": "No, Windsor isn't a city; it's a town.",
+    "context_text": "Stage 1 (Lesson 1): Contrast city and town in a full sentence.",
+    "question_type": "YES_NO",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "city vs town vs village",
+    "difficulty_score": 1,
+    "xp_reward": 15,
+    "sort_order": 72,
+    "accepted_answers": [
+      {
+        "id": 1282,
+        "question_text": "No, Windsor isn't a city; it's a town.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1283,
+        "question_text": "No, it isn't a city; it's a town.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1442,
+        "hint_order": 1,
+        "hint_text": "Start with 'No, Windsor isn't...'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1443,
+        "hint_order": 2,
+        "hint_text": "State 'it's a town'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1444,
+        "hint_order": 3,
+        "hint_text": "No, Windsor isn't a city; it's a town.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Is Windsor a city?"
+  },
+  {
+    "id": 749,
+    "level_id": 1,
+    "category_id": 29,
+    "answer_text": "The picture's on the wall.",
+    "context_text": "Stage 1 (Lesson 2): Ask where the picture is.",
+    "question_type": "WH_WHERE",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "where is + prepositions",
+    "difficulty_score": 1,
+    "xp_reward": 15,
+    "sort_order": 73,
+    "accepted_answers": [
+      {
+        "id": 1284,
+        "question_text": "Where's the picture?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1285,
+        "question_text": "Where is the picture?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1445,
+        "hint_order": 1,
+        "hint_text": "Use 'Where's' or 'Where is'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1446,
+        "hint_order": 2,
+        "hint_text": "Noun: 'the picture'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1447,
+        "hint_order": 3,
+        "hint_text": "Where's the picture?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 750,
+    "level_id": 1,
+    "category_id": 1,
+    "answer_text": "No, the wall isn't in front of me; it's behind me.",
+    "context_text": "Stage 1 (Lesson 2): Answer negatively using 'in front of me' and 'behind me'.",
+    "question_type": "YES_NO",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "prepositions - in front of vs behind",
+    "difficulty_score": 1,
+    "xp_reward": 15,
+    "sort_order": 74,
+    "accepted_answers": [
+      {
+        "id": 1286,
+        "question_text": "No, the wall isn't in front of me; it's behind me.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1448,
+        "hint_order": 1,
+        "hint_text": "Change 'you' to 'me'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1449,
+        "hint_order": 2,
+        "hint_text": "Say 'it's behind me'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1450,
+        "hint_order": 3,
+        "hint_text": "No, the wall isn't in front of me; it's behind me.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Is the wall in front of you?"
+  },
+  {
+    "id": 751,
+    "level_id": 1,
+    "category_id": 30,
+    "answer_text": "This book's open.",
+    "context_text": "Stage 1 (Lesson 3): Ask which book is open.",
+    "question_type": "WH_WHICH",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "which + singular noun",
+    "difficulty_score": 1,
+    "xp_reward": 15,
+    "sort_order": 75,
+    "accepted_answers": [
+      {
+        "id": 1287,
+        "question_text": "Which book's open?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1288,
+        "question_text": "Which book is open?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1451,
+        "hint_order": 1,
+        "hint_text": "Start with 'Which book...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1452,
+        "hint_order": 2,
+        "hint_text": "Adjective: 'open'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1453,
+        "hint_order": 3,
+        "hint_text": "Which book's open?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 752,
+    "level_id": 1,
+    "category_id": 1,
+    "answer_text": "No, we aren't standing; we're sitting.",
+    "context_text": "Stage 1 (Lesson 3): Answer in Present Continuous negative + positive.",
+    "question_type": "YES_NO",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "present continuous - we aren't",
+    "difficulty_score": 1,
+    "xp_reward": 15,
+    "sort_order": 76,
+    "accepted_answers": [
+      {
+        "id": 1289,
+        "question_text": "No, we aren't standing; we're sitting.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1290,
+        "question_text": "No, we are not standing; we are sitting.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1454,
+        "hint_order": 1,
+        "hint_text": "Start with 'No, we aren't...'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1455,
+        "hint_order": 2,
+        "hint_text": "Contrast with 'we're sitting'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1456,
+        "hint_order": 3,
+        "hint_text": "No, we aren't standing; we're sitting.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Are we standing?"
+  },
+  {
+    "id": 753,
+    "level_id": 1,
+    "category_id": 1,
+    "answer_text": "The plural of 'woman' is 'women'.",
+    "context_text": "Stage 1 (Lesson 4): Ask for the plural of 'woman'.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "irregular plural - woman/women",
+    "difficulty_score": 1,
+    "xp_reward": 15,
+    "sort_order": 77,
+    "accepted_answers": [
+      {
+        "id": 1291,
+        "question_text": "What's the plural of 'woman'?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1292,
+        "question_text": "What is the plural of woman?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1457,
+        "hint_order": 1,
+        "hint_text": "Use 'What's the plural of...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1458,
+        "hint_order": 2,
+        "hint_text": "Noun: 'woman'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1459,
+        "hint_order": 3,
+        "hint_text": "What's the plural of 'woman'?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 754,
+    "level_id": 1,
+    "category_id": 1,
+    "answer_text": "E's between D and F.",
+    "context_text": "Stage 1 (Lesson 4): Answer naming the letter between D and F.",
+    "question_type": "WH_WHICH",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "alphabet - between",
+    "difficulty_score": 1,
+    "xp_reward": 15,
+    "sort_order": 78,
+    "accepted_answers": [
+      {
+        "id": 1293,
+        "question_text": "E's between D and F.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1294,
+        "question_text": "E is between D and F.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1460,
+        "hint_order": 1,
+        "hint_text": "Letter between D and F is E.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1461,
+        "hint_order": 2,
+        "hint_text": "Use 'E's between D and F'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1462,
+        "hint_order": 3,
+        "hint_text": "E's between D and F.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Which letter's between D and F?"
+  },
+  {
+    "id": 755,
+    "level_id": 1,
+    "category_id": 30,
+    "answer_text": "18 plus 12 equals 30.",
+    "context_text": "Stage 1 (Lesson 5): Ask the sum of 18 and 12.",
+    "question_type": "WH_HOW_MUCH",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "how much is - math",
+    "difficulty_score": 1,
+    "xp_reward": 15,
+    "sort_order": 79,
+    "accepted_answers": [
+      {
+        "id": 1295,
+        "question_text": "How much is 18 plus 12?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1296,
+        "question_text": "How much is eighteen plus twelve?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1463,
+        "hint_order": 1,
+        "hint_text": "Start with 'How much is...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1464,
+        "hint_order": 2,
+        "hint_text": "Use '18 plus 12'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1465,
+        "hint_order": 3,
+        "hint_text": "How much is 18 plus 12?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 756,
+    "level_id": 1,
+    "category_id": 29,
+    "answer_text": "No, there aren't three clocks on that wall; there's one clock on that wall.",
+    "context_text": "Stage 1 (Lesson 5): Answer using 'there aren't' and 'there's one'.",
+    "question_type": "YES_NO",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "there are not vs there is",
+    "difficulty_score": 1,
+    "xp_reward": 15,
+    "sort_order": 80,
+    "accepted_answers": [
+      {
+        "id": 1297,
+        "question_text": "No, there aren't three clocks on that wall; there's one clock on that wall.",
+        "is_primary": true,
+        "match_threshold": 0.78
+      },
+      {
+        "id": 1298,
+        "question_text": "No, there's one clock on that wall.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1466,
+        "hint_order": 1,
+        "hint_text": "Start with 'No, there aren't three clocks...'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1467,
+        "hint_order": 2,
+        "hint_text": "End with 'there's one clock on that wall'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1468,
+        "hint_order": 3,
+        "hint_text": "No, there aren't three clocks on that wall; there's one clock on that wall.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Are there three clocks on that wall?"
+  },
+  {
+    "id": 757,
+    "level_id": 1,
+    "category_id": 30,
+    "answer_text": "Z's the last letter of the alphabet.",
+    "context_text": "Stage 1 (Lesson 6): Ask which is the last letter of the alphabet.",
+    "question_type": "WH_WHICH",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "ordinal & last",
+    "difficulty_score": 1,
+    "xp_reward": 15,
+    "sort_order": 81,
+    "accepted_answers": [
+      {
+        "id": 1299,
+        "question_text": "Which is the last letter of the alphabet?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      }
+    ],
+    "hints": [
+      {
+        "id": 1469,
+        "hint_order": 1,
+        "hint_text": "Start with 'Which is...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1470,
+        "hint_order": 2,
+        "hint_text": "Say 'the last letter of the alphabet'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1471,
+        "hint_order": 3,
+        "hint_text": "Which is the last letter of the alphabet?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 758,
+    "level_id": 1,
+    "category_id": 3,
+    "answer_text": "No, Greece isn't in Asia; it's in Europe.",
+    "context_text": "Stage 1 (Lesson 6): Correct the continent.",
+    "question_type": "YES_NO",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "geography - Asia vs Europe",
+    "difficulty_score": 1,
+    "xp_reward": 15,
+    "sort_order": 82,
+    "accepted_answers": [
+      {
+        "id": 1300,
+        "question_text": "No, Greece isn't in Asia; it's in Europe.",
+        "is_primary": true,
+        "match_threshold": 0.85
+      }
+    ],
+    "hints": [
+      {
+        "id": 1472,
+        "hint_order": 1,
+        "hint_text": "Start with 'No, Greece isn't in Asia...'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1473,
+        "hint_order": 2,
+        "hint_text": "End with 'it's in Europe'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1474,
+        "hint_order": 3,
+        "hint_text": "No, Greece isn't in Asia; it's in Europe.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Is Greece in Asia?"
+  },
+  {
+    "id": 759,
+    "level_id": 1,
+    "category_id": 29,
+    "answer_text": "No, these aren't their books; they're our books.",
+    "context_text": "Stage 1 (Lesson 7): Ask if these are their books.",
+    "question_type": "YES_NO",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "possessive adjectives - our/their",
+    "difficulty_score": 1,
+    "xp_reward": 15,
+    "sort_order": 83,
+    "accepted_answers": [
+      {
+        "id": 1301,
+        "question_text": "Are these their books?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      }
+    ],
+    "hints": [
+      {
+        "id": 1475,
+        "hint_order": 1,
+        "hint_text": "Use 'Are these...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1476,
+        "hint_order": 2,
+        "hint_text": "Possessive: 'their books'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1477,
+        "hint_order": 3,
+        "hint_text": "Are these their books?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 760,
+    "level_id": 1,
+    "category_id": 1,
+    "answer_text": "The plural of 'person' is 'people'.",
+    "context_text": "Stage 1 (Lesson 7): Give the irregular plural of 'person'.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "irregular plural - person/people",
+    "difficulty_score": 1,
+    "xp_reward": 15,
+    "sort_order": 84,
+    "accepted_answers": [
+      {
+        "id": 1302,
+        "question_text": "The plural of 'person' is 'people'.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1303,
+        "question_text": "The plural of person is people.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1478,
+        "hint_order": 1,
+        "hint_text": "Start with 'The plural of person is...'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1479,
+        "hint_order": 2,
+        "hint_text": "Plural word: 'people'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1480,
+        "hint_order": 3,
+        "hint_text": "The plural of 'person' is 'people'.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "What's the plural of 'person'?"
+  },
+  {
+    "id": 761,
+    "level_id": 1,
+    "category_id": 1,
+    "answer_text": "The plural of 'foot' is 'feet'.",
+    "context_text": "Stage 1 (Lesson 8): Ask for the plural of 'foot'.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "irregular plural - foot/feet",
+    "difficulty_score": 1,
+    "xp_reward": 15,
+    "sort_order": 85,
+    "accepted_answers": [
+      {
+        "id": 1304,
+        "question_text": "What's the plural of 'foot'?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1305,
+        "question_text": "What is the plural of foot?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1481,
+        "hint_order": 1,
+        "hint_text": "Start with 'What's the plural of...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1482,
+        "hint_order": 2,
+        "hint_text": "Word: 'foot'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1483,
+        "hint_order": 3,
+        "hint_text": "What's the plural of 'foot'?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 762,
+    "level_id": 1,
+    "category_id": 1,
+    "answer_text": "It's right to say 'people are'.",
+    "context_text": "Stage 1 (Lesson 8): State the correct form.",
+    "question_type": "WH_WHICH",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "right vs wrong - people are",
+    "difficulty_score": 1,
+    "xp_reward": 15,
+    "sort_order": 86,
+    "accepted_answers": [
+      {
+        "id": 1306,
+        "question_text": "It's right to say 'people are'.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1307,
+        "question_text": "It's right to say people are.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1484,
+        "hint_order": 1,
+        "hint_text": "People is always plural.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1485,
+        "hint_order": 2,
+        "hint_text": "Say 'It's right to say people are'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1486,
+        "hint_order": 3,
+        "hint_text": "It's right to say 'people are'.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Which is right to say: 'people are' or 'people is'?"
+  },
+  {
+    "id": 763,
+    "level_id": 1,
+    "category_id": 1,
+    "answer_text": "They're Mr and Mrs Brown.",
+    "context_text": "Stage 1 (Lesson 9): Ask who they are.",
+    "question_type": "WH_WHO",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "who are they",
+    "difficulty_score": 1,
+    "xp_reward": 15,
+    "sort_order": 87,
+    "accepted_answers": [
+      {
+        "id": 1308,
+        "question_text": "Who are they?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      }
+    ],
+    "hints": [
+      {
+        "id": 1487,
+        "hint_order": 1,
+        "hint_text": "Start with 'Who...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1488,
+        "hint_order": 2,
+        "hint_text": "Subject: 'they'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1489,
+        "hint_order": 3,
+        "hint_text": "Who are they?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 764,
+    "level_id": 1,
+    "category_id": 1,
+    "answer_text": "The difference between 'tall' and 'short' and 'high' and 'low' is that we use 'tall' and 'short' for people, whereas we use 'high' and 'low' for things.",
+    "context_text": "Stage 1 (Lesson 9): Explain tall/short vs high/low using 'whereas'.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "tall/short vs high/low",
+    "difficulty_score": 1,
+    "xp_reward": 15,
+    "sort_order": 88,
+    "accepted_answers": [
+      {
+        "id": 1309,
+        "question_text": "The difference between 'tall' and 'short' and 'high' and 'low' is that we use 'tall' and 'short' for people, whereas we use 'high' and 'low' for things.",
+        "is_primary": true,
+        "match_threshold": 0.72
+      },
+      {
+        "id": 1310,
+        "question_text": "We use tall and short for people, whereas we use high and low for things.",
+        "is_primary": false,
+        "match_threshold": 0.75
+      }
+    ],
+    "hints": [
+      {
+        "id": 1490,
+        "hint_order": 1,
+        "hint_text": "Use 'tall' and 'short' for people.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1491,
+        "hint_order": 2,
+        "hint_text": "Use 'high' and 'low' for things.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1492,
+        "hint_order": 3,
+        "hint_text": "We use 'tall' and 'short' for people, whereas we use 'high' and 'low' for things.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "What's the difference between 'tall' and 'short' and 'high' and 'low'?"
+  },
+  {
+    "id": 765,
+    "level_id": 1,
+    "category_id": 29,
+    "answer_text": "No, there aren't any books on the floor.",
+    "context_text": "Stage 1 (Lesson 10): Ask using 'any' if there are books on the floor.",
+    "question_type": "YES_NO",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "any vs some",
+    "difficulty_score": 1,
+    "xp_reward": 15,
+    "sort_order": 89,
+    "accepted_answers": [
+      {
+        "id": 1311,
+        "question_text": "Are there any books on the floor?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      }
+    ],
+    "hints": [
+      {
+        "id": 1493,
+        "hint_order": 1,
+        "hint_text": "Use 'any' in the question.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1494,
+        "hint_order": 2,
+        "hint_text": "Start with 'Are there any...?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1495,
+        "hint_order": 3,
+        "hint_text": "Are there any books on the floor?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 766,
+    "level_id": 1,
+    "category_id": 29,
+    "answer_text": "There are none.",
+    "context_text": "Stage 1 (Lesson 10): Answer with 'none'.",
+    "question_type": "WH_HOW_MANY",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "how many -> none",
+    "difficulty_score": 1,
+    "xp_reward": 15,
+    "sort_order": 90,
+    "accepted_answers": [
+      {
+        "id": 1312,
+        "question_text": "There are none.",
+        "is_primary": true,
+        "match_threshold": 0.85
+      }
+    ],
+    "hints": [
+      {
+        "id": 1496,
+        "hint_order": 1,
+        "hint_text": "No books on the floor -> zero.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1497,
+        "hint_order": 2,
+        "hint_text": "Short Callan answer: 'There are none.'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1498,
+        "hint_order": 3,
+        "hint_text": "There are none.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "How many books are there on the floor?"
+  },
+  {
+    "id": 767,
+    "level_id": 1,
+    "category_id": 1,
+    "answer_text": "The negative of 'he speaks' is 'he doesn't speak'.",
+    "context_text": "Stage 1 (Lesson 11): Ask for the negative of 'he speaks'.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "present simple negative - doesn't",
+    "difficulty_score": 1,
+    "xp_reward": 15,
+    "sort_order": 91,
+    "accepted_answers": [
+      {
+        "id": 1313,
+        "question_text": "What's the negative of 'he speaks'?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1314,
+        "question_text": "What is the negative of he speaks?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1499,
+        "hint_order": 1,
+        "hint_text": "Start with 'What's the negative of...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1500,
+        "hint_order": 2,
+        "hint_text": "Target: 'he speaks'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1501,
+        "hint_order": 3,
+        "hint_text": "What's the negative of 'he speaks'?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 768,
+    "level_id": 1,
+    "category_id": 1,
+    "answer_text": "No, I don't stay here after the lesson; I go home.",
+    "context_text": "Stage 1 (Lesson 11): Answer in Present Simple negative + positive.",
+    "question_type": "YES_NO",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "present simple - don't stay",
+    "difficulty_score": 1,
+    "xp_reward": 15,
+    "sort_order": 92,
+    "accepted_answers": [
+      {
+        "id": 1315,
+        "question_text": "No, I don't stay here after the lesson; I go home.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1316,
+        "question_text": "No, I do not stay here after the lesson; I go home.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1502,
+        "hint_order": 1,
+        "hint_text": "Use 'don't stay here'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1503,
+        "hint_order": 2,
+        "hint_text": "End with 'I go home'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1504,
+        "hint_order": 3,
+        "hint_text": "No, I don't stay here after the lesson; I go home.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Do you stay here after the lesson?"
+  },
+  {
+    "id": 769,
+    "level_id": 1,
+    "category_id": 1,
+    "answer_text": "The contraction of 'cannot' is 'can't'.",
+    "context_text": "Stage 1 (Lesson 12): Ask for the contraction of 'cannot'.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "modal verb - can/can't",
+    "difficulty_score": 1,
+    "xp_reward": 15,
+    "sort_order": 93,
+    "accepted_answers": [
+      {
+        "id": 1317,
+        "question_text": "What's the contraction of 'cannot'?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1318,
+        "question_text": "What is the contraction of cannot?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1505,
+        "hint_order": 1,
+        "hint_text": "Use 'What's the contraction of...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1506,
+        "hint_order": 2,
+        "hint_text": "Word: 'cannot'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1507,
+        "hint_order": 3,
+        "hint_text": "What's the contraction of 'cannot'?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 770,
+    "level_id": 1,
+    "category_id": 1,
+    "answer_text": "No, your hand isn't moving; it's still.",
+    "context_text": "Stage 1 (Lesson 12): Contrast 'moving' and 'still'.",
+    "question_type": "YES_NO",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "moving vs still",
+    "difficulty_score": 1,
+    "xp_reward": 15,
+    "sort_order": 94,
+    "accepted_answers": [
+      {
+        "id": 1319,
+        "question_text": "No, your hand isn't moving; it's still.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1320,
+        "question_text": "No, your hand is not moving; it is still.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1508,
+        "hint_order": 1,
+        "hint_text": "Change 'my hand' to 'your hand'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1509,
+        "hint_order": 2,
+        "hint_text": "Use adjective 'still'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1510,
+        "hint_order": 3,
+        "hint_text": "No, your hand isn't moving; it's still.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Is my hand moving?"
   }
 ]
