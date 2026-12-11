@@ -114,6 +114,7 @@ class FakeContentRepository : ContentRepository {
 class FakeProgressRepository : ProgressRepository {
     var updateProgressCallCount = 0
     var updateStreakCallCount = 0
+    var practiceXpTotal = 0
     var lastAttemptResult: AttemptResult? = null
     var lastUserId: Long? = null
 
@@ -126,6 +127,11 @@ class FakeProgressRepository : ProgressRepository {
     override suspend fun updateStreak(userId: Long): StreakRecord {
         updateStreakCallCount++
         return StreakRecord(userId = userId, currentStreak = 1, longestStreak = 1)
+    }
+
+    override suspend fun recordPracticeXp(userId: Long, xpEarned: Int) {
+        practiceXpTotal += xpEarned
+        updateStreakCallCount++
     }
 
     override suspend fun checkAchievements(userId: Long): List<Achievement> = emptyList()

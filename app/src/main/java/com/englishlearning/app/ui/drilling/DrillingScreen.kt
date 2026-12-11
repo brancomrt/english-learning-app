@@ -31,8 +31,11 @@ import androidx.compose.material.icons.filled.Groups
 import androidx.compose.material.icons.filled.MenuBook
 import androidx.compose.material.icons.filled.Mic
 import androidx.compose.material.icons.filled.Palette
+import androidx.compose.material.icons.filled.Pause
 import androidx.compose.material.icons.filled.Pets
+import androidx.compose.material.icons.filled.PlayArrow
 import androidx.compose.material.icons.filled.Public
+import androidx.compose.material.icons.filled.Refresh
 import androidx.compose.material.icons.filled.Restaurant
 import androidx.compose.material.icons.filled.SportsSoccer
 import androidx.compose.material.icons.filled.WbSunny
@@ -63,6 +66,7 @@ import com.englishlearning.app.ui.components.expressivePressMotion
 import com.englishlearning.app.ui.components.rememberMorphingCornerShape
 import com.englishlearning.app.ui.components.rememberTtsManager
 import com.englishlearning.app.ui.learning.rememberSpeechLauncher
+import com.englishlearning.app.ui.theme.LocalStrings
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -100,11 +104,14 @@ fun DrillingScreen(
                     onSubmit = viewModel::submitAnswer,
                     onNext = viewModel::next,
                     onSelectDirection = viewModel::setDirection,
-                    onSelectStage = viewModel::setStageFilter
+                    onSelectStage = viewModel::setStageFilter,
+                    onSelectLesson = viewModel::setLessonFilter,
+                    onTogglePause = viewModel::togglePause
                 )
                 is DrillUiState.Done -> DoneScreen(
                     state = state,
                     onRestart = viewModel::restart,
+                    onRetryWrong = viewModel::retryWrongDrills,
                     onBack = { navController.popBackStack() }
                 )
             }
@@ -120,12 +127,22 @@ private fun QuestionScreen(
     onSubmit: (String) -> Unit,
     onNext: () -> Unit,
     onSelectDirection: (DrillDirection) -> Unit,
-    onSelectStage: (Int) -> Unit
+    onSelectStage: (Int) -> Unit,
+    onSelectLesson: (Int?) -> Unit,
+    onTogglePause: () -> Unit
 ) {
-    var input by rememberSaveable(state.index, state.direction, state.selectedStageFilter) { mutableStateOf("") }
+    var input by rememberSaveable(
+        state.index,
+        state.direction,
+        state.selectedStageFilter,
+        state.selectedLessonFilter
+    ) { mutableStateOf("") }
     val focusRequester = remember { FocusRequester() }
+    val isTimed = state.timerTotalSeconds > 0
     val timerProgress by animateFloatAsState(
-        targetValue = state.secondsLeft.toFloat() / DrillingViewModel.TIMER_SECONDS,
+        targetValue = if (isTimed) {
+            state.secondsLeft.toFloat() / state.timerTotalSeconds.toFloat().coerceAtLeast(1f)
+        } else 1f,
         animationSpec = tween(900),
         label = "timer"
     )
@@ -136,9 +153,12 @@ private fun QuestionScreen(
     )
 
     val displayedPrompt = if (state.isReverse) state.drill.answer else state.drill.prompt
-    LaunchedEffect(state.index, state.direction, state.selectedStageFilter) {
+    val speechText = remember(displayedPrompt) {
+        displayedPrompt.replace(Regex("\\s*\\([^)]*\\)"), "").trim()
+    }
+    LaunchedEffect(state.index, state.direction, state.selectedStageFilter, state.selectedLessonFilter) {
         kotlinx.coroutines.delay(200)
-        ttsManager?.speak(displayedPrompt)
+        ttsManager?.speak(speechText)
         if (!state.showResult) focusRequester.requestFocus()
     }
 
@@ -185,6 +205,29 @@ private fun QuestionScreen(
             }
         }
 
+        // Filtro rápido de Lição dentro do Stage selecionado
+        if (state.availableLessons.size > 1) {
+            Row(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .horizontalScroll(rememberScrollState()),
+                horizontalArrangement = Arrangement.spacedBy(6.dp)
+            ) {
+                FilterChip(
+                    selected = state.selectedLessonFilter == null,
+                    onClick = { onSelectLesson(null) },
+                    label = { Text("Todas lições", style = MaterialTheme.typography.labelSmall) }
+                )
+                state.availableLessons.forEach { lessonNum ->
+                    FilterChip(
+                        selected = state.selectedLessonFilter == lessonNum,
+                        onClick = { onSelectLesson(lessonNum) },
+                        label = { Text("Lição $lessonNum", style = MaterialTheme.typography.labelSmall) }
+                    )
+                }
+            }
+        }
+
         // Seletor de direção Callan: Misto (Q↔A), Q -> Resposta, A -> Pergunta
         Row(
             modifier = Modifier.fillMaxWidth(),
@@ -220,24 +263,57 @@ private fun QuestionScreen(
                 color = MaterialTheme.colorScheme.onSurfaceVariant
             )
 
-            // Timer circular
-            Box(contentAlignment = Alignment.Center) {
-                CircularProgressIndicator(
-                    progress = { timerProgress },
-                    modifier = Modifier.size(46.dp),
-                    color = when {
-                        state.secondsLeft > 8 -> MaterialTheme.colorScheme.primary
-                        state.secondsLeft > 4 -> MaterialTheme.colorScheme.tertiary
-                        else -> MaterialTheme.colorScheme.error
-                    },
-                    trackColor = MaterialTheme.colorScheme.surfaceVariant,
-                    strokeWidth = 4.dp
-                )
-                Text(
-                    "${state.secondsLeft}s",
-                    style = MaterialTheme.typography.labelMedium,
-                    fontWeight = FontWeight.Bold
-                )
+            // Timer circular + Pausa (ou modo sem tempo)
+            if (isTimed) {
+                Row(
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(2.dp)
+                ) {
+                    Box(contentAlignment = Alignment.Center) {
+                        CircularProgressIndicator(
+                            progress = { timerProgress },
+                            modifier = Modifier.size(46.dp),
+                            color = when {
+                                state.isPaused -> MaterialTheme.colorScheme.outline
+                                state.secondsLeft > 8 -> MaterialTheme.colorScheme.primary
+                                state.secondsLeft > 4 -> MaterialTheme.colorScheme.tertiary
+                                else -> MaterialTheme.colorScheme.error
+                            },
+                            trackColor = MaterialTheme.colorScheme.surfaceVariant,
+                            strokeWidth = 4.dp
+                        )
+                        Text(
+                            if (state.isPaused) "⏸" else "${state.secondsLeft}s",
+                            style = MaterialTheme.typography.labelMedium,
+                            fontWeight = FontWeight.Bold
+                        )
+                    }
+                    if (!state.showResult) {
+                        IconButton(
+                            onClick = onTogglePause,
+                            modifier = Modifier.size(34.dp)
+                        ) {
+                            Icon(
+                                imageVector = if (state.isPaused) Icons.Filled.PlayArrow else Icons.Filled.Pause,
+                                contentDescription = if (state.isPaused) "Retomar" else "Pausar",
+                                modifier = Modifier.size(18.dp)
+                            )
+                        }
+                    }
+                }
+            } else {
+                Surface(
+                    shape = RoundedCornerShape(8.dp),
+                    color = MaterialTheme.colorScheme.surfaceVariant
+                ) {
+                    Text(
+                        "∞ Livre",
+                        modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp),
+                        style = MaterialTheme.typography.labelMedium,
+                        fontWeight = FontWeight.SemiBold,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                    )
+                }
             }
 
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -353,7 +429,7 @@ private fun QuestionScreen(
                         }
 
                         FilledTonalButton(
-                            onClick = { ttsManager?.speak(displayedPrompt) },
+                            onClick = { ttsManager?.speak(speechText) },
                             contentPadding = PaddingValues(horizontal = 16.dp, vertical = 6.dp)
                         ) {
                             Text("🔊 Ouvir novamente")
@@ -402,7 +478,7 @@ private fun QuestionScreen(
             // Floating Toolbar ergonômica para uso com uma só mão (Material 3 Expressive)
             ExpressiveFloatingToolbar {
                 FilledTonalIconButton(
-                    onClick = { ttsManager?.speak(displayedPrompt) },
+                    onClick = { ttsManager?.speak(speechText) },
                     modifier = Modifier.size(48.dp)
                 ) {
                     Icon(
@@ -713,8 +789,10 @@ private fun ResultCard(
 private fun DoneScreen(
     state: DrillUiState.Done,
     onRestart: () -> Unit,
+    onRetryWrong: () -> Unit,
     onBack: () -> Unit
 ) {
+    val strings = LocalStrings.current
     Column(
         modifier = Modifier.fillMaxSize().padding(32.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
@@ -736,6 +814,21 @@ private fun DoneScreen(
             style = MaterialTheme.typography.bodyLarge,
             color = MaterialTheme.colorScheme.onSurfaceVariant
         )
+        if (state.xpEarned > 0) {
+            Spacer(Modifier.height(10.dp))
+            Surface(
+                shape = RoundedCornerShape(14.dp),
+                color = MaterialTheme.colorScheme.tertiaryContainer
+            ) {
+                Text(
+                    text = "⭐ +${state.xpEarned} XP",
+                    modifier = Modifier.padding(horizontal = 14.dp, vertical = 6.dp),
+                    style = MaterialTheme.typography.labelLarge,
+                    fontWeight = FontWeight.Bold,
+                    color = MaterialTheme.colorScheme.onTertiaryContainer
+                )
+            }
+        }
         Spacer(Modifier.height(8.dp))
         Text(
             when {
@@ -747,13 +840,31 @@ private fun DoneScreen(
             color = MaterialTheme.colorScheme.onSurfaceVariant,
             textAlign = TextAlign.Center
         )
-        Spacer(Modifier.height(32.dp))
+        Spacer(Modifier.height(28.dp))
+        if (state.wrongCount > 0) {
+            FilledTonalButton(
+                onClick = onRetryWrong,
+                modifier = Modifier.fillMaxWidth()
+            ) {
+                Icon(
+                    imageVector = Icons.Filled.Refresh,
+                    contentDescription = null,
+                    modifier = Modifier.size(18.dp)
+                )
+                Spacer(Modifier.width(8.dp))
+                Text(
+                    "Praticar apenas as que errei (${state.wrongCount})",
+                    style = MaterialTheme.typography.labelLarge
+                )
+            }
+            Spacer(Modifier.height(10.dp))
+        }
         Button(onClick = onRestart, modifier = Modifier.fillMaxWidth()) {
             Text("Drill Again", style = MaterialTheme.typography.labelLarge)
         }
         Spacer(Modifier.height(12.dp))
         OutlinedButton(onClick = onBack, modifier = Modifier.fillMaxWidth()) {
-            Text("Back", style = MaterialTheme.typography.labelLarge)
+            Text(strings.back, style = MaterialTheme.typography.labelLarge)
         }
     }
 }

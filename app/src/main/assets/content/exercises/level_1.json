@@ -1658,13 +1658,13 @@
         "hint_type": "structural"
       },
       {
-        "id": 101,
+        "id": 1511,
         "hint_order": 2,
         "hint_text": "'No, it isn't.' + 'It's a...'",
         "hint_type": "vocabulary"
       },
       {
-        "id": 102,
+        "id": 1512,
         "hint_order": 3,
         "hint_text": "No, it isn't. It's a pen.",
         "hint_type": "answer"
@@ -1700,19 +1700,19 @@
     ],
     "hints": [
       {
-        "id": 103,
+        "id": 1513,
         "hint_order": 1,
         "hint_text": "Short answer + repeat as full sentence.",
         "hint_type": "structural"
       },
       {
-        "id": 104,
+        "id": 1514,
         "hint_order": 2,
         "hint_text": "'Yes, I am. I'm a [noun].'",
         "hint_type": "vocabulary"
       },
       {
-        "id": 105,
+        "id": 1515,
         "hint_order": 3,
         "hint_text": "Yes, I am. I'm a student.",
         "hint_type": "answer"
@@ -1754,19 +1754,19 @@
     ],
     "hints": [
       {
-        "id": 106,
+        "id": 1516,
         "hint_order": 1,
         "hint_text": "Use 'No, I'm not.' then deny the statement.",
         "hint_type": "structural"
       },
       {
-        "id": 107,
+        "id": 1517,
         "hint_order": 2,
         "hint_text": "'I'm not' = 'I am not' contracted.",
         "hint_type": "vocabulary"
       },
       {
-        "id": 108,
+        "id": 1518,
         "hint_order": 3,
         "hint_text": "No, I'm not. I'm not a teacher.",
         "hint_type": "answer"
@@ -1808,19 +1808,19 @@
     ],
     "hints": [
       {
-        "id": 109,
+        "id": 1519,
         "hint_order": 1,
         "hint_text": "Use 'That is a...' or 'That's a...' (contraction).",
         "hint_type": "structural"
       },
       {
-        "id": 110,
+        "id": 1520,
         "hint_order": 2,
         "hint_text": "'That is' = 'That's'. Both correct.",
         "hint_type": "vocabulary"
       },
       {
-        "id": 111,
+        "id": 1521,
         "hint_order": 3,
         "hint_text": "That is a table. / That's a table.",
         "hint_type": "answer"
@@ -1856,19 +1856,19 @@
     ],
     "hints": [
       {
-        "id": 112,
+        "id": 1522,
         "hint_order": 1,
         "hint_text": "Use present continuous: I'm + verb-ing.",
         "hint_type": "structural"
       },
       {
-        "id": 113,
+        "id": 1523,
         "hint_order": 2,
         "hint_text": "I'm sitting on a...",
         "hint_type": "vocabulary"
       },
       {
-        "id": 114,
+        "id": 1524,
         "hint_order": 3,
         "hint_text": "I'm sitting on a chair.",
         "hint_type": "answer"
@@ -1910,19 +1910,19 @@
     ],
     "hints": [
       {
-        "id": 115,
+        "id": 1525,
         "hint_order": 1,
         "hint_text": "Use 'The [noun] is [preposition] the [place].'",
         "hint_type": "structural"
       },
       {
-        "id": 116,
+        "id": 1526,
         "hint_order": 2,
         "hint_text": "Prepositions: on, in, under, next to, between.",
         "hint_type": "vocabulary"
       },
       {
-        "id": 117,
+        "id": 1527,
         "hint_order": 3,
         "hint_text": "The book is on the table.",
         "hint_type": "answer"
@@ -1964,19 +1964,19 @@
     ],
     "hints": [
       {
-        "id": 118,
+        "id": 1528,
         "hint_order": 1,
         "hint_text": "Use 'It's [time] o'clock.'",
         "hint_type": "structural"
       },
       {
-        "id": 119,
+        "id": 1529,
         "hint_order": 2,
         "hint_text": "'It's' = 'It is'. Always use 'It' for time.",
         "hint_type": "vocabulary"
       },
       {
-        "id": 120,
+        "id": 1530,
         "hint_order": 3,
         "hint_text": "It's three o'clock.",
         "hint_type": "answer"
@@ -2012,19 +2012,19 @@
     ],
     "hints": [
       {
-        "id": 121,
+        "id": 1531,
         "hint_order": 1,
         "hint_text": "Use 'There are [number] [noun].'",
         "hint_type": "structural"
       },
       {
-        "id": 122,
+        "id": 1532,
         "hint_order": 2,
         "hint_text": "Tip: repeat the full question structure in the answer.",
         "hint_type": "vocabulary"
       },
       {
-        "id": 123,
+        "id": 1533,
         "hint_order": 3,
         "hint_text": "There are two windows in this room.",
         "hint_type": "answer"
@@ -2046,13 +2046,13 @@
     "sort_order": 10,
     "accepted_answers": [
       {
-        "id": 101,
+        "id": 1321,
         "question_text": "I go to work by bus.",
         "is_primary": true,
         "match_threshold": 0.85
       },
       {
-        "id": 102,
+        "id": 1322,
         "question_text": "I go by bus.",
         "is_primary": false,
         "match_threshold": 0.85
@@ -2060,19 +2060,19 @@
     ],
     "hints": [
       {
-        "id": 124,
+        "id": 1534,
         "hint_order": 1,
         "hint_text": "Use 'I go to work by [transport].'",
         "hint_type": "structural"
       },
       {
-        "id": 125,
+        "id": 1535,
         "hint_order": 2,
         "hint_text": "by bus / by car / by train / on foot",
         "hint_type": "vocabulary"
       },
       {
-        "id": 126,
+        "id": 1536,
         "hint_order": 3,
         "hint_text": "I go to work by bus.",
         "hint_type": "answer"
@@ -2094,19 +2094,19 @@
     "sort_order": 11,
     "accepted_answers": [
       {
-        "id": 103,
+        "id": 1323,
         "question_text": "I work from nine to five.",
         "is_primary": true,
         "match_threshold": 0.85
       },
       {
-        "id": 104,
+        "id": 1324,
         "question_text": "I work from 9 to 5.",
         "is_primary": false,
         "match_threshold": 0.85
       },
       {
-        "id": 105,
+        "id": 1325,
         "question_text": "From nine to five.",
         "is_primary": false,
         "match_threshold": 0.8
@@ -2114,19 +2114,19 @@
     ],
     "hints": [
       {
-        "id": 127,
+        "id": 1537,
         "hint_order": 1,
         "hint_text": "Use 'I work from [time] to [time].'",
         "hint_type": "structural"
       },
       {
-        "id": 128,
+        "id": 1538,
         "hint_order": 2,
         "hint_text": "from...to = de...até",
         "hint_type": "vocabulary"
       },
       {
-        "id": 129,
+        "id": 1539,
         "hint_order": 3,
         "hint_text": "I work from nine to five.",
         "hint_type": "answer"
@@ -2148,19 +2148,19 @@
     "sort_order": 11,
     "accepted_answers": [
       {
-        "id": 106,
+        "id": 1326,
         "question_text": "No, he isn't.",
         "is_primary": true,
         "match_threshold": 0.9
       },
       {
-        "id": 107,
+        "id": 1327,
         "question_text": "No, he isn't. He's at home.",
         "is_primary": false,
         "match_threshold": 0.85
       },
       {
-        "id": 108,
+        "id": 1328,
         "question_text": "No, he is not.",
         "is_primary": false,
         "match_threshold": 0.9
@@ -2168,19 +2168,19 @@
     ],
     "hints": [
       {
-        "id": 130,
+        "id": 1540,
         "hint_order": 1,
         "hint_text": "Negative: 'No, he isn't.' Then say where he IS.",
         "hint_type": "structural"
       },
       {
-        "id": 131,
+        "id": 1541,
         "hint_order": 2,
         "hint_text": "'He isn't' = 'He is not'. Contraction is more natural.",
         "hint_type": "vocabulary"
       },
       {
-        "id": 132,
+        "id": 1542,
         "hint_order": 3,
         "hint_text": "No, he isn't. He's at home.",
         "hint_type": "answer"

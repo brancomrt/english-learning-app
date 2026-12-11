@@ -195,6 +195,20 @@ class ProgressRepositoryImpl @Inject constructor(
         )
     }
 
+    override suspend fun recordPracticeXp(userId: Long, xpEarned: Int) {
+        if (xpEarned > 0) {
+            val profile = userProfileDao.getProfile(userId).first()
+            val current = profile ?: UserProfileEntity(id = userId)
+            userProfileDao.upsert(
+                current.copy(
+                    totalXp      = current.totalXp + xpEarned,
+                    lastActiveAt = System.currentTimeMillis(),
+                )
+            )
+        }
+        updateStreak(userId)
+    }
+
     // ─── checkAchievements ───────────────────────────────────────────────────
 
     /**

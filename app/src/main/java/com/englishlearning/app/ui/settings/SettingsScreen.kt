@@ -44,10 +44,12 @@ import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.material.icons.filled.Policy
+import androidx.compose.material3.FilterChip
 import androidx.compose.material3.TextButton
 import androidx.navigation.NavController
 import com.englishlearning.app.data.repository.AppLanguage
 import com.englishlearning.app.data.repository.SessionSettingsRepository
+import com.englishlearning.app.ui.theme.LocalStrings
 import kotlin.math.roundToInt
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -57,6 +59,7 @@ fun SettingsScreen(
     viewModel: SettingsViewModel = hiltViewModel()
 ) {
     val uiState by viewModel.uiState.collectAsStateWithLifecycle()
+    val strings = LocalStrings.current
 
     // Diálogo de confirmação de desbloqueio forçado
     uiState.confirmUnlockLevelId?.let { levelId ->
@@ -91,12 +94,12 @@ fun SettingsScreen(
     Scaffold(
         topBar = {
             TopAppBar(
-                title = { Text("Configurações") },
+                title = { Text(strings.settingsTitle) },
                 navigationIcon = {
                     IconButton(onClick = { navController.popBackStack() }) {
                         Icon(
                             imageVector = Icons.AutoMirrored.Filled.ArrowBack,
-                            contentDescription = "Voltar"
+                            contentDescription = strings.back
                         )
                     }
                 },
@@ -124,12 +127,12 @@ fun SettingsScreen(
                 item {
                     Spacer(modifier = Modifier.height(8.dp))
                     Text(
-                        text = "Vocabulário — cards por sessão",
+                        text = strings.vocabPerSession,
                         style = MaterialTheme.typography.titleMedium,
                         fontWeight = FontWeight.Bold
                     )
                     Text(
-                        text = "Quantos cards de vocabulário aparecem em cada sessão de revisão.",
+                        text = strings.vocabPerSessionDesc,
                         style = MaterialTheme.typography.bodySmall,
                         color = MaterialTheme.colorScheme.onSurfaceVariant
                     )
@@ -140,12 +143,12 @@ fun SettingsScreen(
                     )
                     Spacer(modifier = Modifier.height(16.dp))
                     Text(
-                        text = "Exercícios — questões por sessão",
+                        text = strings.exercisesPerSession,
                         style = MaterialTheme.typography.titleMedium,
                         fontWeight = FontWeight.Bold
                     )
                     Text(
-                        text = "Defina quantas questões aparecerão em cada sessão por nível.",
+                        text = strings.exercisesPerSessionDesc,
                         style = MaterialTheme.typography.bodySmall,
                         color = MaterialTheme.colorScheme.onSurfaceVariant
                     )
@@ -177,19 +180,41 @@ fun SettingsScreen(
                         minStage   = uiState.drillingMinStage,
                         maxStage   = uiState.drillingMaxStage,
                         drillSize  = uiState.drillingSize,
+                        timerSeconds = uiState.drillingTimerSeconds,
                         onMinStageChange  = { viewModel.updateDrillingMinStage(it) },
                         onMaxStageChange  = { viewModel.updateDrillingMaxStage(it) },
-                        onDrillSizeChange = { viewModel.updateDrillingSize(it) }
+                        onDrillSizeChange = { viewModel.updateDrillingSize(it) },
+                        onTimerChange     = { viewModel.updateDrillingTimerSeconds(it) }
                     )
                     Spacer(modifier = Modifier.height(16.dp))
                     Text(
-                        text = "Idioma da interface / Interface language",
+                        text = "🔊 Áudio e Pronúncia (TTS)",
+                        style = MaterialTheme.typography.titleMedium,
+                        fontWeight = FontWeight.Bold
+                    )
+                    Text(
+                        text = "Escolha o sotaque e a velocidade de leitura em inglês.",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                    )
+                    Spacer(modifier = Modifier.height(8.dp))
+                    TtsSettingsCard(
+                        accent = uiState.ttsAccent,
+                        speed = uiState.ttsSpeed,
+                        onAccentChange = { viewModel.updateTtsAccent(it) },
+                        onSpeedChange = { viewModel.updateTtsSpeed(it) }
+                    )
+                    Spacer(modifier = Modifier.height(16.dp))
+                    Text(
+                        text = strings.interfaceLanguage,
                         style = MaterialTheme.typography.titleMedium,
                         fontWeight = FontWeight.Bold
                     )
                     Spacer(modifier = Modifier.height(8.dp))
                     LanguageSelectorCard(
                         currentLang = uiState.appLanguage,
+                        ptLabel = strings.portuguese,
+                        enLabel = strings.english,
                         onSelect = { viewModel.setLanguage(it) }
                     )
                     Spacer(modifier = Modifier.height(16.dp))
@@ -205,7 +230,7 @@ fun SettingsScreen(
                             contentDescription = null,
                             modifier = Modifier.padding(end = 8.dp)
                         )
-                        Text("Restaurar padrões (${SessionSettingsRepository.DEFAULT_QUESTIONS} questões)")
+                        Text("${strings.restoreDefaults} (${SessionSettingsRepository.DEFAULT_QUESTIONS})")
                     }
                     Spacer(modifier = Modifier.height(8.dp))
                     TextButton(
@@ -213,7 +238,7 @@ fun SettingsScreen(
                         modifier = Modifier.fillMaxWidth()
                     ) {
                         Text(
-                            text = "🔒 Política de Privacidade",
+                            text = strings.privacyPolicy,
                             style = MaterialTheme.typography.labelMedium,
                             color = MaterialTheme.colorScheme.onSurfaceVariant
                         )
@@ -294,6 +319,8 @@ private fun VocabLimitCard(
 @Composable
 private fun LanguageSelectorCard(
     currentLang: AppLanguage,
+    ptLabel: String,
+    enLabel: String,
     onSelect: (AppLanguage) -> Unit
 ) {
     Card(
@@ -317,7 +344,7 @@ private fun LanguageSelectorCard(
                     else
                         MaterialTheme.colorScheme.onSurfaceVariant
                 )
-            ) { Text("🇧🇷 Português") }
+            ) { Text(ptLabel) }
             Button(
                 onClick = { onSelect(AppLanguage.EN) },
                 modifier = Modifier.weight(1f),
@@ -331,7 +358,59 @@ private fun LanguageSelectorCard(
                     else
                         MaterialTheme.colorScheme.onSurfaceVariant
                 )
-            ) { Text("🇬🇧 English") }
+            ) { Text(enLabel) }
+        }
+    }
+}
+
+@Composable
+private fun TtsSettingsCard(
+    accent: String,
+    speed: Float,
+    onAccentChange: (String) -> Unit,
+    onSpeedChange: (Float) -> Unit
+) {
+    Card(
+        modifier = Modifier.fillMaxWidth(),
+        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant)
+    ) {
+        Column(modifier = Modifier.fillMaxWidth().padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+            Text(
+                text = "Sotaque / Accent",
+                style = MaterialTheme.typography.labelMedium,
+                color = MaterialTheme.colorScheme.onSurfaceVariant
+            )
+            Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.fillMaxWidth()) {
+                FilterChip(
+                    selected = accent == SessionSettingsRepository.ACCENT_US,
+                    onClick = { onAccentChange(SessionSettingsRepository.ACCENT_US) },
+                    label = { Text("🇺🇸 American (US)") }
+                )
+                FilterChip(
+                    selected = accent == SessionSettingsRepository.ACCENT_UK,
+                    onClick = { onAccentChange(SessionSettingsRepository.ACCENT_UK) },
+                    label = { Text("🇬🇧 British (UK)") }
+                )
+            }
+
+            Text(
+                text = "Velocidade da fala / Speech rate",
+                style = MaterialTheme.typography.labelMedium,
+                color = MaterialTheme.colorScheme.onSurfaceVariant
+            )
+            Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.fillMaxWidth()) {
+                listOf(
+                    0.8f to "0.8x Lento",
+                    1.0f to "1.0x Normal",
+                    1.2f to "1.2x Rápido"
+                ).forEach { (rate, label) ->
+                    FilterChip(
+                        selected = kotlin.math.abs(speed - rate) < 0.05f,
+                        onClick = { onSpeedChange(rate) },
+                        label = { Text(label) }
+                    )
+                }
+            }
         }
     }
 }
@@ -341,9 +420,11 @@ private fun DrillingSettingsCard(
     minStage: Int,
     maxStage: Int,
     drillSize: Int,
+    timerSeconds: Int,
     onMinStageChange: (Int) -> Unit,
     onMaxStageChange: (Int) -> Unit,
-    onDrillSizeChange: (Int) -> Unit
+    onDrillSizeChange: (Int) -> Unit,
+    onTimerChange: (Int) -> Unit
 ) {
     fun stageCefr(stage: Int) = when (stage) {
         1    -> "A1"
@@ -485,6 +566,29 @@ private fun DrillingSettingsCard(
                     style = MaterialTheme.typography.labelSmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant
                 )
+            }
+
+            Spacer(modifier = Modifier.height(16.dp))
+
+            // ── Tempo por questão ────────────────────────────────────────
+            Text(
+                text = "Tempo por pergunta",
+                style = MaterialTheme.typography.labelMedium,
+                color = MaterialTheme.colorScheme.onSurfaceVariant
+            )
+            Spacer(modifier = Modifier.height(6.dp))
+            Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.fillMaxWidth()) {
+                listOf(
+                    15 to "15s (Padrão)",
+                    30 to "30s",
+                    0 to "Sem tempo"
+                ).forEach { (sec, label) ->
+                    FilterChip(
+                        selected = timerSeconds == sec,
+                        onClick = { onTimerChange(sec) },
+                        label = { Text(label) }
+                    )
+                }
             }
         }
     }

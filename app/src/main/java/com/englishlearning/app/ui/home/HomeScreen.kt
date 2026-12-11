@@ -75,6 +75,7 @@ import com.englishlearning.app.ui.components.ErrorState
 import com.englishlearning.app.ui.components.HapticType
 import com.englishlearning.app.ui.components.LoadingAnimation
 import com.englishlearning.app.ui.components.rememberHapticFeedback
+import com.englishlearning.app.ui.theme.LocalStrings
 
 // ---------------------------------------------------------------------------
 // Navigation route constants
@@ -204,13 +205,15 @@ fun HomeContent(
     onPronunciationClick: () -> Unit = {}
 ) {
     val haptic = rememberHapticFeedback()
-    
+    val strings = LocalStrings.current
+    val isEn = strings.back == "Back"
+
     Scaffold(
         topBar = {
             TopAppBar(
                 title = {
                     Text(
-                        text = "English Learning",
+                        text = strings.appName,
                         style = MaterialTheme.typography.titleLarge,
                         fontWeight = FontWeight.Bold
                     )
@@ -219,13 +222,13 @@ fun HomeContent(
                     IconButton(onClick = onProgressClick) {
                         Icon(
                             imageVector = Icons.Default.TrendingUp,
-                            contentDescription = "Ver progresso"
+                            contentDescription = strings.progress
                         )
                     }
                     IconButton(onClick = onSettingsClick) {
                         Icon(
                             imageVector = Icons.Default.Settings,
-                            contentDescription = "Configurações"
+                            contentDescription = strings.settings
                         )
                     }
                 },
@@ -244,12 +247,12 @@ fun HomeContent(
             verticalArrangement = Arrangement.spacedBy(16.dp)
         ) {
             // Saudação dinâmica por horário
-            val greeting = remember {
+            val greeting = remember(isEn) {
                 val hour = java.util.Calendar.getInstance().get(java.util.Calendar.HOUR_OF_DAY)
                 when {
-                    hour < 12 -> "Bom dia! ☀️"
-                    hour < 18 -> "Boa tarde! 👋"
-                    else -> "Boa noite! 🌙"
+                    hour < 12 -> if (isEn) "Good morning! ☀️" else "Bom dia! ☀️"
+                    hour < 18 -> if (isEn) "Good afternoon! 👋" else "Boa tarde! 👋"
+                    else -> if (isEn) "Good evening! 🌙" else "Boa noite! 🌙"
                 }
             }
             Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
@@ -259,7 +262,7 @@ fun HomeContent(
                     fontWeight = FontWeight.Bold
                 )
                 Text(
-                    text = "Pronto para destravar seu inglês hoje?",
+                    text = if (isEn) "Ready to unlock your English today?" else "Pronto para destravar seu inglês hoje?",
                     style = MaterialTheme.typography.bodyMedium,
                     color = MaterialTheme.colorScheme.onSurfaceVariant
                 )
@@ -311,25 +314,25 @@ fun HomeContent(
                 )
             ) {
                 Text(
-                    text = "📖  Continuar Estudando",
+                    text = "📖  ${strings.continueStudying}",
                     style = MaterialTheme.typography.labelLarge
                 )
             }
 
             // ── Seção: Exercícios e Prática ───────────────────────────────────
-            StudySectionHeader("Exercícios e Prática")
+            StudySectionHeader(if (isEn) "Practice & Drills" else "Exercícios e Prática")
             StudyModeGrid(
                 items = listOf(
-                    StudyModeItem("⚡", "Drilling", "Exercícios de produção intensiva") {
+                    StudyModeItem("⚡", "Drilling", if (isEn) "Intensive Q&A drills" else "Exercícios de produção intensiva") {
                         haptic.perform(HapticType.LIGHT); onDrillingClick()
                     },
-                    StudyModeItem("⏱️", "Quick 3 min", "Sessão rápida para o dia a dia") {
+                    StudyModeItem("⏱️", "Quick 3 min", if (isEn) "Fast daily practice" else "Sessão rápida para o dia a dia") {
                         haptic.perform(HapticType.LIGHT); onMicrolearningClick()
                     },
-                    StudyModeItem("📚", "Vocabulário", "Explore palavras e significados") {
+                    StudyModeItem("📚", if (isEn) "Vocabulary" else "Vocabulário", if (isEn) "Words & meanings" else "Explore palavras e significados") {
                         haptic.perform(HapticType.LIGHT); onVocabularyClick()
                     },
-                    StudyModeItem("📖", "Gramática", "Domine as regras do inglês") {
+                    StudyModeItem("📖", if (isEn) "Grammar" else "Gramática", if (isEn) "Master English rules" else "Domine as regras do inglês") {
                         haptic.perform(HapticType.LIGHT); onGrammarClick()
                     },
                 ),
@@ -337,19 +340,19 @@ fun HomeContent(
             )
 
             // ── Seção: Escuta e Fala ──────────────────────────────────────────
-            StudySectionHeader("Escuta e Fala")
+            StudySectionHeader(if (isEn) "Listening & Speaking" else "Escuta e Fala")
             StudyModeGrid(
                 items = listOf(
-                    StudyModeItem("👂", "Listening", "Ouça e escreva o que ouviu") {
+                    StudyModeItem("👂", "Listening", if (isEn) "Listen and transcribe" else "Ouça e escreva o que ouviu") {
                         haptic.perform(HapticType.LIGHT); onListeningFirstClick()
                     },
-                    StudyModeItem("🎤", "Shadowing", "Repita frases para fluência") {
+                    StudyModeItem("🎤", "Shadowing", if (isEn) "Repeat for fluency" else "Repita frases para fluência") {
                         haptic.perform(HapticType.LIGHT); onShadowingClick()
                     },
-                    StudyModeItem("🗣️", "Pronúncia", "Aprimore os sons do inglês") {
+                    StudyModeItem("🗣️", if (isEn) "Pronunciation" else "Pronúncia", if (isEn) "Sharpen English sounds" else "Aprimore os sons do inglês") {
                         haptic.perform(HapticType.LIGHT); onPronunciationClick()
                     },
-                    StudyModeItem("✍️", "Ditado", "Treine a escrita e ortografia") {
+                    StudyModeItem("✍️", if (isEn) "Dictation" else "Ditado", if (isEn) "Practice writing & spelling" else "Treine a escrita e ortografia") {
                         haptic.perform(HapticType.LIGHT); onDictationClick()
                     },
                 ),
@@ -357,13 +360,13 @@ fun HomeContent(
             )
 
             // ── Seção: Memória e Revisão ──────────────────────────────────────
-            StudySectionHeader("Memória e Revisão")
+            StudySectionHeader(if (isEn) "Memory & Review" else "Memória e Revisão")
             StudyModeGrid(
                 items = listOf(
-                    StudyModeItem("📇", "Flashcards", "Memorize com repetição espaçada") {
+                    StudyModeItem("📇", "Flashcards", if (isEn) "Memorize with SRS" else "Memorize com repetição espaçada") {
                         haptic.perform(HapticType.LIGHT); onFlashcardsClick()
                     },
-                    StudyModeItem("🧠", "SRS Review", "Revise no momento ideal") {
+                    StudyModeItem("🧠", "SRS Review", if (isEn) "Review at ideal intervals" else "Revise no momento ideal") {
                         haptic.perform(HapticType.LIGHT); onReviewClick()
                     },
                 ),

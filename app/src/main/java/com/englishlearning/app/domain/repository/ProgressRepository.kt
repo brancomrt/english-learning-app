@@ -67,6 +67,11 @@ interface ProgressRepository {
     suspend fun updateStreak(userId: Long): StreakRecord
 
     /**
+     * Registra XP de modos práticos livres (como Drilling) e atualiza o streak diário.
+     */
+    suspend fun recordPracticeXp(userId: Long, xpEarned: Int)
+
+    /**
      * Retorna o progresso do usuário para um nível e categoria específicos.
      *
      * Requisito 6.5: taxa de progresso por nível na LevelSelectScreen.

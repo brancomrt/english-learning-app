@@ -214,4 +214,35 @@ class SessionSettingsRepositoryTest {
     fun `DEFAULT_QUESTIONS is 10`() {
         assertEquals(10, SessionSettingsRepository.DEFAULT_QUESTIONS)
     }
+
+    // ── Drilling Timer & TTS Settings ────────────────────────────────────────
+
+    @Test
+    fun `getDrillingTimerSeconds defaults to 15 and persists allowed presets`() {
+        assertEquals(15, repo.getDrillingTimerSeconds())
+        repo.setDrillingTimerSeconds(0)
+        assertEquals(0, repo.getDrillingTimerSeconds())
+        repo.setDrillingTimerSeconds(30)
+        assertEquals(30, repo.getDrillingTimerSeconds())
+        repo.setDrillingTimerSeconds(99)
+        assertEquals(15, repo.getDrillingTimerSeconds())
+    }
+
+    @Test
+    fun `getTtsAccent defaults to US and supports UK`() {
+        assertEquals(SessionSettingsRepository.ACCENT_US, repo.getTtsAccent())
+        repo.setTtsAccent(SessionSettingsRepository.ACCENT_UK)
+        assertEquals(SessionSettingsRepository.ACCENT_UK, repo.getTtsAccent())
+        repo.setTtsAccent("INVALID")
+        assertEquals(SessionSettingsRepository.ACCENT_US, repo.getTtsAccent())
+    }
+
+    @Test
+    fun `getTtsSpeed defaults to 1f and clamps bounds`() {
+        assertEquals(1.0f, repo.getTtsSpeed(), 0.001f)
+        repo.setTtsSpeed(0.8f)
+        assertEquals(0.8f, repo.getTtsSpeed(), 0.001f)
+        repo.setTtsSpeed(3.0f)
+        assertEquals(1.5f, repo.getTtsSpeed(), 0.001f)
+    }
 }

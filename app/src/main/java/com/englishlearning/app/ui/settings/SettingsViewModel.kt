@@ -34,7 +34,11 @@ data class SettingsUiState(
     // Drilling
     val drillingMinStage: Int = SessionSettingsRepository.DEFAULT_DRILLING_MIN_STAGE,
     val drillingMaxStage: Int = SessionSettingsRepository.DEFAULT_DRILLING_MAX_STAGE,
-    val drillingSize: Int = SessionSettingsRepository.DEFAULT_DRILLING_SIZE
+    val drillingSize: Int = SessionSettingsRepository.DEFAULT_DRILLING_SIZE,
+    val drillingTimerSeconds: Int = SessionSettingsRepository.DEFAULT_DRILLING_TIMER_SECONDS,
+    // TTS
+    val ttsAccent: String = SessionSettingsRepository.DEFAULT_TTS_ACCENT,
+    val ttsSpeed: Float = SessionSettingsRepository.DEFAULT_TTS_SPEED
 )
 
 @HiltViewModel
@@ -69,7 +73,10 @@ class SettingsViewModel @Inject constructor(
                 appLanguage = languageRepository.getLanguage(),
                 drillingMinStage = settingsRepository.getDrillingMinStage(),
                 drillingMaxStage = settingsRepository.getDrillingMaxStage(),
-                drillingSize = settingsRepository.getDrillingSize()
+                drillingSize = settingsRepository.getDrillingSize(),
+                drillingTimerSeconds = settingsRepository.getDrillingTimerSeconds(),
+                ttsAccent = settingsRepository.getTtsAccent(),
+                ttsSpeed = settingsRepository.getTtsSpeed()
             )
         }
     }
@@ -114,6 +121,21 @@ class SettingsViewModel @Inject constructor(
         _uiState.value = _uiState.value.copy(drillingSize = size)
     }
 
+    fun updateDrillingTimerSeconds(seconds: Int) {
+        settingsRepository.setDrillingTimerSeconds(seconds)
+        _uiState.value = _uiState.value.copy(drillingTimerSeconds = settingsRepository.getDrillingTimerSeconds())
+    }
+
+    fun updateTtsAccent(accent: String) {
+        settingsRepository.setTtsAccent(accent)
+        _uiState.value = _uiState.value.copy(ttsAccent = settingsRepository.getTtsAccent())
+    }
+
+    fun updateTtsSpeed(speed: Float) {
+        settingsRepository.setTtsSpeed(speed)
+        _uiState.value = _uiState.value.copy(ttsSpeed = settingsRepository.getTtsSpeed())
+    }
+
     fun resetAllToDefault() {
         _uiState.value.levelSettings.forEach { s ->
             settingsRepository.setQuestionsLimit(s.levelId, DEFAULT_QUESTIONS)
@@ -122,12 +144,18 @@ class SettingsViewModel @Inject constructor(
         settingsRepository.setDrillingMinStage(SessionSettingsRepository.DEFAULT_DRILLING_MIN_STAGE)
         settingsRepository.setDrillingMaxStage(SessionSettingsRepository.DEFAULT_DRILLING_MAX_STAGE)
         settingsRepository.setDrillingSize(SessionSettingsRepository.DEFAULT_DRILLING_SIZE)
+        settingsRepository.setDrillingTimerSeconds(SessionSettingsRepository.DEFAULT_DRILLING_TIMER_SECONDS)
+        settingsRepository.setTtsAccent(SessionSettingsRepository.DEFAULT_TTS_ACCENT)
+        settingsRepository.setTtsSpeed(SessionSettingsRepository.DEFAULT_TTS_SPEED)
         _uiState.value = _uiState.value.copy(
             levelSettings = _uiState.value.levelSettings.map { it.copy(currentLimit = DEFAULT_QUESTIONS) },
             vocabLimit = SessionSettingsRepository.DEFAULT_VOCAB_LIMIT,
             drillingMinStage = SessionSettingsRepository.DEFAULT_DRILLING_MIN_STAGE,
             drillingMaxStage = SessionSettingsRepository.DEFAULT_DRILLING_MAX_STAGE,
-            drillingSize = SessionSettingsRepository.DEFAULT_DRILLING_SIZE
+            drillingSize = SessionSettingsRepository.DEFAULT_DRILLING_SIZE,
+            drillingTimerSeconds = SessionSettingsRepository.DEFAULT_DRILLING_TIMER_SECONDS,
+            ttsAccent = SessionSettingsRepository.DEFAULT_TTS_ACCENT,
+            ttsSpeed = SessionSettingsRepository.DEFAULT_TTS_SPEED
         )
     }
 

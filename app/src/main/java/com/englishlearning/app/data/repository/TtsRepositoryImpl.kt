@@ -30,18 +30,23 @@ import kotlin.coroutines.resumeWithException
 @Singleton
 class TtsRepositoryImpl @Inject constructor(
     @ApplicationContext private val context: Context,
-    private val audioCacheRepository: AudioCacheRepository
+    private val audioCacheRepository: AudioCacheRepository,
+    private val settingsRepository: SessionSettingsRepository
 ) : TtsRepository {
     
     private var tts: TextToSpeech? = null
     private var isInitialized = false
     private var defaultSpeed = 1.0f
+    private var lastAppliedLocale: Locale? = null
     private var mediaPlayer: MediaPlayer? = null
     
     init {
         tts = TextToSpeech(context) { status ->
             if (status == TextToSpeech.SUCCESS) {
-                tts?.language = Locale.US
+                val preferred = if (settingsRepository.getTtsAccent() == SessionSettingsRepository.ACCENT_UK) Locale.UK else Locale.US
+                tts?.language = preferred
+                lastAppliedLocale = preferred
+                defaultSpeed = settingsRepository.getTtsSpeed()
                 isInitialized = true
             }
         }
@@ -53,8 +58,15 @@ class TtsRepositoryImpl @Inject constructor(
         
         // Aguarda TTS estar pronto
         waitForTtsInit()
-        
-        tts?.setSpeechRate(speechRate)
+
+        val preferred = if (settingsRepository.getTtsAccent() == SessionSettingsRepository.ACCENT_UK) Locale.UK else Locale.US
+        if (lastAppliedLocale != preferred) {
+            tts?.language = preferred
+            lastAppliedLocale = preferred
+        }
+        val configuredBase = settingsRepository.getTtsSpeed()
+        val effectiveRate = if (speechRate == 1.0f) configuredBase else (speechRate * configuredBase).coerceIn(0.5f, 1.5f)
+        tts?.setSpeechRate(effectiveRate)
         tts?.speak(text, TextToSpeech.QUEUE_FLUSH, null, text.hashCode().toString())
     }
     

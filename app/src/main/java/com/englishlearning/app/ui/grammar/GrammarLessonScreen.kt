@@ -1,5 +1,6 @@
 package com.englishlearning.app.ui.grammar
 
+import androidx.activity.compose.BackHandler
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.expandVertically
 import androidx.compose.animation.shrinkVertically
@@ -34,6 +35,7 @@ import androidx.compose.material.icons.filled.ExpandMore
 import androidx.compose.material.icons.filled.Info
 import androidx.compose.material.icons.filled.Lightbulb
 import androidx.compose.material.icons.filled.PlayArrow
+import androidx.compose.material.icons.filled.Search
 import androidx.compose.material3.Button
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
@@ -44,6 +46,7 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
@@ -80,13 +83,19 @@ fun GrammarLessonScreen(
     viewModel: GrammarLessonViewModel = hiltViewModel()
 ) {
     val uiState by viewModel.uiState.collectAsState()
-    
+
+    BackHandler(enabled = uiState.currentLesson != null) {
+        viewModel.goBack()
+    }
+
     Scaffold(
         topBar = {
             TopAppBar(
-                title = { Text("Gramática 📚") },
+                title = { Text(uiState.currentLesson?.title ?: "Gramática 📚") },
                 navigationIcon = {
-                    IconButton(onClick = onNavigateBack) {
+                    IconButton(onClick = {
+                        if (uiState.currentLesson != null) viewModel.goBack() else onNavigateBack()
+                    }) {
                         Icon(Icons.AutoMirrored.Filled.ArrowBack, "Voltar")
                     }
                 },
@@ -164,13 +173,44 @@ private fun LessonList(
     onSelectLesson: (GrammarLesson) -> Unit,
     modifier: Modifier = Modifier
 ) {
+    var searchQuery by remember { mutableStateOf("") }
+    val visibleLessons = remember(lessons, searchQuery) {
+        val q = searchQuery.trim().lowercase()
+        if (q.isEmpty()) lessons
+        else lessons.filter {
+            it.title.lowercase().contains(q) ||
+                it.grammarTopic.lowercase().contains(q) ||
+                it.explanation.lowercase().contains(q)
+        }
+    }
+
     Column(modifier = modifier.fillMaxSize()) {
+        // Busca por tópico ou título
+        OutlinedTextField(
+            value = searchQuery,
+            onValueChange = { searchQuery = it },
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(horizontal = 16.dp, vertical = 6.dp),
+            placeholder = { Text("Buscar tópico (ex.: any, to be, possessive)...") },
+            leadingIcon = { Icon(Icons.Filled.Search, contentDescription = null) },
+            trailingIcon = {
+                if (searchQuery.isNotEmpty()) {
+                    IconButton(onClick = { searchQuery = "" }) {
+                        Icon(Icons.Filled.Close, contentDescription = "Limpar busca")
+                    }
+                }
+            },
+            singleLine = true,
+            shape = RoundedCornerShape(14.dp)
+        )
+
         // Filtro de níveis
         if (availableLevels.isNotEmpty()) {
             LazyRow(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .padding(horizontal = 16.dp, vertical = 8.dp),
+                    .padding(horizontal = 16.dp, vertical = 4.dp),
                 horizontalArrangement = Arrangement.spacedBy(8.dp)
             ) {
                 // Botão "Todos"
@@ -193,7 +233,7 @@ private fun LessonList(
             }
         }
         
-        if (lessons.isEmpty()) {
+        if (visibleLessons.isEmpty()) {
             Box(
                 modifier = Modifier.fillMaxSize(),
                 contentAlignment = Alignment.Center
@@ -204,17 +244,17 @@ private fun LessonList(
                     Text("📚", fontSize = 48.sp)
                     Spacer(modifier = Modifier.height(16.dp))
                     Text(
-                        text = if (selectedLevel != null) {
-                            "Nenhuma lição disponível no nível $selectedLevel"
-                        } else {
-                            "Nenhuma lição disponível ainda"
+                        text = when {
+                            searchQuery.isNotBlank() -> "Nenhuma lição encontrada para \"$searchQuery\""
+                            selectedLevel != null -> "Nenhuma lição disponível no nível $selectedLevel"
+                            else -> "Nenhuma lição disponível ainda"
                         },
                         style = MaterialTheme.typography.titleMedium,
                         textAlign = TextAlign.Center
                     )
                     Spacer(modifier = Modifier.height(8.dp))
                     Text(
-                        text = "As lições de gramática serão carregadas em breve.",
+                        text = if (searchQuery.isNotBlank()) "Tente outro termo de busca." else "As lições de gramática serão carregadas em breve.",
                         style = MaterialTheme.typography.bodyMedium,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
                         textAlign = TextAlign.Center
@@ -231,7 +271,7 @@ private fun LessonList(
             verticalArrangement = Arrangement.spacedBy(12.dp),
             contentPadding = PaddingValues(vertical = 8.dp)
         ) {
-            items(lessons, key = { it.id }) { lesson ->
+            items(visibleLessons, key = { it.id }) { lesson ->
                 LessonCard(
                     lesson = lesson,
                     onClick = { onSelectLesson(lesson) }
