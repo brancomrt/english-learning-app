@@ -1786,5 +1786,1062 @@
     ],
     "prompt_text": "Did you wear a suit and tie in bed last night?",
     "exercise_mode": "ANSWER_FROM_QUESTION"
+  },
+  {
+    "id": 837,
+    "level_id": 4,
+    "category_id": 35,
+    "answer_text": "Drivers must stop when traffic lights are red.",
+    "context_text": "Stage 4 (JEG U31): Pergunte o que os motoristas devem fazer no sinal vermelho.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "modal verbs - must / mustn't",
+    "difficulty_score": 4,
+    "xp_reward": 30,
+    "sort_order": 33,
+    "accepted_answers": [
+      {
+        "id": 1461,
+        "question_text": "What must drivers do when traffic lights are red?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1462,
+        "question_text": "What must drivers do at red traffic lights?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1741,
+        "hint_order": 1,
+        "hint_text": "Modal na pergunta: 'What must + sujeito + do...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1742,
+        "hint_order": 2,
+        "hint_text": "Modal: 'must'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1743,
+        "hint_order": 3,
+        "hint_text": "What must drivers do when traffic lights are red?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 838,
+    "level_id": 4,
+    "category_id": 24,
+    "answer_text": "No, we don't have to go to school on Sundays.",
+    "context_text": "Stage 4 (JEG U31): Negue a obrigação com 'don't have to'.",
+    "question_type": "YES_NO",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "modals - don't have to vs mustn't",
+    "difficulty_score": 4,
+    "xp_reward": 30,
+    "sort_order": 34,
+    "accepted_answers": [
+      {
+        "id": 1463,
+        "question_text": "No, we don't have to go to school on Sundays.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1464,
+        "question_text": "No, I don't have to go to school on Sundays.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1465,
+        "question_text": "No, we don't have to.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1744,
+        "hint_order": 1,
+        "hint_text": "Ausência de obrigação usa 'don't have to', nunca 'mustn't'!",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1745,
+        "hint_order": 2,
+        "hint_text": "Estrutura: 'don't have to'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1746,
+        "hint_order": 3,
+        "hint_text": "No, we don't have to go to school on Sundays.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Do you have to go to school on Sundays?"
+  },
+  {
+    "id": 839,
+    "level_id": 4,
+    "category_id": 24,
+    "answer_text": "He should see a dentist and shouldn't eat sweets.",
+    "context_text": "Stage 4 (JEG U34): Dê um conselho com 'should' e 'shouldn't'.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "modal verbs - should",
+    "difficulty_score": 4,
+    "xp_reward": 30,
+    "sort_order": 35,
+    "accepted_answers": [
+      {
+        "id": 1466,
+        "question_text": "He should see a dentist and shouldn't eat sweets.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1467,
+        "question_text": "He should visit a dentist.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1747,
+        "hint_order": 1,
+        "hint_text": "Conselho usa 'He should + verbo base'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1748,
+        "hint_order": 2,
+        "hint_text": "Profissão: 'dentist'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1749,
+        "hint_order": 3,
+        "hint_text": "He should see a dentist and shouldn't eat sweets.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Tom has got a terrible toothache. What should he do?"
+  },
+  {
+    "id": 840,
+    "level_id": 4,
+    "category_id": 23,
+    "answer_text": "I am taking an umbrella because it might rain later.",
+    "context_text": "Stage 4 (JEG U32): Pergunte por que você está levando um guarda-chuva.",
+    "question_type": "WH_WHY",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "modals - might / may possibility",
+    "difficulty_score": 4,
+    "xp_reward": 30,
+    "sort_order": 36,
+    "accepted_answers": [
+      {
+        "id": 1468,
+        "question_text": "Why are you taking an umbrella?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1750,
+        "hint_order": 1,
+        "hint_text": "Present Continuous em pergunta: 'Why are you + verbo-ing?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1751,
+        "hint_order": 2,
+        "hint_text": "Substantivo: 'umbrella'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1752,
+        "hint_order": 3,
+        "hint_text": "Why are you taking an umbrella?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 841,
+    "level_id": 4,
+    "category_id": 35,
+    "answer_text": "If you heat ice, it melts into water.",
+    "context_text": "Stage 4 (JEG U36): Descreva um fato científico sempre verdadeiro.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "zero conditional",
+    "difficulty_score": 4,
+    "xp_reward": 30,
+    "sort_order": 37,
+    "accepted_answers": [
+      {
+        "id": 1469,
+        "question_text": "If you heat ice, it melts into water.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1470,
+        "question_text": "If you heat ice, it melts.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1471,
+        "question_text": "It melts.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1753,
+        "hint_order": 1,
+        "hint_text": "Zero Conditional: Present Simple nos dois lados.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1754,
+        "hint_order": 2,
+        "hint_text": "Verbo: 'melts'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1755,
+        "hint_order": 3,
+        "hint_text": "If you heat ice, it melts into water.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "What happens if you heat ice? (zero conditional)"
+  },
+  {
+    "id": 842,
+    "level_id": 4,
+    "category_id": 23,
+    "answer_text": "If it rains tomorrow, we will play board games inside.",
+    "context_text": "Stage 4 (JEG U37): Pergunte o que faremos se chover amanhã.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "first conditional",
+    "difficulty_score": 4,
+    "xp_reward": 30,
+    "sort_order": 38,
+    "accepted_answers": [
+      {
+        "id": 1472,
+        "question_text": "What will we do if it rains tomorrow?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1473,
+        "question_text": "What will you do if it rains tomorrow?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1756,
+        "hint_order": 1,
+        "hint_text": "First Conditional: 'What will we do if + Present Simple?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1757,
+        "hint_order": 2,
+        "hint_text": "Verbo: 'rains'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1758,
+        "hint_order": 3,
+        "hint_text": "What will we do if it rains tomorrow?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 843,
+    "level_id": 4,
+    "category_id": 23,
+    "answer_text": "If you mix blue and yellow paint, you get green.",
+    "context_text": "Stage 4 (JEG U36): Responda na Zero Conditional.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "zero conditional - mixing colours",
+    "difficulty_score": 4,
+    "xp_reward": 30,
+    "sort_order": 39,
+    "accepted_answers": [
+      {
+        "id": 1474,
+        "question_text": "If you mix blue and yellow paint, you get green.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1475,
+        "question_text": "You get green.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1759,
+        "hint_order": 1,
+        "hint_text": "Use 'If you mix..., you get...'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1760,
+        "hint_order": 2,
+        "hint_text": "Verbo: 'mix'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1761,
+        "hint_order": 3,
+        "hint_text": "If you mix blue and yellow paint, you get green.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "What colour do you get if you mix blue and yellow paint?"
+  },
+  {
+    "id": 844,
+    "level_id": 4,
+    "category_id": 24,
+    "answer_text": "It is warm and sunny today, isn't it?",
+    "context_text": "Stage 4 (JEG U41): Confirme que está quente e ensolarado hoje usando question tag.",
+    "question_type": "TAG",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "tag questions - to be",
+    "difficulty_score": 4,
+    "xp_reward": 30,
+    "sort_order": 40,
+    "accepted_answers": [
+      {
+        "id": 1476,
+        "question_text": "It is warm and sunny today, isn't it?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1477,
+        "question_text": "It's warm and sunny today, isn't it?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1762,
+        "hint_order": 1,
+        "hint_text": "Frase afirmativa com 'is' pede tag negativa ', isn't it?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1763,
+        "hint_order": 2,
+        "hint_text": "Adjetivos: 'warm', 'sunny'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1764,
+        "hint_order": 3,
+        "hint_text": "It's warm and sunny today, isn't it?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 845,
+    "level_id": 4,
+    "category_id": 24,
+    "answer_text": "You like playing chess, don't you?",
+    "context_text": "Stage 4 (JEG U41): Confirme que a pessoa gosta de jogar xadrez usando question tag.",
+    "question_type": "TAG",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "tag questions - present simple",
+    "difficulty_score": 4,
+    "xp_reward": 30,
+    "sort_order": 41,
+    "accepted_answers": [
+      {
+        "id": 1478,
+        "question_text": "You like playing chess, don't you?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1765,
+        "hint_order": 1,
+        "hint_text": "Present Simple afirmativo com 'you' pede ', don't you?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1766,
+        "hint_order": 2,
+        "hint_text": "Jogo: 'chess'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1767,
+        "hint_order": 3,
+        "hint_text": "You like playing chess, don't you?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 846,
+    "level_id": 4,
+    "category_id": 35,
+    "answer_text": "Galileo invented the modern telescope.",
+    "context_text": "Stage 4 (JEG U40): Faça uma pergunta de sujeito perguntando quem inventou o telescópio.",
+    "question_type": "WH_WHO",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "subject questions - who",
+    "difficulty_score": 4,
+    "xp_reward": 30,
+    "sort_order": 42,
+    "accepted_answers": [
+      {
+        "id": 1479,
+        "question_text": "Who invented the modern telescope?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1480,
+        "question_text": "Who invented the telescope?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1768,
+        "hint_order": 1,
+        "hint_text": "Pergunta de sujeito: 'Who + verbo no passado?' (SEM auxiliar 'did'!).",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1769,
+        "hint_order": 2,
+        "hint_text": "Verbo: 'invented'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1770,
+        "hint_order": 3,
+        "hint_text": "Who invented the modern telescope?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 847,
+    "level_id": 4,
+    "category_id": 24,
+    "answer_text": "No, I have never explored a dark cave.",
+    "context_text": "Stage 4 (JEG U15): Responda negativamente usando 'never'.",
+    "question_type": "YES_NO",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "present perfect - ever, short answers",
+    "difficulty_score": 4,
+    "xp_reward": 30,
+    "sort_order": 43,
+    "accepted_answers": [
+      {
+        "id": 1481,
+        "question_text": "No, I have never explored a dark cave.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1482,
+        "question_text": "No, I've never explored a dark mountain cave.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1483,
+        "question_text": "No, I haven't.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1771,
+        "hint_order": 1,
+        "hint_text": "Experiência negativa: 'I have never + particípio'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1772,
+        "hint_order": 2,
+        "hint_text": "Particípio: 'explored'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1773,
+        "hint_order": 3,
+        "hint_text": "No, I have never explored a dark cave.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Have you ever explored a dark mountain cave?"
+  },
+  {
+    "id": 848,
+    "level_id": 4,
+    "category_id": 23,
+    "answer_text": "Yes, I have seen whales and dolphins in the ocean.",
+    "context_text": "Stage 4 (JEG U15): Pergunte se você já viu uma baleia alguma vez.",
+    "question_type": "YES_NO",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "present perfect - ever",
+    "difficulty_score": 4,
+    "xp_reward": 30,
+    "sort_order": 44,
+    "accepted_answers": [
+      {
+        "id": 1484,
+        "question_text": "Have you ever seen a whale?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1485,
+        "question_text": "Have you ever seen whales?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1774,
+        "hint_order": 1,
+        "hint_text": "Experiência: 'Have you ever + particípio?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1775,
+        "hint_order": 2,
+        "hint_text": "Particípio: 'seen'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1776,
+        "hint_order": 3,
+        "hint_text": "Have you ever seen a whale?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 849,
+    "level_id": 4,
+    "category_id": 24,
+    "answer_text": "My aunt has lived in London since 2020.",
+    "context_text": "Stage 4 (JEG U15 / R28): Informe o ponto de partida com 'since'.",
+    "question_type": "WH_HOW",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "present perfect - duration, since",
+    "difficulty_score": 4,
+    "xp_reward": 30,
+    "sort_order": 45,
+    "accepted_answers": [
+      {
+        "id": 1486,
+        "question_text": "My aunt has lived in London since 2020.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1487,
+        "question_text": "She has lived there since 2020.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1488,
+        "question_text": "Since 2020.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1777,
+        "hint_order": 1,
+        "hint_text": "Ponto inicial no passado até hoje usa 'has lived ... since + ano'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1778,
+        "hint_order": 2,
+        "hint_text": "Preposição: 'since'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1779,
+        "hint_order": 3,
+        "hint_text": "My aunt has lived in London since 2020.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "How long has your aunt lived in London? (desde 2020)"
+  },
+  {
+    "id": 850,
+    "level_id": 4,
+    "category_id": 24,
+    "answer_text": "Yes, Dad has just repaired my broken bike.",
+    "context_text": "Stage 4 (JEG R28): Pergunte se o papai já consertou a bicicleta.",
+    "question_type": "YES_NO",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "present perfect - just / yet",
+    "difficulty_score": 4,
+    "xp_reward": 30,
+    "sort_order": 46,
+    "accepted_answers": [
+      {
+        "id": 1489,
+        "question_text": "Has Dad repaired your bike yet?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1490,
+        "question_text": "Has Dad repaired your broken bike yet?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1780,
+        "hint_order": 1,
+        "hint_text": "Pergunta de ação esperada usa 'Has + sujeito + particípio + yet?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1781,
+        "hint_order": 2,
+        "hint_text": "Particípio: 'repaired'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1782,
+        "hint_order": 3,
+        "hint_text": "Has Dad repaired your bike yet?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 851,
+    "level_id": 4,
+    "category_id": 24,
+    "answer_text": "No, she built that birdhouse all by herself!",
+    "context_text": "Stage 4 (JEG U53): Enfatize que ela construiu sozinha usando pronome reflexivo.",
+    "question_type": "YES_NO",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "reflexive pronouns",
+    "difficulty_score": 4,
+    "xp_reward": 30,
+    "sort_order": 47,
+    "accepted_answers": [
+      {
+        "id": 1491,
+        "question_text": "No, she built that birdhouse all by herself!",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1492,
+        "question_text": "No, she built it by herself.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1493,
+        "question_text": "No, she built it herself.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1783,
+        "hint_order": 1,
+        "hint_text": "Use 'by herself' para indicar sem ajuda.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1784,
+        "hint_order": 2,
+        "hint_text": "Pronome reflexivo: 'herself'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1785,
+        "hint_order": 3,
+        "hint_text": "No, she built it by herself.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Did anyone help Anna build that wooden birdhouse?"
+  },
+  {
+    "id": 852,
+    "level_id": 4,
+    "category_id": 35,
+    "answer_text": "A telescope is an instrument which helps us see stars.",
+    "context_text": "Stage 4 (JEG U48): Defina 'telescope' usando 'which'.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "relative pronouns - who / which",
+    "difficulty_score": 4,
+    "xp_reward": 30,
+    "sort_order": 48,
+    "accepted_answers": [
+      {
+        "id": 1494,
+        "question_text": "A telescope is an instrument which helps us see stars.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1495,
+        "question_text": "It is a tool which helps us see stars and planets.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1786,
+        "hint_order": 1,
+        "hint_text": "Use 'an instrument / tool which + verbo...'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1787,
+        "hint_order": 2,
+        "hint_text": "Pronome relativo para objetos: 'which'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1788,
+        "hint_order": 3,
+        "hint_text": "A telescope is an instrument which helps us see stars.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "What is a telescope? (use o pronome relativo 'which')"
+  },
+  {
+    "id": 853,
+    "level_id": 4,
+    "category_id": 24,
+    "answer_text": "Yes, there is somewhere quiet near the river.",
+    "context_text": "Stage 4 (JEG U54): Pergunte se há algum lugar tranquilo perto daqui.",
+    "question_type": "YES_NO",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "indefinite pronouns",
+    "difficulty_score": 4,
+    "xp_reward": 30,
+    "sort_order": 49,
+    "accepted_answers": [
+      {
+        "id": 1496,
+        "question_text": "Is there anywhere quiet near here?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1789,
+        "hint_order": 1,
+        "hint_text": "Perguntas usam 'anywhere': 'Is there anywhere + adjetivo?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1790,
+        "hint_order": 2,
+        "hint_text": "Indefinido: 'anywhere'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1791,
+        "hint_order": 3,
+        "hint_text": "Is there anywhere quiet near here?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 854,
+    "level_id": 4,
+    "category_id": 35,
+    "answer_text": "I enjoy painting waterfalls and decided to learn the violin.",
+    "context_text": "Stage 4 (JEG U42-44): Combine '-ing' após 'enjoy' e 'to' após 'decide'.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "verb patterns - enjoy + -ing",
+    "difficulty_score": 4,
+    "xp_reward": 30,
+    "sort_order": 50,
+    "accepted_answers": [
+      {
+        "id": 1497,
+        "question_text": "I enjoy painting waterfalls and decided to learn the violin.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1498,
+        "question_text": "I enjoy painting and I have decided to learn the violin.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1792,
+        "hint_order": 1,
+        "hint_text": "'Enjoy' pede verbo com '-ing'; 'decide' pede 'to + verbo'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1793,
+        "hint_order": 2,
+        "hint_text": "Padrões: 'enjoy painting', 'decided to learn'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1794,
+        "hint_order": 3,
+        "hint_text": "I enjoy painting waterfalls and decided to learn the violin.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "What do you enjoy doing at weekends, and what have you decided to learn?"
+  },
+  {
+    "id": 855,
+    "level_id": 4,
+    "category_id": 35,
+    "answer_text": "No, this backpack isn't big enough for all my books.",
+    "context_text": "Stage 4 (JEG U71): Pergunte se esta mochila é grande o suficiente.",
+    "question_type": "YES_NO",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "adverbs - too vs enough",
+    "difficulty_score": 4,
+    "xp_reward": 30,
+    "sort_order": 51,
+    "accepted_answers": [
+      {
+        "id": 1499,
+        "question_text": "Is this backpack big enough?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1500,
+        "question_text": "Is this backpack big enough for your books?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1795,
+        "hint_order": 1,
+        "hint_text": "'Enough' vem DEPOIS do adjetivo: 'big enough'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1796,
+        "hint_order": 2,
+        "hint_text": "Palavras: 'backpack', 'enough'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1797,
+        "hint_order": 3,
+        "hint_text": "Is this backpack big enough?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 856,
+    "level_id": 4,
+    "category_id": 23,
+    "answer_text": "Honey is made by bees from flower nectar.",
+    "context_text": "Stage 4 (JEG): Responda usando a voz passiva no presente.",
+    "question_type": "WH_HOW",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "passive voice - present",
+    "difficulty_score": 4,
+    "xp_reward": 30,
+    "sort_order": 52,
+    "accepted_answers": [
+      {
+        "id": 1501,
+        "question_text": "Honey is made by bees from flower nectar.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1502,
+        "question_text": "Sweet honey is made by bees.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1798,
+        "hint_order": 1,
+        "hint_text": "Voz passiva: 'is made by + agente'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1799,
+        "hint_order": 2,
+        "hint_text": "Substantivo: 'bees', 'honey'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1800,
+        "hint_order": 3,
+        "hint_text": "Sweet honey is made by bees.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "How is sweet honey made? (voz passiva)"
+  },
+  {
+    "id": 857,
+    "level_id": 4,
+    "category_id": 23,
+    "answer_text": "That old stone bridge was built one hundred years ago.",
+    "context_text": "Stage 4 (JEG): Pergunte quando aquela ponte antiga foi construída.",
+    "question_type": "WH_WHEN",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "passive voice - past simple",
+    "difficulty_score": 4,
+    "xp_reward": 30,
+    "sort_order": 53,
+    "accepted_answers": [
+      {
+        "id": 1503,
+        "question_text": "When was that old stone bridge built?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1504,
+        "question_text": "When was that bridge built?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1801,
+        "hint_order": 1,
+        "hint_text": "Passiva no passado: 'When was + sujeito + particípio?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1802,
+        "hint_order": 2,
+        "hint_text": "Particípio: 'built'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1803,
+        "hint_order": 3,
+        "hint_text": "When was that old stone bridge built?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 858,
+    "level_id": 4,
+    "category_id": 24,
+    "answer_text": "Yes, Grandpa used to walk five kilometres to work every day.",
+    "context_text": "Stage 4 (JEG): Confirme o hábito passado com 'used to'.",
+    "question_type": "YES_NO",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "used to - past habits",
+    "difficulty_score": 4,
+    "xp_reward": 30,
+    "sort_order": 54,
+    "accepted_answers": [
+      {
+        "id": 1505,
+        "question_text": "Yes, Grandpa used to walk five kilometres to work every day.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1506,
+        "question_text": "Yes, he used to walk to work.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1804,
+        "hint_order": 1,
+        "hint_text": "Na afirmativa ganha '-d': 'used to + verbo base'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1805,
+        "hint_order": 2,
+        "hint_text": "Expressão: 'used to walk'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1806,
+        "hint_order": 3,
+        "hint_text": "Yes, he used to walk to work.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Did Grandpa use to walk to work every day?"
   }
 ]

@@ -6012,5 +6012,1048 @@
       }
     ],
     "prompt_text": "Is my hand moving?"
+  },
+  {
+    "id": 771,
+    "level_id": 1,
+    "category_id": 1,
+    "answer_text": "My name is Jamie.",
+    "context_text": "Stage 1 (GF1 Starter): Pergunte o nome da pessoa.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "greetings - what is your name",
+    "difficulty_score": 1,
+    "xp_reward": 15,
+    "sort_order": 95,
+    "accepted_answers": [
+      {
+        "id": 1329,
+        "question_text": "What is your name?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1330,
+        "question_text": "What's your name?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1543,
+        "hint_order": 1,
+        "hint_text": "Use 'What is your ...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1544,
+        "hint_order": 2,
+        "hint_text": "Substantivo: 'name'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1545,
+        "hint_order": 3,
+        "hint_text": "What is your name?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 772,
+    "level_id": 1,
+    "category_id": 1,
+    "answer_text": "I'm fine, thank you.",
+    "context_text": "Stage 1 (GF1 Starter): Responda educadamente como você está.",
+    "question_type": "WH_HOW",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "greetings - how are you",
+    "difficulty_score": 1,
+    "xp_reward": 15,
+    "sort_order": 96,
+    "accepted_answers": [
+      {
+        "id": 1331,
+        "question_text": "I'm fine, thank you.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1332,
+        "question_text": "I am fine, thank you.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1546,
+        "hint_order": 1,
+        "hint_text": "Use 'I'm fine...' + agradecimento.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1547,
+        "hint_order": 2,
+        "hint_text": "Palavras: 'fine', 'thank you'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1548,
+        "hint_order": 3,
+        "hint_text": "I'm fine, thank you.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "How are you today?"
+  },
+  {
+    "id": 773,
+    "level_id": 1,
+    "category_id": 30,
+    "answer_text": "I'm seven years old.",
+    "context_text": "Stage 1 (GF1 Starter / EFE U3): Pergunte a idade de alguém.",
+    "question_type": "WH_HOW",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "to be - age",
+    "difficulty_score": 1,
+    "xp_reward": 15,
+    "sort_order": 97,
+    "accepted_answers": [
+      {
+        "id": 1333,
+        "question_text": "How old are you?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1549,
+        "hint_order": 1,
+        "hint_text": "Comece com 'How old are ...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1550,
+        "hint_order": 2,
+        "hint_text": "Adjetivo: 'old'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1551,
+        "hint_order": 3,
+        "hint_text": "How old are you?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 774,
+    "level_id": 1,
+    "category_id": 29,
+    "answer_text": "No, it isn't; it's an umbrella.",
+    "context_text": "Stage 1 (GF1 U1): Responda na negativa e identifique 'umbrella' com 'an'.",
+    "question_type": "YES_NO",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "articles - a / an",
+    "difficulty_score": 1,
+    "xp_reward": 15,
+    "sort_order": 98,
+    "accepted_answers": [
+      {
+        "id": 1334,
+        "question_text": "No, it isn't; it's an umbrella.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1335,
+        "question_text": "No, it is not; it is an umbrella.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1336,
+        "question_text": "No, it isn't. It's an umbrella.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1552,
+        "hint_order": 1,
+        "hint_text": "Use 'No, it isn't' e depois 'an + vogal'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1553,
+        "hint_order": 2,
+        "hint_text": "Substantivo: 'umbrella'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1554,
+        "hint_order": 3,
+        "hint_text": "No, it isn't; it's an umbrella.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Is this a rubber?"
+  },
+  {
+    "id": 775,
+    "level_id": 1,
+    "category_id": 29,
+    "answer_text": "This boat is mine.",
+    "context_text": "Stage 1 (EFE U7): Pergunte de quem é este barco.",
+    "question_type": "WH_WHO",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "whose and possessive pronouns",
+    "difficulty_score": 1,
+    "xp_reward": 15,
+    "sort_order": 99,
+    "accepted_answers": [
+      {
+        "id": 1337,
+        "question_text": "Whose boat is this?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1555,
+        "hint_order": 1,
+        "hint_text": "Use 'Whose + substantivo + is this?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1556,
+        "hint_order": 2,
+        "hint_text": "Palavras: 'Whose', 'boat'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1557,
+        "hint_order": 3,
+        "hint_text": "Whose boat is this?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 776,
+    "level_id": 1,
+    "category_id": 29,
+    "answer_text": "It's hers.",
+    "context_text": "Stage 1 (GF1 U7 / EFE U7): Responda usando o pronome possessivo feminino.",
+    "question_type": "WH_WHO",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "whose and possessive pronouns",
+    "difficulty_score": 1,
+    "xp_reward": 15,
+    "sort_order": 100,
+    "accepted_answers": [
+      {
+        "id": 1338,
+        "question_text": "It's hers.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1339,
+        "question_text": "It is hers.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1340,
+        "question_text": "It's Anna's pencil case.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1558,
+        "hint_order": 1,
+        "hint_text": "Use 'It's + pronome possessivo' (sem substantivo depois).",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1559,
+        "hint_order": 2,
+        "hint_text": "Pronome feminino: 'hers'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1560,
+        "hint_order": 3,
+        "hint_text": "It's hers.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Whose red pencil case is that? (Anna)"
+  },
+  {
+    "id": 777,
+    "level_id": 1,
+    "category_id": 29,
+    "answer_text": "Yes, it is. It's my teddy.",
+    "context_text": "Stage 1 (GF1 U2): Pergunte se este é o ursinho dele/dela.",
+    "question_type": "YES_NO",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "possessive adjectives - my / your",
+    "difficulty_score": 1,
+    "xp_reward": 15,
+    "sort_order": 101,
+    "accepted_answers": [
+      {
+        "id": 1341,
+        "question_text": "Is this your teddy?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1342,
+        "question_text": "Is that your teddy?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1561,
+        "hint_order": 1,
+        "hint_text": "Inverta o verbo to be: 'Is this your...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1562,
+        "hint_order": 2,
+        "hint_text": "Palavras: 'your', 'teddy'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1563,
+        "hint_order": 3,
+        "hint_text": "Is this your teddy?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 778,
+    "level_id": 1,
+    "category_id": 29,
+    "answer_text": "Those are colourful balloons.",
+    "context_text": "Stage 1 (GF2 U1): Pergunte o que são aqueles objetos distantes.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "demonstratives - these / those",
+    "difficulty_score": 1,
+    "xp_reward": 15,
+    "sort_order": 102,
+    "accepted_answers": [
+      {
+        "id": 1343,
+        "question_text": "What are those?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1564,
+        "hint_order": 1,
+        "hint_text": "Plural distante: 'What are ...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1565,
+        "hint_order": 2,
+        "hint_text": "Demonstrativo: 'those'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1566,
+        "hint_order": 3,
+        "hint_text": "What are those?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 779,
+    "level_id": 1,
+    "category_id": 1,
+    "answer_text": "The ball is under the seesaw.",
+    "context_text": "Stage 1 (GF1 U5): Pergunte onde está a bola.",
+    "question_type": "WH_WHERE",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "prepositions of place - on/in/under",
+    "difficulty_score": 1,
+    "xp_reward": 15,
+    "sort_order": 103,
+    "accepted_answers": [
+      {
+        "id": 1344,
+        "question_text": "Where is the ball?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1345,
+        "question_text": "Where's the ball?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1567,
+        "hint_order": 1,
+        "hint_text": "Comece com 'Where is + substantivo?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1568,
+        "hint_order": 2,
+        "hint_text": "Substantivo: 'ball'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1569,
+        "hint_order": 3,
+        "hint_text": "Where is the ball?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 780,
+    "level_id": 1,
+    "category_id": 1,
+    "answer_text": "It's on the green swing.",
+    "context_text": "Stage 1 (GF1 U5): Responda indicando a posição com 'on'.",
+    "question_type": "WH_WHERE",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "prepositions - in / on / under",
+    "difficulty_score": 1,
+    "xp_reward": 15,
+    "sort_order": 104,
+    "accepted_answers": [
+      {
+        "id": 1346,
+        "question_text": "It's on the green swing.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1347,
+        "question_text": "It is on the green swing.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1348,
+        "question_text": "The brown teddy is on the green swing.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1570,
+        "hint_order": 1,
+        "hint_text": "Use 'It's + preposição de lugar + substantivo'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1571,
+        "hint_order": 2,
+        "hint_text": "Palavras: 'on', 'green', 'swing'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1572,
+        "hint_order": 3,
+        "hint_text": "It's on the green swing.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Where's the brown teddy? (em cima do balanço verde)"
+  },
+  {
+    "id": 781,
+    "level_id": 1,
+    "category_id": 1,
+    "answer_text": "Grandma and Grandpa are in the garden.",
+    "context_text": "Stage 1 (GF1 U8): Pergunte onde estão a vovó e o vovô.",
+    "question_type": "WH_WHERE",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "to be - plural questions",
+    "difficulty_score": 1,
+    "xp_reward": 15,
+    "sort_order": 105,
+    "accepted_answers": [
+      {
+        "id": 1349,
+        "question_text": "Where are Grandma and Grandpa?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1573,
+        "hint_order": 1,
+        "hint_text": "Use 'Where are + sujeitos?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1574,
+        "hint_order": 2,
+        "hint_text": "Nomes: 'Grandma', 'Grandpa'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1575,
+        "hint_order": 3,
+        "hint_text": "Where are Grandma and Grandpa?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 782,
+    "level_id": 1,
+    "category_id": 2,
+    "answer_text": "No, she isn't a doctor; she's a vet.",
+    "context_text": "Stage 1 (GF1 U4): Pergunte se ela é médica.",
+    "question_type": "YES_NO",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "jobs - to be questions",
+    "difficulty_score": 1,
+    "xp_reward": 15,
+    "sort_order": 106,
+    "accepted_answers": [
+      {
+        "id": 1350,
+        "question_text": "Is she a doctor?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1576,
+        "hint_order": 1,
+        "hint_text": "Pergunta direta: 'Is she a ...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1577,
+        "hint_order": 2,
+        "hint_text": "Profissão: 'doctor'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1578,
+        "hint_order": 3,
+        "hint_text": "Is she a doctor?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 783,
+    "level_id": 1,
+    "category_id": 2,
+    "answer_text": "No, he isn't; he's a firefighter.",
+    "context_text": "Stage 1 (GF1 U4): Responda negativamente e informe a profissão correta.",
+    "question_type": "YES_NO",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "jobs - to be negative",
+    "difficulty_score": 1,
+    "xp_reward": 15,
+    "sort_order": 107,
+    "accepted_answers": [
+      {
+        "id": 1351,
+        "question_text": "No, he isn't; he's a firefighter.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1352,
+        "question_text": "No, he isn't. He's a firefighter.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1353,
+        "question_text": "No, he is not; he is a fireman.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1579,
+        "hint_order": 1,
+        "hint_text": "Negue com 'No, he isn't' e corrija com 'he's a...'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1580,
+        "hint_order": 2,
+        "hint_text": "Profissão: 'firefighter' / 'fireman'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1581,
+        "hint_order": 3,
+        "hint_text": "No, he isn't; he's a firefighter.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Is he a policeman? (bombeiro)"
+  },
+  {
+    "id": 784,
+    "level_id": 1,
+    "category_id": 1,
+    "answer_text": "Yes, I have got an apple in my lunchbox.",
+    "context_text": "Stage 1 (GF1 U9): Pergunte se você tem uma maçã na lancheira.",
+    "question_type": "YES_NO",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "have got - questions",
+    "difficulty_score": 1,
+    "xp_reward": 15,
+    "sort_order": 108,
+    "accepted_answers": [
+      {
+        "id": 1354,
+        "question_text": "Have you got an apple in your lunchbox?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1355,
+        "question_text": "Have you got an apple?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1582,
+        "hint_order": 1,
+        "hint_text": "Inverta 'Have' + sujeito + 'got'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1583,
+        "hint_order": 2,
+        "hint_text": "Palavras: 'an apple', 'lunchbox'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1584,
+        "hint_order": 3,
+        "hint_text": "Have you got an apple in your lunchbox?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 785,
+    "level_id": 1,
+    "category_id": 1,
+    "answer_text": "No, she hasn't; she's got straight hair.",
+    "context_text": "Stage 1 (GF1 U10): Responda com negativa de 3ª pessoa e aparência correta.",
+    "question_type": "YES_NO",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "have got - describing appearance",
+    "difficulty_score": 1,
+    "xp_reward": 15,
+    "sort_order": 109,
+    "accepted_answers": [
+      {
+        "id": 1356,
+        "question_text": "No, she hasn't; she's got straight hair.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1357,
+        "question_text": "No, she hasn't. She's got straight hair.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1358,
+        "question_text": "No, she has not; she has got straight hair.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1585,
+        "hint_order": 1,
+        "hint_text": "Use 'No, she hasn't' e depois 'she's got...'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1586,
+        "hint_order": 2,
+        "hint_text": "Adjetivo: 'straight hair'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1587,
+        "hint_order": 3,
+        "hint_text": "No, she hasn't; she's got straight hair.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Has Anna got curly hair? (cabelo liso)"
+  },
+  {
+    "id": 786,
+    "level_id": 1,
+    "category_id": 30,
+    "answer_text": "There are fifteen crayons in the box.",
+    "context_text": "Stage 1 (EFE U4 / 5W): Pergunte quantos gizes de cera há na caixa.",
+    "question_type": "WH_HOW_MANY",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "there are - quantities",
+    "difficulty_score": 1,
+    "xp_reward": 15,
+    "sort_order": 110,
+    "accepted_answers": [
+      {
+        "id": 1359,
+        "question_text": "How many crayons are there in the box?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1360,
+        "question_text": "How many crayons are there?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1588,
+        "hint_order": 1,
+        "hint_text": "Use 'How many + plural + are there?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1589,
+        "hint_order": 2,
+        "hint_text": "Substantivo: 'crayons'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1590,
+        "hint_order": 3,
+        "hint_text": "How many crayons are there in the box?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 787,
+    "level_id": 1,
+    "category_id": 1,
+    "answer_text": "No, a zebra can't fly.",
+    "context_text": "Stage 1 (GF1 U14): Pergunte se uma zebra consegue voar.",
+    "question_type": "YES_NO",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "modal verb - can/can't",
+    "difficulty_score": 1,
+    "xp_reward": 15,
+    "sort_order": 111,
+    "accepted_answers": [
+      {
+        "id": 1361,
+        "question_text": "Can a zebra fly?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1591,
+        "hint_order": 1,
+        "hint_text": "Comece com 'Can + sujeito + verbo base?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1592,
+        "hint_order": 2,
+        "hint_text": "Palavras: 'zebra', 'fly'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1593,
+        "hint_order": 3,
+        "hint_text": "Can a zebra fly?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 788,
+    "level_id": 1,
+    "category_id": 1,
+    "answer_text": "Yes, I can swim and ride a bike.",
+    "context_text": "Stage 1 (GF2 U3 / EFE U19): Responda positivamente usando 'can'.",
+    "question_type": "YES_NO",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "modal verb - can/can't",
+    "difficulty_score": 1,
+    "xp_reward": 15,
+    "sort_order": 112,
+    "accepted_answers": [
+      {
+        "id": 1362,
+        "question_text": "Yes, I can swim and ride a bike.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1363,
+        "question_text": "Yes, I can.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1594,
+        "hint_order": 1,
+        "hint_text": "Afirmação: 'Yes, I can...' + ações.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1595,
+        "hint_order": 2,
+        "hint_text": "Verbos: 'swim', 'ride a bike'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1596,
+        "hint_order": 3,
+        "hint_text": "Yes, I can swim and ride a bike.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Can you swim and ride a bike?"
+  },
+  {
+    "id": 789,
+    "level_id": 1,
+    "category_id": 1,
+    "answer_text": "I like tigers, but I don't like snakes.",
+    "context_text": "Stage 1 (GF1 U11): Pergunte se a pessoa gosta de cobras.",
+    "question_type": "YES_NO",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "present simple - like",
+    "difficulty_score": 1,
+    "xp_reward": 15,
+    "sort_order": 113,
+    "accepted_answers": [
+      {
+        "id": 1364,
+        "question_text": "Do you like snakes?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1597,
+        "hint_order": 1,
+        "hint_text": "Use auxiliar 'Do you like...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1598,
+        "hint_order": 2,
+        "hint_text": "Substantivo plural: 'snakes'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1599,
+        "hint_order": 3,
+        "hint_text": "Do you like snakes?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 790,
+    "level_id": 1,
+    "category_id": 3,
+    "answer_text": "I catch the bus to school.",
+    "context_text": "Stage 1 (5W W13): Responda dizendo que pega o ônibus.",
+    "question_type": "WH_HOW",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "present simple - means of transport",
+    "difficulty_score": 1,
+    "xp_reward": 15,
+    "sort_order": 114,
+    "accepted_answers": [
+      {
+        "id": 1365,
+        "question_text": "I catch the bus to school.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1366,
+        "question_text": "I go to school by bus.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1367,
+        "question_text": "I take the bus to school.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1600,
+        "hint_order": 1,
+        "hint_text": "Use 'I catch / take the bus...' ou 'by bus'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1601,
+        "hint_order": 2,
+        "hint_text": "Verbo: 'catch a bus'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1602,
+        "hint_order": 3,
+        "hint_text": "I catch the bus to school.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "How do you go to school? (pegar o ônibus)"
+  },
+  {
+    "id": 791,
+    "level_id": 1,
+    "category_id": 30,
+    "answer_text": "August comes between July and September.",
+    "context_text": "Stage 1 (5W p217): Identifique o mês entre julho e setembro.",
+    "question_type": "WH_WHICH",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "months of the year",
+    "difficulty_score": 1,
+    "xp_reward": 15,
+    "sort_order": 115,
+    "accepted_answers": [
+      {
+        "id": 1368,
+        "question_text": "August comes between July and September.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1369,
+        "question_text": "August.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1370,
+        "question_text": "It is August.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1603,
+        "hint_order": 1,
+        "hint_text": "Use '[Mês] comes between...'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1604,
+        "hint_order": 2,
+        "hint_text": "Mês: 'August'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1605,
+        "hint_order": 3,
+        "hint_text": "August comes between July and September.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Which month comes between July and September?"
+  },
+  {
+    "id": 792,
+    "level_id": 1,
+    "category_id": 3,
+    "answer_text": "The train leaves from platform three.",
+    "context_text": "Stage 1 (5W W39): Pergunte de qual plataforma ou de onde sai o trem.",
+    "question_type": "WH_WHERE",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "prepositions - at the station",
+    "difficulty_score": 1,
+    "xp_reward": 15,
+    "sort_order": 116,
+    "accepted_answers": [
+      {
+        "id": 1371,
+        "question_text": "Where does the train leave from?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1372,
+        "question_text": "Which platform does the train leave from?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1606,
+        "hint_order": 1,
+        "hint_text": "Use 'Where does + sujeito + verbo + from?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1607,
+        "hint_order": 2,
+        "hint_text": "Verbo: 'leave'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1608,
+        "hint_order": 3,
+        "hint_text": "Where does the train leave from?",
+        "hint_type": "answer"
+      }
+    ]
   }
 ]

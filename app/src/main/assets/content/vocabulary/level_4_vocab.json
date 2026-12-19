@@ -1792,6 +1792,1534 @@
       "level_id": 4,
       "category_id": 24,
       "image_url": "local:book.jpg"
+    },
+    {
+      "word": "afraid",
+      "definition": "com medo, assustado",
+      "example_sentence": "Don't be afraid of that little frog.",
+      "level_id": 4,
+      "category_id": 24,
+      "image_url": "local:afraid.jpg"
+    },
+    {
+      "word": "angry",
+      "definition": "bravo, irritado",
+      "example_sentence": "Dad was angry because the dog ate his shoe.",
+      "level_id": 4,
+      "category_id": 24,
+      "image_url": "local:angry.jpg"
+    },
+    {
+      "word": "ant",
+      "definition": "formiga",
+      "example_sentence": "Look at that tiny black ant carrying a leaf!",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:ant.jpg"
+    },
+    {
+      "word": "apartment block",
+      "definition": "prédio de apartamentos",
+      "example_sentence": "They live in a tall apartment block near the park.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:apartment_block.jpg"
+    },
+    {
+      "word": "armchair",
+      "definition": "poltrona",
+      "example_sentence": "Grandpa likes reading the newspaper in his armchair.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:armchair.jpg"
+    },
+    {
+      "word": "asleep",
+      "definition": "adormecido, dormindo",
+      "example_sentence": "Be quiet! The baby is fast asleep upstairs.",
+      "level_id": 4,
+      "category_id": 24,
+      "image_url": "local:asleep.jpg"
+    },
+    {
+      "word": "astronaut",
+      "definition": "astronauta",
+      "example_sentence": "The astronaut floated inside the rocket in space.",
+      "level_id": 4,
+      "category_id": 35,
+      "image_url": "local:astronaut.jpg"
+    },
+    {
+      "word": "autumn",
+      "definition": "outono",
+      "example_sentence": "In autumn, orange and brown leaves fall from the trees.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:autumn.jpg"
+    },
+    {
+      "word": "awake",
+      "definition": "acordado",
+      "example_sentence": "Are you still awake at midnight?",
+      "level_id": 4,
+      "category_id": 24,
+      "image_url": "local:awake.jpg"
+    },
+    {
+      "word": "barn",
+      "definition": "celeiro",
+      "example_sentence": "The farmer keeps hay and tractors inside the red barn.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:barn.jpg"
+    },
+    {
+      "word": "basement",
+      "definition": "porão",
+      "example_sentence": "The old bicycles and boxes are downstairs in the basement.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:basement.jpg"
+    },
+    {
+      "word": "bat",
+      "definition": "morcego; taco (esporte)",
+      "example_sentence": "A bat sleeps upside down in a dark cave during the day.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:bat.jpg"
+    },
+    {
+      "word": "bath",
+      "definition": "banho, banheira",
+      "example_sentence": "Take a warm bath before putting on your pyjamas.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:bath.jpg"
+    },
+    {
+      "word": "bathtub",
+      "definition": "banheira",
+      "example_sentence": "The white bathtub is next to the sink in the bathroom.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:bathtub.jpg"
+    },
+    {
+      "word": "beak",
+      "definition": "bico (de ave)",
+      "example_sentence": "The yellow bird holds a worm in its sharp beak.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:beak.jpg"
+    },
+    {
+      "word": "bear",
+      "definition": "urso",
+      "example_sentence": "A big brown bear lives in the forest near the river.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:bear.jpg"
+    },
+    {
+      "word": "beautiful",
+      "definition": "bonito, lindo",
+      "example_sentence": "Look at those beautiful flowers in the garden!",
+      "level_id": 4,
+      "category_id": 35,
+      "image_url": "local:beautiful.jpg"
+    },
+    {
+      "word": "bee",
+      "definition": "abelha",
+      "example_sentence": "Bees fly from flower to flower and make sweet honey.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:bee.jpg"
+    },
+    {
+      "word": "beetle",
+      "definition": "besouro",
+      "example_sentence": "I found a shiny green beetle under a rock.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:beetle.jpg"
+    },
+    {
+      "word": "bench",
+      "definition": "banco (de praça)",
+      "example_sentence": "Grandma and Grandpa are sitting on a wooden bench in the park.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:bench.jpg"
+    },
+    {
+      "word": "blanket",
+      "definition": "cobertor, manta",
+      "example_sentence": "Put an extra blanket on your bed because it's cold tonight.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:blanket.jpg"
+    },
+    {
+      "word": "block of flats",
+      "definition": "edifício de apartamentos",
+      "example_sentence": "Her cousin lives on the top floor of a block of flats.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:block_of_flats.jpg"
+    },
+    {
+      "word": "bored",
+      "definition": "entediado",
+      "example_sentence": "I'm bored because it's raining and we can't go outside.",
+      "level_id": 4,
+      "category_id": 24,
+      "image_url": "local:bored.jpg"
+    },
+    {
+      "word": "brave",
+      "definition": "corajoso",
+      "example_sentence": "Firefighters are very brave when they rescue people.",
+      "level_id": 4,
+      "category_id": 24,
+      "image_url": "local:brave.jpg"
+    },
+    {
+      "word": "broken",
+      "definition": "quebrado",
+      "example_sentence": "My toy robot is broken, so Dad will fix it.",
+      "level_id": 4,
+      "category_id": 35,
+      "image_url": "local:broken.jpg"
+    },
+    {
+      "word": "butterfly",
+      "definition": "borboleta",
+      "example_sentence": "A colourful butterfly landed quietly on the pink flower.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:butterfly.jpg"
+    },
+    {
+      "word": "camel",
+      "definition": "camelo",
+      "example_sentence": "A camel can walk across the hot desert for days.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:camel.jpg"
+    },
+    {
+      "word": "castle",
+      "definition": "castelo",
+      "example_sentence": "The king and queen lived in an old stone castle on the hill.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:castle.jpg"
+    },
+    {
+      "word": "caterpillar",
+      "definition": "lagarta",
+      "example_sentence": "A green caterpillar is eating a leaf in the garden.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:caterpillar.jpg"
+    },
+    {
+      "word": "cave",
+      "definition": "caverna",
+      "example_sentence": "Five bats flew out of the dark mountain cave.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:cave.jpg"
+    },
+    {
+      "word": "centre",
+      "definition": "centro",
+      "example_sentence": "There is a big fountain in the centre of town.",
+      "level_id": 4,
+      "category_id": 35,
+      "image_url": "local:centre.jpg"
+    },
+    {
+      "word": "claw",
+      "definition": "garra",
+      "example_sentence": "The crab has two strong claws and walks sideways on the sand.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:claw.jpg"
+    },
+    {
+      "word": "cloudy",
+      "definition": "nublado",
+      "example_sentence": "Look at the sky; it's cloudy and windy today.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:cloudy.jpg"
+    },
+    {
+      "word": "comet",
+      "definition": "cometa",
+      "example_sentence": "We looked through the telescope and saw a bright comet!",
+      "level_id": 4,
+      "category_id": 35,
+      "image_url": "local:comet.jpg"
+    },
+    {
+      "word": "cooker",
+      "definition": "fogão",
+      "example_sentence": "Mum is heating the tomato soup on the cooker.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:cooker.jpg"
+    },
+    {
+      "word": "corner",
+      "definition": "canto, esquina",
+      "example_sentence": "There is a post office on the corner of the street.",
+      "level_id": 4,
+      "category_id": 35,
+      "image_url": "local:corner.jpg"
+    },
+    {
+      "word": "couch",
+      "definition": "sofá (US)",
+      "example_sentence": "Dad is sitting on the comfortable couch watching football.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:couch.jpg"
+    },
+    {
+      "word": "cow",
+      "definition": "vaca",
+      "example_sentence": "The black and white cow on the farm is bigger than the sheep.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:cow.jpg"
+    },
+    {
+      "word": "crab",
+      "definition": "caranguejo",
+      "example_sentence": "Lucy found a small orange crab hiding between the rocks.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:crab.jpg"
+    },
+    {
+      "word": "crocodile",
+      "definition": "crocodilo",
+      "example_sentence": "A long green crocodile is swimming slowly in the river.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:crocodile.jpg"
+    },
+    {
+      "word": "cushion",
+      "definition": "almofada",
+      "example_sentence": "There are three soft cushions on the sofa.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:cushion.jpg"
+    },
+    {
+      "word": "dark",
+      "definition": "escuro",
+      "example_sentence": "Turn on the torch because it's very dark inside the tent.",
+      "level_id": 4,
+      "category_id": 35,
+      "image_url": "local:dark.jpg"
+    },
+    {
+      "word": "deer",
+      "definition": "cervo, veado",
+      "example_sentence": "A quiet brown deer walked through the trees in the forest.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:deer.jpg"
+    },
+    {
+      "word": "desert",
+      "definition": "deserto",
+      "example_sentence": "It very rarely rains in a dry sandy desert.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:desert.jpg"
+    },
+    {
+      "word": "dining room",
+      "definition": "sala de jantar",
+      "example_sentence": "Our family has dinner together in the dining room at seven.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:dining_room.jpg"
+    },
+    {
+      "word": "dinosaur",
+      "definition": "dinossauro",
+      "example_sentence": "We saw a huge dinosaur skeleton at the science museum.",
+      "level_id": 4,
+      "category_id": 35,
+      "image_url": "local:dinosaur.jpg"
+    },
+    {
+      "word": "dirty",
+      "definition": "sujo",
+      "example_sentence": "Take off your dirty boots before you come into the hall!",
+      "level_id": 4,
+      "category_id": 35,
+      "image_url": "local:dirty.jpg"
+    },
+    {
+      "word": "dolphin",
+      "definition": "golfinho",
+      "example_sentence": "Look! A clever dolphin is jumping out of the ocean!",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:dolphin.jpg"
+    },
+    {
+      "word": "donkey",
+      "definition": "burro, jumento",
+      "example_sentence": "On the farm, the donkey is louder than the goat.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:donkey.jpg"
+    },
+    {
+      "word": "downstairs",
+      "definition": "no andar de baixo",
+      "example_sentence": "Go downstairs to the kitchen; breakfast is ready!",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:downstairs.jpg"
+    },
+    {
+      "word": "dragonfly",
+      "definition": "libélula",
+      "example_sentence": "A blue dragonfly landed on a tall reed near the pond.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:dragonfly.jpg"
+    },
+    {
+      "word": "duck",
+      "definition": "pato",
+      "example_sentence": "Three little yellow ducks are swimming across the pond.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:duck.jpg"
+    },
+    {
+      "word": "eagle",
+      "definition": "águia",
+      "example_sentence": "The golden eagle has wide wings and sharp claws.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:eagle.jpg"
+    },
+    {
+      "word": "Earth",
+      "definition": "Terra (planeta)",
+      "example_sentence": "Earth is the third planet from the sun.",
+      "level_id": 4,
+      "category_id": 35,
+      "image_url": "local:earth.jpg"
+    },
+    {
+      "word": "empty",
+      "definition": "vazio",
+      "example_sentence": "My glass of orange juice is empty now!",
+      "level_id": 4,
+      "category_id": 35,
+      "image_url": "local:empty.jpg"
+    },
+    {
+      "word": "excited",
+      "definition": "animado, empolgado",
+      "example_sentence": "The children are very excited about the school open day.",
+      "level_id": 4,
+      "category_id": 24,
+      "image_url": "local:excited.jpg"
+    },
+    {
+      "word": "farm",
+      "definition": "fazenda",
+      "example_sentence": "We saw horses, cows, sheep and hens on Uncle Ben's farm.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:farm.jpg"
+    },
+    {
+      "word": "fat",
+      "definition": "gordo",
+      "example_sentence": "That furry orange cat is very fat because it sleeps all day.",
+      "level_id": 4,
+      "category_id": 35,
+      "image_url": "local:fat.jpg"
+    },
+    {
+      "word": "favourite",
+      "definition": "favorito, preferido",
+      "example_sentence": "What's your favourite animal? My favourite animal is the panda!",
+      "level_id": 4,
+      "category_id": 35,
+      "image_url": "local:favourite.jpg"
+    },
+    {
+      "word": "fence",
+      "definition": "cerca",
+      "example_sentence": "The white horse jumped over the wooden fence.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:fence.jpg"
+    },
+    {
+      "word": "fire",
+      "definition": "fogo, incêndio, fogueira",
+      "example_sentence": "We sat around the warm fire while camping in the forest.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:fire.jpg"
+    },
+    {
+      "word": "fly",
+      "definition": "mosca; voar",
+      "example_sentence": "Look! There's a noisy fly buzzing near the window.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:fly.jpg"
+    },
+    {
+      "word": "fog",
+      "definition": "neblina, névoa",
+      "example_sentence": "Thick grey fog covered the hills in the morning.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:fog.jpg"
+    },
+    {
+      "word": "foggy",
+      "definition": "com neblina",
+      "example_sentence": "Drive slowly because it's very foggy outside.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:foggy.jpg"
+    },
+    {
+      "word": "fox",
+      "definition": "raposa",
+      "example_sentence": "An orange fox with a bushy tail hid behind the tree.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:fox.jpg"
+    },
+    {
+      "word": "fur",
+      "definition": "pelo (de animal)",
+      "example_sentence": "A polar bear has thick white fur to keep warm.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:fur.jpg"
+    },
+    {
+      "word": "furry",
+      "definition": "peludo, felpudo",
+      "example_sentence": "That little kitten is so soft and furry!",
+      "level_id": 4,
+      "category_id": 35,
+      "image_url": "local:furry.jpg"
+    },
+    {
+      "word": "gate",
+      "definition": "portão",
+      "example_sentence": "Please close the garden gate so the dog doesn't run out.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:gate.jpg"
+    },
+    {
+      "word": "geography",
+      "definition": "geografia",
+      "example_sentence": "In geography, we learn about rivers, deserts and continents.",
+      "level_id": 4,
+      "category_id": 35,
+      "image_url": "local:geography.jpg"
+    },
+    {
+      "word": "goat",
+      "definition": "cabra, bode",
+      "example_sentence": "The white goat is eating grass behind the barn.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:goat.jpg"
+    },
+    {
+      "word": "goldfish",
+      "definition": "peixinho dourado",
+      "example_sentence": "Anna has got two small goldfish in a glass bowl.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:goldfish.jpg"
+    },
+    {
+      "word": "goose",
+      "definition": "ganso",
+      "example_sentence": "The noisy white goose chased the duck around the pond.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:goose.jpg"
+    },
+    {
+      "word": "gorilla",
+      "definition": "gorila",
+      "example_sentence": "A strong gorilla lives in the tropical forest.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:gorilla.jpg"
+    },
+    {
+      "word": "ground",
+      "definition": "chão, solo",
+      "example_sentence": "Look! There are colourful leaves all over the ground.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:ground.jpg"
+    },
+    {
+      "word": "ground floor",
+      "definition": "andar térreo",
+      "example_sentence": "Our classroom is on the ground floor next to the library.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:ground_floor.jpg"
+    },
+    {
+      "word": "half",
+      "definition": "metade, meio",
+      "example_sentence": "It's half past seven; time to have breakfast!",
+      "level_id": 4,
+      "category_id": 35,
+      "image_url": "local:half.jpg"
+    },
+    {
+      "word": "hall",
+      "definition": "hall de entrada, corredor",
+      "example_sentence": "Leave your wet boots and umbrella in the hall.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:hall.jpg"
+    },
+    {
+      "word": "hen",
+      "definition": "galinha",
+      "example_sentence": "The brown hen lays fresh eggs every morning.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:hen.jpg"
+    },
+    {
+      "word": "hill",
+      "definition": "colina, morro",
+      "example_sentence": "We climbed to the top of the green hill to see the view.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:hill.jpg"
+    },
+    {
+      "word": "hippo",
+      "definition": "hipopótamo",
+      "example_sentence": "A huge hippo is resting in the cool mud by the river.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:hippo.jpg"
+    },
+    {
+      "word": "history",
+      "definition": "história (disciplina)",
+      "example_sentence": "We learned about ancient pyramids in history class today.",
+      "level_id": 4,
+      "category_id": 35,
+      "image_url": "local:history.jpg"
+    },
+    {
+      "word": "horse",
+      "definition": "cavalo",
+      "example_sentence": "The brown horse is faster and taller than the donkey.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:horse.jpg"
+    },
+    {
+      "word": "ice",
+      "definition": "gelo",
+      "example_sentence": "Careful! The path is covered in slippery ice.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:ice.jpg"
+    },
+    {
+      "word": "insect",
+      "definition": "inseto",
+      "example_sentence": "A butterfly and a bee are both small insects with wings.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:insect.jpg"
+    },
+    {
+      "word": "jellyfish",
+      "definition": "água-viva",
+      "example_sentence": "Be careful in the water; I saw a pink jellyfish near the beach!",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:jellyfish.jpg"
+    },
+    {
+      "word": "jungle",
+      "definition": "selva, floresta tropical",
+      "example_sentence": "Loud parrots and monkeys live high in the trees of the jungle.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:jungle.jpg"
+    },
+    {
+      "word": "kitten",
+      "definition": "gatinho (filhote)",
+      "example_sentence": "Our black cat has got three tiny white kittens.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:kitten.jpg"
+    },
+    {
+      "word": "ladybird",
+      "definition": "joaninha",
+      "example_sentence": "Look at that little red ladybird with seven black spots!",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:ladybird.jpg"
+    },
+    {
+      "word": "leaf",
+      "definition": "folha (de planta/árvore)",
+      "example_sentence": "In autumn, every yellow leaf falls softly to the ground.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:leaf.jpg"
+    },
+    {
+      "word": "lion",
+      "definition": "leão",
+      "example_sentence": "The lion is sleeping under a shady tree on the savannah.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:lion.jpg"
+    },
+    {
+      "word": "lizard",
+      "definition": "lagarto",
+      "example_sentence": "A small green lizard is sunbathing on the warm rock.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:lizard.jpg"
+    },
+    {
+      "word": "loud",
+      "definition": "barulhento, alto (som)",
+      "example_sentence": "That yellow tractor is louder than the red bicycle.",
+      "level_id": 4,
+      "category_id": 35,
+      "image_url": "local:loud.jpg"
+    },
+    {
+      "word": "machine",
+      "definition": "máquina",
+      "example_sentence": "Mum washed our dirty sports shirts in the washing machine.",
+      "level_id": 4,
+      "category_id": 35,
+      "image_url": "local:machine.jpg"
+    },
+    {
+      "word": "mat",
+      "definition": "tapete pequeno, capacho",
+      "example_sentence": "Wipe your muddy shoes on the mat at the entrance.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:mat.jpg"
+    },
+    {
+      "word": "maths",
+      "definition": "matemática (UK)",
+      "example_sentence": "We learn how to add and divide numbers in our maths lesson.",
+      "level_id": 4,
+      "category_id": 35,
+      "image_url": "local:maths.jpg"
+    },
+    {
+      "word": "middle",
+      "definition": "meio, centro",
+      "example_sentence": "There is a wooden table in the middle of the room.",
+      "level_id": 4,
+      "category_id": 35,
+      "image_url": "local:middle.jpg"
+    },
+    {
+      "word": "moon",
+      "definition": "lua",
+      "example_sentence": "Look at the bright silver moon shining in the night sky!",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:moon.jpg"
+    },
+    {
+      "word": "nest",
+      "definition": "ninho",
+      "example_sentence": "Two little brown birds built a warm nest in the tree.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:nest.jpg"
+    },
+    {
+      "word": "nice",
+      "definition": "legal, agradável, simpático",
+      "example_sentence": "Our new English teacher is very nice and patient.",
+      "level_id": 4,
+      "category_id": 24,
+      "image_url": "local:nice.jpg"
+    },
+    {
+      "word": "ocean",
+      "definition": "oceano",
+      "example_sentence": "Giant whales and playful dolphins swim in the deep ocean.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:ocean.jpg"
+    },
+    {
+      "word": "octopus",
+      "definition": "polvo",
+      "example_sentence": "An octopus has got eight long arms and lives in the sea.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:octopus.jpg"
+    },
+    {
+      "word": "over",
+      "definition": "sobre, por cima de",
+      "example_sentence": "Look! A rainbow appeared over the hills after the rain.",
+      "level_id": 4,
+      "category_id": 35,
+      "image_url": "local:over.jpg"
+    },
+    {
+      "word": "owl",
+      "definition": "coruja",
+      "example_sentence": "A wise white owl woke up at night and flew silently.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:owl.jpg"
+    },
+    {
+      "word": "panda",
+      "definition": "urso panda",
+      "example_sentence": "A giant black-and-white panda eats green bamboo shoots.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:panda.jpg"
+    },
+    {
+      "word": "parrot",
+      "definition": "papagaio",
+      "example_sentence": "That bright green parrot can repeat funny words!",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:parrot.jpg"
+    },
+    {
+      "word": "paw",
+      "definition": "pata (de animal com garras)",
+      "example_sentence": "Our white kitten has got four tiny soft paws.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:paw.jpg"
+    },
+    {
+      "word": "pig",
+      "definition": "porco",
+      "example_sentence": "A pink pig is rolling in the mud on the farm.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:pig.jpg"
+    },
+    {
+      "word": "planet",
+      "definition": "planeta",
+      "example_sentence": "Mars and Earth are planets moving around the sun.",
+      "level_id": 4,
+      "category_id": 35,
+      "image_url": "local:planet.jpg"
+    },
+    {
+      "word": "plant",
+      "definition": "planta; plantar",
+      "example_sentence": "Don't forget to water the green plant next to the window.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:plant.jpg"
+    },
+    {
+      "word": "polar bear",
+      "definition": "urso polar",
+      "example_sentence": "A white polar bear swims comfortably in icy Arctic water.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:polar_bear.jpg"
+    },
+    {
+      "word": "pond",
+      "definition": "lagoa pequena, tanque",
+      "example_sentence": "Two green frogs jumped into the garden pond.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:pond.jpg"
+    },
+    {
+      "word": "pretty",
+      "definition": "bonita, linda",
+      "example_sentence": "What a pretty yellow butterfly on that rose!",
+      "level_id": 4,
+      "category_id": 35,
+      "image_url": "local:pretty.jpg"
+    },
+    {
+      "word": "project",
+      "definition": "projeto, trabalho escolar",
+      "example_sentence": "Our class made an exciting science project about planets.",
+      "level_id": 4,
+      "category_id": 35,
+      "image_url": "local:project.jpg"
+    },
+    {
+      "word": "pyramid",
+      "definition": "pirâmide",
+      "example_sentence": "Tourists love visiting the ancient pyramids in the Egyptian desert.",
+      "level_id": 4,
+      "category_id": 35,
+      "image_url": "local:pyramid.jpg"
+    },
+    {
+      "word": "quite",
+      "definition": "razoavelmente, bastante",
+      "example_sentence": "Today's English exercise was quite easy!",
+      "level_id": 4,
+      "category_id": 35,
+      "image_url": "local:quite.jpg"
+    },
+    {
+      "word": "rabbit",
+      "definition": "coelho",
+      "example_sentence": "My white rabbit has long soft ears and loves carrots.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:rabbit.jpg"
+    },
+    {
+      "word": "rainbow",
+      "definition": "arco-íris",
+      "example_sentence": "Look out of the window! There's a bright rainbow in the sky!",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:rainbow.jpg"
+    },
+    {
+      "word": "really",
+      "definition": "realmente, muito",
+      "example_sentence": "Wow! That yellow kite is really high!",
+      "level_id": 4,
+      "category_id": 35,
+      "image_url": "local:really.jpg"
+    },
+    {
+      "word": "refrigerator",
+      "definition": "geladeira (US)",
+      "example_sentence": "Put the cold milk back into the refrigerator.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:refrigerator.jpg"
+    },
+    {
+      "word": "reindeer",
+      "definition": "rena",
+      "example_sentence": "Reindeer live in cold snowy countries far in the north.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:reindeer.jpg"
+    },
+    {
+      "word": "rhino",
+      "definition": "rinoceronte",
+      "example_sentence": "A heavy grey rhino has two horns on its nose.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:rhino.jpg"
+    },
+    {
+      "word": "rock",
+      "definition": "rocha, pedra",
+      "example_sentence": "A crab hid beneath a flat rock by the sea.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:rock.jpg"
+    },
+    {
+      "word": "rocket",
+      "definition": "foguete",
+      "example_sentence": "Five, four, three, two, one — watch the space rocket fly up!",
+      "level_id": 4,
+      "category_id": 35,
+      "image_url": "local:rocket.jpg"
+    },
+    {
+      "word": "roof",
+      "definition": "telhado",
+      "example_sentence": "Three birds are sitting happily on the red house roof.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:roof.jpg"
+    },
+    {
+      "word": "rug",
+      "definition": "tapete pequeno",
+      "example_sentence": "The cat is sleeping comfortably on the soft bedroom rug.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:rug.jpg"
+    },
+    {
+      "word": "same",
+      "definition": "mesmo, igual",
+      "example_sentence": "Are our backpacks the same colour? Yes, both are blue!",
+      "level_id": 4,
+      "category_id": 35,
+      "image_url": "local:same.jpg"
+    },
+    {
+      "word": "sand",
+      "definition": "areia",
+      "example_sentence": "Let's dig in the warm golden sand near the waves!",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:sand.jpg"
+    },
+    {
+      "word": "scared",
+      "definition": "assustado, com medo",
+      "example_sentence": "Don't feel scared of thunder during the storm.",
+      "level_id": 4,
+      "category_id": 24,
+      "image_url": "local:scared.jpg"
+    },
+    {
+      "word": "scary",
+      "definition": "assustador",
+      "example_sentence": "Did you see that big scary spider in the shed?",
+      "level_id": 4,
+      "category_id": 35,
+      "image_url": "local:scary.jpg"
+    },
+    {
+      "word": "science",
+      "definition": "ciências",
+      "example_sentence": "In science, we study plants, animals and how the Earth works.",
+      "level_id": 4,
+      "category_id": 35,
+      "image_url": "local:science.jpg"
+    },
+    {
+      "word": "sea",
+      "definition": "mar",
+      "example_sentence": "Can you swim far out in the calm blue sea?",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:sea.jpg"
+    },
+    {
+      "word": "seagull",
+      "definition": "gaivota",
+      "example_sentence": "A noisy white seagull flew above our picnic at the beach.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:seagull.jpg"
+    },
+    {
+      "word": "seal",
+      "definition": "foca",
+      "example_sentence": "A playful grey seal clapped its flippers on the rock!",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:seal.jpg"
+    },
+    {
+      "word": "season",
+      "definition": "estação do ano",
+      "example_sentence": "Spring is my favourite season because the flowers bloom.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:season.jpg"
+    },
+    {
+      "word": "seaweed",
+      "definition": "alga marinha",
+      "example_sentence": "There is green seaweed floating along the sandy shore.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:seaweed.jpg"
+    },
+    {
+      "word": "shark",
+      "definition": "tubarão",
+      "example_sentence": "A giant shark swims silently in the deep blue ocean.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:shark.jpg"
+    },
+    {
+      "word": "shed",
+      "definition": "galpão, barracão de jardim",
+      "example_sentence": "Dad keeps his garden tools and lawnmower inside the shed.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:shed.jpg"
+    },
+    {
+      "word": "sheep",
+      "definition": "ovelha / ovelhas",
+      "example_sentence": "Five woolly white sheep are grazing in the green field.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:sheep.jpg"
+    },
+    {
+      "word": "shelf",
+      "definition": "prateleira",
+      "example_sentence": "Put the heavy dictionary back on the top shelf, please.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:shelf.jpg"
+    },
+    {
+      "word": "shell",
+      "definition": "concha, casca",
+      "example_sentence": "Look at this pretty pink shell I found on the beach!",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:shell.jpg"
+    },
+    {
+      "word": "shower",
+      "definition": "chuveiro; banho de chuveiro",
+      "example_sentence": "I have a quick warm shower after playing football.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:shower.jpg"
+    },
+    {
+      "word": "sink",
+      "definition": "pia (de cozinha/banheiro)",
+      "example_sentence": "Wash your dirty hands in the bathroom sink with soap.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:sink.jpg"
+    },
+    {
+      "word": "sky",
+      "definition": "céu",
+      "example_sentence": "There isn't a single cloud in the bright blue sky today.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:sky.jpg"
+    },
+    {
+      "word": "skyscraper",
+      "definition": "arranha-céu",
+      "example_sentence": "Look at that tall glass skyscraper in the city centre!",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:skyscraper.jpg"
+    },
+    {
+      "word": "smile",
+      "definition": "sorriso; sorrir",
+      "example_sentence": "Wait for the camera and give a big cheerful smile!",
+      "level_id": 4,
+      "category_id": 24,
+      "image_url": "local:smile.jpg"
+    },
+    {
+      "word": "smoke",
+      "definition": "fumaça",
+      "example_sentence": "Look at the grey smoke rising from the campfire.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:smoke.jpg"
+    },
+    {
+      "word": "snail",
+      "definition": "caracol",
+      "example_sentence": "A little brown snail moves very slowly after the rain.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:snail.jpg"
+    },
+    {
+      "word": "snow",
+      "definition": "neve; nevar",
+      "example_sentence": "Does it often snow here in January and February?",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:snow.jpg"
+    },
+    {
+      "word": "snowflake",
+      "definition": "floco de neve",
+      "example_sentence": "Every single cold white snowflake has a unique shape!",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:snowflake.jpg"
+    },
+    {
+      "word": "soft",
+      "definition": "macio, suave",
+      "example_sentence": "This little wool blanket feels so warm and soft!",
+      "level_id": 4,
+      "category_id": 35,
+      "image_url": "local:soft.jpg"
+    },
+    {
+      "word": "space",
+      "definition": "espaço (sideral); espaço livre",
+      "example_sentence": "Astronauts travel in rockets to explore outer space.",
+      "level_id": 4,
+      "category_id": 35,
+      "image_url": "local:space.jpg"
+    },
+    {
+      "word": "spring",
+      "definition": "primavera",
+      "example_sentence": "In spring, trees grow green leaves and birds build nests.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:spring.jpg"
+    },
+    {
+      "word": "squirrel",
+      "definition": "esquilo",
+      "example_sentence": "A fast grey squirrel climbed up the tree with an acorn.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:squirrel.jpg"
+    },
+    {
+      "word": "stable",
+      "definition": "estábulo, cocheira",
+      "example_sentence": "The brown horses sleep inside the warm wooden stable.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:stable.jpg"
+    },
+    {
+      "word": "star",
+      "definition": "estrela",
+      "example_sentence": "Can you count the bright stars in the clear night sky?",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:star.jpg"
+    },
+    {
+      "word": "starfish",
+      "definition": "estrela-do-mar",
+      "example_sentence": "Lucy spotted a bright orange starfish in the rock pool.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:starfish.jpg"
+    },
+    {
+      "word": "step",
+      "definition": "degrau; passo",
+      "example_sentence": "Watch your step when walking down the wet garden stairs!",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:step.jpg"
+    },
+    {
+      "word": "storm",
+      "definition": "tempestade",
+      "example_sentence": "Stay inside during a noisy storm with heavy rain and thunder.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:storm.jpg"
+    },
+    {
+      "word": "stream",
+      "definition": "riacho, córrego",
+      "example_sentence": "Clear cold water runs gently down the mountain stream.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:stream.jpg"
+    },
+    {
+      "word": "subject",
+      "definition": "matéria escolar, disciplina",
+      "example_sentence": "What's your favourite school subject? Mine is art!",
+      "level_id": 4,
+      "category_id": 35,
+      "image_url": "local:subject.jpg"
+    },
+    {
+      "word": "summer",
+      "definition": "verão",
+      "example_sentence": "July and August are warm sunny summer months in the north.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:summer.jpg"
+    },
+    {
+      "word": "sunny",
+      "definition": "ensolarado",
+      "example_sentence": "What's the weather like? It's warm and sunny today!",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:sunny.jpg"
+    },
+    {
+      "word": "surprised",
+      "definition": "surpreso",
+      "example_sentence": "Tom was really surprised by the giant birthday cake!",
+      "level_id": 4,
+      "category_id": 24,
+      "image_url": "local:surprised.jpg"
+    },
+    {
+      "word": "swan",
+      "definition": "cisne",
+      "example_sentence": "Two elegant white swans are gliding across the calm lake.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:swan.jpg"
+    },
+    {
+      "word": "tail",
+      "definition": "cauda, rabo",
+      "example_sentence": "The excited puppy wagged its fluffy brown tail.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:tail.jpg"
+    },
+    {
+      "word": "tap",
+      "definition": "torneira (UK)",
+      "example_sentence": "Turn off the tap after washing your hands to save water!",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:tap.jpg"
+    },
+    {
+      "word": "telescope",
+      "definition": "telescópio",
+      "example_sentence": "Use a telescope to look closely at the moon and stars.",
+      "level_id": 4,
+      "category_id": 35,
+      "image_url": "local:telescope.jpg"
+    },
+    {
+      "word": "the moon",
+      "definition": "a lua",
+      "example_sentence": "Look at the moon shining brightly above the sea!",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:the_moon.jpg"
+    },
+    {
+      "word": "the sun",
+      "definition": "o sol",
+      "example_sentence": "Never look directly at the bright sun without protection.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:the_sun.jpg"
+    },
+    {
+      "word": "themselves",
+      "definition": "eles/elas mesmos(as) (reflexivo)",
+      "example_sentence": "The children enjoyed themselves at the birthday party.",
+      "level_id": 4,
+      "category_id": 24,
+      "image_url": "local:themselves.jpg"
+    },
+    {
+      "word": "thin",
+      "definition": "magro, fino",
+      "example_sentence": "This notebook is much thinner than the heavy dictionary.",
+      "level_id": 4,
+      "category_id": 35,
+      "image_url": "local:thin.jpg"
+    },
+    {
+      "word": "toilet",
+      "definition": "vaso sanitário, banheiro",
+      "example_sentence": "Excuse me, where is the toilet, please?",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:toilet.jpg"
+    },
+    {
+      "word": "tractor",
+      "definition": "trator",
+      "example_sentence": "The farmer drives a noisy green tractor across the field.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:tractor.jpg"
+    },
+    {
+      "word": "untidy",
+      "definition": "desarrumado, bagunçado",
+      "example_sentence": "Clean your untidy desk before starting your homework!",
+      "level_id": 4,
+      "category_id": 24,
+      "image_url": "local:untidy.jpg"
+    },
+    {
+      "word": "upstairs",
+      "definition": "no andar de cima",
+      "example_sentence": "Grandma's bedroom and the small bathroom are upstairs.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:upstairs.jpg"
+    },
+    {
+      "word": "very",
+      "definition": "muito (intensificador)",
+      "example_sentence": "Look at that giraffe! Its neck is very long!",
+      "level_id": 4,
+      "category_id": 35,
+      "image_url": "local:very.jpg"
+    },
+    {
+      "word": "walrus",
+      "definition": "morsa",
+      "example_sentence": "A giant brown walrus has two long white tusks and whiskers.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:walrus.jpg"
+    },
+    {
+      "word": "warm",
+      "definition": "morno, quentinho, ameno",
+      "example_sentence": "Put on a warm jumper when the autumn wind blows.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:warm.jpg"
+    },
+    {
+      "word": "waterfall",
+      "definition": "cachoeira",
+      "example_sentence": "Look at the sparkling water falling down that high waterfall!",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:waterfall.jpg"
+    },
+    {
+      "word": "wave",
+      "definition": "onda (do mar); acenar",
+      "example_sentence": "Look out for the big waves and wave to Mum on the beach!",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:wave.jpg"
+    },
+    {
+      "word": "wet",
+      "definition": "molhado",
+      "example_sentence": "Take off your wet raincoat and leave it near the door.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:wet.jpg"
+    },
+    {
+      "word": "whiskers",
+      "definition": "bigodes (de gato/animal)",
+      "example_sentence": "A cat uses its long whiskers to feel objects in the dark.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:whiskers.jpg"
+    },
+    {
+      "word": "whole",
+      "definition": "inteiro, todo",
+      "example_sentence": "We ate the whole chocolate cake in five minutes!",
+      "level_id": 4,
+      "category_id": 35,
+      "image_url": "local:whole.jpg"
+    },
+    {
+      "word": "wind",
+      "definition": "vento",
+      "example_sentence": "A strong wind blew my red baseball cap across the park.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:wind.jpg"
+    },
+    {
+      "word": "windy",
+      "definition": "ventando, ventoso",
+      "example_sentence": "It's windy today — perfect weather to fly a kite!",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:windy.jpg"
+    },
+    {
+      "word": "wing",
+      "definition": "asa",
+      "example_sentence": "Every eagle has two powerful wings for soaring in the sky.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:wing.jpg"
+    },
+    {
+      "word": "winter",
+      "definition": "inverno",
+      "example_sentence": "In winter, children wear scarves, gloves and thick coats.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:winter.jpg"
+    },
+    {
+      "word": "wolf",
+      "definition": "lobo",
+      "example_sentence": "A grey wolf howled at the bright full moon in the forest.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:wolf.jpg"
+    },
+    {
+      "word": "young",
+      "definition": "jovem, novo",
+      "example_sentence": "My young puppy loves chasing leaves in the garden.",
+      "level_id": 4,
+      "category_id": 24,
+      "image_url": "local:young.jpg"
+    },
+    {
+      "word": "yourself",
+      "definition": "você mesmo(a) (reflexivo)",
+      "example_sentence": "Did you paint that colourful picture by yourself?",
+      "level_id": 4,
+      "category_id": 24,
+      "image_url": "local:yourself.jpg"
+    },
+    {
+      "word": "zebra",
+      "definition": "zebra",
+      "example_sentence": "A black-and-white zebra can run fast, but it can't fly.",
+      "level_id": 4,
+      "category_id": 23,
+      "image_url": "local:zebra.jpg"
     }
   ]
 }

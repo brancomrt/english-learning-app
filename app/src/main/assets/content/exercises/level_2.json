@@ -3608,5 +3608,1078 @@
       }
     ],
     "prompt_text": "Which is the highest mountain in the world?"
+  },
+  {
+    "id": 793,
+    "level_id": 2,
+    "category_id": 32,
+    "answer_text": "We have got PE on Tuesday.",
+    "context_text": "Stage 2 (GF2 U5): Pergunte quando temos educação física.",
+    "question_type": "WH_WHEN",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "present simple - school subjects",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 67,
+    "accepted_answers": [
+      {
+        "id": 1373,
+        "question_text": "When have we got PE?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1374,
+        "question_text": "When do we have PE?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1609,
+        "hint_order": 1,
+        "hint_text": "Use 'When have we got...?' ou 'When do we have...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1610,
+        "hint_order": 2,
+        "hint_text": "Sigla: 'PE'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1611,
+        "hint_order": 3,
+        "hint_text": "When have we got PE?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 794,
+    "level_id": 2,
+    "category_id": 32,
+    "answer_text": "They've got English and maths on Monday morning.",
+    "context_text": "Stage 2 (GF2 U5): Responda sobre as aulas deles.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "possessive adjectives - our/their",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 68,
+    "accepted_answers": [
+      {
+        "id": 1375,
+        "question_text": "They've got English and maths on Monday morning.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1376,
+        "question_text": "They have got English and maths on Monday morning.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1377,
+        "question_text": "They have English and maths.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1612,
+        "hint_order": 1,
+        "hint_text": "Use 'They've got + disciplinas + on Monday morning'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1613,
+        "hint_order": 2,
+        "hint_text": "Matérias: 'English', 'maths'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1614,
+        "hint_order": 3,
+        "hint_text": "They've got English and maths on Monday morning.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "What have Alex and Emma got on Monday morning? (inglês e matemática)"
+  },
+  {
+    "id": 795,
+    "level_id": 2,
+    "category_id": 32,
+    "answer_text": "I wake up at seven o'clock.",
+    "context_text": "Stage 2 (EFE U25 / 5W W25): Pergunte a que horas você acorda.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "telling time - morning routine",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 69,
+    "accepted_answers": [
+      {
+        "id": 1378,
+        "question_text": "What time do you wake up?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1379,
+        "question_text": "What time do you get up?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1380,
+        "question_text": "When do you wake up?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1615,
+        "hint_order": 1,
+        "hint_text": "Comece com 'What time do you...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1616,
+        "hint_order": 2,
+        "hint_text": "Verbo: 'wake up' / 'get up'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1617,
+        "hint_order": 3,
+        "hint_text": "What time do you wake up?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 796,
+    "level_id": 2,
+    "category_id": 32,
+    "answer_text": "It's half past nine.",
+    "context_text": "Stage 2 (GF2 U11): Diga 9h30 em inglês.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "telling time - half past",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 70,
+    "accepted_answers": [
+      {
+        "id": 1381,
+        "question_text": "It's half past nine.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1382,
+        "question_text": "It is half past nine.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1383,
+        "question_text": "It's nine thirty.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1618,
+        "hint_order": 1,
+        "hint_text": "Para meia hora use 'It's half past + hora'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1619,
+        "hint_order": 2,
+        "hint_text": "Expressão: 'half past nine'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1620,
+        "hint_order": 3,
+        "hint_text": "It's half past nine.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "What's the time? (9:30)"
+  },
+  {
+    "id": 797,
+    "level_id": 2,
+    "category_id": 32,
+    "answer_text": "Yes, Jamie likes chocolate biscuits.",
+    "context_text": "Stage 2 (GF2 U7): Pergunte se o Jamie gosta de biscoitos de chocolate.",
+    "question_type": "YES_NO",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "present simple - like 3rd person",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 71,
+    "accepted_answers": [
+      {
+        "id": 1384,
+        "question_text": "Does Jamie like chocolate biscuits?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1621,
+        "hint_order": 1,
+        "hint_text": "3ª pessoa no presente: 'Does + sujeito + verbo base?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1622,
+        "hint_order": 2,
+        "hint_text": "Palavras: 'chocolate', 'biscuits'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1623,
+        "hint_order": 3,
+        "hint_text": "Does Jamie like chocolate biscuits?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 798,
+    "level_id": 2,
+    "category_id": 32,
+    "answer_text": "A doctor works in a hospital.",
+    "context_text": "Stage 2 (GF2 U9): Pergunte onde um médico trabalha.",
+    "question_type": "WH_WHERE",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "present simple - jobs and places",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 72,
+    "accepted_answers": [
+      {
+        "id": 1385,
+        "question_text": "Where does a doctor work?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1624,
+        "hint_order": 1,
+        "hint_text": "Use 'Where does + sujeito + work?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1625,
+        "hint_order": 2,
+        "hint_text": "Profissão: 'doctor'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1626,
+        "hint_order": 3,
+        "hint_text": "Where does a doctor work?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 799,
+    "level_id": 2,
+    "category_id": 32,
+    "answer_text": "No, he doesn't; he works in a fire station.",
+    "context_text": "Stage 2 (GF2 U9 / 5W W35): Negue e dê o local correto de trabalho.",
+    "question_type": "YES_NO",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "present simple - negative 3rd person",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 73,
+    "accepted_answers": [
+      {
+        "id": 1386,
+        "question_text": "No, he doesn't; he works in a fire station.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1387,
+        "question_text": "No, he doesn't. He works in a fire station.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1388,
+        "question_text": "No, he does not; he works in a fire station.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1627,
+        "hint_order": 1,
+        "hint_text": "Negue com 'No, he doesn't' + frase afirmativa com '-s' em 'works'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1628,
+        "hint_order": 2,
+        "hint_text": "Lugar: 'fire station'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1629,
+        "hint_order": 3,
+        "hint_text": "No, he doesn't; he works in a fire station.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Does a firefighter work in a supermarket? (quartel dos bombeiros)"
+  },
+  {
+    "id": 800,
+    "level_id": 2,
+    "category_id": 31,
+    "answer_text": "It's windy and cold today.",
+    "context_text": "Stage 2 (GF2 U10): Pergunte como está o clima hoje.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "weather - present simple / continuous",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 74,
+    "accepted_answers": [
+      {
+        "id": 1389,
+        "question_text": "What is the weather like today?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1390,
+        "question_text": "What's the weather like?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1391,
+        "question_text": "What is the weather like?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1630,
+        "hint_order": 1,
+        "hint_text": "Expressão clássica: 'What is the weather like...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1631,
+        "hint_order": 2,
+        "hint_text": "Substantivo: 'weather'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1632,
+        "hint_order": 3,
+        "hint_text": "What is the weather like today?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 801,
+    "level_id": 2,
+    "category_id": 31,
+    "answer_text": "No, it isn't snowing; it's raining.",
+    "context_text": "Stage 2 (GF2 U10): Responda corrigindo o clima atual.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "weather - present continuous",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 75,
+    "accepted_answers": [
+      {
+        "id": 1392,
+        "question_text": "No, it isn't snowing; it's raining.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1393,
+        "question_text": "No, it isn't snowing. It's raining.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1394,
+        "question_text": "It's raining.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1633,
+        "hint_order": 1,
+        "hint_text": "Contraste com 'isn't snowing' e 'is raining'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1634,
+        "hint_order": 2,
+        "hint_text": "Verbos: 'snowing', 'raining'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1635,
+        "hint_order": 3,
+        "hint_text": "No, it isn't snowing; it's raining.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Is it snowing outside? (chovendo)"
+  },
+  {
+    "id": 802,
+    "level_id": 2,
+    "category_id": 31,
+    "answer_text": "No, Dad isn't eating cake; he's taking photos.",
+    "context_text": "Stage 2 (GF2 U12): Pergunte se o papai está comendo bolo.",
+    "question_type": "YES_NO",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "present continuous - questions",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 76,
+    "accepted_answers": [
+      {
+        "id": 1395,
+        "question_text": "Is Dad eating cake?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1636,
+        "hint_order": 1,
+        "hint_text": "Inverta to be: 'Is Dad + verbo-ing?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1637,
+        "hint_order": 2,
+        "hint_text": "Palavras: 'eating', 'cake'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1638,
+        "hint_order": 3,
+        "hint_text": "Is Dad eating cake?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 803,
+    "level_id": 2,
+    "category_id": 31,
+    "answer_text": "Yes, they are listening to the band.",
+    "context_text": "Stage 2 (GF2 U12): Confirme a ação no plural.",
+    "question_type": "YES_NO",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "present continuous - questions",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 77,
+    "accepted_answers": [
+      {
+        "id": 1396,
+        "question_text": "Yes, they are listening to the band.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1397,
+        "question_text": "Yes, they are.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1639,
+        "hint_order": 1,
+        "hint_text": "Resposta afirmativa: 'Yes, they are...'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1640,
+        "hint_order": 2,
+        "hint_text": "Expressão: 'listening to the band'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1641,
+        "hint_order": 3,
+        "hint_text": "Yes, they are listening to the band.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Are Alison and Mum listening to the band?"
+  },
+  {
+    "id": 804,
+    "level_id": 2,
+    "category_id": 19,
+    "answer_text": "I'd like a cold chocolate milkshake, please.",
+    "context_text": "Stage 2 (EFE U23 / GF2): Faça um pedido educado.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "would like to - polite desire",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 78,
+    "accepted_answers": [
+      {
+        "id": 1398,
+        "question_text": "I'd like a cold chocolate milkshake, please.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1399,
+        "question_text": "I would like a cold chocolate milkshake, please.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1400,
+        "question_text": "I'd like a chocolate milkshake, please.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1642,
+        "hint_order": 1,
+        "hint_text": "Use 'I'd like...' + 'please'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1643,
+        "hint_order": 2,
+        "hint_text": "Bebida: 'milkshake'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1644,
+        "hint_order": 3,
+        "hint_text": "I'd like a cold chocolate milkshake, please.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "What would you like to drink? (milkshake de chocolate gelado)"
+  },
+  {
+    "id": 805,
+    "level_id": 2,
+    "category_id": 19,
+    "answer_text": "We need a cup of flour to make pancakes.",
+    "context_text": "Stage 2 (5W W44): Pergunte de quanta farinha precisamos para fazer panquecas.",
+    "question_type": "WH_HOW_MUCH",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "cooking - flour and sugar",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 79,
+    "accepted_answers": [
+      {
+        "id": 1401,
+        "question_text": "How much flour do we need to make pancakes?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1402,
+        "question_text": "How much flour do we need?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1645,
+        "hint_order": 1,
+        "hint_text": "Substantivo incontável usa 'How much + substantivo + do we need?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1646,
+        "hint_order": 2,
+        "hint_text": "Ingrediente: 'flour'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1647,
+        "hint_order": 3,
+        "hint_text": "How much flour do we need to make pancakes?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 806,
+    "level_id": 2,
+    "category_id": 19,
+    "answer_text": "Yes, here are five red tomatoes for you.",
+    "context_text": "Stage 2 (EFE U17): Peça cinco tomates vermelhos educadamente na feira.",
+    "question_type": "YES_NO",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "modal verb - polite requests",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 80,
+    "accepted_answers": [
+      {
+        "id": 1403,
+        "question_text": "Can I have five red tomatoes, please?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1404,
+        "question_text": "May I have five red tomatoes, please?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1648,
+        "hint_order": 1,
+        "hint_text": "Pedido educado: 'Can I have ... please?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1649,
+        "hint_order": 2,
+        "hint_text": "Alimento: 'five red tomatoes'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1650,
+        "hint_order": 3,
+        "hint_text": "Can I have five red tomatoes, please?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 807,
+    "level_id": 2,
+    "category_id": 20,
+    "answer_text": "Tom has got a terrible earache today.",
+    "context_text": "Stage 2 (5W W30): Pergunte o que há de errado / o que o Tom tem hoje.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "health - toothache / dentist",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 81,
+    "accepted_answers": [
+      {
+        "id": 1405,
+        "question_text": "What has Tom got today?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1406,
+        "question_text": "What is the matter with Tom today?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1407,
+        "question_text": "What does Tom have today?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1651,
+        "hint_order": 1,
+        "hint_text": "Use 'What has Tom got...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1652,
+        "hint_order": 2,
+        "hint_text": "Sujeito: 'Tom'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1653,
+        "hint_order": 3,
+        "hint_text": "What has Tom got today?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 808,
+    "level_id": 2,
+    "category_id": 20,
+    "answer_text": "I brush my teeth in the morning and at night.",
+    "context_text": "Stage 2 (EFE U25 / 5W W25): Combine 'in the morning' e 'at night'.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "health - brushing teeth",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 82,
+    "accepted_answers": [
+      {
+        "id": 1408,
+        "question_text": "I brush my teeth in the morning and at night.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1409,
+        "question_text": "In the morning and at night.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1654,
+        "hint_order": 1,
+        "hint_text": "Lembre: 'in the morning', mas 'at night'!",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1655,
+        "hint_order": 2,
+        "hint_text": "Expressão: 'brush my teeth'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1656,
+        "hint_order": 3,
+        "hint_text": "I brush my teeth in the morning and at night.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "When do you brush your teeth? (de manhã e à noite)"
+  },
+  {
+    "id": 809,
+    "level_id": 2,
+    "category_id": 32,
+    "answer_text": "She always goes to the library on Thursdays.",
+    "context_text": "Stage 2 (JEG U69): Pergunte com que frequência ela vai à biblioteca.",
+    "question_type": "WH_HOW",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "adverbs of frequency",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 83,
+    "accepted_answers": [
+      {
+        "id": 1410,
+        "question_text": "How often does she go to the library?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1657,
+        "hint_order": 1,
+        "hint_text": "Use 'How often does + sujeito + verbo base?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1658,
+        "hint_order": 2,
+        "hint_text": "Expressão: 'How often', 'library'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1659,
+        "hint_order": 3,
+        "hint_text": "How often does she go to the library?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 810,
+    "level_id": 2,
+    "category_id": 31,
+    "answer_text": "Walk across the zebra crossing and go past the cafe.",
+    "context_text": "Stage 2 (JEG U73 / 5W W32): Use preposições de movimento.",
+    "question_type": "WH_WHERE",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "prepositions of movement",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 84,
+    "accepted_answers": [
+      {
+        "id": 1411,
+        "question_text": "Walk across the zebra crossing and go past the cafe.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1412,
+        "question_text": "Cross at the zebra crossing and go past the cafe.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1660,
+        "hint_order": 1,
+        "hint_text": "Imperativos: 'Walk across...' e 'go past...'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1661,
+        "hint_order": 2,
+        "hint_text": "Palavras: 'zebra crossing', 'past'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1662,
+        "hint_order": 3,
+        "hint_text": "Walk across the zebra crossing and go past the cafe.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "How do I get from the bus stop to the park? (atravessar a faixa e passar pelo café)"
+  },
+  {
+    "id": 811,
+    "level_id": 2,
+    "category_id": 31,
+    "answer_text": "Yes, I will turn off the lights before leaving.",
+    "context_text": "Stage 2 (5W W51 / GF2 U10): Pergunte se você pode desligar as luzes ao sair.",
+    "question_type": "YES_NO",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "imperatives - positive and negative",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 85,
+    "accepted_answers": [
+      {
+        "id": 1413,
+        "question_text": "Can you turn off the lights before leaving?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1414,
+        "question_text": "Will you turn off the lights before leaving?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1663,
+        "hint_order": 1,
+        "hint_text": "Pedido: 'Can you turn off ...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1664,
+        "hint_order": 2,
+        "hint_text": "Phrasal verb: 'turn off'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1665,
+        "hint_order": 3,
+        "hint_text": "Can you turn off the lights before leaving?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 812,
+    "level_id": 2,
+    "category_id": 32,
+    "answer_text": "Our summer holiday starts in July.",
+    "context_text": "Stage 2 (GF2 U9 / 5W p217): Pergunte quando começam as férias de verão.",
+    "question_type": "WH_WHEN",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "prepositions of time - in/on/at",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 86,
+    "accepted_answers": [
+      {
+        "id": 1415,
+        "question_text": "When does our summer holiday start?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1416,
+        "question_text": "When do summer holidays start?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1666,
+        "hint_order": 1,
+        "hint_text": "Use 'When does + sujeito + verbo base?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1667,
+        "hint_order": 2,
+        "hint_text": "Palavras: 'summer holiday', 'start'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1668,
+        "hint_order": 3,
+        "hint_text": "When does our summer holiday start?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 813,
+    "level_id": 2,
+    "category_id": 19,
+    "answer_text": "Yes, I like strawberries and mangoes very much.",
+    "context_text": "Stage 2 (EFE U17): Responda positivamente no Present Simple.",
+    "question_type": "YES_NO",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "present simple - likes & fruit",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 87,
+    "accepted_answers": [
+      {
+        "id": 1417,
+        "question_text": "Yes, I like strawberries and mangoes very much.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1418,
+        "question_text": "Yes, I do.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1419,
+        "question_text": "Yes, I like strawberries and mangoes.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1669,
+        "hint_order": 1,
+        "hint_text": "Use 'Yes, I do' ou 'Yes, I like...'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1670,
+        "hint_order": 2,
+        "hint_text": "Frutas: 'strawberries', 'mangoes'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1671,
+        "hint_order": 3,
+        "hint_text": "Yes, I like strawberries and mangoes very much.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Do you like strawberries and mangoes?"
+  },
+  {
+    "id": 814,
+    "level_id": 2,
+    "category_id": 20,
+    "answer_text": "Yes, our kitten has got soft white paws and long whiskers.",
+    "context_text": "Stage 2 (5W W16/W49): Pergunte se o gatinho tem patas macias e bigodes.",
+    "question_type": "YES_NO",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "have got - family and pets",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 88,
+    "accepted_answers": [
+      {
+        "id": 1420,
+        "question_text": "Has your kitten got soft white paws and long whiskers?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1421,
+        "question_text": "Has your kitten got soft white paws?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1672,
+        "hint_order": 1,
+        "hint_text": "Use 'Has + sujeito + got ...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1673,
+        "hint_order": 2,
+        "hint_text": "Palavras: 'kitten', 'paws', 'whiskers'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1674,
+        "hint_order": 3,
+        "hint_text": "Has your kitten got soft white paws and long whiskers?",
+        "hint_type": "answer"
+      }
+    ]
   }
 ]

@@ -1988,5 +1988,1019 @@
     ],
     "prompt_text": "Is a frog larger than a whale?",
     "exercise_mode": "ANSWER_FROM_QUESTION"
+  },
+  {
+    "id": 815,
+    "level_id": 3,
+    "category_id": 22,
+    "answer_text": "The horse is bigger than the sheep.",
+    "context_text": "Stage 3 (GF2 U13): Compare os dois animais usando '-er than'.",
+    "question_type": "WH_WHICH",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "comparatives - bigger / faster",
+    "difficulty_score": 3,
+    "xp_reward": 25,
+    "sort_order": 34,
+    "accepted_answers": [
+      {
+        "id": 1422,
+        "question_text": "The horse is bigger than the sheep.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1423,
+        "question_text": "A horse is bigger than a sheep.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1675,
+        "hint_order": 1,
+        "hint_text": "Lembre de dobrar o 'g': 'bigger than'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1676,
+        "hint_order": 2,
+        "hint_text": "Animais: 'horse', 'sheep'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1677,
+        "hint_order": 3,
+        "hint_text": "The horse is bigger than the sheep.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Which farm animal is bigger: a horse or a sheep?"
+  },
+  {
+    "id": 816,
+    "level_id": 3,
+    "category_id": 22,
+    "answer_text": "Yes, a donkey is louder than a goat.",
+    "context_text": "Stage 3 (GF2 U13): Pergunte se um burro é mais barulhento que uma cabra.",
+    "question_type": "YES_NO",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "comparatives - louder than",
+    "difficulty_score": 3,
+    "xp_reward": 25,
+    "sort_order": 35,
+    "accepted_answers": [
+      {
+        "id": 1424,
+        "question_text": "Is a donkey louder than a goat?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1678,
+        "hint_order": 1,
+        "hint_text": "Inverta to be: 'Is a donkey + comparativo + than...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1679,
+        "hint_order": 2,
+        "hint_text": "Adjetivo: 'louder than'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1680,
+        "hint_order": 3,
+        "hint_text": "Is a donkey louder than a goat?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 817,
+    "level_id": 3,
+    "category_id": 34,
+    "answer_text": "Yesterday Jamie was at the school play.",
+    "context_text": "Stage 3 (GF2 U14): Pergunte onde o Jamie estava ontem.",
+    "question_type": "WH_WHERE",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "past simple of to be - was / were",
+    "difficulty_score": 3,
+    "xp_reward": 25,
+    "sort_order": 36,
+    "accepted_answers": [
+      {
+        "id": 1425,
+        "question_text": "Where was Jamie yesterday?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1681,
+        "hint_order": 1,
+        "hint_text": "Passado de to be: 'Where was + sujeito + tempo?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1682,
+        "hint_order": 2,
+        "hint_text": "Tempo: 'yesterday'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1683,
+        "hint_order": 3,
+        "hint_text": "Where was Jamie yesterday?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 818,
+    "level_id": 3,
+    "category_id": 34,
+    "answer_text": "No, he wasn't; he was a firefighter.",
+    "context_text": "Stage 3 (GF2 U14): Responda na negativa com 'wasn't' e corrija.",
+    "question_type": "YES_NO",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "past simple of to be - wasn't",
+    "difficulty_score": 3,
+    "xp_reward": 25,
+    "sort_order": 37,
+    "accepted_answers": [
+      {
+        "id": 1426,
+        "question_text": "No, he wasn't; he was a firefighter.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1427,
+        "question_text": "No, he wasn't. He was a firefighter.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1428,
+        "question_text": "No, he was not; he was a fireman.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1684,
+        "hint_order": 1,
+        "hint_text": "Use 'No, he wasn't' + 'he was a...'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1685,
+        "hint_order": 2,
+        "hint_text": "Profissão: 'firefighter' / 'fireman'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1686,
+        "hint_order": 3,
+        "hint_text": "No, he wasn't; he was a firefighter.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Was Jamie a policeman in the play? (bombeiro)"
+  },
+  {
+    "id": 819,
+    "level_id": 3,
+    "category_id": 34,
+    "answer_text": "Yes, Mum and Dad were very happy yesterday.",
+    "context_text": "Stage 3 (GF2 U14): Pergunte se papai e mamãe estavam felizes ontem.",
+    "question_type": "YES_NO",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "past simple of to be - were",
+    "difficulty_score": 3,
+    "xp_reward": 25,
+    "sort_order": 38,
+    "accepted_answers": [
+      {
+        "id": 1429,
+        "question_text": "Were Mum and Dad happy yesterday?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1687,
+        "hint_order": 1,
+        "hint_text": "Plural no passado: 'Were + sujeitos + adjetivo?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1688,
+        "hint_order": 2,
+        "hint_text": "Adjetivo: 'happy'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1689,
+        "hint_order": 3,
+        "hint_text": "Were Mum and Dad happy yesterday?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 820,
+    "level_id": 3,
+    "category_id": 21,
+    "answer_text": "Yes, there are some colourful posters in the art room.",
+    "context_text": "Stage 3 (GF2 U15): Pergunte se há algum pôster na sala de artes.",
+    "question_type": "YES_NO",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "quantifiers - some / any",
+    "difficulty_score": 3,
+    "xp_reward": 25,
+    "sort_order": 39,
+    "accepted_answers": [
+      {
+        "id": 1430,
+        "question_text": "Are there any posters in the art room?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1431,
+        "question_text": "Are there any colourful posters in the art room?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1690,
+        "hint_order": 1,
+        "hint_text": "Perguntas no plural usam 'Are there any ...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1691,
+        "hint_order": 2,
+        "hint_text": "Palavras: 'any', 'posters', 'art room'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1692,
+        "hint_order": 3,
+        "hint_text": "Are there any posters in the art room?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 821,
+    "level_id": 3,
+    "category_id": 21,
+    "answer_text": "No, there aren't any drinks on the table.",
+    "context_text": "Stage 3 (GF2 U15): Responda negativamente usando 'aren't any'.",
+    "question_type": "YES_NO",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "quantifiers - some / any",
+    "difficulty_score": 3,
+    "xp_reward": 25,
+    "sort_order": 40,
+    "accepted_answers": [
+      {
+        "id": 1432,
+        "question_text": "No, there aren't any drinks on the table.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1433,
+        "question_text": "No, there are not any drinks on the table.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1434,
+        "question_text": "No, there aren't.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1693,
+        "hint_order": 1,
+        "hint_text": "Negativa plural: 'No, there aren't any...'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1694,
+        "hint_order": 2,
+        "hint_text": "Substantivo: 'drinks'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1695,
+        "hint_order": 3,
+        "hint_text": "No, there aren't any drinks on the table.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Are there any drinks on the table? (não há nenhum)"
+  },
+  {
+    "id": 822,
+    "level_id": 3,
+    "category_id": 22,
+    "answer_text": "Last Saturday we went to the science museum.",
+    "context_text": "Stage 3 (JEG U8): Pergunte aonde vocês foram no sábado passado.",
+    "question_type": "WH_WHERE",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "past simple - irregular go",
+    "difficulty_score": 3,
+    "xp_reward": 25,
+    "sort_order": 41,
+    "accepted_answers": [
+      {
+        "id": 1435,
+        "question_text": "Where did you go last Saturday?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1696,
+        "hint_order": 1,
+        "hint_text": "Passado com auxiliar: 'Where did you + verbo base?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1697,
+        "hint_order": 2,
+        "hint_text": "Verbo base de 'went': 'go'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1698,
+        "hint_order": 3,
+        "hint_text": "Where did you go last Saturday?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 823,
+    "level_id": 3,
+    "category_id": 21,
+    "answer_text": "No, he didn't buy a toy rocket; he bought a postcard.",
+    "context_text": "Stage 3 (JEG U9): Responda usando 'didn't + verbo base' e o passado 'bought'.",
+    "question_type": "YES_NO",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "past simple - questions with did",
+    "difficulty_score": 3,
+    "xp_reward": 25,
+    "sort_order": 42,
+    "accepted_answers": [
+      {
+        "id": 1436,
+        "question_text": "No, he didn't buy a toy rocket; he bought a postcard.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1437,
+        "question_text": "No, he didn't. He bought a postcard.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1699,
+        "hint_order": 1,
+        "hint_text": "Use 'didn't buy' e depois 'bought' na afirmativa.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1700,
+        "hint_order": 2,
+        "hint_text": "Substantivo: 'postcard'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1701,
+        "hint_order": 3,
+        "hint_text": "No, he didn't buy a toy rocket; he bought a postcard.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Did he buy a toy rocket at the museum shop? (cartão-postal)"
+  },
+  {
+    "id": 824,
+    "level_id": 3,
+    "category_id": 22,
+    "answer_text": "At eight o'clock I was doing my homework.",
+    "context_text": "Stage 3 (JEG U12): Pergunte o que você estava fazendo às oito horas.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "past continuous - activities",
+    "difficulty_score": 3,
+    "xp_reward": 25,
+    "sort_order": 43,
+    "accepted_answers": [
+      {
+        "id": 1438,
+        "question_text": "What were you doing at eight o'clock?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1702,
+        "hint_order": 1,
+        "hint_text": "Past Continuous: 'What were you + verbo-ing?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1703,
+        "hint_order": 2,
+        "hint_text": "Expressão: 'doing my homework'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1704,
+        "hint_order": 3,
+        "hint_text": "What were you doing at eight o'clock?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 825,
+    "level_id": 3,
+    "category_id": 22,
+    "answer_text": "Yes, it was raining when we left the cinema.",
+    "context_text": "Stage 3 (JEG U14): Confirme a ação em progresso quando saíram.",
+    "question_type": "YES_NO",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "past continuous vs past simple",
+    "difficulty_score": 3,
+    "xp_reward": 25,
+    "sort_order": 44,
+    "accepted_answers": [
+      {
+        "id": 1439,
+        "question_text": "Yes, it was raining when we left the cinema.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1440,
+        "question_text": "Yes, it was.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1705,
+        "hint_order": 1,
+        "hint_text": "Afirmativa: 'Yes, it was raining when...'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1706,
+        "hint_order": 2,
+        "hint_text": "Verbo passado: 'left'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1707,
+        "hint_order": 3,
+        "hint_text": "Yes, it was raining when we left the cinema.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Was it raining when you left the cinema?"
+  },
+  {
+    "id": 826,
+    "level_id": 3,
+    "category_id": 22,
+    "answer_text": "Next weekend we are going to camp beside the lake.",
+    "context_text": "Stage 3 (JEG U18): Pergunte o que vocês vão fazer no próximo fim de semana.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "future - going to plans",
+    "difficulty_score": 3,
+    "xp_reward": 25,
+    "sort_order": 45,
+    "accepted_answers": [
+      {
+        "id": 1441,
+        "question_text": "What are you going to do next weekend?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1708,
+        "hint_order": 1,
+        "hint_text": "Use 'What are you going to do ...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1709,
+        "hint_order": 2,
+        "hint_text": "Tempo: 'next weekend'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1710,
+        "hint_order": 3,
+        "hint_text": "What are you going to do next weekend?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 827,
+    "level_id": 3,
+    "category_id": 22,
+    "answer_text": "The blue whale is the largest animal in the ocean.",
+    "context_text": "Stage 3 (JEG U65): Responda com superlativo + 'the'.",
+    "question_type": "WH_WHICH",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "superlative - the largest",
+    "difficulty_score": 3,
+    "xp_reward": 25,
+    "sort_order": 46,
+    "accepted_answers": [
+      {
+        "id": 1442,
+        "question_text": "The blue whale is the largest animal in the ocean.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1443,
+        "question_text": "The blue whale is the largest.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1444,
+        "question_text": "The blue whale.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1711,
+        "hint_order": 1,
+        "hint_text": "Superlativo sempre leva 'the + adj-est'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1712,
+        "hint_order": 2,
+        "hint_text": "Animal: 'blue whale'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1713,
+        "hint_order": 3,
+        "hint_text": "The blue whale is the largest animal in the ocean.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Which animal is the largest creature in the ocean?"
+  },
+  {
+    "id": 828,
+    "level_id": 3,
+    "category_id": 22,
+    "answer_text": "The roller coaster is the most exciting ride at the fair.",
+    "context_text": "Stage 3 (JEG U65): Pergunte qual brinquedo é o mais emocionante no parque.",
+    "question_type": "WH_WHICH",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "superlatives - the most exciting",
+    "difficulty_score": 3,
+    "xp_reward": 25,
+    "sort_order": 47,
+    "accepted_answers": [
+      {
+        "id": 1445,
+        "question_text": "Which ride is the most exciting at the fair?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1446,
+        "question_text": "What is the most exciting ride at the fair?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1714,
+        "hint_order": 1,
+        "hint_text": "Use 'Which ride / What is the most ...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1715,
+        "hint_order": 2,
+        "hint_text": "Adjetivo longo: 'most exciting'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1716,
+        "hint_order": 3,
+        "hint_text": "Which ride is the most exciting at the fair?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 829,
+    "level_id": 3,
+    "category_id": 34,
+    "answer_text": "The irregular plurals are children, teeth and mice.",
+    "context_text": "Stage 3 (GF2 U15 / EFE U24): Liste os três plurais irregulares.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "irregular plural nouns",
+    "difficulty_score": 3,
+    "xp_reward": 25,
+    "sort_order": 48,
+    "accepted_answers": [
+      {
+        "id": 1447,
+        "question_text": "The irregular plurals are children, teeth and mice.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1448,
+        "question_text": "Children, teeth and mice.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1717,
+        "hint_order": 1,
+        "hint_text": "Substantivos irregulares mudam de vogal ou final.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1718,
+        "hint_order": 2,
+        "hint_text": "Palavras: 'children', 'teeth', 'mice'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1719,
+        "hint_order": 3,
+        "hint_text": "The irregular plurals are children, teeth and mice.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "What are the irregular plurals of 'child', 'tooth' and 'mouse'?"
+  },
+  {
+    "id": 830,
+    "level_id": 3,
+    "category_id": 21,
+    "answer_text": "We need a little butter and a lot of flour.",
+    "context_text": "Stage 3 (JEG U62): Pergunte de quanta manteiga precisamos.",
+    "question_type": "WH_HOW_MUCH",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "quantifiers - uncountable much/little",
+    "difficulty_score": 3,
+    "xp_reward": 25,
+    "sort_order": 49,
+    "accepted_answers": [
+      {
+        "id": 1449,
+        "question_text": "How much butter do we need?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1720,
+        "hint_order": 1,
+        "hint_text": "Incontável: 'How much + substantivo + do we need?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1721,
+        "hint_order": 2,
+        "hint_text": "Ingrediente: 'butter'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1722,
+        "hint_order": 3,
+        "hint_text": "How much butter do we need?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 831,
+    "level_id": 3,
+    "category_id": 33,
+    "answer_text": "That scarf is hers, and these sunglasses are mine.",
+    "context_text": "Stage 3 (JEG U56): Responda com dois pronomes possessivos.",
+    "question_type": "WH_WHO",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "whose and possessive pronouns",
+    "difficulty_score": 3,
+    "xp_reward": 25,
+    "sort_order": 50,
+    "accepted_answers": [
+      {
+        "id": 1450,
+        "question_text": "That scarf is hers, and these sunglasses are mine.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1451,
+        "question_text": "The scarf is hers and the sunglasses are mine.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1723,
+        "hint_order": 1,
+        "hint_text": "Use 'is hers' e 'are mine'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1724,
+        "hint_order": 2,
+        "hint_text": "Substantivos: 'scarf', 'sunglasses'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1725,
+        "hint_order": 3,
+        "hint_text": "That scarf is hers, and these sunglasses are mine.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Whose scarf and sunglasses are these? (dela / meus)"
+  },
+  {
+    "id": 832,
+    "level_id": 3,
+    "category_id": 22,
+    "answer_text": "No, I am never late for school.",
+    "context_text": "Stage 3 (JEG U69): Pergunte se você alguma vez se atrasa para a escola.",
+    "question_type": "YES_NO",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "adverbs of frequency - never",
+    "difficulty_score": 3,
+    "xp_reward": 25,
+    "sort_order": 51,
+    "accepted_answers": [
+      {
+        "id": 1452,
+        "question_text": "Are you ever late for school?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1726,
+        "hint_order": 1,
+        "hint_text": "Com verbo 'to be': 'Are you ever + adjetivo?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1727,
+        "hint_order": 2,
+        "hint_text": "Advérbio: 'ever' (em perguntas).",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1728,
+        "hint_order": 3,
+        "hint_text": "Are you ever late for school?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 833,
+    "level_id": 3,
+    "category_id": 22,
+    "answer_text": "She plays the violin very well.",
+    "context_text": "Stage 3 (JEG U66): Use o advérbio irregular de 'good'.",
+    "question_type": "WH_HOW",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "adverbs of manner - well vs good",
+    "difficulty_score": 3,
+    "xp_reward": 25,
+    "sort_order": 52,
+    "accepted_answers": [
+      {
+        "id": 1453,
+        "question_text": "She plays the violin very well.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1454,
+        "question_text": "Lucy plays the violin very well.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1729,
+        "hint_order": 1,
+        "hint_text": "Verbo de ação pede o advérbio 'well' no final.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1730,
+        "hint_order": 2,
+        "hint_text": "Intensificador + advérbio: 'very well'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1731,
+        "hint_order": 3,
+        "hint_text": "She plays the violin very well.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "How does Lucy play the violin? (muito bem)"
+  },
+  {
+    "id": 834,
+    "level_id": 3,
+    "category_id": 33,
+    "answer_text": "He is wearing a warm wool jumper and gloves.",
+    "context_text": "Stage 3 (GF2 U11 / 5W W26): Pergunte o que ele está vestindo.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "present continuous - wearing clothes",
+    "difficulty_score": 3,
+    "xp_reward": 25,
+    "sort_order": 53,
+    "accepted_answers": [
+      {
+        "id": 1455,
+        "question_text": "What is he wearing?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1732,
+        "hint_order": 1,
+        "hint_text": "Use 'What is + sujeito + wearing?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1733,
+        "hint_order": 2,
+        "hint_text": "Verbo: 'wearing'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1734,
+        "hint_order": 3,
+        "hint_text": "What is he wearing?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 835,
+    "level_id": 3,
+    "category_id": 21,
+    "answer_text": "Yes, I think people will travel to Mars by 2050.",
+    "context_text": "Stage 3 (JEG U20): Responda usando 'will' para previsão.",
+    "question_type": "YES_NO",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "future - will predictions",
+    "difficulty_score": 3,
+    "xp_reward": 25,
+    "sort_order": 54,
+    "accepted_answers": [
+      {
+        "id": 1456,
+        "question_text": "Yes, I think people will travel to Mars by 2050.",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1457,
+        "question_text": "Yes, I think they will travel to Mars.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1458,
+        "question_text": "Yes, I think they will.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1735,
+        "hint_order": 1,
+        "hint_text": "Use 'I think ... will + verbo base'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1736,
+        "hint_order": 2,
+        "hint_text": "Verbo: 'will travel'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1737,
+        "hint_order": 3,
+        "hint_text": "Yes, I think they will.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Do you think astronauts will travel to Mars in the future?"
+  },
+  {
+    "id": 836,
+    "level_id": 3,
+    "category_id": 22,
+    "answer_text": "There are six white sheep in the field.",
+    "context_text": "Stage 3 (EFE U15): Pergunte quantas ovelhas há no campo.",
+    "question_type": "WH_HOW_MANY",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "invariant plural nouns",
+    "difficulty_score": 3,
+    "xp_reward": 25,
+    "sort_order": 55,
+    "accepted_answers": [
+      {
+        "id": 1459,
+        "question_text": "How many sheep are there in the field?",
+        "is_primary": true,
+        "match_threshold": 0.8
+      },
+      {
+        "id": 1460,
+        "question_text": "How many sheep are there?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1738,
+        "hint_order": 1,
+        "hint_text": "'Sheep' não ganha '-s' no plural! Use 'How many sheep are there?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1739,
+        "hint_order": 2,
+        "hint_text": "Substantivo: 'sheep'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1740,
+        "hint_order": 3,
+        "hint_text": "How many sheep are there in the field?",
+        "hint_type": "answer"
+      }
+    ]
   }
 ]

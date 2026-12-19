@@ -3627,6 +3627,1414 @@
       "level_id": 2,
       "category_id": 32,
       "image_url": "local:book.jpg"
+    },
+    {
+      "word": "ambulance",
+      "definition": "ambulância",
+      "example_sentence": "The ambulance arrived quickly at the hospital.",
+      "level_id": 2,
+      "category_id": 20,
+      "image_url": "local:ambulance.jpg"
+    },
+    {
+      "word": "app",
+      "definition": "aplicativo",
+      "example_sentence": "I use a great app on my tablet to learn English.",
+      "level_id": 2,
+      "category_id": 5,
+      "image_url": "local:app.jpg"
+    },
+    {
+      "word": "aubergine",
+      "definition": "berinjela",
+      "example_sentence": "Mom bought a fresh purple aubergine at the market.",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": "local:aubergine.jpg"
+    },
+    {
+      "word": "bandage",
+      "definition": "curativo, atadura",
+      "example_sentence": "The nurse put a clean bandage on my sore knee.",
+      "level_id": 2,
+      "category_id": 20,
+      "image_url": "local:bandage.jpg"
+    },
+    {
+      "word": "bean",
+      "definition": "feijão, vagem",
+      "example_sentence": "I would like some green beans with my dinner, please.",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": "local:bean.jpg"
+    },
+    {
+      "word": "beard",
+      "definition": "barba",
+      "example_sentence": "Uncle Harry has got a long white beard and a moustache.",
+      "level_id": 2,
+      "category_id": 20,
+      "image_url": "local:beard.jpg"
+    },
+    {
+      "word": "biscuit",
+      "definition": "biscoito, bolacha",
+      "example_sentence": "Would you like a chocolate biscuit with your cup of tea?",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": "local:biscuit.jpg"
+    },
+    {
+      "word": "blonde",
+      "definition": "loiro(a)",
+      "example_sentence": "Alison has got long blonde hair and blue eyes.",
+      "level_id": 2,
+      "category_id": 20,
+      "image_url": "local:blonde.jpg"
+    },
+    {
+      "word": "borrow",
+      "definition": "pegar emprestado",
+      "example_sentence": "May I borrow your eraser for a minute, please?",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:borrow.jpg"
+    },
+    {
+      "word": "bottle",
+      "definition": "garrafa",
+      "example_sentence": "There is a cold bottle of water in my backpack.",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": "local:bottle.jpg"
+    },
+    {
+      "word": "bring",
+      "definition": "trazer",
+      "example_sentence": "Please bring your homework to school tomorrow.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:bring.jpg"
+    },
+    {
+      "word": "brush my teeth",
+      "definition": "escovar os dentes",
+      "example_sentence": "I always brush my teeth before I go to bed.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:brush_my_teeth.jpg"
+    },
+    {
+      "word": "build",
+      "definition": "construir, montar",
+      "example_sentence": "Let's build a huge sandcastle on the beach!",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:build.jpg"
+    },
+    {
+      "word": "burger",
+      "definition": "hambúrguer",
+      "example_sentence": "Sam would like a burger and fries for lunch.",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": "local:burger.jpg"
+    },
+    {
+      "word": "burn",
+      "definition": "queimar, arder",
+      "example_sentence": "Be careful not to burn the pancakes on the cooker!",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": "local:burn.jpg"
+    },
+    {
+      "word": "cabbage",
+      "definition": "repolho",
+      "example_sentence": "There is a green cabbage next to the carrots.",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": "local:cabbage.jpg"
+    },
+    {
+      "word": "camera",
+      "definition": "câmera fotográfica",
+      "example_sentence": "Smile! Mum is taking a photo with her new camera.",
+      "level_id": 2,
+      "category_id": 5,
+      "image_url": "local:camera.jpg"
+    },
+    {
+      "word": "carrot",
+      "definition": "cenoura",
+      "example_sentence": "Rabbits love eating crunchy orange carrots.",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": "local:carrot.jpg"
+    },
+    {
+      "word": "catch",
+      "definition": "pegar, agarrar",
+      "example_sentence": "Throw the ball to me and I will try to catch it!",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:catch.jpg"
+    },
+    {
+      "word": "cereal",
+      "definition": "cereal matinal",
+      "example_sentence": "I usually eat cereal with cold milk for breakfast.",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": "local:cereal.jpg"
+    },
+    {
+      "word": "charger",
+      "definition": "carregador",
+      "example_sentence": "Plug the charger into the tablet before the battery runs out.",
+      "level_id": 2,
+      "category_id": 5,
+      "image_url": "local:charger.jpg"
+    },
+    {
+      "word": "chat",
+      "definition": "conversar, bater papo",
+      "example_sentence": "We like to chat with our classmates during lunchtime.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:chat.jpg"
+    },
+    {
+      "word": "check off",
+      "definition": "marcar como concluído, ticar",
+      "example_sentence": "Check off each word on your list after you learn it.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:check_off.jpg"
+    },
+    {
+      "word": "cherry",
+      "definition": "cereja",
+      "example_sentence": "He put two sweet red cherries on top of the ice cream.",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": "local:cherry.jpg"
+    },
+    {
+      "word": "chips",
+      "definition": "batatas fritas (UK)",
+      "example_sentence": "Fish and chips is a famous meal in England.",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": "local:chips.jpg"
+    },
+    {
+      "word": "chocolate",
+      "definition": "chocolate",
+      "example_sentence": "Does your sister like chocolate cake or strawberry pie?",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": "local:chocolate.jpg"
+    },
+    {
+      "word": "choose",
+      "definition": "escolher",
+      "example_sentence": "Choose your favourite colour from the box of crayons.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:choose.jpg"
+    },
+    {
+      "word": "climb",
+      "definition": "escalar, subir",
+      "example_sentence": "Monkeys can climb tall trees very fast.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:climb.jpg"
+    },
+    {
+      "word": "coconut",
+      "definition": "coco",
+      "example_sentence": "There is a brown coconut under the palm tree.",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": "local:coconut.jpg"
+    },
+    {
+      "word": "collect",
+      "definition": "colecionar, recolher",
+      "example_sentence": "I collect sea shells every time we visit the beach.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:collect.jpg"
+    },
+    {
+      "word": "color in",
+      "definition": "colorir, pintar por dentro",
+      "example_sentence": "Use your blue pencil to color in the dolphin.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:color_in.jpg"
+    },
+    {
+      "word": "complete",
+      "definition": "completar, preencher",
+      "example_sentence": "Complete the sentences using the words in the box.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:complete.jpg"
+    },
+    {
+      "word": "cross",
+      "definition": "atravessar; marcar com X",
+      "example_sentence": "Look left and right before you cross the busy road.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:cross.jpg"
+    },
+    {
+      "word": "cross out",
+      "definition": "riscar, cortar (palavra errada)",
+      "example_sentence": "Cross out the wrong answer and write the correct word.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:cross_out.jpg"
+    },
+    {
+      "word": "cry",
+      "definition": "chorar",
+      "example_sentence": "The little boy started to cry when he dropped his ice cream.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:cry.jpg"
+    },
+    {
+      "word": "curly",
+      "definition": "cacheado, encaracolado",
+      "example_sentence": "Grandma has got short curly grey hair.",
+      "level_id": 2,
+      "category_id": 20,
+      "image_url": "local:curly.jpg"
+    },
+    {
+      "word": "cut",
+      "definition": "cortar",
+      "example_sentence": "Be careful with the scissors when you cut the paper.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:cut.jpg"
+    },
+    {
+      "word": "cycle",
+      "definition": "andar de bicicleta, pedalar",
+      "example_sentence": "We often cycle along the quiet path in the park.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:cycle.jpg"
+    },
+    {
+      "word": "dance",
+      "definition": "dançar",
+      "example_sentence": "Look! Grandma and Grandpa are dancing at the wedding!",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:dance.jpg"
+    },
+    {
+      "word": "dentist",
+      "definition": "dentista",
+      "example_sentence": "Brush your teeth every day so the dentist is happy!",
+      "level_id": 2,
+      "category_id": 20,
+      "image_url": "local:dentist.jpg"
+    },
+    {
+      "word": "do homework",
+      "definition": "fazer lição de casa",
+      "example_sentence": "I usually do homework at five o'clock before dinner.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:do_homework.jpg"
+    },
+    {
+      "word": "don't like",
+      "definition": "não gostar",
+      "example_sentence": "I like apples, but I don't like olives.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:don_t_like.jpg"
+    },
+    {
+      "word": "dream",
+      "definition": "sonhar; sonho",
+      "example_sentence": "I always dream of travelling into space in a rocket.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:dream.jpg"
+    },
+    {
+      "word": "drink",
+      "definition": "beber; bebida",
+      "example_sentence": "Always drink plenty of water when it's hot.",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": "local:drink.jpg"
+    },
+    {
+      "word": "drop",
+      "definition": "derrubar, deixar cair",
+      "example_sentence": "Hold the tray carefully so you don't drop the glasses!",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:drop.jpg"
+    },
+    {
+      "word": "DVD",
+      "definition": "DVD",
+      "example_sentence": "We watched a great animal DVD on the television last night.",
+      "level_id": 2,
+      "category_id": 5,
+      "image_url": "local:dvd.jpg"
+    },
+    {
+      "word": "e-book",
+      "definition": "livro digital",
+      "example_sentence": "She is reading an exciting e-book on her tablet.",
+      "level_id": 2,
+      "category_id": 5,
+      "image_url": "local:e_book.jpg"
+    },
+    {
+      "word": "earache",
+      "definition": "dor de ouvido",
+      "example_sentence": "Tom can't go swimming today because he has got an earache.",
+      "level_id": 2,
+      "category_id": 20,
+      "image_url": "local:earache.jpg"
+    },
+    {
+      "word": "eat",
+      "definition": "comer",
+      "example_sentence": "What would you like to eat for lunch today?",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": "local:eat.jpg"
+    },
+    {
+      "word": "elbow",
+      "definition": "cotovelo",
+      "example_sentence": "He hurt his elbow when he fell off his skateboard.",
+      "level_id": 2,
+      "category_id": 20,
+      "image_url": "local:elbow.jpg"
+    },
+    {
+      "word": "explore",
+      "definition": "explorar",
+      "example_sentence": "We want to explore the old castle and the dark cave.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:explore.jpg"
+    },
+    {
+      "word": "eyebrow",
+      "definition": "sobrancelha",
+      "example_sentence": "Raise your eyebrows when you look surprised!",
+      "level_id": 2,
+      "category_id": 20,
+      "image_url": "local:eyebrow.jpg"
+    },
+    {
+      "word": "fall over",
+      "definition": "cair, tropeçar",
+      "example_sentence": "Be careful on the wet ice or you might fall over!",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:fall_over.jpg"
+    },
+    {
+      "word": "feed",
+      "definition": "alimentar",
+      "example_sentence": "Can I help the farmer feed the little goats?",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:feed.jpg"
+    },
+    {
+      "word": "feel",
+      "definition": "sentir",
+      "example_sentence": "You can feel how soft the rabbit's fur is.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:feel.jpg"
+    },
+    {
+      "word": "fetch",
+      "definition": "buscar, ir pegar",
+      "example_sentence": "Our dog loves running to fetch the tennis ball.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:fetch.jpg"
+    },
+    {
+      "word": "finish",
+      "definition": "terminar, finalizar",
+      "example_sentence": "What time do your lessons finish on Fridays?",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:finish.jpg"
+    },
+    {
+      "word": "flour",
+      "definition": "farinha",
+      "example_sentence": "We need flour, eggs and milk to make pancakes.",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": "local:flour.jpg"
+    },
+    {
+      "word": "food market",
+      "definition": "mercado de alimentos, feira",
+      "example_sentence": "We buy fresh fruit and vegetables at the food market.",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": "local:food_market.jpg"
+    },
+    {
+      "word": "fries",
+      "definition": "batatas fritas (US)",
+      "example_sentence": "Would you like some salty fries with your burger?",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": "local:fries.jpg"
+    },
+    {
+      "word": "get dressed",
+      "definition": "vestir-se",
+      "example_sentence": "I wake up at seven, have a shower and get dressed.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:get_dressed.jpg"
+    },
+    {
+      "word": "get up",
+      "definition": "levantar-se (da cama)",
+      "example_sentence": "What time do you get up on school days?",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:get_up.jpg"
+    },
+    {
+      "word": "go to sleep",
+      "definition": "ir dormir",
+      "example_sentence": "The children always go to sleep at nine o'clock.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:go_to_sleep.jpg"
+    },
+    {
+      "word": "grape",
+      "definition": "uva",
+      "example_sentence": "Would you like some sweet green grapes?",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": "local:grape.jpg"
+    },
+    {
+      "word": "greet",
+      "definition": "cumprimentar, saudar",
+      "example_sentence": "We greet our teacher with 'Good morning!' every day.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:greet.jpg"
+    },
+    {
+      "word": "grow",
+      "definition": "crescer, cultivar",
+      "example_sentence": "Carrots and onions grow under the ground.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:grow.jpg"
+    },
+    {
+      "word": "headache",
+      "definition": "dor de cabeça",
+      "example_sentence": "She needs to rest quietly because she has a headache.",
+      "level_id": 2,
+      "category_id": 20,
+      "image_url": "local:headache.jpg"
+    },
+    {
+      "word": "headphones",
+      "definition": "fones de ouvido",
+      "example_sentence": "He wears headphones when he listens to music on his tablet.",
+      "level_id": 2,
+      "category_id": 5,
+      "image_url": "local:headphones.jpg"
+    },
+    {
+      "word": "hide",
+      "definition": "esconder(-se)",
+      "example_sentence": "Let's hide behind the big tree while playing hide-and-seek!",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:hide.jpg"
+    },
+    {
+      "word": "hit",
+      "definition": "acertar, rebater, bater",
+      "example_sentence": "Swing the racket hard to hit the tennis ball!",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:hit.jpg"
+    },
+    {
+      "word": "honey",
+      "definition": "mel",
+      "example_sentence": "I love putting sweet golden honey on my pancakes.",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": "local:honey.jpg"
+    },
+    {
+      "word": "hop",
+      "definition": "pular num pé só",
+      "example_sentence": "A kangaroo can hop much faster than a rabbit.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:hop.jpg"
+    },
+    {
+      "word": "hurry",
+      "definition": "apressar-se",
+      "example_sentence": "Hurry up or we will miss the school bus!",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:hurry.jpg"
+    },
+    {
+      "word": "hurt",
+      "definition": "machucar, doer",
+      "example_sentence": "Does your foot hurt after kicking the ball?",
+      "level_id": 2,
+      "category_id": 20,
+      "image_url": "local:hurt.jpg"
+    },
+    {
+      "word": "ice cream",
+      "definition": "sorvete",
+      "example_sentence": "Whose strawberry ice cream is this? It's mine!",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": "local:ice_cream.jpg"
+    },
+    {
+      "word": "ill",
+      "definition": "doente",
+      "example_sentence": "Sam stayed in bed today because he felt ill.",
+      "level_id": 2,
+      "category_id": 20,
+      "image_url": "local:ill.jpg"
+    },
+    {
+      "word": "invent",
+      "definition": "inventar",
+      "example_sentence": "Imagine if you could invent a robot to clean your bedroom!",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:invent.jpg"
+    },
+    {
+      "word": "jam",
+      "definition": "geleia",
+      "example_sentence": "Would you like strawberry jam or butter on your toast?",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": "local:jam.jpg"
+    },
+    {
+      "word": "jump",
+      "definition": "pular, saltar",
+      "example_sentence": "How high can you jump over the rope?",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:jump.jpg"
+    },
+    {
+      "word": "kick",
+      "definition": "chute; chutar",
+      "example_sentence": "What a great kick! The ball flew straight into the goal.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:kick.jpg"
+    },
+    {
+      "word": "kiwi",
+      "definition": "kiwi",
+      "example_sentence": "A kiwi is green inside with tiny black seeds.",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": "local:kiwi.jpg"
+    },
+    {
+      "word": "laptop",
+      "definition": "notebook, laptop",
+      "example_sentence": "She typed her geography project on her new laptop.",
+      "level_id": 2,
+      "category_id": 5,
+      "image_url": "local:laptop.jpg"
+    },
+    {
+      "word": "laugh",
+      "definition": "rir",
+      "example_sentence": "The funny cartoon always makes us laugh out loud.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:laugh.jpg"
+    },
+    {
+      "word": "lemon",
+      "definition": "limão siciliano",
+      "example_sentence": "Put a slice of yellow lemon in that cold glass of water.",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": "local:lemon.jpg"
+    },
+    {
+      "word": "lemonade",
+      "definition": "limonada",
+      "example_sentence": "Would you like some cold lemonade after playing tennis?",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": "local:lemonade.jpg"
+    },
+    {
+      "word": "lettuce",
+      "definition": "alface",
+      "example_sentence": "Wash the crisp green lettuce to make a fresh salad.",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": "local:lettuce.jpg"
+    },
+    {
+      "word": "lime",
+      "definition": "limão-taiti (verde)",
+      "example_sentence": "Squeeze a little green lime juice over the fish.",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": "local:lime.jpg"
+    },
+    {
+      "word": "lip",
+      "definition": "lábio",
+      "example_sentence": "Don't forget lip balm when the winter wind is dry and cold.",
+      "level_id": 2,
+      "category_id": 20,
+      "image_url": "local:lip.jpg"
+    },
+    {
+      "word": "listen",
+      "definition": "ouvir com atenção, escutar",
+      "example_sentence": "Listen carefully to the teacher before writing your answers.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:listen.jpg"
+    },
+    {
+      "word": "lolly",
+      "definition": "pirulito, picolé",
+      "example_sentence": "She chose a cherry lolly after the school competition.",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": "local:lolly.jpg"
+    },
+    {
+      "word": "look after",
+      "definition": "cuidar de",
+      "example_sentence": "Vets look after sick pets and farm animals.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:look_after.jpg"
+    },
+    {
+      "word": "look for",
+      "definition": "procurar por",
+      "example_sentence": "I'm looking for my keys; have you seen them on the table?",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:look_for.jpg"
+    },
+    {
+      "word": "make the bed",
+      "definition": "arrumar a cama",
+      "example_sentence": "I always wake up at seven and make the bed before breakfast.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:make_the_bed.jpg"
+    },
+    {
+      "word": "mango",
+      "definition": "manga (fruta)",
+      "example_sentence": "This sweet orange mango is delicious in a fruit salad.",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": "local:mango.jpg"
+    },
+    {
+      "word": "meal",
+      "definition": "refeição",
+      "example_sentence": "Dinner is my favourite warm meal of the day.",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": "local:meal.jpg"
+    },
+    {
+      "word": "meatball",
+      "definition": "almôndega",
+      "example_sentence": "Pasta with tomato sauce and meatballs tastes amazing!",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": "local:meatball.jpg"
+    },
+    {
+      "word": "meet",
+      "definition": "encontrar, conhecer",
+      "example_sentence": "Let's meet outside the cinema at half past four.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:meet.jpg"
+    },
+    {
+      "word": "menu",
+      "definition": "cardápio, menu",
+      "example_sentence": "Let's read the menu to choose our main course.",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": "local:menu.jpg"
+    },
+    {
+      "word": "milkshake",
+      "definition": "milkshake",
+      "example_sentence": "Would you like a cold chocolate milkshake or apple juice?",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": "local:milkshake.jpg"
+    },
+    {
+      "word": "mix",
+      "definition": "misturar",
+      "example_sentence": "Mix the yellow and blue paint together to make green.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:mix.jpg"
+    },
+    {
+      "word": "mobile phone",
+      "definition": "telefone celular",
+      "example_sentence": "Mum sent a message on her mobile phone.",
+      "level_id": 2,
+      "category_id": 5,
+      "image_url": "local:mobile_phone.jpg"
+    },
+    {
+      "word": "moustache",
+      "definition": "bigode",
+      "example_sentence": "The circus clown has got a big curly moustache.",
+      "level_id": 2,
+      "category_id": 20,
+      "image_url": "local:moustache.jpg"
+    },
+    {
+      "word": "mushroom",
+      "definition": "cogumelo",
+      "example_sentence": "She added sliced mushrooms and tomatoes to the pizza.",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": "local:mushroom.jpg"
+    },
+    {
+      "word": "noodles",
+      "definition": "macarrão oriental, lámen",
+      "example_sentence": "I enjoy eating hot vegetable noodles with chopsticks.",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": "local:noodles.jpg"
+    },
+    {
+      "word": "olive",
+      "definition": "azeitona",
+      "example_sentence": "My dad loves putting black olives on his pizza.",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": "local:olive.jpg"
+    },
+    {
+      "word": "pancake",
+      "definition": "panqueca",
+      "example_sentence": "Mum made warm pancakes with honey and berries on Sunday.",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": "local:pancake.jpg"
+    },
+    {
+      "word": "pastry",
+      "definition": "folhado, massa doce assada",
+      "example_sentence": "I ate a warm apple pastry at the cafe.",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": "local:pastry.jpg"
+    },
+    {
+      "word": "pea",
+      "definition": "ervilha",
+      "example_sentence": "I like eating sweet green peas with rice and chicken.",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": "local:pea.jpg"
+    },
+    {
+      "word": "peach",
+      "definition": "pêssego",
+      "example_sentence": "This juicy orange peach smells really sweet.",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": "local:peach.jpg"
+    },
+    {
+      "word": "pear",
+      "definition": "pera",
+      "example_sentence": "She put a green pear and a sandwich into her lunchbox.",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": "local:pear.jpg"
+    },
+    {
+      "word": "pick up",
+      "definition": "pegar, recolher",
+      "example_sentence": "Please pick up all your toys before going to bed.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:pick_up.jpg"
+    },
+    {
+      "word": "pie",
+      "definition": "torta",
+      "example_sentence": "Grandma baked a warm apple pie for everyone.",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": "local:pie.jpg"
+    },
+    {
+      "word": "pineapple",
+      "definition": "abacaxi",
+      "example_sentence": "Can I have a big yellow pineapple, please?",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": "local:pineapple.jpg"
+    },
+    {
+      "word": "plaster",
+      "definition": "curativo adesivo, gesso (UK)",
+      "example_sentence": "Put a clean plaster on that small cut on your finger.",
+      "level_id": 2,
+      "category_id": 20,
+      "image_url": "local:plaster.jpg"
+    },
+    {
+      "word": "point",
+      "definition": "apontar",
+      "example_sentence": "Point to the yellow clock on the classroom wall!",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:point.jpg"
+    },
+    {
+      "word": "practise",
+      "definition": "praticar, treinar",
+      "example_sentence": "Practise speaking English every day to become fluent!",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:practise.jpg"
+    },
+    {
+      "word": "prepare",
+      "definition": "preparar",
+      "example_sentence": "Help Dad prepare fresh salad and sandwiches for lunch.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:prepare.jpg"
+    },
+    {
+      "word": "printer",
+      "definition": "impressora",
+      "example_sentence": "Is there any paper inside the computer printer?",
+      "level_id": 2,
+      "category_id": 5,
+      "image_url": "local:printer.jpg"
+    },
+    {
+      "word": "pull",
+      "definition": "puxar",
+      "example_sentence": "Pull the heavy wooden door open towards you.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:pull.jpg"
+    },
+    {
+      "word": "push",
+      "definition": "empurrar",
+      "example_sentence": "Push the swing gently so your little sister can fly high!",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:push.jpg"
+    },
+    {
+      "word": "radio",
+      "definition": "rádio",
+      "example_sentence": "Grandpa listens to classic music on the kitchen radio.",
+      "level_id": 2,
+      "category_id": 5,
+      "image_url": "local:radio.jpg"
+    },
+    {
+      "word": "read",
+      "definition": "ler",
+      "example_sentence": "Always read the questions carefully before answering.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:read.jpg"
+    },
+    {
+      "word": "remote control",
+      "definition": "controle remoto",
+      "example_sentence": "Where's the TV remote control? It's under the cushion!",
+      "level_id": 2,
+      "category_id": 5,
+      "image_url": "local:remote_control.jpg"
+    },
+    {
+      "word": "repeat",
+      "definition": "repetir",
+      "example_sentence": "Listen to the recording and repeat each sentence out loud.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:repeat.jpg"
+    },
+    {
+      "word": "ride a bike",
+      "definition": "andar de bicicleta",
+      "example_sentence": "I learned how to ride a bike when I was six years old.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:ride_a_bike.jpg"
+    },
+    {
+      "word": "sandwich",
+      "definition": "sanduíche",
+      "example_sentence": "I've got a cheese and tomato sandwich in my lunchbox!",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": "local:sandwich.jpg"
+    },
+    {
+      "word": "sauce",
+      "definition": "molho",
+      "example_sentence": "Put some tomato sauce on your pasta and meatballs.",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": "local:sauce.jpg"
+    },
+    {
+      "word": "sausage",
+      "definition": "salsicha, linguiça",
+      "example_sentence": "Would you like eggs and sausages for breakfast?",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": "local:sausage.jpg"
+    },
+    {
+      "word": "see",
+      "definition": "ver, enxergar",
+      "example_sentence": "Look through the window! Can you see the rainbow?",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:see.jpg"
+    },
+    {
+      "word": "send",
+      "definition": "enviar, mandar",
+      "example_sentence": "Don't forget to send a thank-you card to Grandma.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:send.jpg"
+    },
+    {
+      "word": "short hair",
+      "definition": "cabelo curto",
+      "example_sentence": "Jamie has got brown eyes and short straight hair.",
+      "level_id": 2,
+      "category_id": 20,
+      "image_url": "local:short_hair.jpg"
+    },
+    {
+      "word": "shout",
+      "definition": "gritar",
+      "example_sentence": "Don't shout in the library; everyone is reading quietly!",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:shout.jpg"
+    },
+    {
+      "word": "show",
+      "definition": "mostrar; espetáculo",
+      "example_sentence": "Please show your passport at the airport desk.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:show.jpg"
+    },
+    {
+      "word": "sing",
+      "definition": "cantar",
+      "example_sentence": "All the pupils love to sing the English song together!",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:sing.jpg"
+    },
+    {
+      "word": "skip",
+      "definition": "pular (corda / saltitar)",
+      "example_sentence": "Let's see who can skip fastest with the jumping rope!",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:skip.jpg"
+    },
+    {
+      "word": "snack",
+      "definition": "lanche rápido",
+      "example_sentence": "Have a crisp green apple as a healthy afternoon snack.",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": "local:snack.jpg"
+    },
+    {
+      "word": "sore",
+      "definition": "dolorido, inflamado",
+      "example_sentence": "Drink warm honey lemon tea if you have a sore throat.",
+      "level_id": 2,
+      "category_id": 20,
+      "image_url": "local:sore.jpg"
+    },
+    {
+      "word": "speak",
+      "definition": "falar",
+      "example_sentence": "Do you speak Spanish or English during the lesson?",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:speak.jpg"
+    },
+    {
+      "word": "speaker",
+      "definition": "caixa de som, alto-falante",
+      "example_sentence": "Plug the speakers into the computer so everyone can hear!",
+      "level_id": 2,
+      "category_id": 5,
+      "image_url": "local:speaker.jpg"
+    },
+    {
+      "word": "stomach-ache",
+      "definition": "dor de estômago/barriga",
+      "example_sentence": "Don't eat too many sweets or you'll get a stomach-ache!",
+      "level_id": 2,
+      "category_id": 20,
+      "image_url": "local:stomach_ache.jpg"
+    },
+    {
+      "word": "straight",
+      "definition": "liso (cabelo); reto",
+      "example_sentence": "Anna has got long straight dark hair.",
+      "level_id": 2,
+      "category_id": 20,
+      "image_url": "local:straight.jpg"
+    },
+    {
+      "word": "strawberry",
+      "definition": "morango",
+      "example_sentence": "Fresh red strawberries with cream taste wonderful!",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": "local:strawberry.jpg"
+    },
+    {
+      "word": "study",
+      "definition": "estudar",
+      "example_sentence": "Let's study English grammar and new words together.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:study.jpg"
+    },
+    {
+      "word": "study English",
+      "definition": "estudar inglês",
+      "example_sentence": "I study English every morning with my flashcards!",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:study_english.jpg"
+    },
+    {
+      "word": "sweets",
+      "definition": "doces, balas (UK)",
+      "example_sentence": "Don't eat too many sweets before dinner!",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": "local:sweets.jpg"
+    },
+    {
+      "word": "swim",
+      "definition": "nadar",
+      "example_sentence": "A fish can swim fast, and a duck can swim too!",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:swim.jpg"
+    },
+    {
+      "word": "tablet",
+      "definition": "tablet",
+      "example_sentence": "He uses his tablet to listen to English dialogues.",
+      "level_id": 2,
+      "category_id": 5,
+      "image_url": "local:tablet.jpg"
+    },
+    {
+      "word": "take off",
+      "definition": "decolar (avião); tirar (roupa/sapato)",
+      "example_sentence": "Take off your muddy boots in the hall, please.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:take_off.jpg"
+    },
+    {
+      "word": "talk",
+      "definition": "conversar, falar",
+      "example_sentence": "Can you talk quietly while the baby is asleep?",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:talk.jpg"
+    },
+    {
+      "word": "telephone",
+      "definition": "telefone",
+      "example_sentence": "Answer the telephone when it rings in the hall!",
+      "level_id": 2,
+      "category_id": 5,
+      "image_url": "local:telephone.jpg"
+    },
+    {
+      "word": "television",
+      "definition": "televisão",
+      "example_sentence": "We don't watch television while eating dinner.",
+      "level_id": 2,
+      "category_id": 5,
+      "image_url": "local:television.jpg"
+    },
+    {
+      "word": "tell",
+      "definition": "contar, dizer",
+      "example_sentence": "Can you tell me the time, please? It's half past five!",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:tell.jpg"
+    },
+    {
+      "word": "think",
+      "definition": "pensar, achar",
+      "example_sentence": "I think tomorrow will be warm and sunny!",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:think.jpg"
+    },
+    {
+      "word": "throw",
+      "definition": "jogar, arremessar, lançar",
+      "example_sentence": "Throw the red ball to your partner!",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:throw.jpg"
+    },
+    {
+      "word": "tick",
+      "definition": "marcar com visto (✓)",
+      "example_sentence": "Tick the correct sentence in your English workbook.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:tick.jpg"
+    },
+    {
+      "word": "toothbrush",
+      "definition": "escova de dentes",
+      "example_sentence": "Put a little toothpaste on your toothbrush twice a day.",
+      "level_id": 2,
+      "category_id": 20,
+      "image_url": "local:toothbrush.jpg"
+    },
+    {
+      "word": "toothpaste",
+      "definition": "creme dental, pasta de dente",
+      "example_sentence": "Mint toothpaste keeps your teeth clean and fresh.",
+      "level_id": 2,
+      "category_id": 20,
+      "image_url": "local:toothpaste.jpg"
+    },
+    {
+      "word": "try",
+      "definition": "tentar, experimentar",
+      "example_sentence": "Don't give up — try to answer the question again!",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:try.jpg"
+    },
+    {
+      "word": "turn",
+      "definition": "virar, dobrar, vez",
+      "example_sentence": "Turn left at the post office and walk past the park.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:turn.jpg"
+    },
+    {
+      "word": "turn off",
+      "definition": "desligar (aparelho/luz)",
+      "example_sentence": "Please turn off the lights when you leave the classroom.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:turn_off.jpg"
+    },
+    {
+      "word": "turn on",
+      "definition": "ligar (aparelho/luz)",
+      "example_sentence": "Can you turn on the fan? It's very hot in here!",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:turn_on.jpg"
+    },
+    {
+      "word": "TV",
+      "definition": "televisão, TV",
+      "example_sentence": "We watched an exciting football match on TV last Sunday.",
+      "level_id": 2,
+      "category_id": 5,
+      "image_url": "local:tv.jpg"
+    },
+    {
+      "word": "video",
+      "definition": "gravar em vídeo; vídeo",
+      "example_sentence": "Dad wants to video the school play on his mobile phone.",
+      "level_id": 2,
+      "category_id": 5,
+      "image_url": "local:video.jpg"
+    },
+    {
+      "word": "wait",
+      "definition": "esperar, aguardar",
+      "example_sentence": "Wait at the zebra crossing until all the cars stop!",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:wait.jpg"
+    },
+    {
+      "word": "wake up",
+      "definition": "acordar",
+      "example_sentence": "What time do you wake up on Sunday mornings?",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:wake_up.jpg"
+    },
+    {
+      "word": "walk to school",
+      "definition": "ir a pé para a escola",
+      "example_sentence": "I always walk to school with my friends when it's sunny.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:walk_to_school.jpg"
+    },
+    {
+      "word": "want",
+      "definition": "querer",
+      "example_sentence": "Do you want some strawberries and ice cream?",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:want.jpg"
+    },
+    {
+      "word": "wash",
+      "definition": "lavar",
+      "example_sentence": "Always wash your hands with soap before every meal.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:wash.jpg"
+    },
+    {
+      "word": "watermelon",
+      "definition": "melancia",
+      "example_sentence": "A cold slice of sweet red watermelon is great in summer!",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": "local:watermelon.jpg"
+    },
+    {
+      "word": "weigh",
+      "definition": "pesar",
+      "example_sentence": "How much does a baby elephant weigh?",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:weigh.jpg"
+    },
+    {
+      "word": "whisper",
+      "definition": "sussurrar, falar baixinho",
+      "example_sentence": "Remember to whisper quietly inside the reading room.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:whisper.jpg"
+    },
+    {
+      "word": "whistle",
+      "definition": "apito; assobiar",
+      "example_sentence": "The sports referee blew his loud whistle to start the match.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": "local:whistle.jpg"
+    },
+    {
+      "word": "would",
+      "definition": "gostaria / condicional",
+      "example_sentence": "What would you like to drink? I'd like water, please.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:would.jpg"
+    },
+    {
+      "word": "write",
+      "definition": "escrever",
+      "example_sentence": "Write a postcard in English to your cousin in London.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": "local:write.jpg"
+    },
+    {
+      "word": "x-ray",
+      "definition": "raio-X",
+      "example_sentence": "The doctor looked at the x-ray of Tom's sore arm.",
+      "level_id": 2,
+      "category_id": 20,
+      "image_url": "local:x_ray.jpg"
+    },
+    {
+      "word": "yoghurt",
+      "definition": "iogurte",
+      "example_sentence": "Fresh strawberry yoghurt with cereal is a healthy breakfast.",
+      "level_id": 2,
+      "category_id": 19,
+      "image_url": "local:yoghurt.jpg"
     }
   ]
 }

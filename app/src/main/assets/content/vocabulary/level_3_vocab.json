@@ -2352,6 +2352,1422 @@
       "level_id": 3,
       "category_id": 21,
       "image_url": "local:book.jpg"
+    },
+    {
+      "word": "act",
+      "definition": "atuar, agir",
+      "example_sentence": "The children act in the school play every year.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:act.jpg"
+    },
+    {
+      "word": "actor",
+      "definition": "ator, atriz",
+      "example_sentence": "The actor wore a pirate hat on the stage.",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": "local:actor.jpg"
+    },
+    {
+      "word": "alien",
+      "definition": "alienígena, extraterrestre",
+      "example_sentence": "Tom drew a funny green alien with three eyes.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:alien.jpg"
+    },
+    {
+      "word": "art",
+      "definition": "arte",
+      "example_sentence": "We paint and draw pictures in our art lesson.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:art.jpg"
+    },
+    {
+      "word": "artist",
+      "definition": "artista",
+      "example_sentence": "The artist painted a colourful rainbow over the sea.",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": "local:artist.jpg"
+    },
+    {
+      "word": "baby",
+      "definition": "bebê",
+      "example_sentence": "My little baby sister is sleeping in her bed.",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": "local:baby.jpg"
+    },
+    {
+      "word": "badminton",
+      "definition": "badminton",
+      "example_sentence": "We play badminton with two rackets and a shuttlecock.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:badminton.jpg"
+    },
+    {
+      "word": "band",
+      "definition": "banda (musical)",
+      "example_sentence": "At the wedding, everyone is listening to the band.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:band.jpg"
+    },
+    {
+      "word": "baseball",
+      "definition": "beisebol",
+      "example_sentence": "He hit the baseball very hard with his bat.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:baseball.jpg"
+    },
+    {
+      "word": "baseball bat",
+      "definition": "taco de beisebol",
+      "example_sentence": "Whose baseball bat is this next to the door?",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:baseball_bat.jpg"
+    },
+    {
+      "word": "baseball cap",
+      "definition": "boné",
+      "example_sentence": "Put on your baseball cap because it's sunny outside.",
+      "level_id": 3,
+      "category_id": 33,
+      "image_url": "local:baseball_cap.jpg"
+    },
+    {
+      "word": "basket",
+      "definition": "cesta, cesto",
+      "example_sentence": "Mum carried apples and bread in a wicker basket.",
+      "level_id": 3,
+      "category_id": 21,
+      "image_url": "local:basket.jpg"
+    },
+    {
+      "word": "beach ball",
+      "definition": "bola de praia",
+      "example_sentence": "Let's play with the colourful beach ball by the sea!",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:beach_ball.jpg"
+    },
+    {
+      "word": "board game",
+      "definition": "jogo de tabuleiro",
+      "example_sentence": "Let's play a board game on the living room table!",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:board_game.jpg"
+    },
+    {
+      "word": "bookshop",
+      "definition": "livraria",
+      "example_sentence": "I bought a new comic book and a dictionary at the bookshop.",
+      "level_id": 3,
+      "category_id": 21,
+      "image_url": "local:bookshop.jpg"
+    },
+    {
+      "word": "bookstore",
+      "definition": "livraria (Inglês Americano)",
+      "example_sentence": "The bookstore is between the bakery and the bank.",
+      "level_id": 3,
+      "category_id": 21,
+      "image_url": "local:bookstore.jpg"
+    },
+    {
+      "word": "bracelet",
+      "definition": "pulseira",
+      "example_sentence": "She is wearing a silver bracelet on her wrist.",
+      "level_id": 3,
+      "category_id": 33,
+      "image_url": "local:bracelet.jpg"
+    },
+    {
+      "word": "bride",
+      "definition": "noiva",
+      "example_sentence": "The bride wore a long white dress at the wedding.",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": "local:bride.jpg"
+    },
+    {
+      "word": "bronze",
+      "definition": "bronze",
+      "example_sentence": "Our school team won the bronze medal in the race.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:bronze.jpg"
+    },
+    {
+      "word": "button",
+      "definition": "botão",
+      "example_sentence": "Press the red button on the remote control to turn it on.",
+      "level_id": 3,
+      "category_id": 33,
+      "image_url": "local:button.jpg"
+    },
+    {
+      "word": "buy",
+      "definition": "comprar",
+      "example_sentence": "Let's go to the market to buy some fresh tomatoes.",
+      "level_id": 3,
+      "category_id": 21,
+      "image_url": "local:buy.jpg"
+    },
+    {
+      "word": "cafe",
+      "definition": "cafeteria, lanchonete",
+      "example_sentence": "We drank lemonade and ate cake at the park cafe.",
+      "level_id": 3,
+      "category_id": 21,
+      "image_url": "local:cafe.jpg"
+    },
+    {
+      "word": "camp",
+      "definition": "acampar",
+      "example_sentence": "Last summer we camped near the lake in a blue tent.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:camp.jpg"
+    },
+    {
+      "word": "cartoon",
+      "definition": "desenho animado",
+      "example_sentence": "My little brother watches a funny cartoon after dinner.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:cartoon.jpg"
+    },
+    {
+      "word": "chef",
+      "definition": "chef de cozinha",
+      "example_sentence": "The chef cooks delicious soup in the restaurant kitchen.",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": "local:chef.jpg"
+    },
+    {
+      "word": "chess",
+      "definition": "xadrez",
+      "example_sentence": "Grandpa taught me how to play chess on rainy afternoons.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:chess.jpg"
+    },
+    {
+      "word": "child",
+      "definition": "criança",
+      "example_sentence": "That child is very clever; the other children are playing outside.",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": "local:child.jpg"
+    },
+    {
+      "word": "circus",
+      "definition": "circo",
+      "example_sentence": "We saw acrobats and a funny clown at the circus.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:circus.jpg"
+    },
+    {
+      "word": "classmate",
+      "definition": "colega de turma",
+      "example_sentence": "Tom is my classmate and sits next to me in English class.",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": "local:classmate.jpg"
+    },
+    {
+      "word": "cleaner",
+      "definition": "faxineiro(a), zelador(a)",
+      "example_sentence": "The school cleaner keeps all our classrooms tidy.",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": "local:cleaner.jpg"
+    },
+    {
+      "word": "clown",
+      "definition": "palhaço",
+      "example_sentence": "The clown at the party wore huge red shoes and a funny hat.",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": "local:clown.jpg"
+    },
+    {
+      "word": "coat",
+      "definition": "casaco, sobretudo",
+      "example_sentence": "Put on your warm coat because it's snowing outside!",
+      "level_id": 3,
+      "category_id": 33,
+      "image_url": "local:coat.jpg"
+    },
+    {
+      "word": "collar",
+      "definition": "gola, colarinho; coleira",
+      "example_sentence": "Our puppy wears a blue collar with its name on it.",
+      "level_id": 3,
+      "category_id": 33,
+      "image_url": "local:collar.jpg"
+    },
+    {
+      "word": "competition",
+      "definition": "competição, campeonato",
+      "example_sentence": "Who won first prize in the school swimming competition?",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:competition.jpg"
+    },
+    {
+      "word": "crown",
+      "definition": "coroa",
+      "example_sentence": "The queen wore a shiny gold crown on her head.",
+      "level_id": 3,
+      "category_id": 33,
+      "image_url": "local:crown.jpg"
+    },
+    {
+      "word": "dancing",
+      "definition": "dança",
+      "example_sentence": "Her favourite hobby after school is dancing.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:dancing.jpg"
+    },
+    {
+      "word": "design",
+      "definition": "design, projeto; desenhar/criar",
+      "example_sentence": "We must design a poster for the school open day.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:design.jpg"
+    },
+    {
+      "word": "designer",
+      "definition": "designer, estilista",
+      "example_sentence": "My aunt works as a clothes designer in London.",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": "local:designer.jpg"
+    },
+    {
+      "word": "drawing",
+      "definition": "desenho",
+      "example_sentence": "Sam is very good at drawing aeroplanes and rockets.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:drawing.jpg"
+    },
+    {
+      "word": "drum",
+      "definition": "tambor, bateria",
+      "example_sentence": "He can play the drum loudly in the school band.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:drum.jpg"
+    },
+    {
+      "word": "engineer",
+      "definition": "engenheiro(a)",
+      "example_sentence": "An engineer designed that long bridge across the river.",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": "local:engineer.jpg"
+    },
+    {
+      "word": "entrance",
+      "definition": "entrada",
+      "example_sentence": "Wait for me outside the main entrance of the zoo.",
+      "level_id": 3,
+      "category_id": 21,
+      "image_url": "local:entrance.jpg"
+    },
+    {
+      "word": "exit",
+      "definition": "saída",
+      "example_sentence": "Follow the green sign to find the cinema exit.",
+      "level_id": 3,
+      "category_id": 21,
+      "image_url": "local:exit.jpg"
+    },
+    {
+      "word": "fair",
+      "definition": "feira, parque de diversões; justo",
+      "example_sentence": "Let's ride the big wheel at the fair on Saturday!",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:fair.jpg"
+    },
+    {
+      "word": "farmer",
+      "definition": "fazendeiro(a)",
+      "example_sentence": "The farmer wakes up early every morning to feed the animals.",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": "local:farmer.jpg"
+    },
+    {
+      "word": "festival",
+      "definition": "festival",
+      "example_sentence": "There is a music festival in the park this weekend.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:festival.jpg"
+    },
+    {
+      "word": "film",
+      "definition": "filme",
+      "example_sentence": "What's your favourite cartoon film at the cinema?",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:film.jpg"
+    },
+    {
+      "word": "film star",
+      "definition": "estrela de cinema",
+      "example_sentence": "A famous film star arrived at the theatre in a black car.",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": "local:film_star.jpg"
+    },
+    {
+      "word": "fire station",
+      "definition": "quartel dos bombeiros",
+      "example_sentence": "The firefighters work at the fire station next to the hospital.",
+      "level_id": 3,
+      "category_id": 21,
+      "image_url": "local:fire_station.jpg"
+    },
+    {
+      "word": "firefighter",
+      "definition": "bombeiro(a)",
+      "example_sentence": "The firefighter wears a yellow helmet and a heavy coat.",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": "local:firefighter.jpg"
+    },
+    {
+      "word": "fireman",
+      "definition": "bombeiro (homem)",
+      "example_sentence": "Yesterday in the school play, Jamie was a brave fireman.",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": "local:fireman.jpg"
+    },
+    {
+      "word": "fishing",
+      "definition": "pesca, pescaria",
+      "example_sentence": "Grandpa and I go fishing at the lake on Sunday mornings.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:fishing.jpg"
+    },
+    {
+      "word": "fishing rod",
+      "definition": "vara de pescar",
+      "example_sentence": "He held his fishing rod patiently beside the river.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:fishing_rod.jpg"
+    },
+    {
+      "word": "fly a kite",
+      "definition": "empinar pipa",
+      "example_sentence": "It's windy today, so let's fly a kite at the park!",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:fly_a_kite.jpg"
+    },
+    {
+      "word": "funfair",
+      "definition": "parque de diversões",
+      "example_sentence": "We ate candyfloss and went on rides at the funfair.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:funfair.jpg"
+    },
+    {
+      "word": "gloves",
+      "definition": "luvas",
+      "example_sentence": "Wear warm wool gloves when you play in the snow.",
+      "level_id": 3,
+      "category_id": 33,
+      "image_url": "local:gloves.jpg"
+    },
+    {
+      "word": "go swimming",
+      "definition": "ir nadar",
+      "example_sentence": "In summer we often go swimming in the swimming pool.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:go_swimming.jpg"
+    },
+    {
+      "word": "goggles",
+      "definition": "óculos de natação",
+      "example_sentence": "Put on your goggles before diving into the swimming pool.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:goggles.jpg"
+    },
+    {
+      "word": "golf",
+      "definition": "golfe",
+      "example_sentence": "My dad plays golf on Sunday afternoons.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:golf.jpg"
+    },
+    {
+      "word": "granddaughter",
+      "definition": "neta",
+      "example_sentence": "Grandma baked cookies for her granddaughter.",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": "local:granddaughter.jpg"
+    },
+    {
+      "word": "grandma",
+      "definition": "vovó",
+      "example_sentence": "Grandma is reading a story to the children in the living room.",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": "local:grandma.jpg"
+    },
+    {
+      "word": "grandpa",
+      "definition": "vovô",
+      "example_sentence": "Grandpa taught me how to plant tomatoes in the garden.",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": "local:grandpa.jpg"
+    },
+    {
+      "word": "grandson",
+      "definition": "neto",
+      "example_sentence": "Grandpa took his grandson fishing at the lake.",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": "local:grandson.jpg"
+    },
+    {
+      "word": "group",
+      "definition": "grupo",
+      "example_sentence": "Work in a small group to answer the questions.",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": "local:group.jpg"
+    },
+    {
+      "word": "grown-up",
+      "definition": "adulto",
+      "example_sentence": "Ask a grown-up to help you use the cooker safely.",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": "local:grown_up.jpg"
+    },
+    {
+      "word": "guest",
+      "definition": "convidado(a), hóspede",
+      "example_sentence": "All the wedding guests clapped when the bride arrived.",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": "local:guest.jpg"
+    },
+    {
+      "word": "gymnastics",
+      "definition": "ginástica",
+      "example_sentence": "She practises gymnastics at the sports centre every Tuesday.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:gymnastics.jpg"
+    },
+    {
+      "word": "hairdresser",
+      "definition": "cabeleireiro(a)",
+      "example_sentence": "The hairdresser cut his hair before the school play.",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": "local:hairdresser.jpg"
+    },
+    {
+      "word": "handbag",
+      "definition": "bolsa de mão",
+      "example_sentence": "Mum keeps her keys and purse inside her handbag.",
+      "level_id": 3,
+      "category_id": 33,
+      "image_url": "local:handbag.jpg"
+    },
+    {
+      "word": "helmet",
+      "definition": "capacete",
+      "example_sentence": "Always wear a safety helmet when you ride your bike!",
+      "level_id": 3,
+      "category_id": 33,
+      "image_url": "local:helmet.jpg"
+    },
+    {
+      "word": "hockey",
+      "definition": "hóquei",
+      "example_sentence": "They play hockey on the green grass field on Saturdays.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:hockey.jpg"
+    },
+    {
+      "word": "hockey stick",
+      "definition": "taco de hóquei",
+      "example_sentence": "Hold your hockey stick with both hands.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:hockey_stick.jpg"
+    },
+    {
+      "word": "housewife",
+      "definition": "dona de casa",
+      "example_sentence": "Is she a housewife? No, she's a vet at the animal hospital.",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": "local:housewife.jpg"
+    },
+    {
+      "word": "ice hockey",
+      "definition": "hóquei no gelo",
+      "example_sentence": "Canada is famous for exciting ice hockey games.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:ice_hockey.jpg"
+    },
+    {
+      "word": "ice skates",
+      "definition": "patins no gelo",
+      "example_sentence": "Tie your ice skates tightly before stepping onto the rink.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:ice_skates.jpg"
+    },
+    {
+      "word": "ice skating",
+      "definition": "patinação no gelo",
+      "example_sentence": "We went ice skating every weekend in December.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:ice_skating.jpg"
+    },
+    {
+      "word": "instrument",
+      "definition": "instrumento musical",
+      "example_sentence": "Can you play a musical instrument like the guitar or piano?",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:instrument.jpg"
+    },
+    {
+      "word": "jewellery",
+      "definition": "joias",
+      "example_sentence": "Mum keeps her rings and necklaces in a small jewellery box.",
+      "level_id": 3,
+      "category_id": 33,
+      "image_url": "local:jewellery.jpg"
+    },
+    {
+      "word": "journalist",
+      "definition": "jornalista",
+      "example_sentence": "A journalist wrote an interesting story for the newspaper.",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": "local:journalist.jpg"
+    },
+    {
+      "word": "jumper",
+      "definition": "suéter, pulôver (UK)",
+      "example_sentence": "Put on a thick wool jumper because it's cold today.",
+      "level_id": 3,
+      "category_id": 33,
+      "image_url": "local:jumper.jpg"
+    },
+    {
+      "word": "kid",
+      "definition": "criança, garoto(a)",
+      "example_sentence": "All the kids laughed at the funny clown.",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": "local:kid.jpg"
+    },
+    {
+      "word": "king",
+      "definition": "rei",
+      "example_sentence": "The king sat on his golden throne inside the castle.",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": "local:king.jpg"
+    },
+    {
+      "word": "life jacket",
+      "definition": "colete salva-vidas",
+      "example_sentence": "Always wear a life jacket when you go sailing on a boat!",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:life_jacket.jpg"
+    },
+    {
+      "word": "listen to music",
+      "definition": "ouvir música",
+      "example_sentence": "In the evening I like to relax and listen to music.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:listen_to_music.jpg"
+    },
+    {
+      "word": "market",
+      "definition": "mercado, feira",
+      "example_sentence": "We buy apples, carrots and fresh cheese at the street market.",
+      "level_id": 3,
+      "category_id": 21,
+      "image_url": "local:market.jpg"
+    },
+    {
+      "word": "mask",
+      "definition": "máscara",
+      "example_sentence": "Look at the colourful lion mask she wore for the school play!",
+      "level_id": 3,
+      "category_id": 33,
+      "image_url": "local:mask.jpg"
+    },
+    {
+      "word": "mechanic",
+      "definition": "mecânico(a)",
+      "example_sentence": "The friendly mechanic repaired the red van's tyre.",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": "local:mechanic.jpg"
+    },
+    {
+      "word": "mom",
+      "definition": "mamãe (Inglês Americano)",
+      "example_sentence": "Mom made warm pancakes with fruit for breakfast.",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": "local:mom.jpg"
+    },
+    {
+      "word": "monster",
+      "definition": "monstro",
+      "example_sentence": "Jack drew a friendly purple monster with four arms.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:monster.jpg"
+    },
+    {
+      "word": "musician",
+      "definition": "músico(a)",
+      "example_sentence": "The talented musician played three instruments in the concert.",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": "local:musician.jpg"
+    },
+    {
+      "word": "necklace",
+      "definition": "colar",
+      "example_sentence": "She gave Grandma a pretty bead necklace for her birthday.",
+      "level_id": 3,
+      "category_id": 33,
+      "image_url": "local:necklace.jpg"
+    },
+    {
+      "word": "net",
+      "definition": "rede",
+      "example_sentence": "We need a net to play volleyball and table tennis.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:net.jpg"
+    },
+    {
+      "word": "pants",
+      "definition": "calças (US)",
+      "example_sentence": "Put on clean blue pants before we leave the house.",
+      "level_id": 3,
+      "category_id": 33,
+      "image_url": "local:pants.jpg"
+    },
+    {
+      "word": "parent",
+      "definition": "pai ou mãe (progenitor)",
+      "example_sentence": "Every parent is invited to visit the school open day.",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": "local:parent.jpg"
+    },
+    {
+      "word": "party",
+      "definition": "festa",
+      "example_sentence": "We played fun games and ate birthday cake at the party.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:party.jpg"
+    },
+    {
+      "word": "pattern",
+      "definition": "estampa, padrão",
+      "example_sentence": "Look at the colourful star pattern on her new dress.",
+      "level_id": 3,
+      "category_id": 33,
+      "image_url": "local:pattern.jpg"
+    },
+    {
+      "word": "pay",
+      "definition": "pagar",
+      "example_sentence": "Wait at the till to pay for your fruit and milk.",
+      "level_id": 3,
+      "category_id": 21,
+      "image_url": "local:pay.jpg"
+    },
+    {
+      "word": "perfume",
+      "definition": "perfume",
+      "example_sentence": "This bottle of floral perfume smells like spring roses.",
+      "level_id": 3,
+      "category_id": 33,
+      "image_url": "local:perfume.jpg"
+    },
+    {
+      "word": "photo",
+      "definition": "foto, fotografia",
+      "example_sentence": "Is Dad taking a photo of the dolphins right now?",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:photo.jpg"
+    },
+    {
+      "word": "photographer",
+      "definition": "fotógrafo(a)",
+      "example_sentence": "The photographer took great pictures at my aunt's wedding.",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": "local:photographer.jpg"
+    },
+    {
+      "word": "picnic",
+      "definition": "piquenique",
+      "example_sentence": "Let's take sandwiches and lemonade for a picnic in the park!",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:picnic.jpg"
+    },
+    {
+      "word": "play a musical instrument",
+      "definition": "tocar um instrumento musical",
+      "example_sentence": "Do you play a musical instrument? Yes, I play the piano!",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:play_a_musical_instrument.jpg"
+    },
+    {
+      "word": "play a sport",
+      "definition": "praticar um esporte",
+      "example_sentence": "Let's play a sport together in the sunshine!",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:play_a_sport.jpg"
+    },
+    {
+      "word": "play the guitar",
+      "definition": "tocar violão/guitarra",
+      "example_sentence": "My older brother can play the guitar very well.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:play_the_guitar.jpg"
+    },
+    {
+      "word": "play the piano",
+      "definition": "tocar piano",
+      "example_sentence": "Lucy practises how to play the piano every Wednesday.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:play_the_piano.jpg"
+    },
+    {
+      "word": "playground",
+      "definition": "parquinho, pátio de recreio",
+      "example_sentence": "After lunch, all the children run to play in the playground.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:playground.jpg"
+    },
+    {
+      "word": "police officer",
+      "definition": "policial",
+      "example_sentence": "Ask that friendly police officer for directions to the station.",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": "local:police_officer.jpg"
+    },
+    {
+      "word": "policeman",
+      "definition": "policial (homem)",
+      "example_sentence": "The policeman works at the police station in town.",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": "local:policeman.jpg"
+    },
+    {
+      "word": "pool",
+      "definition": "piscina",
+      "example_sentence": "Let's jump into the cool swimming pool!",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:pool.jpg"
+    },
+    {
+      "word": "pop star",
+      "definition": "astro/estrela pop",
+      "example_sentence": "That famous pop star is singing at a huge stadium tonight.",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": "local:pop_star.jpg"
+    },
+    {
+      "word": "post office",
+      "definition": "correios",
+      "example_sentence": "We went to the post office to buy stamps for our postcards.",
+      "level_id": 3,
+      "category_id": 21,
+      "image_url": "local:post_office.jpg"
+    },
+    {
+      "word": "postman",
+      "definition": "carteiro",
+      "example_sentence": "The postman brings letters and parcels every morning.",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": "local:postman.jpg"
+    },
+    {
+      "word": "present",
+      "definition": "presente",
+      "example_sentence": "Did you wrap the birthday present in colourful paper?",
+      "level_id": 3,
+      "category_id": 21,
+      "image_url": "local:present.jpg"
+    },
+    {
+      "word": "prince",
+      "definition": "príncipe",
+      "example_sentence": "In the story, the brave prince rescued the castle.",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": "local:prince.jpg"
+    },
+    {
+      "word": "princess",
+      "definition": "princesa",
+      "example_sentence": "The young princess wore a silver crown.",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": "local:princess.jpg"
+    },
+    {
+      "word": "prize",
+      "definition": "prêmio",
+      "example_sentence": "Who won the big gold prize at the art competition?",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:prize.jpg"
+    },
+    {
+      "word": "put on",
+      "definition": "vestir, calçar, colocar",
+      "example_sentence": "Put on your scarf and warm jacket before going outside.",
+      "level_id": 3,
+      "category_id": 33,
+      "image_url": "local:put_on.jpg"
+    },
+    {
+      "word": "queen",
+      "definition": "rainha",
+      "example_sentence": "The kind queen lived in a grand palace near London.",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": "local:queen.jpg"
+    },
+    {
+      "word": "race",
+      "definition": "corrida",
+      "example_sentence": "All the children ran fast in the school sports day race.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:race.jpg"
+    },
+    {
+      "word": "receptionist",
+      "definition": "recepcionista",
+      "example_sentence": "The hotel receptionist gave us the room keys with a smile.",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": "local:receptionist.jpg"
+    },
+    {
+      "word": "ride",
+      "definition": "brinquedo de parque; passeio",
+      "example_sentence": "That roller coaster was the most exciting ride at the fair!",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:ride.jpg"
+    },
+    {
+      "word": "ring",
+      "definition": "anel; tocar (campainha/telefone)",
+      "example_sentence": "Wait! I think my mobile phone is ringing in my bag.",
+      "level_id": 3,
+      "category_id": 33,
+      "image_url": "local:ring.jpg"
+    },
+    {
+      "word": "roller skates",
+      "definition": "patins (de quatro rodas)",
+      "example_sentence": "She wears her knee pads when practising on roller skates.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:roller_skates.jpg"
+    },
+    {
+      "word": "sail",
+      "definition": "velejar, navegar",
+      "example_sentence": "In summer we sail a small white boat across the lake.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:sail.jpg"
+    },
+    {
+      "word": "sandal",
+      "definition": "sandália",
+      "example_sentence": "Take off your boots and put on your summer sandals.",
+      "level_id": 3,
+      "category_id": 33,
+      "image_url": "local:sandal.jpg"
+    },
+    {
+      "word": "sandcastle",
+      "definition": "castelo de areia",
+      "example_sentence": "We built an enormous sandcastle with four tall towers.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:sandcastle.jpg"
+    },
+    {
+      "word": "seesaw",
+      "definition": "gangorra",
+      "example_sentence": "The red ball is under the seesaw in the playground.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:seesaw.jpg"
+    },
+    {
+      "word": "sell",
+      "definition": "vender",
+      "example_sentence": "That friendly market stall sells fresh strawberries and pears.",
+      "level_id": 3,
+      "category_id": 21,
+      "image_url": "local:sell.jpg"
+    },
+    {
+      "word": "shopping",
+      "definition": "compras",
+      "example_sentence": "Mum and I are going shopping for winter clothes today.",
+      "level_id": 3,
+      "category_id": 21,
+      "image_url": "local:shopping.jpg"
+    },
+    {
+      "word": "shopping centre",
+      "definition": "shopping center, centro comercial",
+      "example_sentence": "Let's buy a birthday present at the new shopping centre.",
+      "level_id": 3,
+      "category_id": 21,
+      "image_url": "local:shopping_centre.jpg"
+    },
+    {
+      "word": "shovel",
+      "definition": "pá (de praia/jardim)",
+      "example_sentence": "Take your bucket and plastic shovel to build a sandcastle.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:shovel.jpg"
+    },
+    {
+      "word": "singer",
+      "definition": "cantor(a)",
+      "example_sentence": "The singer on stage has a wonderful clear voice.",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": "local:singer.jpg"
+    },
+    {
+      "word": "skate",
+      "definition": "andar de patins, patinar",
+      "example_sentence": "Can you skate forwards and backwards on the ice?",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:skate.jpg"
+    },
+    {
+      "word": "skateboard",
+      "definition": "skate",
+      "example_sentence": "Look! Jack is riding his new red skateboard in the park.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:skateboard.jpg"
+    },
+    {
+      "word": "ski",
+      "definition": "esquiar",
+      "example_sentence": "In winter, we travel to the snowy mountains to ski.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:ski.jpg"
+    },
+    {
+      "word": "skiing",
+      "definition": "esqui (esporte)",
+      "example_sentence": "Skiing down a snowy mountain is super exciting!",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:skiing.jpg"
+    },
+    {
+      "word": "sledge",
+      "definition": "trenó",
+      "example_sentence": "We rode a wooden sledge down the snowy hill.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:sledge.jpg"
+    },
+    {
+      "word": "sledging",
+      "definition": "passeio de trenó",
+      "example_sentence": "After the heavy snow, all the children went sledging!",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:sledging.jpg"
+    },
+    {
+      "word": "slide",
+      "definition": "escorregador; escorregar",
+      "example_sentence": "Alison loves climbing up and sliding down the big slide.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:slide.jpg"
+    },
+    {
+      "word": "snowball",
+      "definition": "bola de neve",
+      "example_sentence": "He threw a soft snowball against the garden fence.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:snowball.jpg"
+    },
+    {
+      "word": "snowboard",
+      "definition": "prancha de snowboard",
+      "example_sentence": "Put on your helmet before standing on the snowboard.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:snowboard.jpg"
+    },
+    {
+      "word": "snowboarding",
+      "definition": "snowboard (esporte)",
+      "example_sentence": "Snowboarding is a popular winter sport in the mountains.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:snowboarding.jpg"
+    },
+    {
+      "word": "soccer",
+      "definition": "futebol (Inglês Americano)",
+      "example_sentence": "Ben likes playing soccer in the park with his friends.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:soccer.jpg"
+    },
+    {
+      "word": "song",
+      "definition": "canção, música",
+      "example_sentence": "Let's sing the days-of-the-week song together!",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:song.jpg"
+    },
+    {
+      "word": "spade",
+      "definition": "pá pequena (de jardinagem/areia)",
+      "example_sentence": "Use a red plastic spade to dig a deep hole in the sand.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:spade.jpg"
+    },
+    {
+      "word": "sports",
+      "definition": "esportes",
+      "example_sentence": "What outdoor sports do you enjoy playing most?",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:sports.jpg"
+    },
+    {
+      "word": "sports centre",
+      "definition": "centro esportivo, poliesportivo",
+      "example_sentence": "I go swimming and play badminton at the sports centre.",
+      "level_id": 3,
+      "category_id": 21,
+      "image_url": "local:sports_centre.jpg"
+    },
+    {
+      "word": "spot",
+      "definition": "pinta, mancha, bolinha",
+      "example_sentence": "Look at the dalmatian puppy with black and white spots.",
+      "level_id": 3,
+      "category_id": 33,
+      "image_url": "local:spot.jpg"
+    },
+    {
+      "word": "stage",
+      "definition": "palco; estágio",
+      "example_sentence": "All the young actors stood proudly on the school stage.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:stage.jpg"
+    },
+    {
+      "word": "stripe",
+      "definition": "listra",
+      "example_sentence": "Look at the black and white stripes on that zebra!",
+      "level_id": 3,
+      "category_id": 33,
+      "image_url": "local:stripe.jpg"
+    },
+    {
+      "word": "student",
+      "definition": "estudante, aluno(a)",
+      "example_sentence": "Are you a teacher or a student? I'm a student!",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": "local:student.jpg"
+    },
+    {
+      "word": "sun lounger",
+      "definition": "espreguiçadeira",
+      "example_sentence": "Dad is reading a newspaper on a sun lounger beside the pool.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:sun_lounger.jpg"
+    },
+    {
+      "word": "sunglasses",
+      "definition": "óculos de sol",
+      "example_sentence": "Wear sunglasses when the summer sun is very bright.",
+      "level_id": 3,
+      "category_id": 33,
+      "image_url": "local:sunglasses.jpg"
+    },
+    {
+      "word": "surf",
+      "definition": "surfar",
+      "example_sentence": "They learned to surf the big ocean waves on holiday.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:surf.jpg"
+    },
+    {
+      "word": "swimming pool",
+      "definition": "piscina",
+      "example_sentence": "Let's meet at the swimming pool after school at four.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:swimming_pool.jpg"
+    },
+    {
+      "word": "swimsuit",
+      "definition": "maiô, roupa de banho",
+      "example_sentence": "Don't forget your towel, goggles and swimsuit!",
+      "level_id": 3,
+      "category_id": 33,
+      "image_url": "local:swimsuit.jpg"
+    },
+    {
+      "word": "swing",
+      "definition": "balanço (parquinho); balançar",
+      "example_sentence": "Push me higher on the playground swing!",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:swing.jpg"
+    },
+    {
+      "word": "table tennis",
+      "definition": "tênis de mesa, pingue-pongue",
+      "example_sentence": "We play fast table tennis games in the school gym.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:table_tennis.jpg"
+    },
+    {
+      "word": "take a photo",
+      "definition": "tirar uma foto",
+      "example_sentence": "Wait! Let me take a photo of everyone smiling together!",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:take_a_photo.jpg"
+    },
+    {
+      "word": "tennis racket",
+      "definition": "raquete de tênis",
+      "example_sentence": "Hold the tennis racket firmly with your right hand.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:tennis_racket.jpg"
+    },
+    {
+      "word": "tent",
+      "definition": "barraca (de acampar)",
+      "example_sentence": "We put up our green tent beside the mountain lake.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:tent.jpg"
+    },
+    {
+      "word": "theatre",
+      "definition": "teatro",
+      "example_sentence": "Mum and Dad went to the theatre to see a famous play.",
+      "level_id": 3,
+      "category_id": 21,
+      "image_url": "local:theatre.jpg"
+    },
+    {
+      "word": "toy store",
+      "definition": "loja de brinquedos (US)",
+      "example_sentence": "There is a huge blue teddy bear in the toy store window.",
+      "level_id": 3,
+      "category_id": 21,
+      "image_url": "local:toy_store.jpg"
+    },
+    {
+      "word": "toyshop",
+      "definition": "loja de brinquedos (UK)",
+      "example_sentence": "Let's buy a board game at the toyshop on Friday.",
+      "level_id": 3,
+      "category_id": 21,
+      "image_url": "local:toyshop.jpg"
+    },
+    {
+      "word": "trainers",
+      "definition": "tênis (calçado esportivo, UK)",
+      "example_sentence": "Put on your white trainers before running in PE class!",
+      "level_id": 3,
+      "category_id": 33,
+      "image_url": "local:trainers.jpg"
+    },
+    {
+      "word": "trolley",
+      "definition": "carrinho (de compras/aeroporto)",
+      "example_sentence": "Put the apples, flour and milk in the supermarket trolley.",
+      "level_id": 3,
+      "category_id": 21,
+      "image_url": "local:trolley.jpg"
+    },
+    {
+      "word": "underwear",
+      "definition": "roupa íntima",
+      "example_sentence": "Pack clean socks and underwear in your holiday suitcase.",
+      "level_id": 3,
+      "category_id": 33,
+      "image_url": "local:underwear.jpg"
+    },
+    {
+      "word": "university",
+      "definition": "universidade",
+      "example_sentence": "My older sister is studying engineering at university.",
+      "level_id": 3,
+      "category_id": 21,
+      "image_url": "local:university.jpg"
+    },
+    {
+      "word": "vet",
+      "definition": "veterinário(a)",
+      "example_sentence": "Is she a vet? Yes, she takes care of sick cats and dogs!",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": "local:vet.jpg"
+    },
+    {
+      "word": "video game",
+      "definition": "videogame",
+      "example_sentence": "They like playing a fun racing video game on rainy weekends.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:video_game.jpg"
+    },
+    {
+      "word": "violin",
+      "definition": "violino",
+      "example_sentence": "She plays the violin beautifully in the school orchestra.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:violin.jpg"
+    },
+    {
+      "word": "volleyball",
+      "definition": "vôlei, voleibol",
+      "example_sentence": "We played beach volleyball on the soft golden sand.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:volleyball.jpg"
+    },
+    {
+      "word": "waiter",
+      "definition": "garçom",
+      "example_sentence": "The polite waiter brought our menus and orange juice.",
+      "level_id": 3,
+      "category_id": 34,
+      "image_url": "local:waiter.jpg"
+    },
+    {
+      "word": "watch soccer",
+      "definition": "assistir futebol",
+      "example_sentence": "My dad and I often watch soccer together on TV.",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:watch_soccer.jpg"
+    },
+    {
+      "word": "winner",
+      "definition": "vencedor(a)",
+      "example_sentence": "Congratulations! Our school team is the competition winner!",
+      "level_id": 3,
+      "category_id": 22,
+      "image_url": "local:winner.jpg"
+    },
+    {
+      "word": "wool",
+      "definition": "lã",
+      "example_sentence": "My warm winter hat and scarf are made of soft wool.",
+      "level_id": 3,
+      "category_id": 33,
+      "image_url": "local:wool.jpg"
+    },
+    {
+      "word": "zip",
+      "definition": "zíper",
+      "example_sentence": "Pull up the zip on your warm jacket before going out.",
+      "level_id": 3,
+      "category_id": 33,
+      "image_url": "local:zip.jpg"
     }
   ]
 }

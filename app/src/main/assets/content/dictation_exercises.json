@@ -1009,5 +1009,412 @@
     "translation": "Onze, doze, treze, quatorze, quinze. Estes números estão em uma tabela. O que eu estou fazendo? Você está pegando o livro de mim e fechando-o. Não estou colocando as roupas no chão. Qual porta está aberta? Aquela porta está. Os homens estão sentados em cadeiras. As mulheres estão em pé sob a luz. Eles estão abrindo uma bolsa azul. Estamos em uma sala pequena.",
     "wordCount": 64,
     "grammarFocus": "Stage 1 (Lesson 12): Numbers 11-15, Present continuous, These/Those, Irregular plurals (men/women)"
+  },
+  {
+    "id": 65,
+    "stage": 1,
+    "title": "Junior 1 - Greetings & Classroom",
+    "text": "Hello! What's your name? My name's Jamie and I'm seven. How are you today? I'm fine, thank you. Look at my school bag. It's a blue pen, an orange book and a rubber. This is my new red pencil case. That's your green ruler on the desk.",
+    "segments": [
+      "Hello! What's your name?",
+      "My name's Jamie and I'm seven.",
+      "How are you today?",
+      "I'm fine, thank you.",
+      "Look at my school bag.",
+      "It's a blue pen, an orange book and a rubber.",
+      "This is my new red pencil case.",
+      "That's your green ruler on the desk."
+    ],
+    "translation": "Olá! Qual é o seu nome? Meu nome é Jamie e tenho sete anos. Como você está hoje? Estou bem, obrigado. Olhe para minha mochila escolar. É uma caneta azul, um livro laranja e uma borracha. Este é o meu estojo vermelho novo. Aquela é a sua régua verde na carteira.",
+    "wordCount": 47,
+    "grammarFocus": "Stage 1 (GF1 Starter / EFE U1-4): Greetings, age, articles a/an, my/your"
+  },
+  {
+    "id": 66,
+    "stage": 1,
+    "title": "Junior 2 - Toys in the Playground",
+    "text": "Where are the children today? Jamie and Alison are in the playground. Where's the yellow ball? It's in the small pool. Where's the brown teddy? It's on the green swing. Where's the toy train? It's on the seesaw, and the blue car is under the slide.",
+    "segments": [
+      "Where are the children today?",
+      "Jamie and Alison are in the playground.",
+      "Where's the yellow ball?",
+      "It's in the small pool.",
+      "Where's the brown teddy?",
+      "It's on the green swing.",
+      "Where's the toy train?",
+      "It's on the seesaw, and the blue car is under the slide."
+    ],
+    "translation": "Onde estão as crianças hoje? Jamie e Alison estão no parquinho. Onde está a bola amarela? Está na piscina pequena. Onde está o ursinho marrom? Está no balanço verde. Onde está o trem de brinquedo? Está na gangorra, e o carro azul está embaixo do escorregador.",
+    "wordCount": 46,
+    "grammarFocus": "Stage 1 (GF1 U5): Prepositions of place (in, on, under)"
+  },
+  {
+    "id": 67,
+    "stage": 1,
+    "title": "Junior 3 - Family & Occupations",
+    "text": "This is my family photo. Grandma and Grandpa are in the living room. Dad is in the garden next to a tall tree. Is he a postman? No, he isn't; he's a brave firefighter. Mum isn't a housewife; she's a doctor at the hospital. My older cousin is a pupil at school.",
+    "segments": [
+      "This is my family photo.",
+      "Grandma and Grandpa are in the living room.",
+      "Dad is in the garden next to a tall tree.",
+      "Is he a postman?",
+      "No, he isn't; he's a brave firefighter.",
+      "Mum isn't a housewife; she's a doctor at the hospital.",
+      "My older cousin is a pupil at school."
+    ],
+    "translation": "Esta é a foto da minha família. Vovó e vovô estão na sala de estar. Papai está no jardim ao lado de uma árvore alta. Ele é carteiro? Não, não é; ele é um bombeiro corajoso. Mamãe não é dona de casa; ela é médica no hospital. Meu primo mais velho é aluno na escola.",
+    "wordCount": 52,
+    "grammarFocus": "Stage 1 (GF1 U4, U6, U8): Family, rooms of the house, jobs with to be"
+  },
+  {
+    "id": 68,
+    "stage": 1,
+    "title": "Junior 4 - Whose Boat & My Lunchbox",
+    "text": "Whose red boat is this? It's mine! And those toy planes are his. Have you got a banana in your lunchbox? No, I haven't got a banana, but I've got a sandwich and a sweet pear. I've also got an apple and two biscuits. Has Anna got straight hair? Yes, she has long black hair.",
+    "segments": [
+      "Whose red boat is this?",
+      "It's mine! And those toy planes are his.",
+      "Have you got a banana in your lunchbox?",
+      "No, I haven't got a banana, but I've got a sandwich and a sweet pear.",
+      "I've also got an apple and two biscuits.",
+      "Has Anna got straight hair?",
+      "Yes, she has long black hair."
+    ],
+    "translation": "De quem é este barco vermelho? É meu! E aqueles aviões de brinquedo são dele. Você tem uma banana na sua lancheira? Não, não tenho uma banana, mas tenho um sanduíche e uma pera doce. Também tenho uma maçã e dois biscoitos. A Anna tem cabelo liso? Sim, ela tem cabelo preto longo.",
+    "wordCount": 55,
+    "grammarFocus": "Stage 1 (GF1 U9-10 / EFE U7): Whose, possessive pronouns, have got"
+  },
+  {
+    "id": 69,
+    "stage": 1,
+    "title": "Junior 5 - At the Zoo & Abilities",
+    "text": "We like looking at animals at the zoo. I like tall giraffes and big elephants, but I don't like long snakes. A green parrot can fly and talk. A funny monkey can climb a tree. Can a zebra climb? No, it can't, but it can run very fast. Can you swim and ride a bike?",
+    "segments": [
+      "We like looking at animals at the zoo.",
+      "I like tall giraffes and big elephants, but I don't like long snakes.",
+      "A green parrot can fly and talk.",
+      "A funny monkey can climb a tree.",
+      "Can a zebra climb?",
+      "No, it can't, but it can run very fast.",
+      "Can you swim and ride a bike?"
+    ],
+    "translation": "Nós gostamos de observar os animais no zoológico. Eu gosto de girafas altas e elefantes grandes, mas não gosto de cobras compridas. Um papagaio verde consegue voar e falar. Um macaco engraçado consegue subir numa árvore. Uma zebra consegue escalar? Não, não consegue, mas ela consegue correr muito rápido. Você sabe nadar e andar de bicicleta?",
+    "wordCount": 55,
+    "grammarFocus": "Stage 1 (GF1 U11, U14): Like / don't like, can / can't"
+  },
+  {
+    "id": 70,
+    "stage": 1,
+    "title": "Junior 6 - Days, Months & Colours",
+    "text": "There are seven days in a week. On Monday we have English and art. On Friday afternoon we play football at the park. There are twelve months in a year. July and August are warm summer months. January and December are cold in winter. My favourite colours are green, purple and yellow.",
+    "segments": [
+      "There are seven days in a week.",
+      "On Monday we have English and art.",
+      "On Friday afternoon we play football at the park.",
+      "There are twelve months in a year.",
+      "July and August are warm summer months.",
+      "January and December are cold in winter.",
+      "My favourite colours are green, purple and yellow."
+    ],
+    "translation": "Há sete dias em uma semana. Na segunda-feira temos inglês e arte. Na sexta-feira à tarde jogamos futebol no parque. Há doze meses em um ano. Julho e agosto são meses quentes de verão. Janeiro e dezembro são frios no inverno. Minhas cores favoritas são verde, roxo e amarelo.",
+    "wordCount": 52,
+    "grammarFocus": "Stage 1 (5W p217): Days of the week, months, prepositions on/in"
+  },
+  {
+    "id": 71,
+    "stage": 2,
+    "title": "Junior 7 - At School & Lessons",
+    "text": "This is our new classroom. Those are their new desks and chairs. Look! There are eleven pencils under that cupboard. What have we got on Tuesday morning? We've got maths, science and PE. Remember our timetable! Don't forget your white trainers and football shorts for sports.",
+    "segments": [
+      "This is our new classroom.",
+      "Those are their new desks and chairs.",
+      "Look! There are eleven pencils under that cupboard.",
+      "What have we got on Tuesday morning?",
+      "We've got maths, science and PE.",
+      "Remember our timetable!",
+      "Don't forget your white trainers and football shorts for sports."
+    ],
+    "translation": "Esta é a nossa nova sala de aula. Aquelas são as carteiras e cadeiras novas deles. Olhe! Há onze lápis embaixo daquele armário. O que temos na terça-feira de manhã? Temos matemática, ciências e educação física. Lembre-se do nosso horário de aulas! Não esqueça seu tênis branco e calção de futebol para os esportes.",
+    "wordCount": 46,
+    "grammarFocus": "Stage 2 (GF2 Starter, U1, U5): Demonstratives, our/their, have got school subjects"
+  },
+  {
+    "id": 72,
+    "stage": 2,
+    "title": "Junior 8 - Beth's Letter & Punctuation",
+    "text": "Dear Laura, my name's Beth. I'm in class two. I've got two brothers and a little sister. My brothers are called Alex and Charlie. My sister's name is Catherine. I like art, PE and maths. I also help my parents at home after school. Have you got any brothers or sisters? Please draw me a picture!",
+    "segments": [
+      "Dear Laura, my name's Beth.",
+      "I'm in class two.",
+      "I've got two brothers and a little sister.",
+      "My brothers are called Alex and Charlie.",
+      "My sister's name is Catherine.",
+      "I like art, PE and maths.",
+      "I also help my parents at home after school.",
+      "Have you got any brothers or sisters?",
+      "Please draw me a picture!"
+    ],
+    "translation": "Querida Laura, meu nome é Beth. Estou na turma dois. Tenho dois irmãos e uma irmãzinha. Meus irmãos se chamam Alex e Charlie. O nome da minha irmã é Catherine. Eu gosto de arte, educação física e matemática. Também ajudo meus pais em casa depois da escola. Você tem irmãos ou irmãs? Por favor, faça um desenho para mim!",
+    "wordCount": 56,
+    "grammarFocus": "Stage 2 (GF2 U10 p52): Authentic letter reading, punctuation, family & hobbies"
+  },
+  {
+    "id": 73,
+    "stage": 2,
+    "title": "Junior 9 - My Daily Routine & Time",
+    "text": "I usually wake up at seven o'clock in the morning. I brush my teeth, get dressed and make my bed. I eat cereal and fruit for breakfast at half past seven. I walk to school with my classmates at quarter past eight. In the evening, I always do homework before dinner. I go to sleep at nine o'clock at night.",
+    "segments": [
+      "I usually wake up at seven o'clock in the morning.",
+      "I brush my teeth, get dressed and make my bed.",
+      "I eat cereal and fruit for breakfast at half past seven.",
+      "I walk to school with my classmates at quarter past eight.",
+      "In the evening, I always do homework before dinner.",
+      "I go to sleep at nine o'clock at night."
+    ],
+    "translation": "Eu geralmente acordo às sete horas da manhã. Escovo meus dentes, me visto e arrumo minha cama. Como cereal e fruta no café da manhã às sete e meia. Vou a pé para a escola com meus colegas às oito e quinze. À noite, sempre faço a lição de casa antes do jantar. Vou dormir às nove horas da noite.",
+    "wordCount": 60,
+    "grammarFocus": "Stage 2 (EFE U25 / GF2 U8, U11): Telling the time, routines, adverbs of frequency"
+  },
+  {
+    "id": 74,
+    "stage": 2,
+    "title": "Junior 10 - What's the Weather Like?",
+    "text": "What's the weather like today? In the morning it's sunny and warm, so wear a sun hat! After lunch, dark clouds appear and it starts raining. Now it's windy and cold! Put on your warm coat and gloves, and don't forget your umbrella! Stay dry and safe.",
+    "segments": [
+      "What's the weather like today?",
+      "In the morning it's sunny and warm, so wear a sun hat!",
+      "After lunch, dark clouds appear and it starts raining.",
+      "Now it's windy and cold!",
+      "Put on your warm coat and gloves, and don't forget your umbrella!",
+      "Stay dry and safe."
+    ],
+    "translation": "Como está o tempo hoje? De manhã está ensolarado e quentinho, então use um chapéu de sol! Depois do almoço, nuvens escuras aparecem e começa a chover. Agora está ventando e frio! Vista seu casaco quente e luvas, e não esqueça seu guarda-chuva! Fique seco e seguro.",
+    "wordCount": 47,
+    "grammarFocus": "Stage 2 (GF2 U10): Weather questions, Present Continuous weather, imperatives"
+  },
+  {
+    "id": 75,
+    "stage": 2,
+    "title": "Junior 11 - At the Wedding (Present Continuous)",
+    "text": "Everyone is happy at Aunt Lucy's wedding today. Dad is next to the table, and he's eating a sandwich. Grandma isn't sleeping; she's taking photos with her camera. Are Alison and Jamie playing in the garden? Yes, they are! Mum is wearing a blue dress and listening to the music band. We're all smiling.",
+    "segments": [
+      "Everyone is happy at Aunt Lucy's wedding today.",
+      "Dad is next to the table, and he's eating a sandwich.",
+      "Grandma isn't sleeping; she's taking photos with her camera.",
+      "Are Alison and Jamie playing in the garden?",
+      "Yes, they are!",
+      "Mum is wearing a blue dress and listening to the music band.",
+      "We're all smiling."
+    ],
+    "translation": "Todos estão felizes no casamento da tia Lucy hoje. Papai está ao lado da mesa e está comendo um sanduíche. Vovó não está dormindo; ela está tirando fotos com sua câmera. Alison e Jamie estão brincando no jardim? Sim, estão! Mamãe está usando um vestido azul e ouvindo a banda musical. Estamos todos sorrindo.",
+    "wordCount": 54,
+    "grammarFocus": "Stage 2 (GF2 U12): Present Continuous statements and short questions"
+  },
+  {
+    "id": 76,
+    "stage": 2,
+    "title": "Junior 12 - At the Food Market & Cafe",
+    "text": "Welcome to our lively street food market! Can I have five red tomatoes, three mangoes and a pineapple, please? Yes, here you are! Later, we sit at a small cafe in town. What would you like to drink? I'd like a cold chocolate milkshake and some strawberry pancakes with honey, please!",
+    "segments": [
+      "Welcome to our lively street food market!",
+      "Can I have five red tomatoes, three mangoes and a pineapple, please?",
+      "Yes, here you are!",
+      "Later, we sit at a small cafe in town.",
+      "What would you like to drink?",
+      "I'd like a cold chocolate milkshake and some strawberry pancakes with honey, please!"
+    ],
+    "translation": "Bem-vindo à nossa feira animada de comidas de rua! Posso pegar cinco tomates vermelhos, três mangas e um abacaxi, por favor? Sim, aqui está! Mais tarde, sentamos em uma lanchonete pequena na cidade. O que você gostaria de beber? Eu gostaria de um milkshake gelado de chocolate e panquecas de morango com mel, por favor!",
+    "wordCount": 51,
+    "grammarFocus": "Stage 2 (EFE U17, U23 / 5W W15-44): Food vocabulary, polite requests with Would like / Can I have"
+  },
+  {
+    "id": 77,
+    "stage": 3,
+    "title": "Junior 13 - On the Farm (Comparatives)",
+    "text": "Yesterday our class visited Uncle Sam's farm. The brown horse is bigger and taller than the white sheep. That grey donkey is louder than the little brown goat. Look at the two hens near the red barn! This goose is quieter than the noisy tractor. A rabbit is faster than a tortoise.",
+    "segments": [
+      "Yesterday our class visited Uncle Sam's farm.",
+      "The brown horse is bigger and taller than the white sheep.",
+      "That grey donkey is louder than the little brown goat.",
+      "Look at the two hens near the red barn!",
+      "This goose is quieter than the noisy tractor.",
+      "A rabbit is faster than a tortoise."
+    ],
+    "translation": "Ontem nossa turma visitou a fazenda do tio Sam. O cavalo marrom é maior e mais alto do que a ovelha branca. Aquele burro cinza é mais barulhento do que a cabrinha marrom. Olhe para as duas galinhas perto do celeiro vermelho! Este ganso é mais silencioso do que o trator barulhento. Um coelho é mais rápido do que uma tartaruga.",
+    "wordCount": 52,
+    "grammarFocus": "Stage 3 (GF2 U13): Comparative adjectives with -er + than"
+  },
+  {
+    "id": 78,
+    "stage": 3,
+    "title": "Junior 14 - Yesterday at the Park & School Play",
+    "text": "Yesterday afternoon it was windy at the park. There was a boy with a bright kite in the sky. Then the kite was high up in a tree, and the boy was sad. A tall man helped him, and soon they were all happy again. Last night Jamie was in the school play. He wasn't a policeman; he was a brave firefighter.",
+    "segments": [
+      "Yesterday afternoon it was windy at the park.",
+      "There was a boy with a bright kite in the sky.",
+      "Then the kite was high up in a tree, and the boy was sad.",
+      "A tall man helped him, and soon they were all happy again.",
+      "Last night Jamie was in the school play.",
+      "He wasn't a policeman; he was a brave firefighter."
+    ],
+    "translation": "Ontem à tarde estava ventando no parque. Havia um menino com uma pipa colorida no céu. Então a pipa ficou presa no alto de uma árvore, e o menino ficou triste. Um homem alto o ajudou, e logo todos ficaram felizes de novo. Ontem à noite Jamie estava na peça da escola. Ele não era policial; ele era um bombeiro corajoso.",
+    "wordCount": 62,
+    "grammarFocus": "Stage 3 (GF2 U14 / JEG U7): Past simple of be (was/were, wasn't, there was)"
+  },
+  {
+    "id": 79,
+    "stage": 3,
+    "title": "Junior 15 - School Open Day (Some, Any & Irregular Plurals)",
+    "text": "Welcome to our School Open Day! There are some cheerful teachers waiting in the art room. Look! There are some colourful posters on the walls, but there aren't any drinks on the desks. Many parents and children walked upstairs to the library. Three women and two men won prizes for their families. Wait at the entrance before crossing the busy street.",
+    "segments": [
+      "Welcome to our School Open Day!",
+      "There are some cheerful teachers waiting in the art room.",
+      "Look! There are some colourful posters on the walls, but there aren't any drinks on the desks.",
+      "Many parents and children walked upstairs to the library.",
+      "Three women and two men won prizes for their families.",
+      "Wait at the entrance before crossing the busy street."
+    ],
+    "translation": "Bem-vindo ao nosso Dia de Portas Abertas da Escola! Há alguns professores alegres esperando na sala de artes. Olhe! Há alguns pôsteres coloridos nas paredes, mas não há nenhuma bebida nas carteiras. Muitos pais e crianças subiram as escadas até a biblioteca. Três mulheres e dois homens ganharam prêmios para suas famílias. Espere na entrada antes de atravessar a rua movimentada.",
+    "wordCount": 61,
+    "grammarFocus": "Stage 3 (GF2 U15): Quantifiers some/any, irregular plurals (children, men, women, families)"
+  },
+  {
+    "id": 80,
+    "stage": 3,
+    "title": "Junior 16 - Trip to the Space Museum (Past Simple)",
+    "text": "Last Saturday we didn't stay at home; we travelled by train to the science museum. Inside the exhibition hall we saw real astronaut suits and a model space rocket. I bought an exciting book about comets and planets. Did you look through the big telescope? Yes, I did! I learned a lot about our solar system.",
+    "segments": [
+      "Last Saturday we didn't stay at home; we travelled by train to the science museum.",
+      "Inside the exhibition hall we saw real astronaut suits and a model space rocket.",
+      "I bought an exciting book about comets and planets.",
+      "Did you look through the big telescope?",
+      "Yes, I did! I learned a lot about our solar system."
+    ],
+    "translation": "No sábado passado não ficamos em casa; viajamos de trem até o museu de ciências. Dentro do salão de exposições vimos trajes reais de astronautas e uma maquete de foguete espacial. Comprei um livro empolgante sobre cometas e planetas. Você olhou pelo grande telescópio? Sim, olhei! Aprendi muito sobre o nosso sistema solar.",
+    "wordCount": 56,
+    "grammarFocus": "Stage 3 (JEG U8-11): Past Simple regular & irregular verbs, questions and negatives"
+  },
+  {
+    "id": 81,
+    "stage": 3,
+    "title": "Junior 17 - Camping by the Stream (Past Continuous)",
+    "text": "While we were camping beside the quiet mountain stream, the sun was shining. Dad was cooking vegetable soup over the campfire, and Mum was reading a map. Suddenly, while I was collecting dry wood, a curious squirrel ran across our picnic blanket! Later at midnight, we heard a soft owl calling from the tall forest trees.",
+    "segments": [
+      "While we were camping beside the quiet mountain stream, the sun was shining.",
+      "Dad was cooking vegetable soup over the campfire, and Mum was reading a map.",
+      "Suddenly, while I was collecting dry wood, a curious squirrel ran across our picnic blanket!",
+      "Later at midnight, we heard a soft owl calling from the tall forest trees."
+    ],
+    "translation": "Enquanto acampávamos ao lado do riacho tranquilo da montanha, o sol estava brilhando. Papai estava cozinhando sopa de legumes na fogueira, e mamãe estava lendo um mapa. De repente, enquanto eu recolhia lenha seca, um esquilo curioso correu pela nossa toalha de piquenique! Mais tarde à meia-noite, ouvimos uma coruja suave piando no alto das árvores da floresta.",
+    "wordCount": 56,
+    "grammarFocus": "Stage 3 (JEG U12-14): Past Continuous with while/when & Past Simple interruption"
+  },
+  {
+    "id": 82,
+    "stage": 3,
+    "title": "Junior 18 - Baking at Home (Quantifiers & Superlatives)",
+    "text": "Cooking together is the best activity on a rainy Sunday! How much flour and sugar do we need for grandma's apple pie? We need a lot of flour, six sweet apples, a little butter and a few lemons. Mix everything carefully in the biggest ceramic bowl. Always wash your hands before touching any food.",
+    "segments": [
+      "Cooking together is the best activity on a rainy Sunday!",
+      "How much flour and sugar do we need for grandma's apple pie?",
+      "We need a lot of flour, six sweet apples, a little butter and a few lemons.",
+      "Mix everything carefully in the biggest ceramic bowl.",
+      "Always wash your hands before touching any food."
+    ],
+    "translation": "Cozinhar juntos é a melhor atividade em um domingo chuvoso! Quanta farinha e açúcar precisamos para a torta de maçã da vovó? Precisamos de muita farinha, seis maçãs doces, um pouco de manteiga e alguns limões. Misture tudo cuidadosamente na maior tigela de cerâmica. Sempre lave as mãos antes de tocar em qualquer alimento.",
+    "wordCount": 54,
+    "grammarFocus": "Stage 3 (JEG U62, U65): Quantifiers (a lot of, a little, a few) & Superlatives"
+  },
+  {
+    "id": 83,
+    "stage": 4,
+    "title": "Junior 19 - Road Safety & Rules (Modals)",
+    "text": "Every cyclist must follow clear safety rules on busy roads. You must wear a strong helmet and turn on your bike lights when it gets dark. Wait carefully at the zebra crossing, and you mustn't cross when the traffic lights are red. You don't have to ride very fast; you should always look around and stay alert.",
+    "segments": [
+      "Every cyclist must follow clear safety rules on busy roads.",
+      "You must wear a strong helmet and turn on your bike lights when it gets dark.",
+      "Wait carefully at the zebra crossing, and you mustn't cross when the traffic lights are red.",
+      "You don't have to ride very fast; you should always look around and stay alert."
+    ],
+    "translation": "Todo ciclista deve seguir regras claras de segurança em ruas movimentadas. Você deve usar um capacete resistente e ligar as luzes da bicicleta quando escurece. Espere com cuidado na faixa de pedestres e não pode atravessar quando o semáforo está vermelho. Você não precisa pedalar muito rápido; deve sempre olhar ao redor e permanecer atento.",
+    "wordCount": 57,
+    "grammarFocus": "Stage 4 (JEG U31, U34): Modals must, mustn't, don't have to, should"
+  },
+  {
+    "id": 84,
+    "stage": 4,
+    "title": "Junior 20 - Weekend Weather Plans (First Conditional)",
+    "text": "Look at those grey clouds gathering above the hills! What will we do if it rains heavily tomorrow morning? If the weather is wet and foggy, we won't go hiking in the woods. Instead, we'll invite our friends over and play chess or video games. However, if it stays warm and sunny, we'll go cycling along the river!",
+    "segments": [
+      "Look at those grey clouds gathering above the hills!",
+      "What will we do if it rains heavily tomorrow morning?",
+      "If the weather is wet and foggy, we won't go hiking in the woods.",
+      "Instead, we'll invite our friends over and play chess or video games.",
+      "However, if it stays warm and sunny, we'll go cycling along the river!"
+    ],
+    "translation": "Olhe aquelas nuvens cinzentas se juntando acima das colinas! O que faremos se chover forte amanhã de manhã? Se o tempo estiver molhado e com neblina, não iremos fazer trilha na mata. Em vez disso, convidaremos nossos amigos e jogaremos xadrez ou videogame. Porém, se continuar quente e ensolarado, iremos pedalar ao longo do rio!",
+    "wordCount": 58,
+    "grammarFocus": "Stage 4 (JEG U37): First Conditional (If + Present Simple, will / won't)"
+  },
+  {
+    "id": 85,
+    "stage": 4,
+    "title": "Junior 21 - Science Facts & Tag Questions",
+    "text": "Science helps us explain amazing facts about the world, doesn't it? For example, if you heat solid ice, it quickly melts into water. If you mix yellow and blue paint, you get bright green. Bees make sweet honey from flowers, and dolphins communicate clearly underwater. Who discovered that the Earth moves around the sun?",
+    "segments": [
+      "Science helps us explain amazing facts about the world, doesn't it?",
+      "For example, if you heat solid ice, it quickly melts into water.",
+      "If you mix yellow and blue paint, you get bright green.",
+      "Bees make sweet honey from flowers, and dolphins communicate clearly underwater.",
+      "Who discovered that the Earth moves around the sun?"
+    ],
+    "translation": "A ciência nos ajuda a explicar fatos incríveis sobre o mundo, não é? Por exemplo, se você aquecer gelo sólido, ele derrete rapidamente em água. Se você misturar tinta amarela e azul, obtém verde brilhante. Abelhas produzem mel doce das flores, e golfinhos se comunicam claramente debaixo d'água. Quem descobriu que a Terra gira ao redor do sol?",
+    "wordCount": 54,
+    "grammarFocus": "Stage 4 (JEG U36, U40, U41): Zero Conditional, Question Tags, Subject Questions"
+  },
+  {
+    "id": 86,
+    "stage": 4,
+    "title": "Junior 22 - Travel Experiences (Present Perfect)",
+    "text": "Have you ever visited an ancient stone castle in Scotland? Yes, I have been there twice with my parents! My older brother has already travelled across Europe by train, although he hasn't visited Greece yet. Aunt Maria has worked as a photographer in Madrid since twenty-eighteen, and she has just won a travel prize!",
+    "segments": [
+      "Have you ever visited an ancient stone castle in Scotland?",
+      "Yes, I have been there twice with my parents!",
+      "My older brother has already travelled across Europe by train, although he hasn't visited Greece yet.",
+      "Aunt Maria has worked as a photographer in Madrid since twenty-eighteen, and she has just won a travel prize!"
+    ],
+    "translation": "Você já visitou algum antigo castelo de pedra na Escócia alguma vez? Sim, já estive lá duas vezes com meus pais! Meu irmão mais velho já viajou pela Europa de trem, embora ainda não tenha visitado a Grécia. A tia Maria trabalha como fotógrafa em Madri desde dois mil e dezoito, e ela acabou de ganhar um prêmio de viagem!",
+    "wordCount": 54,
+    "grammarFocus": "Stage 4 (JEG U15-17): Present Perfect (ever, already, yet, since, just)"
+  },
+  {
+    "id": 87,
+    "stage": 4,
+    "title": "Junior 23 - People & Tools (Relative & Reflexive Pronouns)",
+    "text": "A vet is a kind doctor who looks after injured animals. A compass is a clever instrument which guides travellers when nobody is around to show the way. Our grandpa taught himself how to play the violin and built this wooden birdhouse all by himself. Everyone admired his careful work!",
+    "segments": [
+      "A vet is a kind doctor who looks after injured animals.",
+      "A compass is a clever instrument which guides travellers when nobody is around to show the way.",
+      "Our grandpa taught himself how to play the violin and built this wooden birdhouse all by himself.",
+      "Everyone admired his careful work!"
+    ],
+    "translation": "Um veterinário é um médico gentil que cuida de animais machucados. Uma bússola é um instrumento inteligente que guia viajantes quando não há ninguém por perto para mostrar o caminho. Nosso avô aprendeu sozinho a tocar violino e construiu esta casinha de madeira para pássaros totalmente sozinho. Todos admiraram seu trabalho cuidadoso!",
+    "wordCount": 50,
+    "grammarFocus": "Stage 4 (JEG U48, U53, U54): Relative pronouns (who/which), Reflexives, Indefinites"
+  },
+  {
+    "id": 88,
+    "stage": 4,
+    "title": "Junior 24 - Past Habits & Passive Voice",
+    "text": "This historic bridge was designed by a famous engineer one hundred years ago. Before modern cars were invented, people used to travel between villages on horses or on foot. Letters weren't sent by email then; they were delivered carefully by postmen. Today, messages are exchanged around the planet in just one second!",
+    "segments": [
+      "This historic bridge was designed by a famous engineer one hundred years ago.",
+      "Before modern cars were invented, people used to travel between villages on horses or on foot.",
+      "Letters weren't sent by email then; they were delivered carefully by postmen.",
+      "Today, messages are exchanged around the planet in just one second!"
+    ],
+    "translation": "Esta ponte histórica foi projetada por um engenheiro famoso cem anos atrás. Antes de os carros modernos serem inventados, as pessoas costumavam viajar entre vilarejos a cavalo ou a pé. As cartas não eram enviadas por e-mail naquela época; eram entregues cuidadosamente por carteiros. Hoje, mensagens são trocadas ao redor do planeta em apenas um segundo!",
+    "wordCount": 52,
+    "grammarFocus": "Stage 4 (JEG): Passive voice (Present & Past) + used to"
   }
 ]

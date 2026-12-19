@@ -1137,5 +1137,696 @@
         "isCorrect": true
       }
     ]
+  },
+  {
+    "id": 37,
+    "levelId": 1,
+    "grammarTopic": "greetings age and polite expressions",
+    "title": "Saudações, Idade e Expressões Educadas",
+    "explanation": "Para cumprimentar e se apresentar em inglês, usamos 'Hello!' ou 'Hi!' e perguntamos o nome ('What's your name?') ou quem é alguém ('Who's this?'). Para perguntar como alguém está, dizemos 'How are you?' ('I'm fine, thank you.'). A idade é expressa com o verbo 'to be' + 'How old are you?' ('I'm seven.'), nunca com 'have'. Expressões como 'please', 'thank you', 'excuse me' e 'sorry' tornam as frases educadas.",
+    "formula": "What's your name? -> My name's... | How old are you? -> I'm [idade]. | Please / Thank you",
+    "sortOrder": 14,
+    "iconEmoji": "👋",
+    "examples": [
+      {
+        "sentence": "Hello! What's your name? My name's Jamie. How are you? I'm fine, thank you.",
+        "translation": "Olá! Qual é o seu nome? Meu nome é Jamie. Como vai você? Estou bem, obrigado.",
+        "highlight": "What's your name? / How are you?",
+        "note": "Use 'What's' para coisas/nomes e 'Who's' para pessoas ('Who's this? This is Alison.').",
+        "isCorrect": true
+      },
+      {
+        "sentence": "How old are you? I'm six. And he's eight.",
+        "translation": "Quantos anos você tem? Eu tenho seis. E ele tem oito.",
+        "highlight": "How old are you? / I'm six",
+        "note": "Idade sempre usa am/is/are ('I'm six'), nunca 'I have six'.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "I have seven years.",
+        "translation": "Eu tenho sete anos. (Incorreto em inglês)",
+        "highlight": "I have seven",
+        "note": "Em inglês dizemos 'I am seven (years old)'.",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "levelId": 1,
+    "grammarTopic": "can and cant ability and requests",
+    "title": "Habilidades e Pedidos Educados: Can / Can't",
+    "explanation": "Usamos 'can' para falar sobre o que sabemos ou conseguimos fazer (habilidades) e para fazer pedidos simples ('Can I have...?'). A negativa é 'cannot' (forma curta 'can't'). O verbo principal depois de 'can' vem sempre na forma base sem 'to', e 'can' nunca muda na 3ª pessoa (he/she/it).",
+    "formula": "Afirm: Sujeito + can + verbo base | Neg: can't + verbo base | Perg: Can + sujeito + verbo base?",
+    "sortOrder": 15,
+    "iconEmoji": "🚴",
+    "examples": [
+      {
+        "sentence": "A monkey can climb, but a zebra can't fly.",
+        "translation": "Um macaco consegue escalar, mas uma zebra não consegue voar.",
+        "highlight": "can climb / can't fly",
+        "note": "Nunca colocamos '-s' nem 'to' depois de can.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Can you ride a bike? Yes, I can. / Can it swim? No, it can't.",
+        "translation": "Você sabe andar de bicicleta? Sim, sei. / Ele sabe nadar? Não, não sabe.",
+        "highlight": "Can you / Yes, I can / No, it can't",
+        "note": "Respostas curtas repetem 'can' ou 'can't'.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "She can to play soccer.",
+        "translation": "Ela sabe jogar futebol. (Incorreto)",
+        "highlight": "can to play",
+        "note": "O correto é 'She can play soccer.' (sem 'to').",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "levelId": 1,
+    "grammarTopic": "whose and possessive pronouns",
+    "title": "Perguntas com Whose & Pronomes Possessivos",
+    "explanation": "Usamos 'Whose...?' para perguntar de quem é algo ('Whose boat is this?'). Para responder sem repetir o substantivo, usamos os pronomes possessivos 'mine' (meu), 'yours' (seu), 'his' (dele), 'hers' (dela), 'ours' (nosso) e 'theirs' (deles). Já antes de um substantivo usamos 'my, your, his, her, its, our, their'.",
+    "formula": "Whose + [coisa] + is this/are these? | It's mine / hers / Ben's (sem substantivo depois)",
+    "sortOrder": 16,
+    "iconEmoji": "🎒",
+    "examples": [
+      {
+        "sentence": "Whose boat is this? It's mine! And that red kite is hers.",
+        "translation": "De quem é este barco? É meu! E aquela pipa vermelha é dela.",
+        "highlight": "Whose / mine / hers",
+        "note": "Não confunda 'Whose' (de quem) com 'Who's' (quem é).",
+        "isCorrect": true
+      },
+      {
+        "sentence": "This is my pencil case, and those toys are theirs.",
+        "translation": "Este é o meu estojo, e aqueles brinquedos são deles.",
+        "highlight": "my pencil case / theirs",
+        "note": "'my' acompanha o substantivo; 'theirs' substitui 'their toys'.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "These boots are mines.",
+        "translation": "Estas botas são minhas. (Incorreto)",
+        "highlight": "mines",
+        "note": "Pronomes possessivos não têm forma no plural ('mine', nunca 'mines').",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "levelId": 1,
+    "grammarTopic": "like love and would like",
+    "title": "Gostos e Pedidos: Like, Don't Like & Would Like",
+    "explanation": "Para expressar gostos gerais no presente simples usamos 'like' / 'don't like' (e na 3ª pessoa 'likes' / 'doesn't like'). Após 'like' ou 'love', podemos usar um substantivo no plural ('I like lions') ou um verbo com '-ing' ('She likes reading'). Já 'would like' ('I'd like...') serve para pedir algo educadamente no presente ('What would you like?').",
+    "formula": "I/You like... | He/She likes... | Do you like...? / Does he like...? | I'd like + substantivo / to + verbo",
+    "sortOrder": 17,
+    "iconEmoji": "❤️",
+    "examples": [
+      {
+        "sentence": "I like tigers and elephants, but I don't like snakes.",
+        "translation": "Eu gosto de tigres e elefantes, mas não gosto de cobras.",
+        "highlight": "like / don't like",
+        "note": "Para gostos em geral, substantivos contáveis ficam no plural.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Does Jamie like chocolate? Yes, he does. Does he like balloons? No, he doesn't.",
+        "translation": "O Jamie gosta de chocolate? Sim, ele gosta. Ele gosta de balões? Não, não gosta.",
+        "highlight": "Does Jamie like / he does / he doesn't",
+        "note": "Na 3ª pessoa (he/she/it), a pergunta usa 'Does + verbo sem -s'.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "What would you like? I'd like some pineapple and orange juice, please.",
+        "translation": "O que você gostaria? Eu gostaria de abacaxi e suco de laranja, por favor.",
+        "highlight": "would you like / I'd like",
+        "note": "'I'd like' = 'I would like' (forma educada de pedir).",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "levelId": 2,
+    "grammarTopic": "telling time and parts of the day",
+    "title": "Dizer as Horas & Partes do Dia",
+    "explanation": "Para perguntar as horas dizemos 'What's the time?' ou 'What time is it?'. Respondemos com 'It's [hora] o'clock' (hora exata), 'quarter past...' (15 min depois), 'half past...' (meia hora) e 'quarter to...' (15 min antes da próxima). Usamos 'in the morning / afternoon / evening', mas 'at night', 'at midday' e 'at midnight'.",
+    "formula": "What's the time? -> It's seven o'clock / half past three / quarter past two / quarter to five",
+    "sortOrder": 17,
+    "iconEmoji": "⏰",
+    "examples": [
+      {
+        "sentence": "What time do you get up? I get up at seven o'clock in the morning.",
+        "translation": "A que horas você acorda? Eu acordo às sete horas da manhã.",
+        "highlight": "at seven o'clock in the morning",
+        "note": "Use 'at' antes das horas exatas e 'in the' antes de morning/afternoon/evening.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "It's quarter past nine in the morning. School finishes at half past three.",
+        "translation": "São nove e quinze da manhã. A aula termina às três e meia.",
+        "highlight": "quarter past nine / half past three",
+        "note": "'Half past three' significa 3:30 (metade depois das 3).",
+        "isCorrect": true
+      },
+      {
+        "sentence": "I go to sleep at ten o'clock in the night.",
+        "translation": "Eu vou dormir às dez da noite. (Incorreto)",
+        "highlight": "in the night",
+        "note": "Com 'night' usamos a preposição 'at': 'at night'.",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "levelId": 2,
+    "grammarTopic": "prepositions of time and place",
+    "title": "Preposições de Tempo (In, On, At) & Lugar",
+    "explanation": "Para tempo: 'in' vai com períodos longos e partes do dia (in July, in summer, in the morning); 'on' vai com dias da semana e datas (on Monday, on my birthday); 'at' vai com horas, 'at night' e 'at the weekend'. Para lugar, usamos 'in' (dentro), 'on' (em cima), 'under' (embaixo), 'next to' (ao lado), 'between' (entre dois), 'behind' (atrás) e 'in front of' (na frente).",
+    "formula": "Time: in + mês/estação/manhã | on + dia | at + hora/night | Place: in/on/under/next to/between",
+    "sortOrder": 18,
+    "iconEmoji": "📍",
+    "examples": [
+      {
+        "sentence": "We have English on Tuesday at three o'clock, and our holiday is in August.",
+        "translation": "Temos inglês na terça-feira às três horas, e nossas férias são em agosto.",
+        "highlight": "on Tuesday at three o'clock / in August",
+        "note": "Dia = on; hora = at; mês = in.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "The sandwich is next to the bottle, between the plate and the cup.",
+        "translation": "O sanduíche está ao lado da garrafa, entre o prato e a xícara.",
+        "highlight": "next to / between",
+        "note": "'Between' indica entre dois elementos; 'next to' significa logo ao lado.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Where's the teddy? It's under the slide, behind the bag.",
+        "translation": "Onde está o ursinho? Está embaixo do escorregador, atrás da mochila.",
+        "highlight": "under / behind",
+        "note": "Use 'Where's' para 1 item e 'Where are' para 2 ou mais.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "levelId": 2,
+    "grammarTopic": "adverbs of frequency and daily routine",
+    "title": "Advérbios de Frequência & Rotina Diária",
+    "explanation": "Advérbios como 'always' (100%), 'usually', 'often', 'sometimes' (50%), 'rarely' e 'never' (0%) mostram com que frequência fazemos algo. Na frase, eles vêm ANTES do verbo principal ('I usually walk to school'), mas DEPOIS do verbo 'to be' ('He is always friendly'). Perguntamos a frequência com 'How often...?'.",
+    "formula": "Sujeito + [advérbio] + verbo principal | Sujeito + am/is/are + [advérbio]",
+    "sortOrder": 19,
+    "iconEmoji": "🔁",
+    "examples": [
+      {
+        "sentence": "I always brush my teeth in the morning and I sometimes ride my bike after school.",
+        "translation": "Eu sempre escovo os dentes de manhã e às vezes ando de bicicleta depois da escola.",
+        "highlight": "always brush / sometimes ride",
+        "note": "Com verbos comuns, o advérbio vem antes do verbo.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "How often does he go to the library? He never forgets his book and is always on time.",
+        "translation": "Com que frequência ele vai à biblioteca? Ele nunca esquece o livro e está sempre na hora.",
+        "highlight": "How often / never forgets / is always",
+        "note": "Depois de 'is/are/am' -> 'is always'. Em inglês, nunca combinamos 'never' com 'don't/doesn't'.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "She goes always to school by bus.",
+        "translation": "Ela vai sempre à escola de ônibus. (Ordem incorreta)",
+        "highlight": "goes always",
+        "note": "O correto é 'She always goes to school by bus.'",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "levelId": 2,
+    "grammarTopic": "weather imperatives and punctuation",
+    "title": "Clima, Imperativos & Pontuação",
+    "explanation": "Perguntamos sobre o tempo com 'What's the weather like?' e respondemos com 'It's + adjetivo/verbo -ing' ('It's windy', 'It's raining', 'It's snowing'). Imperativos dão ordens ou conselhos usando o verbo base sem sujeito ('Put on your scarf!') ou 'Don't + verbo' na negativa ('Don't forget your umbrella!'). A pontuação usa vírgula em listas, apóstrofo em contrações/posse e ponto de exclamação em comandos fortes.",
+    "formula": "What's the weather like? -> It's snowing / sunny! | V + ...! | Don't + V + ...!",
+    "sortOrder": 20,
+    "iconEmoji": "🌦️",
+    "examples": [
+      {
+        "sentence": "What's the weather like today? It's raining and cold. Don't forget your umbrella!",
+        "translation": "Como está o tempo hoje? Está chovendo e frio. Não esqueça seu guarda-chuva!",
+        "highlight": "What's the weather like? / Don't forget",
+        "note": "'Like' aqui significa 'como' (aparência/estado), não 'gostar'.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Wear a sun hat when it's sunny, and put on your coat when it's windy!",
+        "translation": "Use um chapéu de sol quando estiver ensolarado e vista seu casaco quando estiver ventando!",
+        "highlight": "Wear / put on",
+        "note": "Imperativos começam direto pelo verbo no infinitivo sem 'to'.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "My friends are Dave, Angie and Emma. What do you like? Write to me!",
+        "translation": "Meus amigos são Dave, Angie e Emma. Do que você gosta? Escreva para mim!",
+        "highlight": ", / ? / !",
+        "note": "Vírgulas separam itens em listas; '?' encerra perguntas e '!' destaca imperativos.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 45,
+    "levelId": 2,
+    "grammarTopic": "prepositions of movement and lets",
+    "title": "Preposições de Movimento & Sugestões (Let's)",
+    "explanation": "Preposições de movimento mostram direção e trajeto: 'across' (atravessando de um lado ao outro), 'along' (ao longo de), 'through' (através de um túnel/floresta), 'past' (passando por), 'over' (por cima), 'around' (ao redor), 'into' (para dentro) e 'out of' (para fora). Para fazer uma sugestão em grupo usamos 'Let's + verbo base' ('Let's cross the bridge!').",
+    "formula": "Verbo de movimento + across / along / through / past / over / around | Let's + verbo base!",
+    "sortOrder": 21,
+    "iconEmoji": "🧭",
+    "examples": [
+      {
+        "sentence": "Walk across the zebra crossing, go past the post office and walk along the river.",
+        "translation": "Atravesse a faixa de pedestres, passe pelos correios e caminhe ao longo do rio.",
+        "highlight": "across / past / along",
+        "note": "'Across' = cruzar de um lado ao outro; 'along' = seguir pela extensão.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "The train goes through the tunnel and over the bridge. Let's watch it!",
+        "translation": "O trem passa por dentro do túnel e por cima da ponte. Vamos observá-lo!",
+        "highlight": "through / over / Let's watch",
+        "note": "'Through' indica entrar e sair por um espaço fechado/túnel; 'Let's' equivale a 'Let us'.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 46,
+    "levelId": 3,
+    "grammarTopic": "past simple to be was were",
+    "title": "Passado de To Be: Was / Were & There Was / Were",
+    "explanation": "No passado simples, o verbo 'to be' vira 'was' (para I, he, she, it) e 'were' (para you, we, they). As negativas são 'wasn't' e 'weren't'. Usamos com sentimentos, profissões, horários e lugares no passado ('yesterday', 'last night'). Da mesma forma, 'there is / are' no passado vira 'there was / there were'.",
+    "formula": "I/He/She/It was (wasn't) | You/We/They were (weren't) | Was/Were + sujeito...? | There was / There were",
+    "sortOrder": 8,
+    "iconEmoji": "⏳",
+    "examples": [
+      {
+        "sentence": "Yesterday Jamie was in the school play. He was a firefighter, and Mum and Dad were happy.",
+        "translation": "Ontem Jamie esteve na peça da escola. Ele foi um bombeiro, e mamãe e papai ficaram felizes.",
+        "highlight": "was / were",
+        "note": "Não usamos 'did' com 'was/were' — para negar e perguntar invertemos ou usamos n't.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Were they at the zoo at 5 o'clock? No, they weren't; there was a great concert at the park.",
+        "translation": "Eles estavam no zoológico às 5 horas? Não, não estavam; houve um ótimo show no parque.",
+        "highlight": "Were they / weren't / there was",
+        "note": "Use 'there was' para singular/incontável e 'there were' para plural.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Did you were tired yesterday?",
+        "translation": "Você estava cansado ontem? (Incorreto)",
+        "highlight": "Did you were",
+        "note": "O correto é 'Were you tired yesterday?' (nunca misture 'did' com 'was/were').",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "levelId": 3,
+    "grammarTopic": "past simple questions negatives and irregular verbs",
+    "title": "Passado Simples: Verbos Irregulares, Did & Didn't",
+    "explanation": "Muitos verbos comuns têm formas irregulares próprias na afirmativa do passado ('go -> went', 'see -> saw', 'have -> had', 'eat -> ate', 'buy -> bought', 'make -> made', 'take -> took'). Porém, em PERGUNTAS ('Did you go...?') e NEGATIVAS ('I didn't see...'), o verbo volta sempre à sua forma base!",
+    "formula": "Afirm: Verbo + -ed ou irregular | Neg: didn't + verbo base | Perg: Did + sujeito + verbo base?",
+    "sortOrder": 9,
+    "iconEmoji": "⏮️",
+    "examples": [
+      {
+        "sentence": "We went to the museum last Saturday and saw a huge dinosaur, but we didn't buy any souvenirs.",
+        "translation": "Nós fomos ao museu no sábado passado e vimos um dinossauro enorme, mas não compramos lembranças.",
+        "highlight": "went / saw / didn't buy",
+        "note": "Após 'didn't', o verbo fica na forma base ('buy', não 'bought').",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Did you have breakfast before school? Yes, I had cereal and pancakes.",
+        "translation": "Você tomou café da manhã antes da escola? Sim, eu comi cereal e panquecas.",
+        "highlight": "Did you have / I had",
+        "note": "Pergunta usa 'Did + have'; resposta afirmativa completa usa o passado 'had'.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "She didn't went to the beach because it rained.",
+        "translation": "Ela não foi à praia porque choveu. (Incorreto)",
+        "highlight": "didn't went",
+        "note": "O correto é 'She didn't go to the beach...' — 'didn't' já carrega o passado!",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "levelId": 3,
+    "grammarTopic": "past continuous and when while",
+    "title": "Passado Contínuo: Was / Were + -ing & When / While",
+    "explanation": "Usamos o Past Continuous ('was/were + verbo-ing') para descrever ações que estavam acontecendo em determinado momento no passado ou formando o cenário de fundo. Quando uma ação longa estava em curso e outra ação curta a interrompeu, usamos Past Continuous (com 'while') e Past Simple (com 'when').",
+    "formula": "was/were + verb-ing | I was walking [when] it started to rain | [While] she was sleeping...",
+    "sortOrder": 10,
+    "iconEmoji": "🎞️",
+    "examples": [
+      {
+        "sentence": "At 8 o'clock last night I was doing my homework while my brother was playing video games.",
+        "translation": "Às 8 horas ontem à noite eu estava fazendo minha lição de casa enquanto meu irmão estava jogando videogame.",
+        "highlight": "was doing / while / was playing",
+        "note": "Duas ações acontecendo ao mesmo tempo no passado usam Past Continuous com 'while'.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "What were they doing when the rain started? They were riding their bikes in the park.",
+        "translation": "O que eles estavam fazendo quando a chuva começou? Eles estavam andando de bicicleta no parque.",
+        "highlight": "were they doing / when / started",
+        "note": "A ação em andamento (were riding) foi interrompida pela ação curta (started).",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "levelId": 3,
+    "grammarTopic": "comparatives and superlatives",
+    "title": "Comparativos & Superlativos (Adjetivos e Advérbios)",
+    "explanation": "Para comparar DUAS coisas: adjetivos curtos ganham '-er + than' ('bigger than', 'louder than') e os longos usam 'more ... than' ('more expensive than'). Para o grau MÁXIMO (3+ itens): curtos ganham 'the ...-est' ('the tallest') e longos usam 'the most ...'. Atenção aos irregulares: 'good -> better -> the best', 'bad -> worse -> the worst', 'far -> further -> the furthest'.",
+    "formula": "Comp: adj-er / more adj + than | Sup: the adj-est / the most adj | good-better-best | bad-worse-worst",
+    "sortOrder": 11,
+    "iconEmoji": "📊",
+    "examples": [
+      {
+        "sentence": "The horse is bigger than the sheep, and a donkey is louder than a goat.",
+        "translation": "O cavalo é maior que a ovelha, e um burro é mais barulhento que uma cabra.",
+        "highlight": "bigger than / louder than",
+        "note": "Adjetivos terminados em C-V-C (big, hot, thin) dobram a última consoante (bigger, hotter).",
+        "isCorrect": true
+      },
+      {
+        "sentence": "That whale is the largest animal in the ocean, and July is the hottest month of the year.",
+        "translation": "Aquela baleia é o maior animal do oceano, e julho é o mês mais quente do ano.",
+        "highlight": "the largest / the hottest",
+        "note": "Não esqueça do artigo 'the' antes do superlativo!",
+        "isCorrect": true
+      },
+      {
+        "sentence": "She runs more fast than her brother, and he speaks English the most carefully.",
+        "translation": "Ela corre mais rápido que o irmão, e ele fala inglês o mais cuidadosamente.",
+        "highlight": "faster (correto) / the most carefully",
+        "note": "'Fast' é advérbio curto -> 'faster' (nunca 'more fast'); advérbios em '-ly' usam 'more / the most'.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "levelId": 3,
+    "grammarTopic": "quantifiers and irregular plural nouns",
+    "title": "Quantidade (Some, Any, A Few, A Little) & Plurais Irregulares",
+    "explanation": "Usamos 'some' em afirmativas/ofertas e 'any' em negativas/perguntas ('There aren't any drinks'). Com contáveis no plural usamos 'many' / 'a few' / 'too many'; com incontáveis (water, milk, flour, sugar, rice) usamos 'much' / 'a little' / 'too much'; 'lots of / a lot of' servem para ambos. Lembre dos plurais irregulares: child -> children, man -> men, woman -> women, foot -> feet, tooth -> teeth, mouse -> mice, sheep -> sheep, fish -> fish.",
+    "formula": "Countable: a few / many | Uncountable: a little / much | Both: some, any, a lot of, lots of, enough",
+    "sortOrder": 12,
+    "iconEmoji": "🧺",
+    "examples": [
+      {
+        "sentence": "There are some teachers in the art room, but there aren't any pupils on the chairs.",
+        "translation": "Há alguns professores na sala de artes, mas não há nenhum aluno nas cadeiras.",
+        "highlight": "some / aren't any",
+        "note": "Com substantivos no plural em quantidade indefinida, use 'some' (+) e 'any' (-/?).",
+        "isCorrect": true
+      },
+      {
+        "sentence": "We only need a little butter and a few strawberries to make pancakes.",
+        "translation": "Só precisamos de um pouco de manteiga e alguns morangos para fazer panquecas.",
+        "highlight": "a little butter / a few strawberries",
+        "note": "'Butter' é incontável (a little); 'strawberries' são contáveis (a few).",
+        "isCorrect": true
+      },
+      {
+        "sentence": "All the childs brushed their tooths before going to bed.",
+        "translation": "Todas as crianças escovaram os dentes antes de dormir. (Incorreto)",
+        "highlight": "childs / tooths",
+        "note": "Os plurais irregulares corretos são 'children' e 'teeth'.",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 51,
+    "levelId": 4,
+    "grammarTopic": "modals must have to should may might could",
+    "title": "Verbos Modais: Obrigação, Conselho & Possibilidade",
+    "explanation": "'Must' expressa obrigação ou regra forte ('You must stop at red lights'), enquanto 'mustn't' significa PROIBIÇÃO. 'Have to' mostra necessidade externa e 'don't have to' significa que NÃO é obrigatório (você tem escolha!). 'Should / shouldn't' dá conselhos ('You should visit the dentist'). Para possibilidade futura incerta usamos 'may', 'might' e 'could'.",
+    "formula": "must / mustn't (proibição) | have to / don't have to (opcional) | should / shouldn't | may / might / could",
+    "sortOrder": 10,
+    "iconEmoji": "⚖️",
+    "examples": [
+      {
+        "sentence": "You must wear a helmet on a motorbike, and you mustn't cross the street when the lights are red.",
+        "translation": "Você deve usar capacete em uma moto, e não pode atravessar a rua quando o sinal está vermelho.",
+        "highlight": "must / mustn't",
+        "note": "'Mustn't' proíbe; já 'don't have to' apenas indica que não é necessário.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Today is Saturday, so we don't have to go to school. Maybe we should have a picnic!",
+        "translation": "Hoje é sábado, então não precisamos ir à escola. Talvez devêssemos fazer um piquenique!",
+        "highlight": "don't have to / should",
+        "note": "'Should' expressa sugestão ou conselho amigável.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Look at those dark clouds! It might rain later, so we could play a board game inside.",
+        "translation": "Olhe para aquelas nuvens escuras! Pode chover mais tarde, então poderíamos jogar um jogo de tabuleiro dentro de casa.",
+        "highlight": "might rain / could play",
+        "note": "'May/might' expressam chance; 'could' também faz sugestões.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 52,
+    "levelId": 4,
+    "grammarTopic": "zero and first conditional",
+    "title": "Condicionais: Zero & Primeira Condicional",
+    "explanation": "A Zero Conditional ('If + Present Simple, Present Simple') fala de fatos científicos, regras e coisas que são sempre verdade ('If you heat ice, it melts'). A First Conditional ('If + Present Simple, will/won't + verbo') fala de situações reais e prováveis no futuro ('If it rains tomorrow, we will stay inside'). Nunca colocamos 'will' logo após 'if'.",
+    "formula": "Zero: If + Present, Present | First: If + Present, will/won't + verbo base",
+    "sortOrder": 11,
+    "iconEmoji": "🔀",
+    "examples": [
+      {
+        "sentence": "If you mix red and yellow paint, you get orange.",
+        "translation": "Se você misturar tinta vermelha e amarela, obtém laranja.",
+        "highlight": "If you mix ... you get",
+        "note": "Zero Conditional: resultado sempre verdadeiro (Present Simple nos dois lados).",
+        "isCorrect": true
+      },
+      {
+        "sentence": "If we catch the early bus tomorrow, we will arrive at the museum on time.",
+        "translation": "Se pegarmos o ônibus cedo amanhã, chegaremos ao museu na hora.",
+        "highlight": "If we catch ... we will arrive",
+        "note": "First Conditional: condição possível no futuro.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "If it will snow tonight, we won't ride our bikes.",
+        "translation": "Se nevar hoje à noite, não andaremos de bicicleta. (Incorreto)",
+        "highlight": "If it will snow",
+        "note": "Após 'if', usamos Present Simple ('If it snows'), jamais 'will'!",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 53,
+    "levelId": 4,
+    "grammarTopic": "reflexive indefinite and relative pronouns",
+    "title": "Pronomes Reflexivos, Indefinidos & Relativos",
+    "explanation": "Pronomes reflexivos ('myself, yourself, himself, herself, itself, ourselves, yourselves, themselves') indicam que quem faz a ação também a recebe ('She looked at herself in the mirror') ou enfatizam 'sozinho'. Pronomes indefinidos ('everyone, someone, anyone, no one / everything, something, everywhere') usam verbo no singular. Pronomes relativos ligam orações: 'who' (pessoas), 'which' (coisas/animais), 'that' (ambos), 'where' (lugares) e 'whose' (posse).",
+    "formula": "Reflexive: V + myself/yourself... | Relative: ...who (pessoa) / which (coisa) / where (lugar)",
+    "sortOrder": 12,
+    "iconEmoji": "🪞",
+    "examples": [
+      {
+        "sentence": "Be careful with that knife or you'll cut yourself! Did you make this cake by yourself?",
+        "translation": "Cuidado com essa faca ou você vai se cortar! Você fez este bolo sozinho?",
+        "highlight": "cut yourself / by yourself",
+        "note": "'By yourself' significa sozinho, sem ajuda.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "A dentist is a person who looks after your teeth, and a telescope is a tool which helps us see stars.",
+        "translation": "Um dentista é uma pessoa que cuida dos seus dentes, e um telescópio é uma ferramenta que nos ajuda a ver estrelas.",
+        "highlight": "who looks / which helps",
+        "note": "'Who' refere-se a pessoas; 'which' refere-se a coisas.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Everyone is excited about the school trip, and nobody wants to stay at home.",
+        "translation": "Todos estão animados com a excursão da escola, e ninguém quer ficar em casa.",
+        "highlight": "Everyone is / nobody wants",
+        "note": "'Everyone', 'somebody' e 'nobody' pedem sempre verbo no singular.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 54,
+    "levelId": 4,
+    "grammarTopic": "question tags and subject questions",
+    "title": "Question Tags & Perguntas de Sujeito vs. Objeto",
+    "explanation": "Em perguntas com 'Who' ou 'What', quando perguntamos QUEM fez a ação (pergunta de sujeito), não usamos 'do/does/did' ('Who broke the window? - Tom broke it'). Quando perguntamos quem recebeu a ação (objeto), usamos o auxiliar ('Who did you meet?'). Já as 'Question Tags' são pequenas perguntas ao final da frase para confirmar algo: frase positiva pede tag negativa e vice-versa!",
+    "formula": "Subject Q: Who + verbo...? (sem do/did) | Object Q: Who + do/did + sujeito + verbo? | Tag: [+], [aux n't + pron]?",
+    "sortOrder": 13,
+    "iconEmoji": "❓",
+    "examples": [
+      {
+        "sentence": "Who invented the telescope? Galileo did! / What did he discover? He discovered Jupiter's moons.",
+        "translation": "Quem inventou o telescópio? Galileu! / O que ele descobriu? Ele descobriu as luas de Júpiter.",
+        "highlight": "Who invented / What did he discover",
+        "note": "'Who invented' pergunta o sujeito (sem 'did'); 'What did he discover' pergunta o objeto (com 'did').",
+        "isCorrect": true
+      },
+      {
+        "sentence": "It's sunny today, isn't it? You like gymnastics, don't you? They weren't late, were they?",
+        "translation": "Está ensolarado hoje, não está? Você gosta de ginástica, não gosta? Eles não se atrasaram, se atrasaram?",
+        "highlight": "isn't it / don't you / were they",
+        "note": "Sempre repita o mesmo auxiliar e use um pronome na tag.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 55,
+    "levelId": 4,
+    "grammarTopic": "adverbs of manner intensifiers and verb patterns",
+    "title": "Advérbios de Modo, Intensificadores & Verbos (-ing vs. To)",
+    "explanation": "Advérbios de modo dizem COMO alguém faz algo, geralmente terminando em '-ly' ('quiet -> quietly', 'happy -> happily'), com exceções como 'good -> well', 'fast -> fast', 'hard -> hard'. Intensificadores graduam adjetivos: 'quite' (razoavelmente), 'very / really' (muito), 'too' (demais/problema) e 'enough' (suficiente, vindo DEPOIS do adjetivo). Alguns verbos pedem '-ing' ('enjoy, finish, mind') e outros pedem 'to + infinitivo' ('want, decide, hope, learn').",
+    "formula": "adj + -ly (except good->well) | adj + enough | enjoy/finish + V-ing | want/decide + to + V",
+    "sortOrder": 14,
+    "iconEmoji": "🎯",
+    "examples": [
+      {
+        "sentence": "She plays the violin beautifully and speaks English very well, even when she works hard.",
+        "translation": "Ela toca violino lindamente e fala inglês muito bem, mesmo quando trabalha duro.",
+        "highlight": "beautifully / very well / hard",
+        "note": "'Well' é o advérbio de 'good'; 'hardly' significa 'quase nunca', não 'duro'.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "I enjoy painting and reading comic books, and we decided to visit the science museum tomorrow.",
+        "translation": "Eu gosto de pintar e ler gibis, e decidimos visitar o museu de ciências amanhã.",
+        "highlight": "enjoy painting / decided to visit",
+        "note": "'Enjoy' pede '-ing'; 'decide' pede 'to + verbo'.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "This backpack isn't big enough for my books, and that suitcase is too heavy to carry.",
+        "translation": "Esta mochila não é grande o suficiente para meus livros, e aquela mala é pesada demais para carregar.",
+        "highlight": "big enough / too heavy",
+        "note": "'Too' vem antes do adjetivo; 'enough' vem DEPOIS do adjetivo ('big enough'), mas ANTES de substantivos ('enough time').",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 56,
+    "levelId": 5,
+    "grammarTopic": "present perfect ever never just already yet",
+    "title": "Present Perfect: Ever, Never, Just, Already, Yet, For & Since",
+    "explanation": "Usamos o Present Perfect ('have/has + particípio passado') para experiências de vida ('Have you ever been to Paris? - No, I've never been there'), ações recém-concluídas ('I've just finished my project'), coisas já feitas ('already') ou ainda não feitas ('yet' em perguntas/negativas). Para duração que continua até hoje: 'for' indica o tempo total ('for five years') e 'since' indica o ponto de início ('since 2021').",
+    "formula": "have/has + (just/already/never) + past participle | ...yet? | for + duração / since + marco inicial",
+    "sortOrder": 12,
+    "iconEmoji": "🌟",
+    "examples": [
+      {
+        "sentence": "Have you ever seen a whale? No, I've never seen one, but I have already seen dolphins!",
+        "translation": "Você já viu uma baleia alguma vez? Não, nunca vi uma, mas já vi golfinhos!",
+        "highlight": "Have you ever seen / never / already",
+        "note": "'Ever' aparece em perguntas; 'never' substitui 'not' na afirmativa.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Dad has just repaired my bike, so we haven't tested the brakes yet.",
+        "translation": "O papai acabou de consertar minha bicicleta, então ainda não testamos os freios.",
+        "highlight": "has just repaired / haven't tested ... yet",
+        "note": "'Yet' vai ao final de frases negativas e interrogativas.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "My aunt has lived in Lisbon for six years, since September 2020.",
+        "translation": "Minha tia mora em Lisboa há seis anos, desde setembro de 2020.",
+        "highlight": "for six years / since September 2020",
+        "note": "Não usamos 'have' ou Present Simple isolado para duração iniciada no passado até agora.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 57,
+    "levelId": 5,
+    "grammarTopic": "passive voice and used to",
+    "title": "Voz Passiva (Present & Past Passive) & Hábitos Passados (Used to)",
+    "explanation": "Usamos a Voz Passiva ('be + particípio passado') quando o foco está no objeto ou na ação, não em quem a fez ('Honey is made by bees', 'This castle was built 500 years ago'). Se quisermos citar o agente, usamos 'by'. Já 'used to + verbo' descreve hábitos ou estados antigos do passado que não acontecem mais ('I used to live in a village; I didn't use to speak English').",
+    "formula": "Passive: is/are ou was/were + past participle (+ by ...) | Habit: used to / didn't use to + verbo",
+    "sortOrder": 13,
+    "iconEmoji": "🏛️",
+    "examples": [
+      {
+        "sentence": "Paper is made from trees, and these colourful posters were designed by the art students.",
+        "translation": "O papel é feito de árvores, e estes pôsteres coloridos foram criados pelos alunos de arte.",
+        "highlight": "is made / were designed by",
+        "note": "Verbo 'to be' define o tempo (is/are = presente; was/were = passado).",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Grandpa used to walk to work every day, and he didn't use to have a mobile phone.",
+        "translation": "O vovô costumava ir a pé para o trabalho todos os dias, e não costumava ter celular.",
+        "highlight": "used to walk / didn't use to have",
+        "note": "Na negativa com 'didn't' e na pergunta com 'Did', o 'd' final sai: 'didn't use to'.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 58,
+    "levelId": 5,
+    "grammarTopic": "conjunctions and linking words",
+    "title": "Conectivos: And, But, Or, Because, So & Although",
+    "explanation": "Conectivos unem ideias com clareza: 'and' (adição), 'but' e 'although' (contraste), 'or' (alternativa), 'because' (motivo/razão) e 'so' (consequência). Também conectamos sequências temporais com 'before', 'after', 'when', 'while' e 'until'.",
+    "formula": "Motivo: [resultado] because [causa] | Consequência: [causa], so [resultado] | Contraste: Although [A], [B]",
+    "sortOrder": 14,
+    "iconEmoji": "🔗",
+    "examples": [
+      {
+        "sentence": "We took our coats and umbrellas because it was windy, so we stayed warm and dry.",
+        "translation": "Levamos nossos casacos e guarda-chuvas porque estava ventando, então ficamos aquecidos e secos.",
+        "highlight": "because / so",
+        "note": "'Because' introduz a causa; 'so' introduz o efeito/consequência.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Although the puzzle was difficult, she finished it before dinner without any help.",
+        "translation": "Embora o quebra-cabeça fosse difícil, ela o terminou antes do jantar sem ajuda.",
+        "highlight": "Although / before",
+        "note": "Não usamos 'but' na mesma oração que já começa com 'Although'.",
+        "isCorrect": true
+      }
+    ]
   }
 ]

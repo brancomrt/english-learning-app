@@ -3663,6 +3663,1502 @@
       "level_id": 1,
       "category_id": 1,
       "image_url": "local:book.jpg"
+    },
+    {
+      "word": "action figure",
+      "definition": "boneco de ação",
+      "example_sentence": "Jack put his favourite action figure on the shelf.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:action_figure.jpg"
+    },
+    {
+      "word": "aeroplane",
+      "definition": "avião (Inglês Britânico)",
+      "example_sentence": "The aeroplane flew high above the white clouds.",
+      "level_id": 1,
+      "category_id": 3,
+      "image_url": "local:aeroplane.jpg"
+    },
+    {
+      "word": "airplane",
+      "definition": "avião (Inglês Americano)",
+      "example_sentence": "We travelled by airplane to visit Grandma.",
+      "level_id": 1,
+      "category_id": 3,
+      "image_url": "local:airplane.jpg"
+    },
+    {
+      "word": "April",
+      "definition": "abril",
+      "example_sentence": "It often rains a lot here in April.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:april.jpg"
+    },
+    {
+      "word": "arrive",
+      "definition": "chegar",
+      "example_sentence": "What time does the train arrive at the station?",
+      "level_id": 1,
+      "category_id": 3,
+      "image_url": "local:arrive.jpg"
+    },
+    {
+      "word": "at night",
+      "definition": "à noite",
+      "example_sentence": "Owls wake up and fly in the forest at night.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:at_night.jpg"
+    },
+    {
+      "word": "August",
+      "definition": "agosto",
+      "example_sentence": "Our summer holiday in Spain is in August.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:august.jpg"
+    },
+    {
+      "word": "backpack",
+      "definition": "mochila",
+      "example_sentence": "Put your notebooks and pencil case in your backpack.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:backpack.jpg"
+    },
+    {
+      "word": "ball",
+      "definition": "bola",
+      "example_sentence": "Kick the ball into the net to score a goal!",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:ball.jpg"
+    },
+    {
+      "word": "balloon",
+      "definition": "balão, bexiga",
+      "example_sentence": "There are five bright balloons at the birthday party.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:balloon.jpg"
+    },
+    {
+      "word": "be",
+      "definition": "ser, estar",
+      "example_sentence": "I want to be a pilot when I grow up.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:be.jpg"
+    },
+    {
+      "word": "bike",
+      "definition": "bicicleta",
+      "example_sentence": "Can you ride a bike without holding the handlebars?",
+      "level_id": 1,
+      "category_id": 3,
+      "image_url": "local:bike.jpg"
+    },
+    {
+      "word": "birthday party",
+      "definition": "festa de aniversário",
+      "example_sentence": "All my classmates came to my birthday party on Saturday.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:birthday_party.jpg"
+    },
+    {
+      "word": "board",
+      "definition": "lousa, quadro; tabuleiro",
+      "example_sentence": "Look at the words the teacher wrote on the board.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:board.jpg"
+    },
+    {
+      "word": "boat",
+      "definition": "barco",
+      "example_sentence": "Whose yellow toy boat is floating in the pond?",
+      "level_id": 1,
+      "category_id": 3,
+      "image_url": "local:boat.jpg"
+    },
+    {
+      "word": "book pack",
+      "definition": "mochila escolar",
+      "example_sentence": "Don't forget your crayons in your book pack.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:book_pack.jpg"
+    },
+    {
+      "word": "bridge",
+      "definition": "ponte",
+      "example_sentence": "Walk across the stone bridge over the river.",
+      "level_id": 1,
+      "category_id": 3,
+      "image_url": "local:bridge.jpg"
+    },
+    {
+      "word": "brush",
+      "definition": "escova; escovar",
+      "example_sentence": "Use a brush to tidy your hair in the morning.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:brush.jpg"
+    },
+    {
+      "word": "bus station",
+      "definition": "rodoviária, terminal de ônibus",
+      "example_sentence": "Many red buses wait at the bus station every morning.",
+      "level_id": 1,
+      "category_id": 3,
+      "image_url": "local:bus_station.jpg"
+    },
+    {
+      "word": "bus stop",
+      "definition": "ponto de ônibus",
+      "example_sentence": "We stand at the bus stop near the zebra crossing.",
+      "level_id": 1,
+      "category_id": 3,
+      "image_url": "local:bus_stop.jpg"
+    },
+    {
+      "word": "bye",
+      "definition": "tchau",
+      "example_sentence": "Bye, Mum! See you after school!",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:bye.jpg"
+    },
+    {
+      "word": "calendar",
+      "definition": "calendário",
+      "example_sentence": "Check the calendar to see what day your birthday is.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:calendar.jpg"
+    },
+    {
+      "word": "can",
+      "definition": "poder, conseguir (habilidade)",
+      "example_sentence": "A frog can jump, but it can't fly.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:can.jpg"
+    },
+    {
+      "word": "candle",
+      "definition": "vela",
+      "example_sentence": "There are eight bright candles on my birthday cake.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:candle.jpg"
+    },
+    {
+      "word": "car park",
+      "definition": "estacionamento",
+      "example_sentence": "Dad parked our car in the supermarket car park.",
+      "level_id": 1,
+      "category_id": 3,
+      "image_url": "local:car_park.jpg"
+    },
+    {
+      "word": "caravan",
+      "definition": "trailer, casa móvel",
+      "example_sentence": "They travelled around the mountains in a caravan.",
+      "level_id": 1,
+      "category_id": 3,
+      "image_url": "local:caravan.jpg"
+    },
+    {
+      "word": "card",
+      "definition": "cartão",
+      "example_sentence": "I made a lovely birthday card for my best friend.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:card.jpg"
+    },
+    {
+      "word": "carriage",
+      "definition": "vagão de trem; carruagem",
+      "example_sentence": "Our seats are in the front carriage of the train.",
+      "level_id": 1,
+      "category_id": 3,
+      "image_url": "local:carriage.jpg"
+    },
+    {
+      "word": "catch a bus",
+      "definition": "pegar um ônibus",
+      "example_sentence": "I catch a bus to school at eight o'clock every morning.",
+      "level_id": 1,
+      "category_id": 3,
+      "image_url": "local:catch_a_bus.jpg"
+    },
+    {
+      "word": "circle",
+      "definition": "círculo; circular",
+      "example_sentence": "Draw a big yellow circle in the middle of the paper.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:circle.jpg"
+    },
+    {
+      "word": "comic book",
+      "definition": "revista em quadrinhos, gibi",
+      "example_sentence": "He enjoys reading an adventure comic book before bed.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:comic_book.jpg"
+    },
+    {
+      "word": "compass",
+      "definition": "bússola",
+      "example_sentence": "A compass always shows where north, south, east and west are.",
+      "level_id": 1,
+      "category_id": 3,
+      "image_url": "local:compass.jpg"
+    },
+    {
+      "word": "crayon",
+      "definition": "giz de cera",
+      "example_sentence": "Can I borrow your purple crayon to draw a monster?",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:crayon.jpg"
+    },
+    {
+      "word": "day",
+      "definition": "dia",
+      "example_sentence": "Which day of the week have we got science?",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:day.jpg"
+    },
+    {
+      "word": "December",
+      "definition": "dezembro",
+      "example_sentence": "December is the coldest month in winter in Europe.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:december.jpg"
+    },
+    {
+      "word": "desk",
+      "definition": "carteira escolar, escrivaninha",
+      "example_sentence": "Put your ruler and pencil case on your desk, please.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:desk.jpg"
+    },
+    {
+      "word": "diary",
+      "definition": "diário, agenda",
+      "example_sentence": "Write the date of the trip in your school diary.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:diary.jpg"
+    },
+    {
+      "word": "dictionary",
+      "definition": "dicionário",
+      "example_sentence": "Look up difficult words in an English dictionary.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:dictionary.jpg"
+    },
+    {
+      "word": "doll",
+      "definition": "boneca",
+      "example_sentence": "Alison's favourite doll is wearing a pink dress.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:doll.jpg"
+    },
+    {
+      "word": "eight",
+      "definition": "oito",
+      "example_sentence": "I'm eight years old and I'm in class three.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:eight.jpg"
+    },
+    {
+      "word": "eighteen",
+      "definition": "dezoito",
+      "example_sentence": "There are eighteen students in our English class.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:eighteen.jpg"
+    },
+    {
+      "word": "eighty",
+      "definition": "oitenta",
+      "example_sentence": "My great-grandfather is eighty years old today!",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:eighty.jpg"
+    },
+    {
+      "word": "eleven",
+      "definition": "onze",
+      "example_sentence": "It's eleven o'clock in the morning.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:eleven.jpg"
+    },
+    {
+      "word": "engine",
+      "definition": "motor, locomotiva",
+      "example_sentence": "The mechanic is repairing the car's noisy engine.",
+      "level_id": 1,
+      "category_id": 3,
+      "image_url": "local:engine.jpg"
+    },
+    {
+      "word": "English",
+      "definition": "inglês (idioma)",
+      "example_sentence": "Do you enjoy learning English with your friends?",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:english.jpg"
+    },
+    {
+      "word": "envelope",
+      "definition": "envelope",
+      "example_sentence": "Put the postcard inside an envelope and stick a stamp on it.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:envelope.jpg"
+    },
+    {
+      "word": "eraser",
+      "definition": "borracha escolar",
+      "example_sentence": "Use an eraser if you make a mistake with your pencil.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:eraser.jpg"
+    },
+    {
+      "word": "excuse me",
+      "definition": "com licença",
+      "example_sentence": "Excuse me, where is the nearest train station?",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:excuse_me.jpg"
+    },
+    {
+      "word": "February",
+      "definition": "fevereiro",
+      "example_sentence": "February is the shortest month of the year.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:february.jpg"
+    },
+    {
+      "word": "fifteen",
+      "definition": "quinze",
+      "example_sentence": "There are fifteen apples in the big basket.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:fifteen.jpg"
+    },
+    {
+      "word": "fifty",
+      "definition": "cinquenta",
+      "example_sentence": "There are fifty states in the United States.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:fifty.jpg"
+    },
+    {
+      "word": "fine",
+      "definition": "bem, ótimo (saúde/estado)",
+      "example_sentence": "How are you today? I'm fine, thank you!",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:fine.jpg"
+    },
+    {
+      "word": "fire engine",
+      "definition": "caminhão de bombeiros",
+      "example_sentence": "A bright red fire engine drove past the school.",
+      "level_id": 1,
+      "category_id": 3,
+      "image_url": "local:fire_engine.jpg"
+    },
+    {
+      "word": "five",
+      "definition": "cinco",
+      "example_sentence": "We learn five new English words every single day!",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:five.jpg"
+    },
+    {
+      "word": "forty",
+      "definition": "quarenta",
+      "example_sentence": "Forty students went on the school trip by bus.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:forty.jpg"
+    },
+    {
+      "word": "four",
+      "definition": "quatro",
+      "example_sentence": "There are four seasons: spring, summer, autumn and winter.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:four.jpg"
+    },
+    {
+      "word": "fourteen",
+      "definition": "quatorze",
+      "example_sentence": "My older cousin is fourteen years old.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:fourteen.jpg"
+    },
+    {
+      "word": "Friday",
+      "definition": "sexta-feira",
+      "example_sentence": "On Friday afternoon we have art and music at school.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:friday.jpg"
+    },
+    {
+      "word": "get off",
+      "definition": "descer (de ônibus/trem)",
+      "example_sentence": "Wait until the bus stops before you get off!",
+      "level_id": 1,
+      "category_id": 3,
+      "image_url": "local:get_off.jpg"
+    },
+    {
+      "word": "get on",
+      "definition": "subir/entrar (em ônibus/trem)",
+      "example_sentence": "Look! Here's our bus; let's get on quickly.",
+      "level_id": 1,
+      "category_id": 3,
+      "image_url": "local:get_on.jpg"
+    },
+    {
+      "word": "glue",
+      "definition": "cola; colar",
+      "example_sentence": "Use glue and scissors to make your art project.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:glue.jpg"
+    },
+    {
+      "word": "go home",
+      "definition": "ir para casa",
+      "example_sentence": "After the English lesson, we go home at four o'clock.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:go_home.jpg"
+    },
+    {
+      "word": "good morning",
+      "definition": "bom dia",
+      "example_sentence": "Good morning, class! Please open your English books.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:good_morning.jpg"
+    },
+    {
+      "word": "goodbye",
+      "definition": "adeus, tchau",
+      "example_sentence": "Say goodbye to your friends before getting in the car.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:goodbye.jpg"
+    },
+    {
+      "word": "gray",
+      "definition": "cinza (Inglês Americano)",
+      "example_sentence": "There's a gray dolphin swimming near the boat.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:gray.jpg"
+    },
+    {
+      "word": "have",
+      "definition": "ter; comer/beber (refeição)",
+      "example_sentence": "I have toast and juice for breakfast at eight o'clock.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:have.jpg"
+    },
+    {
+      "word": "he",
+      "definition": "ele",
+      "example_sentence": "He is my brother Jack, and he is nine years old.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:he.jpg"
+    },
+    {
+      "word": "helicopter",
+      "definition": "helicóptero",
+      "example_sentence": "Look up! A yellow rescue helicopter is flying over the sea.",
+      "level_id": 1,
+      "category_id": 3,
+      "image_url": "local:helicopter.jpg"
+    },
+    {
+      "word": "her",
+      "definition": "dela (possessivo)",
+      "example_sentence": "Where is her new scarf? Her scarf is on the chair.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:her.jpg"
+    },
+    {
+      "word": "here",
+      "definition": "aqui",
+      "example_sentence": "Come here and look at this colourful rainbow!",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:here.jpg"
+    },
+    {
+      "word": "hi",
+      "definition": "oi",
+      "example_sentence": "Hi! My name's Ben. What's your name?",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:hi.jpg"
+    },
+    {
+      "word": "his",
+      "definition": "dele (possessivo)",
+      "example_sentence": "Is this his baseball bat? Yes, it's his!",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:his.jpg"
+    },
+    {
+      "word": "home",
+      "definition": "lar, casa",
+      "example_sentence": "I walk home from school with my friends at four o'clock.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:home.jpg"
+    },
+    {
+      "word": "in the afternoon",
+      "definition": "à tarde",
+      "example_sentence": "We usually play football in the park in the afternoon.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:in_the_afternoon.jpg"
+    },
+    {
+      "word": "in the evening",
+      "definition": "à noite (início da noite)",
+      "example_sentence": "My family watches a film together in the evening.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:in_the_evening.jpg"
+    },
+    {
+      "word": "in the morning",
+      "definition": "de manhã",
+      "example_sentence": "I eat cereal and go to school in the morning.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:in_the_morning.jpg"
+    },
+    {
+      "word": "invitation",
+      "definition": "convite",
+      "example_sentence": "He gave me a colourful invitation to his birthday party.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:invitation.jpg"
+    },
+    {
+      "word": "January",
+      "definition": "janeiro",
+      "example_sentence": "January is the first month of the new year.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:january.jpg"
+    },
+    {
+      "word": "job",
+      "definition": "emprego, profissão",
+      "example_sentence": "What job would you like to do when you are older?",
+      "level_id": 1,
+      "category_id": 2,
+      "image_url": "local:job.jpg"
+    },
+    {
+      "word": "July",
+      "definition": "julho",
+      "example_sentence": "July is usually sunny and warm at the seaside.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:july.jpg"
+    },
+    {
+      "word": "June",
+      "definition": "junho",
+      "example_sentence": "School holidays begin in late June.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:june.jpg"
+    },
+    {
+      "word": "kite",
+      "definition": "pipa",
+      "example_sentence": "My blue kite is flying high in the windy sky.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:kite.jpg"
+    },
+    {
+      "word": "ladder",
+      "definition": "escada portátil",
+      "example_sentence": "The firefighter climbed a tall ladder to rescue the cat.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:ladder.jpg"
+    },
+    {
+      "word": "land",
+      "definition": "pousar, aterrissar; terra",
+      "example_sentence": "Watch the aeroplane land smoothly on the runway.",
+      "level_id": 1,
+      "category_id": 3,
+      "image_url": "local:land.jpg"
+    },
+    {
+      "word": "lesson",
+      "definition": "aula, lição",
+      "example_sentence": "Our English lesson starts at nine o'clock every Monday.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:lesson.jpg"
+    },
+    {
+      "word": "lift",
+      "definition": "elevador (UK); levantar",
+      "example_sentence": "Let's take the lift up to the fourth floor.",
+      "level_id": 1,
+      "category_id": 3,
+      "image_url": "local:lift.jpg"
+    },
+    {
+      "word": "like",
+      "definition": "gostar de; como",
+      "example_sentence": "I like strawberries, and she likes pineapples.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:like.jpg"
+    },
+    {
+      "word": "live",
+      "definition": "morar, viver",
+      "example_sentence": "Where do you live? I live in a yellow house near the river.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:live.jpg"
+    },
+    {
+      "word": "lunchtime",
+      "definition": "hora do almoço",
+      "example_sentence": "At lunchtime, all the pupils eat together in the hall.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:lunchtime.jpg"
+    },
+    {
+      "word": "magazine",
+      "definition": "revista",
+      "example_sentence": "Did you read the funny animal story in that magazine?",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:magazine.jpg"
+    },
+    {
+      "word": "March",
+      "definition": "março",
+      "example_sentence": "Windy spring weather often starts in March.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:march.jpg"
+    },
+    {
+      "word": "May",
+      "definition": "maio",
+      "example_sentence": "Beautiful flowers bloom in the park in May.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:may.jpg"
+    },
+    {
+      "word": "me",
+      "definition": "me, mim (pronome objeto)",
+      "example_sentence": "Pass the red pencil to me, please.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:me.jpg"
+    },
+    {
+      "word": "Monday",
+      "definition": "segunda-feira",
+      "example_sentence": "On Monday mornings we have English and geography.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:monday.jpg"
+    },
+    {
+      "word": "motorbike",
+      "definition": "motocicleta (UK)",
+      "example_sentence": "He wore a black helmet before riding his motorbike.",
+      "level_id": 1,
+      "category_id": 3,
+      "image_url": "local:motorbike.jpg"
+    },
+    {
+      "word": "motorcycle",
+      "definition": "motocicleta (US)",
+      "example_sentence": "A fast motorcycle drove down the quiet street.",
+      "level_id": 1,
+      "category_id": 3,
+      "image_url": "local:motorcycle.jpg"
+    },
+    {
+      "word": "my",
+      "definition": "meu, minha",
+      "example_sentence": "This is my new blue backpack.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:my.jpg"
+    },
+    {
+      "word": "newspaper",
+      "definition": "jornal",
+      "example_sentence": "Grandpa sits in the armchair reading the morning newspaper.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:newspaper.jpg"
+    },
+    {
+      "word": "night",
+      "definition": "noite",
+      "example_sentence": "Stars and the moon appear in the dark sky at night.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:night.jpg"
+    },
+    {
+      "word": "nine",
+      "definition": "nove",
+      "example_sentence": "Lessons start at nine o'clock every morning.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:nine.jpg"
+    },
+    {
+      "word": "nineteen",
+      "definition": "dezenove",
+      "example_sentence": "My older sister is nineteen and studies at university.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:nineteen.jpg"
+    },
+    {
+      "word": "ninety",
+      "definition": "noventa",
+      "example_sentence": "There are ninety stickers in his collection book.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:ninety.jpg"
+    },
+    {
+      "word": "ninety-one",
+      "definition": "noventa e um",
+      "example_sentence": "Page ninety-one has a picture of farm animals.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:ninety_one.jpg"
+    },
+    {
+      "word": "ninety-two",
+      "definition": "noventa e dois",
+      "example_sentence": "He counted ninety-two red marbles in the jar.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:ninety_two.jpg"
+    },
+    {
+      "word": "ninety-three",
+      "definition": "noventa e três",
+      "example_sentence": "Ninety-three minus three equals ninety.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:ninety_three.jpg"
+    },
+    {
+      "word": "ninety-four",
+      "definition": "noventa e quatro",
+      "example_sentence": "She scored ninety-four points in the computer game.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:ninety_four.jpg"
+    },
+    {
+      "word": "ninety-five",
+      "definition": "noventa e cinco",
+      "example_sentence": "Ninety-five percent of the pupils enjoyed the play.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:ninety_five.jpg"
+    },
+    {
+      "word": "ninety-six",
+      "definition": "noventa e seis",
+      "example_sentence": "There are ninety-six pages in this storybook.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:ninety_six.jpg"
+    },
+    {
+      "word": "ninety-seven",
+      "definition": "noventa e sete",
+      "example_sentence": "The old clock is ninety-seven years old.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:ninety_seven.jpg"
+    },
+    {
+      "word": "ninety-eight",
+      "definition": "noventa e oito",
+      "example_sentence": "Ninety-eight plus two equals one hundred.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:ninety_eight.jpg"
+    },
+    {
+      "word": "ninety-nine",
+      "definition": "noventa e nove",
+      "example_sentence": "There are ninety-nine balloons ready for the party.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:ninety_nine.jpg"
+    },
+    {
+      "word": "notepad",
+      "definition": "bloco de notas",
+      "example_sentence": "Take a pen and a small notepad to write down new words.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:notepad.jpg"
+    },
+    {
+      "word": "November",
+      "definition": "novembro",
+      "example_sentence": "The leaves turn golden and fall in November.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:november.jpg"
+    },
+    {
+      "word": "October",
+      "definition": "outubro",
+      "example_sentence": "In October, the weather gets cooler and windier.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:october.jpg"
+    },
+    {
+      "word": "oh dear",
+      "definition": "oh céus, que pena",
+      "example_sentence": "Oh dear! I forgot my umbrella and it's starting to rain!",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:oh_dear.jpg"
+    },
+    {
+      "word": "one",
+      "definition": "um, uma",
+      "example_sentence": "There is one big yellow sun in the sky.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:one.jpg"
+    },
+    {
+      "word": "one hundred",
+      "definition": "cem",
+      "example_sentence": "Ten multiplied by ten equals one hundred.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:one_hundred.jpg"
+    },
+    {
+      "word": "one thousand",
+      "definition": "mil",
+      "example_sentence": "There are one thousand years in a millennium.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:one_thousand.jpg"
+    },
+    {
+      "word": "one million",
+      "definition": "um milhão",
+      "example_sentence": "One million stars shine far away in the galaxy.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:one_million.jpg"
+    },
+    {
+      "word": "our",
+      "definition": "nosso, nossa",
+      "example_sentence": "Our classroom is on the second floor.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:our.jpg"
+    },
+    {
+      "word": "paint",
+      "definition": "tinta; pintar",
+      "example_sentence": "We used blue and green paint to make a sea poster.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:paint.jpg"
+    },
+    {
+      "word": "paper",
+      "definition": "papel",
+      "example_sentence": "Give each student a white sheet of paper to draw on.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:paper.jpg"
+    },
+    {
+      "word": "passenger",
+      "definition": "passageiro(a)",
+      "example_sentence": "Every passenger on the bus bought a ticket.",
+      "level_id": 1,
+      "category_id": 3,
+      "image_url": "local:passenger.jpg"
+    },
+    {
+      "word": "platform",
+      "definition": "plataforma (de trem)",
+      "example_sentence": "Our train leaves from platform three in five minutes.",
+      "level_id": 1,
+      "category_id": 3,
+      "image_url": "local:platform.jpg"
+    },
+    {
+      "word": "please",
+      "definition": "por favor",
+      "example_sentence": "Pass me the salt and pepper, please.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:please.jpg"
+    },
+    {
+      "word": "postcard",
+      "definition": "cartão-postal",
+      "example_sentence": "Send me a postcard when you arrive in Lisbon!",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:postcard.jpg"
+    },
+    {
+      "word": "poster",
+      "definition": "pôster, cartaz",
+      "example_sentence": "There is a huge space poster hanging on his bedroom wall.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:poster.jpg"
+    },
+    {
+      "word": "puppet",
+      "definition": "fantoche, marionete",
+      "example_sentence": "The children laughed at the funny alligator puppet.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:puppet.jpg"
+    },
+    {
+      "word": "puzzle book",
+      "definition": "livro de passatempos",
+      "example_sentence": "She enjoys doing crosswords in her puzzle book on the train.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:puzzle_book.jpg"
+    },
+    {
+      "word": "railway track",
+      "definition": "linha férrea, trilho do trem",
+      "example_sentence": "The fast train travels smoothly along the railway track.",
+      "level_id": 1,
+      "category_id": 3,
+      "image_url": "local:railway_track.jpg"
+    },
+    {
+      "word": "rectangle",
+      "definition": "retângulo",
+      "example_sentence": "A classroom door usually has the shape of a tall rectangle.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:rectangle.jpg"
+    },
+    {
+      "word": "road",
+      "definition": "estrada, rua",
+      "example_sentence": "Look both ways before crossing the busy main road.",
+      "level_id": 1,
+      "category_id": 3,
+      "image_url": "local:road.jpg"
+    },
+    {
+      "word": "robot",
+      "definition": "robô",
+      "example_sentence": "Sam built a cool silver robot that can walk and wave!",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:robot.jpg"
+    },
+    {
+      "word": "rubber",
+      "definition": "borracha escolar (UK)",
+      "example_sentence": "Can I borrow your rubber to erase this line, please?",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:rubber.jpg"
+    },
+    {
+      "word": "Saturday",
+      "definition": "sábado",
+      "example_sentence": "On Saturday morning we always go swimming or play football.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:saturday.jpg"
+    },
+    {
+      "word": "scissors",
+      "definition": "tesoura",
+      "example_sentence": "Cut the colourful paper carefully with your scissors.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:scissors.jpg"
+    },
+    {
+      "word": "seat",
+      "definition": "assento, lugar",
+      "example_sentence": "Please take your seat before the school play begins.",
+      "level_id": 1,
+      "category_id": 3,
+      "image_url": "local:seat.jpg"
+    },
+    {
+      "word": "September",
+      "definition": "setembro",
+      "example_sentence": "The new school term begins in September in Europe.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:september.jpg"
+    },
+    {
+      "word": "seven",
+      "definition": "sete",
+      "example_sentence": "There are seven days in a week and seven colours in a rainbow.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:seven.jpg"
+    },
+    {
+      "word": "seventeen",
+      "definition": "dezessete",
+      "example_sentence": "Seventeen is an odd number between sixteen and eighteen.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:seventeen.jpg"
+    },
+    {
+      "word": "seventy",
+      "definition": "setenta",
+      "example_sentence": "Grandpa just celebrated his seventy-first birthday!",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:seventy.jpg"
+    },
+    {
+      "word": "shape",
+      "definition": "forma geométrica",
+      "example_sentence": "A circle, a square and a triangle are basic shapes.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:shape.jpg"
+    },
+    {
+      "word": "she",
+      "definition": "ela",
+      "example_sentence": "She is my cousin Anna, and she loves riding horses.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:she.jpg"
+    },
+    {
+      "word": "ship",
+      "definition": "navio",
+      "example_sentence": "A huge cargo ship sailed slowly out of the harbour.",
+      "level_id": 1,
+      "category_id": 3,
+      "image_url": "local:ship.jpg"
+    },
+    {
+      "word": "six",
+      "definition": "seis",
+      "example_sentence": "A ladybird and an ant each have six tiny legs.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:six.jpg"
+    },
+    {
+      "word": "sixteen",
+      "definition": "dezesseis",
+      "example_sentence": "She invited sixteen friends to her garden party.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:sixteen.jpg"
+    },
+    {
+      "word": "sixty",
+      "definition": "sessenta",
+      "example_sentence": "There are sixty minutes in one hour.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:sixty.jpg"
+    },
+    {
+      "word": "square",
+      "definition": "quadrado; praça",
+      "example_sentence": "Every side of a square has exactly the same length.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:square.jpg"
+    },
+    {
+      "word": "stamp",
+      "definition": "selo postal",
+      "example_sentence": "Stick a stamp in the top right corner of the envelope.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:stamp.jpg"
+    },
+    {
+      "word": "station",
+      "definition": "estação (de trem/metrô)",
+      "example_sentence": "Catch the eight o'clock train from the central station.",
+      "level_id": 1,
+      "category_id": 3,
+      "image_url": "local:station.jpg"
+    },
+    {
+      "word": "story",
+      "definition": "história, conto",
+      "example_sentence": "Grandma always reads an adventure story before bedtime.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:story.jpg"
+    },
+    {
+      "word": "suitcase",
+      "definition": "mala de viagem",
+      "example_sentence": "Pack your clothes and sunglasses into the blue suitcase.",
+      "level_id": 1,
+      "category_id": 3,
+      "image_url": "local:suitcase.jpg"
+    },
+    {
+      "word": "Sunday",
+      "definition": "domingo",
+      "example_sentence": "On Sunday afternoon our whole family has a big picnic.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:sunday.jpg"
+    },
+    {
+      "word": "teddy",
+      "definition": "ursinho de pelúcia",
+      "example_sentence": "Jamie can't sleep without his favourite brown teddy.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:teddy.jpg"
+    },
+    {
+      "word": "teddy bear",
+      "definition": "ursinho de pelúcia",
+      "example_sentence": "This soft teddy bear was a present from Grandma.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:teddy_bear.jpg"
+    },
+    {
+      "word": "ten",
+      "definition": "dez",
+      "example_sentence": "We have got ten fingers on our two hands.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:ten.jpg"
+    },
+    {
+      "word": "thank you",
+      "definition": "obrigado(a)",
+      "example_sentence": "How are you? I'm very well, thank you!",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:thank_you.jpg"
+    },
+    {
+      "word": "that",
+      "definition": "aquele, aquela, aquilo",
+      "example_sentence": "Look over there! What is that yellow bird in the tree?",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:that.jpg"
+    },
+    {
+      "word": "their",
+      "definition": "deles, delas (possessivo)",
+      "example_sentence": "Tom and Jack are riding their new bikes.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:their.jpg"
+    },
+    {
+      "word": "there",
+      "definition": "lá, ali",
+      "example_sentence": "Put the heavy brown box over there on the floor.",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:there.jpg"
+    },
+    {
+      "word": "thing",
+      "definition": "coisa, objeto",
+      "example_sentence": "What is the name of this funny red thing?",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:thing.jpg"
+    },
+    {
+      "word": "thirteen",
+      "definition": "treze",
+      "example_sentence": "Thirteen plus seven equals twenty.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:thirteen.jpg"
+    },
+    {
+      "word": "thirty",
+      "definition": "trinta",
+      "example_sentence": "There are thirty days in September, April, June and November.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:thirty.jpg"
+    },
+    {
+      "word": "this",
+      "definition": "este, esta, isto",
+      "example_sentence": "Is this your pencil case? Yes, it is!",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:this.jpg"
+    },
+    {
+      "word": "three",
+      "definition": "três",
+      "example_sentence": "We have three English classes every week.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:three.jpg"
+    },
+    {
+      "word": "Thursday",
+      "definition": "quinta-feira",
+      "example_sentence": "On Thursday we go to the school library after lunch.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:thursday.jpg"
+    },
+    {
+      "word": "timetable",
+      "definition": "grade de horários",
+      "example_sentence": "Check the school timetable to see when maths starts!",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:timetable.jpg"
+    },
+    {
+      "word": "tool",
+      "definition": "ferramenta",
+      "example_sentence": "A hammer and a screwdriver are useful tools for fixing things.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:tool.jpg"
+    },
+    {
+      "word": "toolbox",
+      "definition": "caixa de ferramentas",
+      "example_sentence": "Dad keeps all his metal tools neatly in a red toolbox.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:toolbox.jpg"
+    },
+    {
+      "word": "torch",
+      "definition": "lanterna",
+      "example_sentence": "Bring a bright torch when we explore the dark forest path.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:torch.jpg"
+    },
+    {
+      "word": "tour",
+      "definition": "passeio turístico, excursão",
+      "example_sentence": "We took a guided tour around the ancient stone castle.",
+      "level_id": 1,
+      "category_id": 3,
+      "image_url": "local:tour.jpg"
+    },
+    {
+      "word": "toy box",
+      "definition": "caixa de brinquedos",
+      "example_sentence": "Put all the dolls and robots back inside the toy box!",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:toy_box.jpg"
+    },
+    {
+      "word": "traffic",
+      "definition": "trânsito, tráfego",
+      "example_sentence": "Why is the bus late? Because there's heavy traffic today!",
+      "level_id": 1,
+      "category_id": 3,
+      "image_url": "local:traffic.jpg"
+    },
+    {
+      "word": "traffic lights",
+      "definition": "semáforo, farol",
+      "example_sentence": "Always wait until the traffic lights turn green before crossing!",
+      "level_id": 1,
+      "category_id": 3,
+      "image_url": "local:traffic_lights.jpg"
+    },
+    {
+      "word": "travel",
+      "definition": "viajar",
+      "example_sentence": "Would you like to travel around the world by train?",
+      "level_id": 1,
+      "category_id": 3,
+      "image_url": "local:travel.jpg"
+    },
+    {
+      "word": "triangle",
+      "definition": "triângulo",
+      "example_sentence": "A triangle is a flat shape with three straight sides.",
+      "level_id": 1,
+      "category_id": 29,
+      "image_url": "local:triangle.jpg"
+    },
+    {
+      "word": "truck",
+      "definition": "caminhão (US)",
+      "example_sentence": "A big yellow truck is carrying boxes along the highway.",
+      "level_id": 1,
+      "category_id": 3,
+      "image_url": "local:truck.jpg"
+    },
+    {
+      "word": "Tuesday",
+      "definition": "terça-feira",
+      "example_sentence": "On Tuesday afternoons we play basketball on the court.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:tuesday.jpg"
+    },
+    {
+      "word": "twelve",
+      "definition": "doze",
+      "example_sentence": "There are twelve months in one full year.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:twelve.jpg"
+    },
+    {
+      "word": "twenty",
+      "definition": "vinte",
+      "example_sentence": "Twenty students are sitting quietly in the library.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:twenty.jpg"
+    },
+    {
+      "word": "two",
+      "definition": "dois, duas",
+      "example_sentence": "A bird has got two wings and two thin legs.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:two.jpg"
+    },
+    {
+      "word": "tyre",
+      "definition": "pneu (UK)",
+      "example_sentence": "Oh no! My bicycle's front tyre is flat!",
+      "level_id": 1,
+      "category_id": 3,
+      "image_url": "local:tyre.jpg"
+    },
+    {
+      "word": "visit",
+      "definition": "visitar",
+      "example_sentence": "Next weekend we will visit our grandparents on their farm.",
+      "level_id": 1,
+      "category_id": 3,
+      "image_url": "local:visit.jpg"
+    },
+    {
+      "word": "Wednesday",
+      "definition": "quarta-feira",
+      "example_sentence": "On Wednesday evenings I practise playing the guitar.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:wednesday.jpg"
+    },
+    {
+      "word": "your",
+      "definition": "seu, sua, seus, suas",
+      "example_sentence": "Is this your new eraser? Yes, thank you!",
+      "level_id": 1,
+      "category_id": 1,
+      "image_url": "local:your.jpg"
+    },
+    {
+      "word": "zebra crossing",
+      "definition": "faixa de pedestres (UK)",
+      "example_sentence": "Always cross the street safely at the zebra crossing.",
+      "level_id": 1,
+      "category_id": 3,
+      "image_url": "local:zebra_crossing.jpg"
+    },
+    {
+      "word": "zero",
+      "definition": "zero",
+      "example_sentence": "Water freezes into ice at zero degrees Celsius.",
+      "level_id": 1,
+      "category_id": 30,
+      "image_url": "local:zero.jpg"
     }
   ]
 }

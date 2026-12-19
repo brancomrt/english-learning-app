@@ -20219,6 +20219,1559 @@
       "answer": "Yes, we read with our eyes.",
       "alt_answers": [],
       "grammar": "with our eyes"
+    },
+    {
+      "id": 1765,
+      "level": 1,
+      "lesson": 15,
+      "prompt": "Hello! What's your name?",
+      "context": "dizer seu nome (ex: Ana / Jamie)",
+      "answer": "My name's Jamie.",
+      "alt_answers": [
+        "My name is Ana.",
+        "I'm Ana."
+      ],
+      "grammar": "greetings - what is your name"
+    },
+    {
+      "id": 1766,
+      "level": 1,
+      "lesson": 15,
+      "prompt": "How are you today?",
+      "context": "educado (GF1 Starter)",
+      "answer": "I'm fine, thank you.",
+      "alt_answers": [
+        "I'm very well, thank you.",
+        "Fine, thanks."
+      ],
+      "grammar": "greetings - how are you"
+    },
+    {
+      "id": 1767,
+      "level": 1,
+      "lesson": 15,
+      "prompt": "How old are you? (seven)",
+      "context": "idade com to be (GF1 Starter)",
+      "answer": "I'm seven years old.",
+      "alt_answers": [
+        "I'm seven.",
+        "I am seven."
+      ],
+      "grammar": "to be - age"
+    },
+    {
+      "id": 1768,
+      "level": 1,
+      "lesson": 15,
+      "prompt": "Who's this? (Alison)",
+      "context": "apresentando alguém (GF1 Starter)",
+      "answer": "This is Alison.",
+      "alt_answers": [
+        "She is Alison.",
+        "That's Alison."
+      ],
+      "grammar": "questions - who is this"
+    },
+    {
+      "id": 1769,
+      "level": 1,
+      "lesson": 15,
+      "prompt": "Is this a rubber or a ruler? (borracha)",
+      "context": "escolher opção (GF1 U1)",
+      "answer": "It's a rubber.",
+      "alt_answers": [
+        "It's an eraser."
+      ],
+      "grammar": "articles - a / an"
+    },
+    {
+      "id": 1770,
+      "level": 1,
+      "lesson": 15,
+      "prompt": "Is this an umbrella? (sim)",
+      "context": "objeto com vogal (GF1 U1)",
+      "answer": "Yes, it is. It's an umbrella.",
+      "alt_answers": [
+        "Yes, it is."
+      ],
+      "grammar": "articles - an before vowel"
+    },
+    {
+      "id": 1771,
+      "level": 1,
+      "lesson": 16,
+      "prompt": "Is this your teddy? (sim)",
+      "context": "posse (GF1 U2)",
+      "answer": "Yes, it is. It's my teddy.",
+      "alt_answers": [
+        "Yes, it's my teddy."
+      ],
+      "grammar": "possessive adjectives - my / your"
+    },
+    {
+      "id": 1772,
+      "level": 1,
+      "lesson": 16,
+      "prompt": "Whose boat is this? (meu)",
+      "context": "posse com whose (EFE U7 / JEG U56)",
+      "answer": "It's mine.",
+      "alt_answers": [
+        "It's my boat."
+      ],
+      "grammar": "whose and possessive pronouns"
+    },
+    {
+      "id": 1773,
+      "level": 1,
+      "lesson": 16,
+      "prompt": "Whose pencil case is that? (Jamie)",
+      "context": "genitivo 's (GF1 U7)",
+      "answer": "It's Jamie's pencil case.",
+      "alt_answers": [
+        "It's his pencil case.",
+        "It's Jamie's."
+      ],
+      "grammar": "possessive 's"
+    },
+    {
+      "id": 1774,
+      "level": 1,
+      "lesson": 16,
+      "prompt": "Are these your new chairs? (não / mesas)",
+      "context": "demonstrativos plural (GF2 U1)",
+      "answer": "No, they aren't; they're tables.",
+      "alt_answers": [
+        "No, these aren't my chairs."
+      ],
+      "grammar": "demonstratives - these / those"
+    },
+    {
+      "id": 1775,
+      "level": 1,
+      "lesson": 16,
+      "prompt": "What are those in the playground? (balanços)",
+      "context": "plural distante (GF2 U1)",
+      "answer": "Those are swings.",
+      "alt_answers": [
+        "They're swings."
+      ],
+      "grammar": "demonstratives - those"
+    },
+    {
+      "id": 1776,
+      "level": 1,
+      "lesson": 16,
+      "prompt": "What's in your school bag? (três lápis)",
+      "context": "there are + plural (EFE U4)",
+      "answer": "There are three pencils in my bag.",
+      "alt_answers": [
+        "I have three pencils in my bag."
+      ],
+      "grammar": "there is / there are"
+    },
+    {
+      "id": 1777,
+      "level": 1,
+      "lesson": 17,
+      "prompt": "Is he a policeman or a fireman? (policial)",
+      "context": "profissões (GF1 U4)",
+      "answer": "He's a policeman.",
+      "alt_answers": [
+        "He is a police officer."
+      ],
+      "grammar": "jobs - to be affirmative"
+    },
+    {
+      "id": 1778,
+      "level": 1,
+      "lesson": 17,
+      "prompt": "Is she a nurse? (não / veterinária)",
+      "context": "profissões negativa (GF1 U4)",
+      "answer": "No, she isn't; she's a vet.",
+      "alt_answers": [
+        "No, she isn't. She's a vet."
+      ],
+      "grammar": "jobs - to be negative"
+    },
+    {
+      "id": 1779,
+      "level": 1,
+      "lesson": 17,
+      "prompt": "Are they firefighters? (sim)",
+      "context": "profissões plural (GF1 U4 / GF2 U2)",
+      "answer": "Yes, they are.",
+      "alt_answers": [
+        "Yes, they are firefighters."
+      ],
+      "grammar": "to be - plural questions"
+    },
+    {
+      "id": 1780,
+      "level": 1,
+      "lesson": 17,
+      "prompt": "Are you hungry or thirsty? (com sede)",
+      "context": "sentimentos (GF2 U2)",
+      "answer": "I'm thirsty.",
+      "alt_answers": [
+        "I am thirsty."
+      ],
+      "grammar": "feelings - adjectives with be"
+    },
+    {
+      "id": 1781,
+      "level": 1,
+      "lesson": 17,
+      "prompt": "Is the boy scared of the spider? (sim)",
+      "context": "adjetivo scared (5W W9/W27)",
+      "answer": "Yes, he is scared of the spider.",
+      "alt_answers": [
+        "Yes, he is."
+      ],
+      "grammar": "feelings - scared / excited"
+    },
+    {
+      "id": 1782,
+      "level": 1,
+      "lesson": 17,
+      "prompt": "Who's she in the photo? (minha avó)",
+      "context": "família (GF1 U6 / EFE U6)",
+      "answer": "She's my grandma.",
+      "alt_answers": [
+        "She's my grandmother."
+      ],
+      "grammar": "family - grandma / grandpa"
+    },
+    {
+      "id": 1783,
+      "level": 1,
+      "lesson": 18,
+      "prompt": "Where's the red ball? (embaixo da gangorra)",
+      "context": "preposição under (GF1 U5)",
+      "answer": "It's under the seesaw.",
+      "alt_answers": [
+        "The red ball is under the seesaw."
+      ],
+      "grammar": "prepositions - under"
+    },
+    {
+      "id": 1784,
+      "level": 1,
+      "lesson": 18,
+      "prompt": "Where's the teddy bear? (na bolsa)",
+      "context": "preposição in (GF1 U5)",
+      "answer": "It's in the bag.",
+      "alt_answers": [
+        "The teddy bear is in the bag."
+      ],
+      "grammar": "prepositions - in"
+    },
+    {
+      "id": 1785,
+      "level": 1,
+      "lesson": 18,
+      "prompt": "Where's the kite? (em cima do escorregador)",
+      "context": "preposição on (GF1 U5)",
+      "answer": "It's on the slide.",
+      "alt_answers": [
+        "The kite is on the slide."
+      ],
+      "grammar": "prepositions - on"
+    },
+    {
+      "id": 1786,
+      "level": 1,
+      "lesson": 18,
+      "prompt": "Where are Grandma and Grandpa? (no jardim)",
+      "context": "lugares da casa (GF1 U8)",
+      "answer": "They're in the garden.",
+      "alt_answers": [
+        "They are in the garden."
+      ],
+      "grammar": "where are - rooms of house"
+    },
+    {
+      "id": 1787,
+      "level": 1,
+      "lesson": 18,
+      "prompt": "Where's the dining room? (andar de baixo)",
+      "context": "andares (5W W22)",
+      "answer": "It's downstairs, next to the kitchen.",
+      "alt_answers": [
+        "It's downstairs."
+      ],
+      "grammar": "house - downstairs / upstairs"
+    },
+    {
+      "id": 1788,
+      "level": 1,
+      "lesson": 18,
+      "prompt": "Where's the blue chair? (entre a escrivaninha e a estante)",
+      "context": "preposição between (GF2 U4)",
+      "answer": "It's between the desk and the bookcase.",
+      "alt_answers": [
+        "The blue chair is between the desk and the bookcase."
+      ],
+      "grammar": "prepositions - between / next to"
+    },
+    {
+      "id": 1789,
+      "level": 1,
+      "lesson": 19,
+      "prompt": "Have you got an apple in your lunchbox? (sim)",
+      "context": "posse com have got (GF1 U9)",
+      "answer": "Yes, I have.",
+      "alt_answers": [
+        "Yes, I've got an apple."
+      ],
+      "grammar": "have got - short answers"
+    },
+    {
+      "id": 1790,
+      "level": 1,
+      "lesson": 19,
+      "prompt": "Has your sister got curly hair? (não / liso)",
+      "context": "aparência física (GF1 U10)",
+      "answer": "No, she hasn't; she's got straight hair.",
+      "alt_answers": [
+        "No, she hasn't. She's got straight hair."
+      ],
+      "grammar": "have got - describing appearance"
+    },
+    {
+      "id": 1791,
+      "level": 1,
+      "lesson": 19,
+      "prompt": "Have we got any oranges or mangoes? (mangas)",
+      "context": "frutas com have got (EFE U17)",
+      "answer": "We've got some mangoes, but we haven't got any oranges.",
+      "alt_answers": [
+        "We have got mangoes."
+      ],
+      "grammar": "have got - some / any"
+    },
+    {
+      "id": 1792,
+      "level": 1,
+      "lesson": 19,
+      "prompt": "How many cousins have you got? (três)",
+      "context": "família extensa (5W)",
+      "answer": "I've got three cousins.",
+      "alt_answers": [
+        "I have got three cousins."
+      ],
+      "grammar": "family - have got"
+    },
+    {
+      "id": 1793,
+      "level": 1,
+      "lesson": 19,
+      "prompt": "What colour is your new baseball cap? (vermelho)",
+      "context": "roupas e cores (5W W11)",
+      "answer": "It's red.",
+      "alt_answers": [
+        "My baseball cap is red."
+      ],
+      "grammar": "clothes - baseball cap"
+    },
+    {
+      "id": 1794,
+      "level": 1,
+      "lesson": 19,
+      "prompt": "Has your puppy got long ears and a short tail? (sim)",
+      "context": "animais de estimação (EFE U10 / 5W W49)",
+      "answer": "Yes, it has.",
+      "alt_answers": [
+        "Yes, my puppy has got long ears."
+      ],
+      "grammar": "animals - parts of body"
+    },
+    {
+      "id": 1795,
+      "level": 1,
+      "lesson": 20,
+      "prompt": "Can a parrot fly? (sim)",
+      "context": "habilidade animal (GF1 U14)",
+      "answer": "Yes, it can.",
+      "alt_answers": [
+        "Yes, a parrot can fly."
+      ],
+      "grammar": "can - animals ability"
+    },
+    {
+      "id": 1796,
+      "level": 1,
+      "lesson": 20,
+      "prompt": "Can a zebra climb trees? (não)",
+      "context": "negativa can't (GF1 U14)",
+      "answer": "No, it can't.",
+      "alt_answers": [
+        "No, a zebra can't climb trees."
+      ],
+      "grammar": "can't - animals ability"
+    },
+    {
+      "id": 1797,
+      "level": 1,
+      "lesson": 20,
+      "prompt": "Can you swim and ride a bike? (sim)",
+      "context": "habilidades pessoais (GF2 U3 / EFE U19)",
+      "answer": "Yes, I can swim and ride a bike.",
+      "alt_answers": [
+        "Yes, I can."
+      ],
+      "grammar": "can - multiple actions"
+    },
+    {
+      "id": 1798,
+      "level": 1,
+      "lesson": 20,
+      "prompt": "Do you like tigers or snakes? (gosto de tigres)",
+      "context": "gostos no presente (GF1 U11)",
+      "answer": "I like tigers, but I don't like snakes.",
+      "alt_answers": [
+        "I like tigers."
+      ],
+      "grammar": "present simple - like / don't like"
+    },
+    {
+      "id": 1799,
+      "level": 1,
+      "lesson": 20,
+      "prompt": "Do you play badminton or table tennis? (pingue-pongue)",
+      "context": "esportes (EFE U16 / 5W W23)",
+      "answer": "I play table tennis.",
+      "alt_answers": [
+        "I like playing table tennis."
+      ],
+      "grammar": "sports - present simple"
+    },
+    {
+      "id": 1800,
+      "level": 1,
+      "lesson": 20,
+      "prompt": "What would you like for lunch? (pizza / por favor)",
+      "context": "pedido educado (EFE U23)",
+      "answer": "I'd like some pizza, please.",
+      "alt_answers": [
+        "I would like a slice of pizza, please."
+      ],
+      "grammar": "would like - polite requests"
+    },
+    {
+      "id": 1801,
+      "level": 2,
+      "lesson": 28,
+      "prompt": "What have we got on Monday morning? (inglês e matemática)",
+      "context": "disciplinas escolares (GF2 U5)",
+      "answer": "We've got English and maths on Monday morning.",
+      "alt_answers": [
+        "We have English and maths."
+      ],
+      "grammar": "school subjects - have got"
+    },
+    {
+      "id": 1802,
+      "level": 2,
+      "lesson": 28,
+      "prompt": "When have they got art and music? (na quarta-feira)",
+      "context": "dias da semana (GF2 U5)",
+      "answer": "They've got art and music on Wednesday.",
+      "alt_answers": [
+        "They have got art and music on Wednesday."
+      ],
+      "grammar": "when have we got - days of week"
+    },
+    {
+      "id": 1803,
+      "level": 2,
+      "lesson": 28,
+      "prompt": "Is that our classroom or their classroom? (nosso)",
+      "context": "possessivos our / their (GF2 U5)",
+      "answer": "It's our classroom.",
+      "alt_answers": [
+        "That's our classroom."
+      ],
+      "grammar": "possessive adjectives - our / their"
+    },
+    {
+      "id": 1804,
+      "level": 2,
+      "lesson": 28,
+      "prompt": "Where are their backpacks? (na biblioteca)",
+      "context": "possessivo their (GF2 U5)",
+      "answer": "Their backpacks are in the library.",
+      "alt_answers": [
+        "They're in the library."
+      ],
+      "grammar": "possessive adjectives - their"
+    },
+    {
+      "id": 1805,
+      "level": 2,
+      "lesson": 28,
+      "prompt": "Which school subject do you prefer: history or geography? (geografia)",
+      "context": "preferência de matéria (5W W47)",
+      "answer": "I prefer geography.",
+      "alt_answers": [
+        "I like geography better."
+      ],
+      "grammar": "school subjects - geography / history"
+    },
+    {
+      "id": 1806,
+      "level": 2,
+      "lesson": 28,
+      "prompt": "Which day comes after Thursday and before Saturday?",
+      "context": "sequência de dias (5W p217)",
+      "answer": "Friday comes after Thursday and before Saturday.",
+      "alt_answers": [
+        "Friday."
+      ],
+      "grammar": "days of the week"
+    },
+    {
+      "id": 1807,
+      "level": 2,
+      "lesson": 29,
+      "prompt": "What do you do after school on Tuesdays? (lição de casa)",
+      "context": "rotina presente (GF2 U6)",
+      "answer": "I do my homework and then listen to music.",
+      "alt_answers": [
+        "I do homework after school."
+      ],
+      "grammar": "present simple - after school"
+    },
+    {
+      "id": 1808,
+      "level": 2,
+      "lesson": 29,
+      "prompt": "What time do you wake up on weekdays? (7 horas)",
+      "context": "horas + rotina (EFE U25)",
+      "answer": "I wake up at seven o'clock in the morning.",
+      "alt_answers": [
+        "I get up at 7 a.m."
+      ],
+      "grammar": "telling time - in the morning"
+    },
+    {
+      "id": 1809,
+      "level": 2,
+      "lesson": 29,
+      "prompt": "What's the time right now? (nove e meia)",
+      "context": "horas - half past (GF2 U11)",
+      "answer": "It's half past nine.",
+      "alt_answers": [
+        "It's nine thirty."
+      ],
+      "grammar": "telling time - half past"
+    },
+    {
+      "id": 1810,
+      "level": 2,
+      "lesson": 29,
+      "prompt": "What time does the train leave? (quinze para as quatro)",
+      "context": "horas - quarter to (GF2 U11)",
+      "answer": "It leaves at quarter to four.",
+      "alt_answers": [
+        "At 3:45."
+      ],
+      "grammar": "telling time - quarter to / past"
+    },
+    {
+      "id": 1811,
+      "level": 2,
+      "lesson": 29,
+      "prompt": "Does Tom go swimming at night? (não / à tarde)",
+      "context": "rotina 3ª pessoa + preposição (GF2 U8 / EFE U25)",
+      "answer": "No, he doesn't; he goes swimming in the afternoon.",
+      "alt_answers": [
+        "No, he goes swimming in the afternoon."
+      ],
+      "grammar": "present simple - does he / in the afternoon"
+    },
+    {
+      "id": 1812,
+      "level": 2,
+      "lesson": 29,
+      "prompt": "Does she catch the bus to work? (não / vai a pé)",
+      "context": "transporte 3ª pessoa (GF2 U8)",
+      "answer": "No, she doesn't; she walks to work.",
+      "alt_answers": [
+        "No, she walks."
+      ],
+      "grammar": "present simple - negative 3rd person"
+    },
+    {
+      "id": 1813,
+      "level": 2,
+      "lesson": 30,
+      "prompt": "Does Jamie like chocolate biscuits? (sim)",
+      "context": "gostos 3ª pessoa (GF2 U7)",
+      "answer": "Yes, he does.",
+      "alt_answers": [
+        "Yes, Jamie likes chocolate biscuits."
+      ],
+      "grammar": "present simple - does he like"
+    },
+    {
+      "id": 1814,
+      "level": 2,
+      "lesson": 30,
+      "prompt": "What does your mum like doing at weekends? (jardinagem / ler)",
+      "context": "like + -ing (GF2 U7)",
+      "answer": "She likes reading and planting flowers.",
+      "alt_answers": [
+        "She likes reading books."
+      ],
+      "grammar": "present simple - likes + gerund"
+    },
+    {
+      "id": 1815,
+      "level": 2,
+      "lesson": 30,
+      "prompt": "Where does a doctor work? (hospital)",
+      "context": "lugares de trabalho (GF2 U9)",
+      "answer": "A doctor works in a hospital.",
+      "alt_answers": [
+        "He or she works in a hospital."
+      ],
+      "grammar": "present simple - where does he work"
+    },
+    {
+      "id": 1816,
+      "level": 2,
+      "lesson": 30,
+      "prompt": "Does a firefighter work in a supermarket? (não / quartel)",
+      "context": "pergunta de lugar (GF2 U9 / 5W W35)",
+      "answer": "No, he doesn't; he works in a fire station.",
+      "alt_answers": [
+        "No, a firefighter works in a fire station."
+      ],
+      "grammar": "present simple - jobs and places"
+    },
+    {
+      "id": 1817,
+      "level": 2,
+      "lesson": 30,
+      "prompt": "Excuse me, where's the post office? (ao lado da livraria)",
+      "context": "localização na cidade (EFE U12)",
+      "answer": "The post office is next to the bookshop.",
+      "alt_answers": [
+        "It's next to the bookstore."
+      ],
+      "grammar": "town places - next to"
+    },
+    {
+      "id": 1818,
+      "level": 2,
+      "lesson": 30,
+      "prompt": "Where can you borrow books and study quietly? (biblioteca)",
+      "context": "biblioteca (5W W30)",
+      "answer": "You can borrow books and study in the library.",
+      "alt_answers": [
+        "At a library."
+      ],
+      "grammar": "places in town - library"
+    },
+    {
+      "id": 1819,
+      "level": 2,
+      "lesson": 31,
+      "prompt": "What's the weather like today? (ventando e frio)",
+      "context": "clima (GF2 U10)",
+      "answer": "It's windy and cold.",
+      "alt_answers": [
+        "It is windy and cold today."
+      ],
+      "grammar": "weather - what is the weather like"
+    },
+    {
+      "id": 1820,
+      "level": 2,
+      "lesson": 31,
+      "prompt": "Is it snowing outside? (não / chovendo)",
+      "context": "clima no present continuous (GF2 U10)",
+      "answer": "No, it isn't snowing; it's raining.",
+      "alt_answers": [
+        "No, it's raining."
+      ],
+      "grammar": "weather - present continuous"
+    },
+    {
+      "id": 1821,
+      "level": 2,
+      "lesson": 31,
+      "prompt": "What should I wear when it's raining? (imperativo)",
+      "context": "imperativo (GF2 U10)",
+      "answer": "Put on your raincoat and don't forget your umbrella!",
+      "alt_answers": [
+        "Wear a coat and take an umbrella!"
+      ],
+      "grammar": "imperatives - positive and negative"
+    },
+    {
+      "id": 1822,
+      "level": 2,
+      "lesson": 31,
+      "prompt": "What are you wearing for the party? (jaqueta azul e jeans)",
+      "context": "roupas no momento (GF2 U11 / EFE U21)",
+      "answer": "I'm wearing a blue jacket and jeans.",
+      "alt_answers": [
+        "I am wearing a blue jacket."
+      ],
+      "grammar": "present continuous - wearing"
+    },
+    {
+      "id": 1823,
+      "level": 2,
+      "lesson": 31,
+      "prompt": "Is Dad eating cake at the wedding? (não / tirando fotos)",
+      "context": "present continuous pergunta (GF2 U12)",
+      "answer": "No, he isn't; he's taking photos.",
+      "alt_answers": [
+        "No, he isn't. He is taking photos."
+      ],
+      "grammar": "present continuous - questions"
+    },
+    {
+      "id": 1824,
+      "level": 2,
+      "lesson": 31,
+      "prompt": "Are they listening to the band right now? (sim)",
+      "context": "plural present continuous (GF2 U12)",
+      "answer": "Yes, they are.",
+      "alt_answers": [
+        "Yes, they're listening to the band."
+      ],
+      "grammar": "present continuous - are they"
+    },
+    {
+      "id": 1825,
+      "level": 2,
+      "lesson": 32,
+      "prompt": "Can I have five tomatoes and a pineapple, please? (atendente)",
+      "context": "compras na feira (EFE U17)",
+      "answer": "Yes, here you are! Would you like anything else?",
+      "alt_answers": [
+        "Here you are."
+      ],
+      "grammar": "shopping - can I have"
+    },
+    {
+      "id": 1826,
+      "level": 2,
+      "lesson": 32,
+      "prompt": "Would you like cereal or pancakes for breakfast? (panquecas com mel)",
+      "context": "escolha café da manhã (5W W12/W44)",
+      "answer": "I'd like pancakes with honey, please.",
+      "alt_answers": [
+        "Pancakes with honey, please."
+      ],
+      "grammar": "would like - preferences"
+    },
+    {
+      "id": 1827,
+      "level": 2,
+      "lesson": 32,
+      "prompt": "What are the main ingredients for pancakes? (farinha, ovos, leite)",
+      "context": "culinária (5W W44)",
+      "answer": "You need flour, eggs, milk and a little butter.",
+      "alt_answers": [
+        "Flour, eggs and milk."
+      ],
+      "grammar": "cooking - ingredients"
+    },
+    {
+      "id": 1828,
+      "level": 2,
+      "lesson": 32,
+      "prompt": "Is a strawberry sweet or sour? (doce)",
+      "context": "sabor de frutas (5W W20)",
+      "answer": "A strawberry is sweet.",
+      "alt_answers": [
+        "It's sweet."
+      ],
+      "grammar": "food adjectives - sweet"
+    },
+    {
+      "id": 1829,
+      "level": 2,
+      "lesson": 32,
+      "prompt": "What do you drink when you're thirsty after swimming? (limonada / água)",
+      "context": "bebidas (5W W17)",
+      "answer": "I drink cold water or lemonade.",
+      "alt_answers": [
+        "Water or lemonade."
+      ],
+      "grammar": "drinks - lemonade"
+    },
+    {
+      "id": 1830,
+      "level": 2,
+      "lesson": 33,
+      "prompt": "Which animal is bigger: a cow or a goat? (vaca)",
+      "context": "comparativo big (GF2 U13)",
+      "answer": "A cow is bigger than a goat.",
+      "alt_answers": [
+        "The cow is bigger."
+      ],
+      "grammar": "comparatives - bigger than"
+    },
+    {
+      "id": 1831,
+      "level": 2,
+      "lesson": 33,
+      "prompt": "Is a donkey quieter or louder than a sheep? (mais barulhento)",
+      "context": "comparativo loud/quiet (GF2 U13)",
+      "answer": "A donkey is louder than a sheep.",
+      "alt_answers": [
+        "It's louder than a sheep."
+      ],
+      "grammar": "comparatives - louder / quieter than"
+    },
+    {
+      "id": 1832,
+      "level": 2,
+      "lesson": 33,
+      "prompt": "Which is faster: a cheetah or a tortoise? (chita / tartaruga)",
+      "context": "comparativo fast/slow (GF2 U13 / JEG U64)",
+      "answer": "A cheetah is much faster than a tortoise.",
+      "alt_answers": [
+        "A cheetah is faster."
+      ],
+      "grammar": "comparatives - faster / slower than"
+    },
+    {
+      "id": 1833,
+      "level": 2,
+      "lesson": 33,
+      "prompt": "Is a parrot's beak hard or soft? (duro)",
+      "context": "partes de animais (5W W47)",
+      "answer": "A parrot's beak is hard, and its wings have soft feathers.",
+      "alt_answers": [
+        "It's hard."
+      ],
+      "grammar": "animals - hard / soft"
+    },
+    {
+      "id": 1834,
+      "level": 2,
+      "lesson": 33,
+      "prompt": "Can you make a longer sentence joining two ideas with 'and'?",
+      "context": "conjunção and (GF2 U13)",
+      "answer": "Yes: The horse is big and it can run fast.",
+      "alt_answers": [
+        "The horse is taller and stronger than the pony."
+      ],
+      "grammar": "conjunction - and"
+    },
+    {
+      "id": 1835,
+      "level": 2,
+      "lesson": 34,
+      "prompt": "Where were you yesterday afternoon at five o'clock? (no parque)",
+      "context": "was/were lugar (GF2 U14)",
+      "answer": "I was at the park with my cousins.",
+      "alt_answers": [
+        "I was at the park."
+      ],
+      "grammar": "past simple to be - was / were"
+    },
+    {
+      "id": 1836,
+      "level": 2,
+      "lesson": 34,
+      "prompt": "Was Jamie a policeman in the school play? (não / bombeiro)",
+      "context": "negativa wasn't (GF2 U14)",
+      "answer": "No, he wasn't; he was a firefighter.",
+      "alt_answers": [
+        "No, he wasn't a policeman; he was a fireman."
+      ],
+      "grammar": "past simple to be - wasn't"
+    },
+    {
+      "id": 1837,
+      "level": 2,
+      "lesson": 34,
+      "prompt": "Were your parents tired after work? (sim)",
+      "context": "were plural (GF2 U14)",
+      "answer": "Yes, they were tired, but they were happy.",
+      "alt_answers": [
+        "Yes, they were."
+      ],
+      "grammar": "past simple to be - were"
+    },
+    {
+      "id": 1838,
+      "level": 2,
+      "lesson": 34,
+      "prompt": "Was there a tall man flying a kite yesterday? (sim)",
+      "context": "there was (GF2 U14 / JEG U60)",
+      "answer": "Yes, there was a tall man with a colourful kite.",
+      "alt_answers": [
+        "Yes, there was."
+      ],
+      "grammar": "there was / there were"
+    },
+    {
+      "id": 1839,
+      "level": 2,
+      "lesson": 34,
+      "prompt": "Are there any parents in the art room today? (alguns)",
+      "context": "some / any (GF2 U15)",
+      "answer": "Yes, there are some parents looking at our paintings.",
+      "alt_answers": [
+        "Yes, there are some."
+      ],
+      "grammar": "quantifiers - some / any"
+    },
+    {
+      "id": 1840,
+      "level": 2,
+      "lesson": 35,
+      "prompt": "What are the four seasons of the year?",
+      "context": "estações do ano (5W W42)",
+      "answer": "The four seasons are spring, summer, autumn and winter.",
+      "alt_answers": [
+        "Spring, summer, autumn and winter."
+      ],
+      "grammar": "seasons - vocabulary"
+    },
+    {
+      "id": 1841,
+      "level": 2,
+      "lesson": 35,
+      "prompt": "Which month comes between July and September?",
+      "context": "meses do ano (5W p217)",
+      "answer": "August comes between July and September.",
+      "alt_answers": [
+        "August."
+      ],
+      "grammar": "months - August"
+    },
+    {
+      "id": 1842,
+      "level": 2,
+      "lesson": 35,
+      "prompt": "What do children build with buckets and spades at the beach?",
+      "context": "férias na praia (EFE U22 / 5W W43)",
+      "answer": "Children build sandcastles on the sandy beach.",
+      "alt_answers": [
+        "They build sandcastles."
+      ],
+      "grammar": "beach - build a sandcastle"
+    },
+    {
+      "id": 1843,
+      "level": 2,
+      "lesson": 35,
+      "prompt": "What can you see in the night sky through a telescope?",
+      "context": "espaço sideral (5W W48)",
+      "answer": "You can see the moon, planets, stars and bright comets.",
+      "alt_answers": [
+        "Stars, planets and the moon."
+      ],
+      "grammar": "space - telescope / planets"
+    },
+    {
+      "id": 1844,
+      "level": 3,
+      "lesson": 47,
+      "prompt": "What did you do last Saturday? (fomos ao museu)",
+      "context": "passado irregular go -> went (JEG U8)",
+      "answer": "We went to the science museum last Saturday.",
+      "alt_answers": [
+        "I went to the museum."
+      ],
+      "grammar": "past simple - irregular go"
+    },
+    {
+      "id": 1845,
+      "level": 3,
+      "lesson": 47,
+      "prompt": "Did you see the huge dinosaur skeleton? (sim)",
+      "context": "pergunta com Did (JEG U11)",
+      "answer": "Yes, I did! We saw it in the main hall.",
+      "alt_answers": [
+        "Yes, we saw it."
+      ],
+      "grammar": "past simple - questions with did"
+    },
+    {
+      "id": 1846,
+      "level": 3,
+      "lesson": 47,
+      "prompt": "Did your brother buy a toy rocket at the shop? (não)",
+      "context": "negativa didn't + verbo base (JEG U9)",
+      "answer": "No, he didn't buy a rocket; he bought a postcard.",
+      "alt_answers": [
+        "No, he didn't."
+      ],
+      "grammar": "past simple - didn't + base verb"
+    },
+    {
+      "id": 1847,
+      "level": 3,
+      "lesson": 47,
+      "prompt": "What did you have for breakfast yesterday morning? (ovos e suco)",
+      "context": "passado have -> had (JEG U8)",
+      "answer": "I had boiled eggs and orange juice.",
+      "alt_answers": [
+        "I had eggs and juice."
+      ],
+      "grammar": "past simple - had"
+    },
+    {
+      "id": 1848,
+      "level": 3,
+      "lesson": 47,
+      "prompt": "Who wrote this funny postcard from Lisbon? (tia Lucy)",
+      "context": "passado write -> wrote",
+      "answer": "Aunt Lucy wrote it last week.",
+      "alt_answers": [
+        "Lucy wrote the postcard."
+      ],
+      "grammar": "past simple - irregular wrote"
+    },
+    {
+      "id": 1849,
+      "level": 3,
+      "lesson": 48,
+      "prompt": "What were you doing at eight o'clock last night? (fazendo lição)",
+      "context": "past continuous em horário fixo (JEG U12)",
+      "answer": "I was doing my homework in my bedroom.",
+      "alt_answers": [
+        "I was studying English."
+      ],
+      "grammar": "past continuous - was doing"
+    },
+    {
+      "id": 1850,
+      "level": 3,
+      "lesson": 48,
+      "prompt": "Was it raining when you left school yesterday? (sim)",
+      "context": "when + past simple interrompendo (JEG U14)",
+      "answer": "Yes, it was raining heavily when we walked out.",
+      "alt_answers": [
+        "Yes, it was."
+      ],
+      "grammar": "past continuous - questions"
+    },
+    {
+      "id": 1851,
+      "level": 3,
+      "lesson": 48,
+      "prompt": "What happened while she was riding her bike along the path?",
+      "context": "while + past continuous (JEG U14)",
+      "answer": "While she was riding her bike, a little squirrel crossed the path.",
+      "alt_answers": [
+        "She saw a rabbit while she was cycling."
+      ],
+      "grammar": "past continuous vs past simple"
+    },
+    {
+      "id": 1852,
+      "level": 3,
+      "lesson": 48,
+      "prompt": "Were the children watching cartoons when dinner was ready? (não / desenhando)",
+      "context": "negativa past continuous (JEG U13)",
+      "answer": "No, they weren't watching TV; they were drawing pictures.",
+      "alt_answers": [
+        "No, they weren't."
+      ],
+      "grammar": "past continuous - weren't"
+    },
+    {
+      "id": 1853,
+      "level": 3,
+      "lesson": 49,
+      "prompt": "What are you going to do next weekend? (acampar na floresta)",
+      "context": "planos com going to (JEG U18)",
+      "answer": "We're going to camp near the lake in the forest.",
+      "alt_answers": [
+        "I am going to visit my grandparents."
+      ],
+      "grammar": "future - going to plans"
+    },
+    {
+      "id": 1854,
+      "level": 3,
+      "lesson": 49,
+      "prompt": "Look at those dark clouds! What's going to happen soon?",
+      "context": "previsão com evidência (JEG U18)",
+      "answer": "It's going to rain very soon!",
+      "alt_answers": [
+        "There is going to be a storm."
+      ],
+      "grammar": "future - going to predictions"
+    },
+    {
+      "id": 1855,
+      "level": 3,
+      "lesson": 49,
+      "prompt": "Will astronauts live on Mars in twenty-fifty? (talvez / sim)",
+      "context": "previsão futura com will (JEG U20)",
+      "answer": "I think astronauts will travel to Mars by twenty-fifty.",
+      "alt_answers": [
+        "Yes, I think they will."
+      ],
+      "grammar": "future - will predictions"
+    },
+    {
+      "id": 1856,
+      "level": 3,
+      "lesson": 49,
+      "prompt": "Are you going to take a torch and a compass on the camp trip? (sim)",
+      "context": "pergunta going to (JEG U19)",
+      "answer": "Yes, I am! Everything is already in my backpack.",
+      "alt_answers": [
+        "Yes, I'm going to pack them tonight."
+      ],
+      "grammar": "future - going to questions"
+    },
+    {
+      "id": 1857,
+      "level": 3,
+      "lesson": 50,
+      "prompt": "Which animal is the largest creature in the ocean? (baleia azul)",
+      "context": "superlativo -est (JEG U65)",
+      "answer": "The blue whale is the largest animal in the ocean.",
+      "alt_answers": [
+        "The whale is the biggest."
+      ],
+      "grammar": "superlatives - the largest"
+    },
+    {
+      "id": 1858,
+      "level": 3,
+      "lesson": 50,
+      "prompt": "Which ride at the funfair is the most exciting? (montanha-russa)",
+      "context": "superlativo longo the most (JEG U65)",
+      "answer": "The roller coaster is the most exciting ride!",
+      "alt_answers": [
+        "It's the most exciting ride."
+      ],
+      "grammar": "superlatives - the most + adj"
+    },
+    {
+      "id": 1859,
+      "level": 3,
+      "lesson": 50,
+      "prompt": "Who speaks English the most clearly in your team? (ou quem fala melhor)",
+      "context": "advérbio superlativo / irregular well-better-best (JEG U68)",
+      "answer": "Anna speaks the most clearly, and Tom writes the best.",
+      "alt_answers": [
+        "Lucy speaks better than last year."
+      ],
+      "grammar": "comparative and superlative adverbs"
+    },
+    {
+      "id": 1860,
+      "level": 3,
+      "lesson": 50,
+      "prompt": "Is today's maths test better or worse than yesterday's? (melhor)",
+      "context": "irregular comparative good -> better (JEG U64)",
+      "answer": "Today's test is much better — it's easier!",
+      "alt_answers": [
+        "It's better."
+      ],
+      "grammar": "irregular comparatives - better / worse"
+    },
+    {
+      "id": 1861,
+      "level": 3,
+      "lesson": 51,
+      "prompt": "How much sugar and flour do we need for the cake? (um pouco / muito)",
+      "context": "incontáveis a little / a lot of (JEG U62)",
+      "answer": "We need a little sugar and a lot of flour.",
+      "alt_answers": [
+        "Just a little sugar."
+      ],
+      "grammar": "quantifiers - uncountable a little / much"
+    },
+    {
+      "id": 1862,
+      "level": 3,
+      "lesson": 51,
+      "prompt": "Are there many pupils waiting at the bus stop? (apenas alguns)",
+      "context": "contáveis a few / many (JEG U62)",
+      "answer": "No, there aren't many; there are only a few pupils.",
+      "alt_answers": [
+        "There are a few."
+      ],
+      "grammar": "quantifiers - countable a few / many"
+    },
+    {
+      "id": 1863,
+      "level": 3,
+      "lesson": 51,
+      "prompt": "What's the irregular plural of 'child', 'tooth' and 'mouse'?",
+      "context": "plurais irregulares (GF2 U15 / EFE U24)",
+      "answer": "Children, teeth and mice.",
+      "alt_answers": [
+        "The plurals are children, teeth and mice."
+      ],
+      "grammar": "irregular plural nouns"
+    },
+    {
+      "id": 1864,
+      "level": 3,
+      "lesson": 51,
+      "prompt": "How many fish and sheep are on Uncle Sam's farm?",
+      "context": "plurais invariáveis fish / sheep (EFE U15 / U24)",
+      "answer": "There are five sheep in the field and ten goldfish in the pond.",
+      "alt_answers": [
+        "Fish and sheep don't add -s."
+      ],
+      "grammar": "invariant plural nouns"
+    },
+    {
+      "id": 1865,
+      "level": 3,
+      "lesson": 52,
+      "prompt": "How often do you brush your teeth? (sempre / duas vezes por dia)",
+      "context": "frequência always (JEG U69)",
+      "answer": "I always brush my teeth twice a day.",
+      "alt_answers": [
+        "Always, morning and night."
+      ],
+      "grammar": "adverbs of frequency - always"
+    },
+    {
+      "id": 1866,
+      "level": 3,
+      "lesson": 52,
+      "prompt": "How should you speak in a library or museum? (baixinho/silenciosamente)",
+      "context": "advérbio de modo quietly (JEG U66)",
+      "answer": "You should speak quietly and walk carefully.",
+      "alt_answers": [
+        "Quietly."
+      ],
+      "grammar": "adverbs of manner - quietly"
+    },
+    {
+      "id": 1867,
+      "level": 3,
+      "lesson": 52,
+      "prompt": "Do you play the piano well or badly? (razoavelmente bem)",
+      "context": "advérbio irregular well (JEG U66 / U71)",
+      "answer": "I play quite well because I practise every day!",
+      "alt_answers": [
+        "I play very well."
+      ],
+      "grammar": "adverbs - well vs good"
+    },
+    {
+      "id": 1868,
+      "level": 3,
+      "lesson": 52,
+      "prompt": "Are you ever late for your morning class? (nunca)",
+      "context": "posição após to be (JEG U69)",
+      "answer": "No, I'm never late for class.",
+      "alt_answers": [
+        "I am never late."
+      ],
+      "grammar": "adverbs of frequency - after be"
+    },
+    {
+      "id": 1869,
+      "level": 4,
+      "lesson": 59,
+      "prompt": "What must drivers always do when the traffic lights are red?",
+      "context": "obrigação / lei must (JEG U31)",
+      "answer": "They must stop at the red traffic lights and mustn't cross.",
+      "alt_answers": [
+        "Drivers must stop."
+      ],
+      "grammar": "modals - must / mustn't"
+    },
+    {
+      "id": 1870,
+      "level": 4,
+      "lesson": 59,
+      "prompt": "Do students have to wear a uniform on Saturday? (não precisam)",
+      "context": "ausência de obrigação don't have to (JEG U31)",
+      "answer": "No, they don't have to wear a uniform on Saturday.",
+      "alt_answers": [
+        "No, we don't have to."
+      ],
+      "grammar": "modals - don't have to vs mustn't"
+    },
+    {
+      "id": 1871,
+      "level": 4,
+      "lesson": 59,
+      "prompt": "Tom has got a terrible toothache. What should he do?",
+      "context": "conselho com should (JEG U34)",
+      "answer": "He should visit the dentist and shouldn't eat sweets.",
+      "alt_answers": [
+        "He should see a dentist."
+      ],
+      "grammar": "modals - should / shouldn't"
+    },
+    {
+      "id": 1872,
+      "level": 4,
+      "lesson": 59,
+      "prompt": "Why are you packing an umbrella when it's only cloudy? (pode chover)",
+      "context": "possibilidade might / may (JEG U32)",
+      "answer": "Because it might rain later this afternoon.",
+      "alt_answers": [
+        "It may rain soon."
+      ],
+      "grammar": "modals - might / may possibility"
+    },
+    {
+      "id": 1873,
+      "level": 4,
+      "lesson": 59,
+      "prompt": "Could you pass me that English dictionary on the shelf, please?",
+      "context": "pedido educado could (JEG U33)",
+      "answer": "Yes, of course! Here it is.",
+      "alt_answers": [
+        "Sure, here you are."
+      ],
+      "grammar": "modals - polite requests could"
+    },
+    {
+      "id": 1874,
+      "level": 4,
+      "lesson": 60,
+      "prompt": "What happens if you heat ice in a warm pan? (zero conditional)",
+      "context": "fato científico / zero conditional (JEG U36)",
+      "answer": "If you heat ice, it melts into water.",
+      "alt_answers": [
+        "It melts."
+      ],
+      "grammar": "zero conditional"
+    },
+    {
+      "id": 1875,
+      "level": 4,
+      "lesson": 60,
+      "prompt": "What colour do you get if you mix blue and yellow paint?",
+      "context": "zero conditional (JEG U36)",
+      "answer": "If you mix blue and yellow paint, you get green.",
+      "alt_answers": [
+        "You get green."
+      ],
+      "grammar": "zero conditional - facts"
+    },
+    {
+      "id": 1876,
+      "level": 4,
+      "lesson": 60,
+      "prompt": "What will we do if it rains during the school picnic tomorrow?",
+      "context": "primeira condicional (JEG U37)",
+      "answer": "If it rains tomorrow, we will have lunch inside the hall.",
+      "alt_answers": [
+        "If it rains, we'll play board games inside."
+      ],
+      "grammar": "first conditional"
+    },
+    {
+      "id": 1877,
+      "level": 4,
+      "lesson": 60,
+      "prompt": "Will Lucy pass the competition if she practises every day?",
+      "context": "first conditional pergunta (JEG U37)",
+      "answer": "Yes! If she practises carefully, she'll win a prize.",
+      "alt_answers": [
+        "Yes, she will."
+      ],
+      "grammar": "first conditional - future possibility"
+    },
+    {
+      "id": 1878,
+      "level": 4,
+      "lesson": 61,
+      "prompt": "Complete with a question tag: It's warm and sunny today, ...?",
+      "context": "question tag positiva -> negativa (JEG U41)",
+      "answer": "It's warm and sunny today, isn't it?",
+      "alt_answers": [
+        "...isn't it?"
+      ],
+      "grammar": "question tags - be"
+    },
+    {
+      "id": 1879,
+      "level": 4,
+      "lesson": 61,
+      "prompt": "Complete with a question tag: You like swimming in the sea, ...?",
+      "context": "question tag com present simple (JEG U41)",
+      "answer": "You like swimming in the sea, don't you?",
+      "alt_answers": [
+        "...don't you?"
+      ],
+      "grammar": "question tags - do / don't"
+    },
+    {
+      "id": 1880,
+      "level": 4,
+      "lesson": 61,
+      "prompt": "Ask who painted the colourful rainbow poster (subject question)",
+      "context": "pergunta de sujeito sem did (JEG U40)",
+      "answer": "Who painted the colourful rainbow poster?",
+      "alt_answers": [
+        "Who painted this poster?"
+      ],
+      "grammar": "subject questions - who"
+    },
+    {
+      "id": 1881,
+      "level": 4,
+      "lesson": 61,
+      "prompt": "How often and how far do you travel on holiday?",
+      "context": "question words compostos (JEG U40)",
+      "answer": "We travel by train twice a year to visit the coast.",
+      "alt_answers": [
+        "We travel about three hundred kilometres twice a year."
+      ],
+      "grammar": "question words - how often / how far"
+    },
+    {
+      "id": 1882,
+      "level": 4,
+      "lesson": 62,
+      "prompt": "Have you ever explored a dark mountain cave? (nunca)",
+      "context": "experiência ever / never (JEG U15)",
+      "answer": "No, I've never explored a cave, but I'd like to!",
+      "alt_answers": [
+        "No, I never have."
+      ],
+      "grammar": "present perfect - ever / never"
+    },
+    {
+      "id": 1883,
+      "level": 4,
+      "lesson": 62,
+      "prompt": "Has the chef finished preparing our sandwiches yet? (acabou de terminar)",
+      "context": "just vs yet (JEG U15 / R28)",
+      "answer": "Yes, he has just finished making them!",
+      "alt_answers": [
+        "Yes, he's already made them."
+      ],
+      "grammar": "present perfect - just / yet"
+    },
+    {
+      "id": 1884,
+      "level": 4,
+      "lesson": 62,
+      "prompt": "How long has your aunt lived in London? (por seis anos / desde 2020)",
+      "context": "duração for / since (JEG U15 / R28)",
+      "answer": "She's lived in London for six years, since 2020.",
+      "alt_answers": [
+        "She has lived there since 2020."
+      ],
+      "grammar": "present perfect - for / since"
+    },
+    {
+      "id": 1885,
+      "level": 4,
+      "lesson": 62,
+      "prompt": "Have you read your new comic book yet? (já li!)",
+      "context": "already vs yet (JEG U16)",
+      "answer": "Yes, I've already read the whole story!",
+      "alt_answers": [
+        "No, I haven't read it yet."
+      ],
+      "grammar": "present perfect - already"
+    },
+    {
+      "id": 1886,
+      "level": 4,
+      "lesson": 63,
+      "prompt": "Did anyone help Anna build that wooden birdhouse? (ela mesma sozinha)",
+      "context": "pronome reflexivo herself (JEG U53)",
+      "answer": "No, she built it completely by herself!",
+      "alt_answers": [
+        "She made it herself."
+      ],
+      "grammar": "reflexive pronouns - by herself"
+    },
+    {
+      "id": 1887,
+      "level": 4,
+      "lesson": 63,
+      "prompt": "What do you call a person who repairs cars and engines? (relative who)",
+      "context": "pronome relativo who (JEG U48)",
+      "answer": "A mechanic is a person who repairs cars and engines.",
+      "alt_answers": [
+        "That's a mechanic."
+      ],
+      "grammar": "relative pronouns - who"
+    },
+    {
+      "id": 1888,
+      "level": 4,
+      "lesson": 63,
+      "prompt": "What's a compass? Answer using 'which' (um instrumento que mostra direções)",
+      "context": "pronome relativo which (JEG U48)",
+      "answer": "A compass is a tool which shows north, south, east and west.",
+      "alt_answers": [
+        "It's an instrument which helps travellers."
+      ],
+      "grammar": "relative pronouns - which"
+    },
+    {
+      "id": 1889,
+      "level": 4,
+      "lesson": 63,
+      "prompt": "Is there anywhere quiet in town where we can read? (indefinido)",
+      "context": "indefinidos anywhere / somewhere (JEG U54)",
+      "answer": "Yes, there's somewhere very quiet: the city library!",
+      "alt_answers": [
+        "Yes, the library is somewhere quiet."
+      ],
+      "grammar": "indefinite pronouns - somewhere / anywhere"
+    },
+    {
+      "id": 1890,
+      "level": 4,
+      "lesson": 64,
+      "prompt": "Describe how to reach the castle across the park (preposições de movimento)",
+      "context": "across / over / through (JEG U73)",
+      "answer": "Walk across the grass, go over the bridge and walk through the gate.",
+      "alt_answers": [
+        "Go across the park and over the bridge."
+      ],
+      "grammar": "prepositions of movement"
+    },
+    {
+      "id": 1891,
+      "level": 4,
+      "lesson": 64,
+      "prompt": "What do you enjoy doing at weekends, and what have you decided to learn next?",
+      "context": "verb patterns -ing vs to-infinitive (JEG U42-44)",
+      "answer": "I enjoy painting waterfalls, and I've decided to learn the violin.",
+      "alt_answers": [
+        "I enjoy reading and want to learn English well."
+      ],
+      "grammar": "gerunds vs infinitives"
+    },
+    {
+      "id": 1892,
+      "level": 4,
+      "lesson": 64,
+      "prompt": "How is sweet honey made? (passiva presente)",
+      "context": "voz passiva is made by (JEG)",
+      "answer": "Sweet honey is made by bees from flower nectar.",
+      "alt_answers": [
+        "Honey is made by bees."
+      ],
+      "grammar": "passive voice - present"
+    },
+    {
+      "id": 1893,
+      "level": 4,
+      "lesson": 64,
+      "prompt": "When was that old stone castle built, and who used to live there? (used to)",
+      "context": "passiva passada + used to",
+      "answer": "It was built centuries ago, and kings and queens used to live there.",
+      "alt_answers": [
+        "A king used to live there."
+      ],
+      "grammar": "passive past and used to"
     }
   ]
 }
