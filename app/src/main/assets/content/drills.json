@@ -21772,6 +21772,990 @@
         "A king used to live there."
       ],
       "grammar": "passive past and used to"
+    },
+    {
+      "id": 1894,
+      "level": 2,
+      "lesson": 36,
+      "prompt": "What personal qualities make an IT support specialist reliable with clients?",
+      "context": "qualidades profissionais + to be",
+      "answer": "They need to be patient, adaptable, and resourceful when solving urgent user issues.",
+      "alt_answers": [
+        "An IT support specialist should be patient, detail-oriented, and reliable."
+      ],
+      "grammar": "be + workplace adjectives"
+    },
+    {
+      "id": 1895,
+      "level": 2,
+      "lesson": 36,
+      "prompt": "Why is being detail-oriented important for a software developer?",
+      "context": "adjetivos compostos + Present Simple",
+      "answer": "Being detail-oriented helps developers spot small syntax errors before releasing code.",
+      "alt_answers": [
+        "It helps programmers avoid costly bugs in production."
+      ],
+      "grammar": "detail-oriented + Present Simple"
+    },
+    {
+      "id": 1896,
+      "level": 2,
+      "lesson": 36,
+      "prompt": "Are you more creative or more analytical when troubleshooting computer hardware?",
+      "context": "adjetivos contrastivos + prefer",
+      "answer": "I am analytical because I check each cable and component step by step.",
+      "alt_answers": [
+        "I stay analytical first, then think creatively about workarounds."
+      ],
+      "grammar": "analytical vs creative"
+    },
+    {
+      "id": 1897,
+      "level": 2,
+      "lesson": 36,
+      "prompt": "Which technology industry handles online shopping platforms like digital storefronts?",
+      "context": "setores de TI (e-commerce)",
+      "answer": "The e-commerce industry builds and maintains online shopping platforms.",
+      "alt_answers": [
+        "E-commerce companies develop online stores and digital payment systems."
+      ],
+      "grammar": "IT industry vocabulary"
+    },
+    {
+      "id": 1898,
+      "level": 2,
+      "lesson": 36,
+      "prompt": "Why does the healthcare sector need strong cybersecurity teams today?",
+      "context": "cybersecurity + Present Simple",
+      "answer": "Because hospitals protect sensitive patient records against digital threats.",
+      "alt_answers": [
+        "Hospitals rely on cybersecurity specialists to keep medical data safe."
+      ],
+      "grammar": "cybersecurity in industries"
+    },
+    {
+      "id": 1899,
+      "level": 2,
+      "lesson": 36,
+      "prompt": "What makes someone a good team player on a software development project?",
+      "context": "a team player + colaboracao",
+      "answer": "A good team player shares knowledge clearly, listens well, and meets deadlines.",
+      "alt_answers": [
+        "A team player collaborates openly and supports colleagues when tasks get hard."
+      ],
+      "grammar": "teamwork adjectives"
+    },
+    {
+      "id": 1900,
+      "level": 2,
+      "lesson": 37,
+      "prompt": "What does a Network Administrator do every day at work?",
+      "context": "deveres de cargos em TI",
+      "answer": "A Network Administrator maintains office routers, monitors connectivity, and fixes network faults.",
+      "alt_answers": [
+        "They monitor network traffic and keep servers connected securely."
+      ],
+      "grammar": "Present Simple 3rd person duties"
+    },
+    {
+      "id": 1901,
+      "level": 2,
+      "lesson": 37,
+      "prompt": "Who protects company computers and networks against online attacks?",
+      "context": "Cybersecurity Analyst + Present Simple",
+      "answer": "A Cybersecurity Analyst monitors logs and identifies security risks before breaches occur.",
+      "alt_answers": [
+        "A Cybersecurity Analyst defends company systems from hackers and malware."
+      ],
+      "grammar": "IT job titles"
+    },
+    {
+      "id": 1902,
+      "level": 2,
+      "lesson": 37,
+      "prompt": "What does a Database Administrator do with company records?",
+      "context": "Database Administrator + action verbs",
+      "answer": "A Database Administrator consolidates, enters, and maintains clean organizational data safely.",
+      "alt_answers": [
+        "A DBA manages company databases and runs regular backups."
+      ],
+      "grammar": "action verbs: consolidate / maintain"
+    },
+    {
+      "id": 1903,
+      "level": 2,
+      "lesson": 37,
+      "prompt": "How does a Data Analyst help managers make smart business choices?",
+      "context": "Data Analyst + gather / evaluate",
+      "answer": "A Data Analyst gathers raw numbers and evaluates trends to guide team decisions.",
+      "alt_answers": [
+        "They gather data, identify patterns, and build visual reports."
+      ],
+      "grammar": "action verbs: gather / evaluate"
+    },
+    {
+      "id": 1904,
+      "level": 2,
+      "lesson": 37,
+      "prompt": "When should a help desk specialist escalate a technical ticket?",
+      "context": "troubleshooting + escalate",
+      "answer": "They should escalate the ticket when basic troubleshooting cannot fix a complex fault.",
+      "alt_answers": [
+        "An IT specialist escalates an issue if a restart or cable swap does not solve it."
+      ],
+      "grammar": "support escalation"
+    },
+    {
+      "id": 1905,
+      "level": 2,
+      "lesson": 37,
+      "prompt": "What is the main difference between a Web Developer and a Cloud Solutions Architect?",
+      "context": "cargos de TI + comparacao",
+      "answer": "A Web Developer builds websites and interfaces, whereas a Cloud Solutions Architect designs online server infrastructure.",
+      "alt_answers": [
+        "A Web Developer focuses on user sites, while a Cloud Architect manages scalable cloud hosting."
+      ],
+      "grammar": "IT role distinction"
+    },
+    {
+      "id": 1906,
+      "level": 2,
+      "lesson": 38,
+      "prompt": "How is a Software Developer's job similar to a Web Developer's job?",
+      "context": "comparacao com similar to",
+      "answer": "A Software Developer's job is similar to a Web Developer's because both write, test, and debug code.",
+      "alt_answers": [
+        "Both roles use programming languages and problem-solving skills every day."
+      ],
+      "grammar": "similar to + both"
+    },
+    {
+      "id": 1907,
+      "level": 2,
+      "lesson": 38,
+      "prompt": "Do Network Administrators and Business Analysts perform the same tasks? (Use 'whereas')",
+      "context": "contraste com whereas",
+      "answer": "No; Network Administrators manage servers and cables, whereas Business Analysts evaluate client requirements.",
+      "alt_answers": [
+        "Network Administrators focus on hardware and connectivity, whereas Business Analysts translate business needs."
+      ],
+      "grammar": "whereas contrast clause"
+    },
+    {
+      "id": 1908,
+      "level": 2,
+      "lesson": 38,
+      "prompt": "What are the advantages of an entry-level job compared with a senior role? (Use 'however')",
+      "context": "contraste com however",
+      "answer": "Senior roles offer higher pay; however, entry-level jobs provide training for beginners.",
+      "alt_answers": [
+        "An entry-level job pays less. However, it helps new graduates gain real experience."
+      ],
+      "grammar": "however contrast connector"
+    },
+    {
+      "id": 1909,
+      "level": 2,
+      "lesson": 38,
+      "prompt": "How does an internship help university students prepare for full-time IT work? (Use 'like')",
+      "context": "comparacao com like",
+      "answer": "Like an entry-level role, an internship lets students practice real workplace skills with mentors.",
+      "alt_answers": [
+        "An internship feels like a real tech job and builds a practical portfolio."
+      ],
+      "grammar": "like for similarity"
+    },
+    {
+      "id": 1910,
+      "level": 2,
+      "lesson": 38,
+      "prompt": "What does 'commensurate with experience' mean in an IT job advertisement?",
+      "context": "termos de vagas em TI",
+      "answer": "It means your salary depends on how many years of skills and qualifications you bring.",
+      "alt_answers": [
+        "The company adjusts the salary offer according to your past work experience."
+      ],
+      "grammar": "job ad vocabulary"
+    },
+    {
+      "id": 1911,
+      "level": 2,
+      "lesson": 38,
+      "prompt": "What peripherals do you connect to a desktop workstation every morning?",
+      "context": "hardware + peripherals",
+      "answer": "I plug in my keyboard, mouse, headset, and external monitor through HDMI or DisplayPort.",
+      "alt_answers": [
+        "Common peripherals include the monitor, keyboard, mouse, and webcam."
+      ],
+      "grammar": "hardware peripherals"
+    },
+    {
+      "id": 1912,
+      "level": 3,
+      "lesson": 53,
+      "prompt": "What are the three golden rules for writing an effective IT resume?",
+      "context": "estrategias de curriculo",
+      "answer": "Focus on selling yourself, using key words from the job ad, and emphasizing measurable numbers.",
+      "alt_answers": [
+        "Sell your strengths, match job-ad key words, and quantify achievements with numbers."
+      ],
+      "grammar": "resume writing principles"
+    },
+    {
+      "id": 1913,
+      "level": 3,
+      "lesson": 53,
+      "prompt": "How can you emphasize numbers when describing a help desk internship on your resume?",
+      "context": "verbo no passado + metricas",
+      "answer": "Instead of writing 'helped users', write 'resolved 45 support tickets per week with 98% satisfaction'.",
+      "alt_answers": [
+        "Quantify your work by stating how many users, servers, or bugs you handled."
+      ],
+      "grammar": "emphasizing numbers Past Simple"
+    },
+    {
+      "id": 1914,
+      "level": 3,
+      "lesson": 53,
+      "prompt": "Why should applicants include key words from the job description in their cover letter?",
+      "context": "cover letter + hiring manager",
+      "answer": "Because hiring managers and screening tools look for matching skills before choosing who to interview.",
+      "alt_answers": [
+        "Using the ad's key words shows you read the criteria carefully."
+      ],
+      "grammar": "job application strategy"
+    },
+    {
+      "id": 1915,
+      "level": 3,
+      "lesson": 53,
+      "prompt": "Should students put their GPA on an IT resume after graduation?",
+      "context": "educacao no curriculo",
+      "answer": "Include your GPA only if it is strong, such as 3.5 or higher, or if the company specifically asks for it.",
+      "alt_answers": [
+        "Only list your GPA if it highlights strong academic performance."
+      ],
+      "grammar": "resume education section"
+    },
+    {
+      "id": 1916,
+      "level": 3,
+      "lesson": 53,
+      "prompt": "What kind of information belongs in the header and professional summary of a resume?",
+      "context": "estrutura do resume",
+      "answer": "Your header lists your name and contact details, while the summary highlights top skills in three lines.",
+      "alt_answers": [
+        "Put your name, phone, and email in the header, followed by a brief career summary."
+      ],
+      "grammar": "resume structure"
+    },
+    {
+      "id": 1917,
+      "level": 3,
+      "lesson": 53,
+      "prompt": "How can a recent graduate prove they are tech-savvy without years of full-time work?",
+      "context": "work-study + projetos",
+      "answer": "They can highlight university work-study jobs, coding internships, personal websites, and certifications.",
+      "alt_answers": [
+        "Show capstone projects, open-source code, and practical coursework."
+      ],
+      "grammar": "proving tech skills"
+    },
+    {
+      "id": 1918,
+      "level": 3,
+      "lesson": 54,
+      "prompt": "What are the four parts of the STAR storytelling method for interviews?",
+      "context": "metodo STAR",
+      "answer": "STAR stands for Situation, Task, Action, and Result.",
+      "alt_answers": [
+        "Situation sets the scene, Task states the goal, Action explains what you did, and Result shares the outcome."
+      ],
+      "grammar": "STAR method structure"
+    },
+    {
+      "id": 1919,
+      "level": 3,
+      "lesson": 54,
+      "prompt": "How should you describe the 'Action' step when telling a STAR story?",
+      "context": "foco em I + Past Simple",
+      "answer": "Focus clearly on what you personally did using 'I' and specific past-tense verbs like coordinated or debugged.",
+      "alt_answers": [
+        "Use first-person action verbs so the interviewer sees your direct contribution."
+      ],
+      "grammar": "STAR Action Past Simple"
+    },
+    {
+      "id": 1920,
+      "level": 3,
+      "lesson": 54,
+      "prompt": "Why do interviewers dislike 'humble brags' when they ask about your biggest weakness?",
+      "context": "fraquezas sem humble brag",
+      "answer": "Because saying 'I work too hard' sounds dishonest; instead, share a real challenge you are actively improving.",
+      "alt_answers": [
+        "Hiring managers prefer an honest weakness paired with the concrete steps you take to improve it."
+      ],
+      "grammar": "interview honesty"
+    },
+    {
+      "id": 1921,
+      "level": 3,
+      "lesson": 54,
+      "prompt": "What does it mean to 'do your homework' before an interview at a tech company?",
+      "context": "preparacao para entrevista",
+      "answer": "It means researching the company's products, mission, clients, and recent news before you arrive.",
+      "alt_answers": [
+        "Doing your homework shows genuine interest and helps you answer 'Why us?'."
+      ],
+      "grammar": "interview preparation"
+    },
+    {
+      "id": 1922,
+      "level": 3,
+      "lesson": 54,
+      "prompt": "What is a smart question for the candidate to ask the hiring manager at the end of an interview?",
+      "context": "stage 4: your own question",
+      "answer": "You can ask what success looks like in the first ninety days or how the team collaborates daily.",
+      "alt_answers": [
+        "Ask about onboarding, team structure, or upcoming technical projects."
+      ],
+      "grammar": "candidate interview questions"
+    },
+    {
+      "id": 1923,
+      "level": 3,
+      "lesson": 54,
+      "prompt": "What should you do during the follow-up stage within twenty-four hours after an interview?",
+      "context": "stage 6: follow-up email",
+      "answer": "Send a brief, polite thank-you email referencing one key topic from your conversation.",
+      "alt_answers": [
+        "Email the interviewer to thank them for their time and restate your enthusiasm."
+      ],
+      "grammar": "post-interview follow-up"
+    },
+    {
+      "id": 1924,
+      "level": 3,
+      "lesson": 55,
+      "prompt": "What are the six essential parts of a clear business email?",
+      "context": "anatomia do e-mail",
+      "answer": "A professional email has a subject line, greeting, opener, main idea or request, closing, and signature.",
+      "alt_answers": [
+        "Include a clear subject line, polite greeting, opener, core message, closing, and signature."
+      ],
+      "grammar": "professional email parts"
+    },
+    {
+      "id": 1925,
+      "level": 3,
+      "lesson": 55,
+      "prompt": "Why should a subject line be specific and short when messaging busy colleagues?",
+      "context": "subject line claro",
+      "answer": "A specific subject line helps readers understand the urgency and purpose before opening the message.",
+      "alt_answers": [
+        "Clear subject lines save time and make old threads easy to search later."
+      ],
+      "grammar": "email subject clarity"
+    },
+    {
+      "id": 1926,
+      "level": 3,
+      "lesson": 55,
+      "prompt": "What are the three simple rules for workplace small talk?",
+      "context": "regras de small talk",
+      "answer": "Keep it safe, keep it simple, and keep it going by asking friendly open-ended questions.",
+      "alt_answers": [
+        "Stick to safe topics, keep questions simple, and follow up naturally."
+      ],
+      "grammar": "small talk principles"
+    },
+    {
+      "id": 1927,
+      "level": 3,
+      "lesson": 55,
+      "prompt": "Which conversation topics are considered unsafe taboos during office small talk?",
+      "context": "topicos a evitar no trabalho",
+      "answer": "Avoid office gossip, salaries, politics, religion, and overly personal health complaints.",
+      "alt_answers": [
+        "Never start workplace small talk with gossip, controversial politics, or pay questions."
+      ],
+      "grammar": "workplace small talk taboos"
+    },
+    {
+      "id": 1928,
+      "level": 3,
+      "lesson": 55,
+      "prompt": "How can you turn a closed question like 'Did you have a good weekend?' into an open-ended question?",
+      "context": "closed vs open-ended questions",
+      "answer": "Ask 'What was the highlight of your weekend?' so the other person shares a full story.",
+      "alt_answers": [
+        "Replace 'Did you...?' with 'What' or 'How' to invite more than a yes-or-no reply."
+      ],
+      "grammar": "open-ended question conversion"
+    },
+    {
+      "id": 1929,
+      "level": 3,
+      "lesson": 55,
+      "prompt": "Write a polite closing line before signing a technical support update email.",
+      "context": "fechamento de e-mail",
+      "answer": "Please let me know if you have any questions; best regards.",
+      "alt_answers": [
+        "Thank you for your patience, and feel free to reach out anytime. Sincerely,"
+      ],
+      "grammar": "polite email closings"
+    },
+    {
+      "id": 1930,
+      "level": 4,
+      "lesson": 65,
+      "prompt": "How do you tell the difference between a fact and an opinion in a tech meeting?",
+      "context": "fact vs opinion",
+      "answer": "A fact is objective and backed by measurable evidence, whereas an opinion reflects personal taste or belief.",
+      "alt_answers": [
+        "Facts can be verified with data or logs, while opinions are subjective viewpoints."
+      ],
+      "grammar": "objective vs subjective"
+    },
+    {
+      "id": 1931,
+      "level": 4,
+      "lesson": 65,
+      "prompt": "Why does adding a counterargument actually make your business pitch stronger?",
+      "context": "estrutura argumentativa",
+      "answer": "Addressing an objection early shows you thought carefully about risks and already have a practical solution.",
+      "alt_answers": [
+        "Responding to a counterargument builds trust and proves your plan is realistic."
+      ],
+      "grammar": "counterargument + response"
+    },
+    {
+      "id": 1932,
+      "level": 4,
+      "lesson": 65,
+      "prompt": "Compare a brick-and-mortar computer store with an e-commerce platform using 'pros and cons'.",
+      "context": "pros and cons comparacao",
+      "answer": "Brick-and-mortar stores offer face-to-face advice, while e-commerce lowers overhead and reaches wider audiences.",
+      "alt_answers": [
+        "Physical shops build local trust; on the other hand, online stores scale much faster."
+      ],
+      "grammar": "pros and cons comparison"
+    },
+    {
+      "id": 1933,
+      "level": 4,
+      "lesson": 65,
+      "prompt": "What should you include in a crisp thirty-second elevator pitch for a new IT app?",
+      "context": "elevator pitch",
+      "answer": "Explain the user problem, your clear solution, one key benefit, and who benefits most.",
+      "alt_answers": [
+        "State the pain point, your product, what sets it apart, and one supporting fact."
+      ],
+      "grammar": "elevator pitch structure"
+    },
+    {
+      "id": 1934,
+      "level": 4,
+      "lesson": 65,
+      "prompt": "Which kind of support strengthens a claim better in an engineering review: personal taste or test evidence?",
+      "context": "evidence vs opinion",
+      "answer": "Documented test evidence and latency numbers always persuade engineering teams better than personal taste.",
+      "alt_answers": [
+        "Concrete benchmark metrics and user logs carry much more weight than subjective opinions."
+      ],
+      "grammar": "supporting claims with evidence"
+    },
+    {
+      "id": 1935,
+      "level": 4,
+      "lesson": 66,
+      "prompt": "What phrase can you use to enter a busy discussion politely from your point of view?",
+      "context": "turn-taking em reunioes",
+      "answer": "You can say, 'I'd like to add that from a technical perspective, security testing takes two extra days.'",
+      "alt_answers": [
+        "Try 'From my point of view...' or 'May I add a quick comment about our timeline?'."
+      ],
+      "grammar": "turn-taking phrases"
+    },
+    {
+      "id": 1936,
+      "level": 4,
+      "lesson": 66,
+      "prompt": "How does a moderator keep an online meeting fair for quiet participants?",
+      "context": "papel do moderator",
+      "answer": "The moderator invites input directly by saying, 'I'd love to get Sara's perspective before we decide.'",
+      "alt_answers": [
+        "A good moderator tracks time, summarizes points, and draws quieter voices into the conversation."
+      ],
+      "grammar": "meeting facilitation"
+    },
+    {
+      "id": 1937,
+      "level": 4,
+      "lesson": 66,
+      "prompt": "Why is active listening important right before you disagree with a teammate?",
+      "context": "active listening + paraphrase",
+      "answer": "Paraphrasing with 'It sounds like you're saying..., is that right?' ensures you understand their idea fairly.",
+      "alt_answers": [
+        "Active listening shows respect and proves you aren't interrupting without hearing them out."
+      ],
+      "grammar": "active listening check"
+    },
+    {
+      "id": 1938,
+      "level": 4,
+      "lesson": 66,
+      "prompt": "How can you soften disagreement with a manager using hedging language?",
+      "context": "hedging language educada",
+      "answer": "Say, 'I see your point about speed; however, I'm not sure I totally agree that skipping QA is safe.'",
+      "alt_answers": [
+        "Use softening expressions like 'We might also want to consider...' instead of saying 'You are wrong'."
+      ],
+      "grammar": "hedging expressions"
+    },
+    {
+      "id": 1939,
+      "level": 4,
+      "lesson": 66,
+      "prompt": "What is one major risk when a company decides to outsource its customer support center?",
+      "context": "outsource + accountability",
+      "answer": "External contractors may feel less accountable for product quality if communication lines are weak.",
+      "alt_answers": [
+        "Outsourcing can save money initially, yet customers may face slower responses for complex bugs."
+      ],
+      "grammar": "outsourcing risks"
+    },
+    {
+      "id": 1940,
+      "level": 4,
+      "lesson": 67,
+      "prompt": "What should an agent say first when an irate caller complains about a frozen laptop?",
+      "context": "empathizing + de-escalating",
+      "answer": "Start with empathy, such as 'I completely understand how frustrating a sudden freeze is during work.'",
+      "alt_answers": [
+        "Validate the customer's frustration calmly before asking technical diagnostic questions."
+      ],
+      "grammar": "empathy first"
+    },
+    {
+      "id": 1941,
+      "level": 4,
+      "lesson": 67,
+      "prompt": "How do you ask a flustered user to check loose cables without sounding blaming?",
+      "context": "hedging em suporte tecnico",
+      "answer": "Say gently, 'Sometimes cables work loose when a desk moves; could we check both ends of the HDMI cord?'",
+      "alt_answers": [
+        "Use neutral phrasing like 'Let's verify the DisplayPort connection together' rather than blaming them."
+      ],
+      "grammar": "hedging troubleshooting"
+    },
+    {
+      "id": 1942,
+      "level": 4,
+      "lesson": 67,
+      "prompt": "What quick fix often clears a temporary software freeze before escalating a ticket?",
+      "context": "reboot vs factory reset",
+      "answer": "A full system reboot usually clears temporary freezes without erasing personal files or apps.",
+      "alt_answers": [
+        "Ask the user to save open work if possible and perform a clean reboot first."
+      ],
+      "grammar": "troubleshooting steps"
+    },
+    {
+      "id": 1943,
+      "level": 4,
+      "lesson": 67,
+      "prompt": "When should you warn a customer before running a factory reset on a tablet?",
+      "context": "factory reset + backups",
+      "answer": "Warn them right away that a factory reset erases all local files, photos, and custom credentials.",
+      "alt_answers": [
+        "Always verify recent backups before suggesting a full factory reset."
+      ],
+      "grammar": "data safety warning"
+    },
+    {
+      "id": 1944,
+      "level": 4,
+      "lesson": 67,
+      "prompt": "Why did SafeTech email clients immediately after detecting suspicious access to backup servers?",
+      "context": "incident report + data breach",
+      "answer": "Transparency helps users protect credentials quickly and lets the company mitigate further harm from hostile parties.",
+      "alt_answers": [
+        "Prompt disclosure allows vulnerable accounts to rotate passwords and secure systems."
+      ],
+      "grammar": "security incident communication"
+    },
+    {
+      "id": 1945,
+      "level": 4,
+      "lesson": 67,
+      "prompt": "What does a preliminary incident report tell managers right after an outage?",
+      "context": "preliminary incident report",
+      "answer": "It summarizes what failed, how many users were affected, and what immediate steps contained the risk.",
+      "alt_answers": [
+        "A preliminary report documents the timeline and early root-cause findings while logs are checked."
+      ],
+      "grammar": "incident reporting"
+    },
+    {
+      "id": 1946,
+      "level": 5,
+      "lesson": 68,
+      "prompt": "Why do good speakers use signposting phrases like 'Turning now to...' in a technical workshop?",
+      "context": "signposting em apresentacoes",
+      "answer": "Signposting warns listeners when a new section starts so nobody gets lost during dense steps.",
+      "alt_answers": [
+        "Signposting phrases create clear mental transitions between background context and live actions."
+      ],
+      "grammar": "presentation signposting"
+    },
+    {
+      "id": 1947,
+      "level": 5,
+      "lesson": 68,
+      "prompt": "Put these sequencing markers in logical order: afterwards, initially, subsequently.",
+      "context": "sequencing markers",
+      "answer": "Start with 'initially', continue with 'subsequently', and finish later steps with 'afterwards'.",
+      "alt_answers": [
+        "Use 'initially' for step one, 'subsequently' for the following action, and 'afterwards' near the end."
+      ],
+      "grammar": "procedural sequencing"
+    },
+    {
+      "id": 1948,
+      "level": 5,
+      "lesson": 68,
+      "prompt": "In what order should you arrange adjectives when describing a computer part by size, color, and material?",
+      "context": "adjective order em descricoes tecnicas",
+      "answer": "Follow size or shape, then color, then material: 'a small silver aluminum heatsink'.",
+      "alt_answers": [
+        "Place size before color and material right before the noun, as in 'thin green plastic clips'."
+      ],
+      "grammar": "technical adjective order"
+    },
+    {
+      "id": 1949,
+      "level": 5,
+      "lesson": 68,
+      "prompt": "Explain the first three safety steps before you disassemble a workstation tower.",
+      "context": "imperativos + motherboard",
+      "answer": "Power down the unit, unplug every peripheral and cord, and ground yourself before touching the motherboard.",
+      "alt_answers": [
+        "Turn off power, disconnect all cables, and wear an anti-static strap before opening the case."
+      ],
+      "grammar": "hardware disassembly imperatives"
+    },
+    {
+      "id": 1950,
+      "level": 5,
+      "lesson": 68,
+      "prompt": "What is the difference between debugging software and refurbishing hardware?",
+      "context": "15 verbos tecnicos",
+      "answer": "Debugging locates and fixes errors inside code, whereas refurbishing repairs and restores used physical devices.",
+      "alt_answers": [
+        "Debugging solves logical software bugs; refurbishing renews older hardware for reliable reuse."
+      ],
+      "grammar": "technical verb contrast"
+    },
+    {
+      "id": 1951,
+      "level": 5,
+      "lesson": 69,
+      "prompt": "Which verb describes a metric rising steadily on a quarterly line graph: climb or decline?",
+      "context": "verbos de grafico",
+      "answer": "'Climb' describes upward growth on a chart, whereas 'decline' describes a drop or decrease.",
+      "alt_answers": [
+        "Use 'climb' for rising numbers and 'decline' when usage or sales go down."
+      ],
+      "grammar": "chart trend verbs"
+    },
+    {
+      "id": 1952,
+      "level": 5,
+      "lesson": 69,
+      "prompt": "Why do cautious analysts prefer 'indicate' or 'suggest' over 'prove' when discussing a single chart?",
+      "context": "evidencia vs prova absoluta",
+      "answer": "Because one chart shows correlation or direction, whereas 'prove' claims certainty beyond all doubt.",
+      "alt_answers": [
+        "Charts suggest patterns and indicate trends, yet rarely prove complex causes on their own."
+      ],
+      "grammar": "academic hedging with data"
+    },
+    {
+      "id": 1953,
+      "level": 5,
+      "lesson": 69,
+      "prompt": "What does it mean when website traffic 'recovers' after a morning server glitch?",
+      "context": "recover + glitch",
+      "answer": "It means visitor numbers bounce back up to their normal baseline once the glitch is fixed.",
+      "alt_answers": [
+        "Traffic recovers when activity climbs back to pre-outage levels."
+      ],
+      "grammar": "data recovery vocabulary"
+    },
+    {
+      "id": 1954,
+      "level": 5,
+      "lesson": 69,
+      "prompt": "Which values belong on the X-axis versus the Y-axis of a weekly server uptime chart?",
+      "context": "X-axis vs Y-axis",
+      "answer": "Time intervals such as weeks or months run along the horizontal X-axis, while uptime percentages rise up the vertical Y-axis.",
+      "alt_answers": [
+        "Put time categories on the X-axis and measured numerical metrics on the Y-axis."
+      ],
+      "grammar": "graph axes conventions"
+    },
+    {
+      "id": 1955,
+      "level": 5,
+      "lesson": 69,
+      "prompt": "How can teams visualize database latency better during weekly sprint reviews?",
+      "context": "visualize + trend",
+      "answer": "By plotting response times on a line chart so everyone sees spikes and weekly trends instantly.",
+      "alt_answers": [
+        "Turning raw tables into charts helps teams spot slow endpoints fast."
+      ],
+      "grammar": "data visualization"
+    },
+    {
+      "id": 1956,
+      "level": 5,
+      "lesson": 70,
+      "prompt": "Why is 'Do you like our fast and affordable cloud plan?' a double-barreled question?",
+      "context": "double-barreled question",
+      "answer": "Because it asks about speed and price at the same time, leaving respondents unable to rate them separately.",
+      "alt_answers": [
+        "A respondent might find the plan fast yet expensive, making one single rating inaccurate."
+      ],
+      "grammar": "survey flaw diagnosis"
+    },
+    {
+      "id": 1957,
+      "level": 5,
+      "lesson": 70,
+      "prompt": "Rewrite this leading question neutrally: 'Don't you agree our redesigned portal is much easier?'",
+      "context": "corrigindo leading question",
+      "answer": "Ask neutrally: 'How easy or difficult is our redesigned portal to navigate on a five-point scale?'",
+      "alt_answers": [
+        "Remove biased adjectives and offer balanced positive and negative choices."
+      ],
+      "grammar": "neutral survey wording"
+    },
+    {
+      "id": 1958,
+      "level": 5,
+      "lesson": 70,
+      "prompt": "When should researchers choose closed-response questions over open-response questions?",
+      "context": "closed vs open response",
+      "answer": "Use closed-response items for fast statistics and Likert scales, and open-response items when you want deeper reasons.",
+      "alt_answers": [
+        "Closed items simplify quantitative charts; open-response boxes reveal unexpected user suggestions."
+      ],
+      "grammar": "question design trade-offs"
+    },
+    {
+      "id": 1959,
+      "level": 5,
+      "lesson": 70,
+      "prompt": "What is the difference between observer bias and response bias in usability research?",
+      "context": "observer vs response bias",
+      "answer": "Observer bias happens when a researcher misreads results to fit expectations; response bias happens when participants answer inaccurately.",
+      "alt_answers": [
+        "Observer bias stems from the interviewer, whereas response bias comes from how respondents answer."
+      ],
+      "grammar": "research bias concepts"
+    },
+    {
+      "id": 1960,
+      "level": 5,
+      "lesson": 70,
+      "prompt": "What makes a survey questionnaire both reliable and valid?",
+      "context": "reliable vs valid",
+      "answer": "Reliable surveys yield consistent results across tests, and valid surveys actually measure the exact question intended.",
+      "alt_answers": [
+        "Reliability means repeatability; validity means measuring the right target accurately."
+      ],
+      "grammar": "research quality standards"
+    },
+    {
+      "id": 1961,
+      "level": 6,
+      "lesson": 89,
+      "prompt": "What does it mean to put a non-urgent UI feature on the 'backburner' before launch?",
+      "context": "expressao: on the backburner",
+      "answer": "It means setting that lower-priority task aside temporarily so the team fixes critical bugs first.",
+      "alt_answers": [
+        "Putting an item on the backburner delays it without canceling it permanently."
+      ],
+      "grammar": "business idioms: priority"
+    },
+    {
+      "id": 1962,
+      "level": 6,
+      "lesson": 89,
+      "prompt": "Give a natural IT example using both 'low-hanging fruit' and 'move the needle'.",
+      "context": "idioms combinados em negocio",
+      "answer": "Fixing typos is low-hanging fruit, yet optimizing database caching will actually move the needle on checkout conversions.",
+      "alt_answers": [
+        "Compressing hero images is low-hanging fruit that noticeably moves the needle on page speed."
+      ],
+      "grammar": "business idioms: impact"
+    },
+    {
+      "id": 1963,
+      "level": 6,
+      "lesson": 89,
+      "prompt": "Why do engineers advise teammates not to 'reinvent the wheel' on security login?",
+      "context": "idiom: reinvent the wheel",
+      "answer": "Because battle-tested authentication libraries already exist, so writing custom cryptography wastes time and invites bugs.",
+      "alt_answers": [
+        "Leveraging proven open-source standards is faster and safer than coding basics from scratch."
+      ],
+      "grammar": "business idioms: efficiency"
+    },
+    {
+      "id": 1964,
+      "level": 6,
+      "lesson": 89,
+      "prompt": "If a teammate returned from vacation feeling 'out of the loop', what should you do?",
+      "context": "idiom: out of the loop + circle back",
+      "answer": "Touch base with them in a quick five-minute call or send a clean summary of recent sprint decisions.",
+      "alt_answers": [
+        "Share meeting notes and touch base so they feel caught up quickly."
+      ],
+      "grammar": "business idioms: communication"
+    },
+    {
+      "id": 1965,
+      "level": 6,
+      "lesson": 89,
+      "prompt": "Why did management say automating invoice approvals felt like 'streamlining' rather than 'herding cats'?",
+      "context": "streamline vs herding cats",
+      "answer": "Automation turned messy manual emails ('herding cats') into one clean, fast pipeline ('streamlining').",
+      "alt_answers": [
+        "Streamlining simplifies workflows, whereas herding cats describes coordinating unaligned people."
+      ],
+      "grammar": "business idioms: workflow"
+    },
+    {
+      "id": 1966,
+      "level": 6,
+      "lesson": 90,
+      "prompt": "Express an almost 100% certain IT prediction about automated backups using 'definitely'.",
+      "context": "alta certeza: will definitely",
+      "answer": "Automated nightly backups will definitely protect customer files during hardware failures.",
+      "alt_answers": [
+        "Without a doubt, encrypted off-site backups will prevent permanent data loss."
+      ],
+      "grammar": "high certainty modals"
+    },
+    {
+      "id": 1967,
+      "level": 6,
+      "lesson": 90,
+      "prompt": "How do you express moderate probability (around 75%) that hybrid IT jobs will continue?",
+      "context": "probabilidade moderada: likely / probably",
+      "answer": "Hybrid engineering schedules are likely to remain popular across global software firms.",
+      "alt_answers": [
+        "Tech companies will probably keep hybrid remote options for senior roles."
+      ],
+      "grammar": "moderate certainty"
+    },
+    {
+      "id": 1968,
+      "level": 6,
+      "lesson": 90,
+      "prompt": "Express low, cautious uncertainty (around 30%) about adopting an experimental tool using 'might'.",
+      "context": "baixa certeza: might / could",
+      "answer": "Our team might test the beta monitoring plugin next quarter if licensing costs drop.",
+      "alt_answers": [
+        "We could explore that framework later, though it may require extra developer training."
+      ],
+      "grammar": "low certainty modals"
+    },
+    {
+      "id": 1969,
+      "level": 6,
+      "lesson": 90,
+      "prompt": "Give strong professional advice to a startup skipping usability testing using 'ought to'.",
+      "context": "modal de recomendacao: ought to",
+      "answer": "Founders ought to run primary user tests early instead of relying on guesswork.",
+      "alt_answers": [
+        "Every product team ought to verify assumptions with real feedback before scaling."
+      ],
+      "grammar": "ought to advice"
+    },
+    {
+      "id": 1970,
+      "level": 6,
+      "lesson": 90,
+      "prompt": "Replace the phrase 'maybe it will happen' with a crisp modal forecast for an engineering report.",
+      "context": "substituicao por modal conciso",
+      "answer": "Say 'Server traffic may rise during the sale', which sounds cleaner and more professional.",
+      "alt_answers": [
+        "Write 'Latency could spike during peak traffic hours' instead of wordy guesses."
+      ],
+      "grammar": "concise technical hedging"
+    },
+    {
+      "id": 1971,
+      "level": 6,
+      "lesson": 91,
+      "prompt": "What is the key difference between primary research and secondary research for a tech startup?",
+      "context": "primary vs secondary research",
+      "answer": "Primary research gathers brand-new data from surveys or interviews, whereas secondary research analyzes published reports.",
+      "alt_answers": [
+        "You collect primary data directly from target users; secondary data comes from existing articles and stats."
+      ],
+      "grammar": "market research types"
+    },
+    {
+      "id": 1972,
+      "level": 6,
+      "lesson": 91,
+      "prompt": "Why should entrepreneurs identify a clear 'market gap' and 'niche' before writing code?",
+      "context": "market gap + niche",
+      "answer": "Targeting an underserved niche solves a real unmet need and avoids competing directly against huge rivals on day one.",
+      "alt_answers": [
+        "A specific market gap gives new startups a clear target demographic to serve well."
+      ],
+      "grammar": "startup positioning"
+    },
+    {
+      "id": 1973,
+      "level": 6,
+      "lesson": 91,
+      "prompt": "What seven sections belong in a complete IT business proposal?",
+      "context": "estrutura de business proposal",
+      "answer": "Introduction, Analysis of Industry, Analysis of Existing Market, Market Gap, Description of Business, Challenges and Solutions, and Conclusion.",
+      "alt_answers": [
+        "Include introduction, industry and market analyses, gap, business model, risks with solutions, and conclusion."
+      ],
+      "grammar": "business proposal structure"
+    },
+    {
+      "id": 1974,
+      "level": 6,
+      "lesson": 91,
+      "prompt": "How can a local recruitment portal break into a competitive market without a huge ad budget?",
+      "context": "break into + distribution channels",
+      "answer": "By partnering directly with university career centers as a focused distribution channel for entry-level IT graduates.",
+      "alt_answers": [
+        "Focusing on bilingual tech internships helps the portal corner a specific regional niche."
+      ],
+      "grammar": "go-to-market strategy"
+    },
+    {
+      "id": 1975,
+      "level": 6,
+      "lesson": 91,
+      "prompt": "Why must a realistic business proposal include a 'Challenges and Solutions' section?",
+      "context": "challenges and solutions",
+      "answer": "Investors trust founders who foresee technical or adoption risks honestly and present concrete mitigation plans.",
+      "alt_answers": [
+        "Naming potential obstacles alongside proactive solutions proves strategic maturity."
+      ],
+      "grammar": "risk mitigation in proposals"
     }
   ]
 }

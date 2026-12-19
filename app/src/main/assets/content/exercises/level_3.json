@@ -3002,5 +3002,567 @@
         "hint_type": "answer"
       }
     ]
+  },
+  {
+    "id": 871,
+    "level_id": 3,
+    "category_id": 8,
+    "answer_text": "A Database Administrator consolidates records and maintains backup schedules.",
+    "context_text": "Business IT (W2): Pergunte o que um DBA faz com os registros da empresa.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "Database Administrator duties",
+    "difficulty_score": 3,
+    "xp_reward": 25,
+    "sort_order": 56,
+    "accepted_answers": [
+      {
+        "id": 1530,
+        "question_text": "What does a Database Administrator do with company records?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1531,
+        "question_text": "What does a Database Administrator consolidate and maintain?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1843,
+        "hint_order": 1,
+        "hint_text": "Use 'What does + cargo + do...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1844,
+        "hint_order": 2,
+        "hint_text": "Cargo: 'Database Administrator'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1845,
+        "hint_order": 3,
+        "hint_text": "What does a Database Administrator do with company records?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 872,
+    "level_id": 3,
+    "category_id": 21,
+    "answer_text": "She resolved forty-five tickets during her first internship week.",
+    "context_text": "Business IT (W3): Pergunte quantos chamados ela resolveu na primeira semana.",
+    "question_type": "WH_HOW_MANY",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "emphasizing numbers on resume",
+    "difficulty_score": 3,
+    "xp_reward": 25,
+    "sort_order": 57,
+    "accepted_answers": [
+      {
+        "id": 1532,
+        "question_text": "How many tickets did she resolve during her first internship week?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1533,
+        "question_text": "How many tickets did she resolve?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1846,
+        "hint_order": 1,
+        "hint_text": "Use 'How many + substantivo plural + did + sujeito + verbo base?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1847,
+        "hint_order": 2,
+        "hint_text": "Objeto: 'support tickets'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1848,
+        "hint_order": 3,
+        "hint_text": "How many tickets did she resolve during her first internship week?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 873,
+    "level_id": 3,
+    "category_id": 7,
+    "answer_text": "Applicants use key words from the job ad because hiring managers scan for exact criteria.",
+    "context_text": "Business IT (W3): Pergunte por que candidatos usam palavras-chave do anúncio.",
+    "question_type": "WH_WHY",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "using key words in cover letter",
+    "difficulty_score": 3,
+    "xp_reward": 25,
+    "sort_order": 58,
+    "accepted_answers": [
+      {
+        "id": 1534,
+        "question_text": "Why do applicants use key words from the job ad?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1535,
+        "question_text": "Why should applicants use key words from the job ad?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1849,
+        "hint_order": 1,
+        "hint_text": "Use 'Why do + sujeito + verbo base...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1850,
+        "hint_order": 2,
+        "hint_text": "Expressões: 'key words', 'job ad'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1851,
+        "hint_order": 3,
+        "hint_text": "Why do applicants use key words from the job ad?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 874,
+    "level_id": 3,
+    "category_id": 21,
+    "answer_text": "Yes, Omari used the STAR method to explain how he fixed the database bottleneck.",
+    "context_text": "Business IT (W4): Pergunte se Omari usou o método STAR na entrevista.",
+    "question_type": "YES_NO",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "STAR method interview prep",
+    "difficulty_score": 3,
+    "xp_reward": 25,
+    "sort_order": 59,
+    "accepted_answers": [
+      {
+        "id": 1536,
+        "question_text": "Did Omari use the STAR method to explain how he fixed the database bottleneck?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1537,
+        "question_text": "Did Omari use the STAR method?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1852,
+        "hint_order": 1,
+        "hint_text": "No passado, inicie com 'Did Omari use...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1853,
+        "hint_order": 2,
+        "hint_text": "Termo: 'STAR method'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1854,
+        "hint_order": 3,
+        "hint_text": "Did Omari use the STAR method to explain how he fixed the database bottleneck?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 875,
+    "level_id": 3,
+    "category_id": 9,
+    "answer_text": "A Cloud Solutions Architect designs reliable hosting infrastructure for global traffic.",
+    "context_text": "Business IT (W2): Pergunte quem projeta infraestrutura confiável na nuvem.",
+    "question_type": "WH_WHO",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "Cloud Solutions Architect responsibility",
+    "difficulty_score": 3,
+    "xp_reward": 25,
+    "sort_order": 60,
+    "accepted_answers": [
+      {
+        "id": 1538,
+        "question_text": "Who designs reliable hosting infrastructure for global traffic?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1539,
+        "question_text": "Who designs cloud hosting infrastructure?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1855,
+        "hint_order": 1,
+        "hint_text": "Pergunta de sujeito com 'Who + verbo-s'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1856,
+        "hint_order": 2,
+        "hint_text": "Termos: 'reliable hosting infrastructure'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1857,
+        "hint_order": 3,
+        "hint_text": "Who designs reliable hosting infrastructure for global traffic?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 876,
+    "level_id": 3,
+    "category_id": 21,
+    "answer_text": "You should send a polite follow-up email within twenty-four hours after the interview.",
+    "context_text": "Business IT (W4): Pergunte quando enviar o e-mail de agradecimento.",
+    "question_type": "WH_WHEN",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "interview follow-up stage",
+    "difficulty_score": 3,
+    "xp_reward": 25,
+    "sort_order": 61,
+    "accepted_answers": [
+      {
+        "id": 1540,
+        "question_text": "When should you send a follow-up email after the interview?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1541,
+        "question_text": "When should I send a polite follow-up email?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1858,
+        "hint_order": 1,
+        "hint_text": "Use 'When should you + verbo base...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1859,
+        "hint_order": 2,
+        "hint_text": "Termo: 'follow-up email'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1860,
+        "hint_order": 3,
+        "hint_text": "When should you send a follow-up email after the interview?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 877,
+    "level_id": 3,
+    "category_id": 7,
+    "answer_text": "Yes, her university work-study program gave her real lab experience.",
+    "context_text": "Business IT (W3): Forme uma tag question confirmando que o programa trabalho-estudo deu experiência real.",
+    "question_type": "TAG",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "work-study & GPA awareness",
+    "difficulty_score": 3,
+    "xp_reward": 25,
+    "sort_order": 62,
+    "accepted_answers": [
+      {
+        "id": 1542,
+        "question_text": "Her university work-study program gave her real lab experience, didn't it?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      }
+    ],
+    "hints": [
+      {
+        "id": 1861,
+        "hint_order": 1,
+        "hint_text": "Verbo no passado ('gave') pede tag negativa ', didn't it?'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1862,
+        "hint_order": 2,
+        "hint_text": "Sujeito retomado por 'it'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1863,
+        "hint_order": 3,
+        "hint_text": "Her university work-study program gave her real lab experience, didn't it?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 878,
+    "level_id": 3,
+    "category_id": 8,
+    "answer_text": "Business Analysts gather client requirements and evaluate software criteria.",
+    "context_text": "Business IT (W2): Pergunte o que analistas de negócios coletam e avaliam.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "data analyst action verbs",
+    "difficulty_score": 3,
+    "xp_reward": 25,
+    "sort_order": 63,
+    "accepted_answers": [
+      {
+        "id": 1543,
+        "question_text": "What do Business Analysts gather and evaluate?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1544,
+        "question_text": "What do Business Analysts do?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1864,
+        "hint_order": 1,
+        "hint_text": "Use 'What do + sujeito plural + gather and evaluate?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1865,
+        "hint_order": 2,
+        "hint_text": "Termos: 'gather', 'evaluate'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1866,
+        "hint_order": 3,
+        "hint_text": "What do Business Analysts gather and evaluate?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 879,
+    "level_id": 3,
+    "category_id": 21,
+    "answer_text": "STAR summarizes behavioral stories.",
+    "context_text": "Business IT (W4): Explique o significado de S, T, A e R.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "STAR model letters",
+    "difficulty_score": 3,
+    "xp_reward": 25,
+    "sort_order": 64,
+    "accepted_answers": [
+      {
+        "id": 1545,
+        "question_text": "They stand for Situation, Task, Action, and Result.",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1546,
+        "question_text": "STAR stands for Situation, Task, Action, and Result.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1867,
+        "hint_order": 1,
+        "hint_text": "Use 'STAR stands for...'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1868,
+        "hint_order": 2,
+        "hint_text": "Quatro palavras: 'Situation, Task, Action, Result'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1869,
+        "hint_order": 3,
+        "hint_text": "STAR stands for Situation, Task, Action, and Result.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "What do the four letters in the STAR interview method stand for?"
+  },
+  {
+    "id": 880,
+    "level_id": 3,
+    "category_id": 21,
+    "answer_text": "Interviewers want genuine self-awareness.",
+    "context_text": "Business IT (W4): Explique por que evitar falsa modéstia na entrevista.",
+    "question_type": "WH_WHY",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "avoiding humble brags",
+    "difficulty_score": 3,
+    "xp_reward": 25,
+    "sort_order": 65,
+    "accepted_answers": [
+      {
+        "id": 1547,
+        "question_text": "Because hiring managers spot fake weaknesses immediately and prefer honest growth areas.",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1548,
+        "question_text": "Because a humble brag sounds dishonest to hiring managers.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1870,
+        "hint_order": 1,
+        "hint_text": "Comece com 'Because...' mostrando autenticidade.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1871,
+        "hint_order": 2,
+        "hint_text": "Ideia: 'sounds dishonest' / 'prefer honest areas'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1872,
+        "hint_order": 3,
+        "hint_text": "Because hiring managers spot fake weaknesses immediately and prefer honest growth areas.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Why should candidates avoid giving a 'humble brag' as their weakness?"
+  },
+  {
+    "id": 881,
+    "level_id": 3,
+    "category_id": 7,
+    "answer_text": "Numbers prove impact.",
+    "context_text": "Business IT (W3): Responda como fortalecer tópicos do currículo.",
+    "question_type": "WH_HOW",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "quantifying achievements on resume",
+    "difficulty_score": 3,
+    "xp_reward": 25,
+    "sort_order": 66,
+    "accepted_answers": [
+      {
+        "id": 1549,
+        "question_text": "By emphasizing specific numbers, percentages, and measurable results alongside strong action verbs.",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1550,
+        "question_text": "Emphasize numbers and concrete outcomes with past action verbs.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1873,
+        "hint_order": 1,
+        "hint_text": "Use 'By + verbo-ing' destacando métricas ('numbers').",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1874,
+        "hint_order": 2,
+        "hint_text": "Palavras: 'emphasizing numbers', 'action verbs'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1875,
+        "hint_order": 3,
+        "hint_text": "By emphasizing specific numbers, percentages, and measurable results alongside strong action verbs.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "How can you make a resume bullet point stronger when describing past duties?"
+  },
+  {
+    "id": 882,
+    "level_id": 3,
+    "category_id": 9,
+    "answer_text": "Pay scales with background.",
+    "context_text": "Business IT (W2): Defina a expressão em termos simples.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "meaning of commensurate with experience",
+    "difficulty_score": 3,
+    "xp_reward": 25,
+    "sort_order": 67,
+    "accepted_answers": [
+      {
+        "id": 1551,
+        "question_text": "It means your salary depends on your relevant skills and previous years of work.",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1552,
+        "question_text": "Salary grows according to how much experience you bring.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1876,
+        "hint_order": 1,
+        "hint_text": "Use 'It means your salary depends on...'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1877,
+        "hint_order": 2,
+        "hint_text": "Termos: 'skills', 'experience'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1878,
+        "hint_order": 3,
+        "hint_text": "It means your salary depends on your relevant skills and previous years of work.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "What does 'salary commensurate with experience' mean in an IT job posting?"
   }
 ]

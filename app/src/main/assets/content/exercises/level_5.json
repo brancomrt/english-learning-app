@@ -1242,5 +1242,567 @@
         "hint_type": "answer"
       }
     ]
+  },
+  {
+    "id": 895,
+    "level_id": 5,
+    "category_id": 14,
+    "answer_text": "Technicians must verify every capacitor before they reassemble the motherboard case.",
+    "context_text": "Business IT (W9): Pergunte o que técnicos devem verificar antes de remontar o gabinete.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "procedural verbs: disassemble & reassemble",
+    "difficulty_score": 5,
+    "xp_reward": 35,
+    "sort_order": 23,
+    "accepted_answers": [
+      {
+        "id": 1576,
+        "question_text": "What must technicians verify before they reassemble the motherboard case?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1577,
+        "question_text": "What do technicians check before reassembling the case?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1915,
+        "hint_order": 1,
+        "hint_text": "Use 'What must technicians verify before...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1916,
+        "hint_order": 2,
+        "hint_text": "Palavras: 'verify', 'reassemble'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1917,
+        "hint_order": 3,
+        "hint_text": "What must technicians verify before they reassemble the motherboard case?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 896,
+    "level_id": 5,
+    "category_id": 13,
+    "answer_text": "Server latency declined steadily after engineers optimized the database index.",
+    "context_text": "Business IT (W10): Pergunte como a latência se comportou após a otimização.",
+    "question_type": "WH_HOW",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "interpreting chart spikes and recovery",
+    "difficulty_score": 5,
+    "xp_reward": 35,
+    "sort_order": 24,
+    "accepted_answers": [
+      {
+        "id": 1578,
+        "question_text": "How did server latency change after engineers optimized the database index?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1579,
+        "question_text": "How did latency behave after optimization?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1918,
+        "hint_order": 1,
+        "hint_text": "Use 'How did + sujeito + change after...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1919,
+        "hint_order": 2,
+        "hint_text": "Termos: 'server latency', 'optimized'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1920,
+        "hint_order": 3,
+        "hint_text": "How did server latency change after engineers optimized the database index?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 897,
+    "level_id": 5,
+    "category_id": 25,
+    "answer_text": "Double-barreled survey questions cause bias because respondents cannot rate two topics with one score.",
+    "context_text": "Business IT (W10): Pergunte por que perguntas duplas causam viés na pesquisa.",
+    "question_type": "WH_WHY",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "survey flaws: double-barreled questions",
+    "difficulty_score": 5,
+    "xp_reward": 35,
+    "sort_order": 25,
+    "accepted_answers": [
+      {
+        "id": 1580,
+        "question_text": "Why do double-barreled survey questions cause bias?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1581,
+        "question_text": "Why should researchers avoid double-barreled survey questions?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1921,
+        "hint_order": 1,
+        "hint_text": "Use 'Why do double-barreled survey questions cause bias?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1922,
+        "hint_order": 2,
+        "hint_text": "Expressão: 'double-barreled'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1923,
+        "hint_order": 3,
+        "hint_text": "Why do double-barreled survey questions cause bias?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 898,
+    "level_id": 5,
+    "category_id": 14,
+    "answer_text": "You should calibrate the thermal sensors immediately after replacing the cooling fan.",
+    "context_text": "Business IT (W9): Pergunte quando calibrar os sensores térmicos.",
+    "question_type": "WH_WHEN",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "calibrating sensors after repair",
+    "difficulty_score": 5,
+    "xp_reward": 35,
+    "sort_order": 26,
+    "accepted_answers": [
+      {
+        "id": 1582,
+        "question_text": "When should you calibrate the thermal sensors?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1583,
+        "question_text": "When do technicians calibrate thermal sensors?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1924,
+        "hint_order": 1,
+        "hint_text": "Use 'When should you calibrate...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1925,
+        "hint_order": 2,
+        "hint_text": "Verbo: 'calibrate'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1926,
+        "hint_order": 3,
+        "hint_text": "When should you calibrate the thermal sensors?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 899,
+    "level_id": 5,
+    "category_id": 13,
+    "answer_text": "No, a single user poll does not prove an industry-wide trend; it only suggests one.",
+    "context_text": "Business IT (W10): Pergunte se uma única enquete comprova uma tendência de todo o setor.",
+    "question_type": "YES_NO",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "caution between suggest vs prove",
+    "difficulty_score": 5,
+    "xp_reward": 35,
+    "sort_order": 27,
+    "accepted_answers": [
+      {
+        "id": 1584,
+        "question_text": "Does a single user poll prove an industry-wide trend?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1585,
+        "question_text": "Can a single poll prove an industry-wide trend?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1927,
+        "hint_order": 1,
+        "hint_text": "Inicie com 'Does a single user poll prove...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1928,
+        "hint_order": 2,
+        "hint_text": "Verbo contrastado: 'prove'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1929,
+        "hint_order": 3,
+        "hint_text": "Does a single user poll prove an industry-wide trend?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 900,
+    "level_id": 5,
+    "category_id": 25,
+    "answer_text": "Observer bias occurs when researchers misinterpret participant reactions to match expectations.",
+    "context_text": "Business IT (W10): Pergunte quando ocorre o viés do observador.",
+    "question_type": "WH_WHEN",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "observer vs response bias",
+    "difficulty_score": 5,
+    "xp_reward": 35,
+    "sort_order": 28,
+    "accepted_answers": [
+      {
+        "id": 1586,
+        "question_text": "When does observer bias occur in usability research?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1587,
+        "question_text": "When does observer bias occur?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1930,
+        "hint_order": 1,
+        "hint_text": "Use 'When does + sujeito + occur...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1931,
+        "hint_order": 2,
+        "hint_text": "Termo: 'observer bias'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1932,
+        "hint_order": 3,
+        "hint_text": "When does observer bias occur in usability research?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 901,
+    "level_id": 5,
+    "category_id": 14,
+    "answer_text": "Yes, refurbishing older office laptops reduces electronic waste significantly.",
+    "context_text": "Business IT (W9): Crie uma tag question sobre recondicionar notebooks reduzir lixo eletrônico.",
+    "question_type": "TAG",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "refurbishing hardware & sustainability",
+    "difficulty_score": 5,
+    "xp_reward": 35,
+    "sort_order": 29,
+    "accepted_answers": [
+      {
+        "id": 1588,
+        "question_text": "Refurbishing older office laptops reduces electronic waste significantly, doesn't it?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      }
+    ],
+    "hints": [
+      {
+        "id": 1933,
+        "hint_order": 1,
+        "hint_text": "Gerúndio como sujeito singular -> verbo '-s' ('reduces') -> tag ', doesn't it?'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1934,
+        "hint_order": 2,
+        "hint_text": "Termo: 'refurbishing'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1935,
+        "hint_order": 3,
+        "hint_text": "Refurbishing older office laptops reduces electronic waste significantly, doesn't it?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 902,
+    "level_id": 5,
+    "category_id": 13,
+    "answer_text": "A performance graph uses the horizontal X-axis for quarterly time periods.",
+    "context_text": "Business IT (W10): Pergunte qual eixo exibe os períodos trimestrais.",
+    "question_type": "WH_WHICH",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "X-axis vs Y-axis placement",
+    "difficulty_score": 5,
+    "xp_reward": 35,
+    "sort_order": 30,
+    "accepted_answers": [
+      {
+        "id": 1589,
+        "question_text": "Which axis does a performance graph use for quarterly time periods?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1590,
+        "question_text": "Which axis do you use for quarterly time periods?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1936,
+        "hint_order": 1,
+        "hint_text": "Use 'Which axis does + sujeito + use...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1937,
+        "hint_order": 2,
+        "hint_text": "Alternativas implícitas: 'X-axis' vs 'Y-axis'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1938,
+        "hint_order": 3,
+        "hint_text": "Which axis does a performance graph use for quarterly time periods?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 903,
+    "level_id": 5,
+    "category_id": 14,
+    "answer_text": "Number/size -> color -> material -> noun.",
+    "context_text": "Business IT (W9): Ordene os adjetivos corretamente antes de 'heatsink'.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "correcting adjective order for hardware",
+    "difficulty_score": 5,
+    "xp_reward": 35,
+    "sort_order": 31,
+    "accepted_answers": [
+      {
+        "id": 1591,
+        "question_text": "A small silver aluminum heatsink.",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1592,
+        "question_text": "You describe it as a small silver aluminum heatsink.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1939,
+        "hint_order": 1,
+        "hint_text": "Ordem: tamanho ('small') + cor ('silver') + material ('aluminum') + peça.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1940,
+        "hint_order": 2,
+        "hint_text": "Substantivo final: 'heatsink'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1941,
+        "hint_order": 3,
+        "hint_text": "A small silver aluminum heatsink.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "How should you describe a heatsink made of aluminum that is small and silver in one noun phrase?"
+  },
+  {
+    "id": 904,
+    "level_id": 5,
+    "category_id": 25,
+    "answer_text": "Use balanced wording on a Likert scale.",
+    "context_text": "Business IT (W10): Reescreva a pergunta de forma neutra e válida.",
+    "question_type": "WH_HOW",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "fixing a leading survey question",
+    "difficulty_score": 5,
+    "xp_reward": 35,
+    "sort_order": 32,
+    "accepted_answers": [
+      {
+        "id": 1593,
+        "question_text": "Rate the response speed of our support chat from very slow to very fast.",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1594,
+        "question_text": "How satisfied or dissatisfied are you with our support chat response speed?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1942,
+        "hint_order": 1,
+        "hint_text": "Remova termos elogiosos ('super fast') e permita opções equilibradas.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1943,
+        "hint_order": 2,
+        "hint_text": "Use escala neutra ('How satisfied or dissatisfied...').",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1944,
+        "hint_order": 3,
+        "hint_text": "How satisfied or dissatisfied are you with our support chat response speed?",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "How should you rewrite 'Don't you agree our support chat is super fast?' so it is valid?"
+  },
+  {
+    "id": 905,
+    "level_id": 5,
+    "category_id": 13,
+    "answer_text": "Guide the listener clearly between sections.",
+    "context_text": "Business IT (W9): Dê uma expressão formal de transição ('signposting').",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "signposting transition phrases",
+    "difficulty_score": 5,
+    "xp_reward": 35,
+    "sort_order": 33,
+    "accepted_answers": [
+      {
+        "id": 1595,
+        "question_text": "Turning now to the live disassembly step.",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1596,
+        "question_text": "Now let's move on to the live disassembly procedure.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1945,
+        "hint_order": 1,
+        "hint_text": "Use 'Turning now to...' ou 'Moving on to...'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1946,
+        "hint_order": 2,
+        "hint_text": "Marcador clássico do curso: 'Turning now to...'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1947,
+        "hint_order": 3,
+        "hint_text": "Turning now to the live disassembly step.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "What signposting phrase can a presenter say to move from hardware overview to live disassembly?"
+  },
+  {
+    "id": 906,
+    "level_id": 5,
+    "category_id": 14,
+    "answer_text": "Observability and error logs isolate failures.",
+    "context_text": "Business IT (W9/W10): Explique o que ajuda a localizar falhas exatas.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "pinpoint vs glitch troubleshooting",
+    "difficulty_score": 5,
+    "xp_reward": 35,
+    "sort_order": 34,
+    "accepted_answers": [
+      {
+        "id": 1597,
+        "question_text": "Detailed error logs and automated tests help engineers pinpoint the line causing a glitch.",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1598,
+        "question_text": "Server logs and distributed tracing pinpoint the exact cause of a glitch.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1948,
+        "hint_order": 1,
+        "hint_text": "Sujeito ('Error logs / Automated tests') + 'help engineers pinpoint...'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1949,
+        "hint_order": 2,
+        "hint_text": "Verbo-chave: 'pinpoint'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1950,
+        "hint_order": 3,
+        "hint_text": "Detailed error logs and automated tests help engineers pinpoint the line causing a glitch.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "What helps engineers pinpoint the exact line of code causing a sudden glitch?"
   }
 ]

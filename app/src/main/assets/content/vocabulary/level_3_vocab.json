@@ -3768,6 +3768,262 @@
       "level_id": 3,
       "category_id": 33,
       "image_url": "local:zip.jpg"
+    },
+    {
+      "word": "Database Administrator",
+      "definition": "administrador de banco de dados (DBA); cuida da segurança e desempenho de bancos de dados",
+      "example_sentence": "The Database Administrator scheduled nightly encrypted backups.",
+      "level_id": 3,
+      "category_id": 8,
+      "image_url": null
+    },
+    {
+      "word": "Data Analyst",
+      "definition": "analista de dados; interpreta métricas e números para apoiar decisões",
+      "example_sentence": "Our Data Analyst built a sales dashboard showing monthly user growth.",
+      "level_id": 3,
+      "category_id": 7,
+      "image_url": null
+    },
+    {
+      "word": "Cloud Solutions Architect",
+      "definition": "arquiteto de soluções em nuvem; projeta infraestrutura escalável na nuvem",
+      "example_sentence": "A Cloud Solutions Architect designs reliable hosting for global traffic.",
+      "level_id": 3,
+      "category_id": 9,
+      "image_url": null
+    },
+    {
+      "word": "Business Analyst",
+      "definition": "analista de negócios; conecta metas comerciais e requisitos de sistemas de TI",
+      "example_sentence": "The Business Analyst gathered client requirements before sprint planning.",
+      "level_id": 3,
+      "category_id": 21,
+      "image_url": null
+    },
+    {
+      "word": "Cybersecurity Analyst",
+      "definition": "analista de cibersegurança; protege sistemas e dados contra ataques",
+      "example_sentence": "A Cybersecurity Analyst monitors network logs for suspicious login attempts.",
+      "level_id": 3,
+      "category_id": 7,
+      "image_url": null
+    },
+    {
+      "word": "e-commerce",
+      "definition": "comércio eletrônico; compra e venda de produtos ou serviços pela internet",
+      "example_sentence": "Small shops grow faster when they add an e-commerce checkout.",
+      "level_id": 3,
+      "category_id": 21,
+      "image_url": null
+    },
+    {
+      "word": "telecommunications",
+      "definition": "telecomunicações; setor de transmissão de voz, dados e internet",
+      "example_sentence": "Fiber optics transformed the telecommunications industry worldwide.",
+      "level_id": 3,
+      "category_id": 9,
+      "image_url": null
+    },
+    {
+      "word": "transportation and logistics",
+      "definition": "transporte e logística; setor de movimentação e entrega de mercadorias",
+      "example_sentence": "GPS tracking systems improved efficiency in transportation and logistics.",
+      "level_id": 3,
+      "category_id": 21,
+      "image_url": null
+    },
+    {
+      "word": "collaborate",
+      "definition": "colaborar; trabalhar em conjunto com outros profissionais ou times",
+      "example_sentence": "Designers collaborate closely with developers to refine new features.",
+      "level_id": 3,
+      "category_id": 7,
+      "image_url": null
+    },
+    {
+      "word": "consolidate",
+      "definition": "consolidar; reunir dados ou arquivos dispersos em um só lugar",
+      "example_sentence": "We consolidated three customer spreadsheets into a single SQL table.",
+      "level_id": 3,
+      "category_id": 8,
+      "image_url": null
+    },
+    {
+      "word": "coordinate",
+      "definition": "coordenar; organizar tarefas, prazos e pessoas em sincronia",
+      "example_sentence": "She coordinated the migration schedule across four engineering teams.",
+      "level_id": 3,
+      "category_id": 7,
+      "image_url": null
+    },
+    {
+      "word": "deliver",
+      "definition": "entregar; concluir e disponibilizar um projeto ou serviço no prazo",
+      "example_sentence": "Our team delivered the mobile beta release two weeks early.",
+      "level_id": 3,
+      "category_id": 7,
+      "image_url": null
+    },
+    {
+      "word": "direct",
+      "definition": "direcionar / conduzir; orientar projetos ou encaminhar usuários",
+      "example_sentence": "Please direct billing questions to the finance support queue.",
+      "level_id": 3,
+      "category_id": 21,
+      "image_url": null
+    },
+    {
+      "word": "enter",
+      "definition": "inserir / digitar dados em um sistema ou formulário",
+      "example_sentence": "Always double-check numbers before you enter them into the ERP.",
+      "level_id": 3,
+      "category_id": 8,
+      "image_url": null
+    },
+    {
+      "word": "evaluate",
+      "definition": "avaliar; analisar a qualidade, eficácia ou valor de algo",
+      "example_sentence": "We will evaluate three cloud vendors before signing the annual contract.",
+      "level_id": 3,
+      "category_id": 7,
+      "image_url": null
+    },
+    {
+      "word": "gather",
+      "definition": "coletar / reunir informações, requisitos ou feedback",
+      "example_sentence": "Researchers gather user survey answers over a two-week period.",
+      "level_id": 3,
+      "category_id": 8,
+      "image_url": null
+    },
+    {
+      "word": "identify",
+      "definition": "identificar; reconhecer a causa de um erro ou uma necessidade",
+      "example_sentence": "Logging tools help engineers identify memory leaks quickly.",
+      "level_id": 3,
+      "category_id": 7,
+      "image_url": null
+    },
+    {
+      "word": "maintain",
+      "definition": "manter; conservar sistemas, códigos ou equipamentos funcionando bem",
+      "example_sentence": "The operations team maintains uptime at 99.9 percent every quarter.",
+      "level_id": 3,
+      "category_id": 9,
+      "image_url": null
+    },
+    {
+      "word": "manage",
+      "definition": "gerenciar; administrar recursos, prazos ou equipes",
+      "example_sentence": "He managed a cross-functional team of twelve specialists.",
+      "level_id": 3,
+      "category_id": 21,
+      "image_url": null
+    },
+    {
+      "word": "criteria",
+      "definition": "critérios (plural de criterion); padrões usados para avaliar ou decidir",
+      "example_sentence": "Latency and security were our top criteria when selecting a server.",
+      "level_id": 3,
+      "category_id": 7,
+      "image_url": null
+    },
+    {
+      "word": "entry-level",
+      "definition": "nível inicial / júnior; vaga destinada a quem está começando na carreira",
+      "example_sentence": "This entry-level help desk role offers paid technical training.",
+      "level_id": 3,
+      "category_id": 21,
+      "image_url": null
+    },
+    {
+      "word": "competitive salary",
+      "definition": "salário competitivo; remuneração atraente comparável ao mercado",
+      "example_sentence": "The job posting advertises a competitive salary and health benefits.",
+      "level_id": 3,
+      "category_id": 21,
+      "image_url": null
+    },
+    {
+      "word": "commensurate with experience",
+      "definition": "compatível com a experiência; remuneração proporcional ao histórico do candidato",
+      "example_sentence": "Pay is commensurate with experience in Python and cloud automation.",
+      "level_id": 3,
+      "category_id": 21,
+      "image_url": null
+    },
+    {
+      "word": "escalate",
+      "definition": "escalonar; encaminhar um incidente técnico para um nível mais avançado",
+      "example_sentence": "Escalate hardware failures to tier-two support if a reboot fails.",
+      "level_id": 3,
+      "category_id": 7,
+      "image_url": null
+    },
+    {
+      "word": "cover letter",
+      "definition": "carta de apresentação; texto enviado com o currículo destacando interesse e perfil",
+      "example_sentence": "Omari wrote a focused cover letter tailored to the software job ad.",
+      "level_id": 3,
+      "category_id": 21,
+      "image_url": null
+    },
+    {
+      "word": "resume",
+      "definition": "currículo (inglês americano); resumo profissional de experiências e formação",
+      "example_sentence": "Keep your IT resume concise and quantify your achievements.",
+      "level_id": 3,
+      "category_id": 21,
+      "image_url": null
+    },
+    {
+      "word": "hiring manager",
+      "definition": "gestor contratante; líder responsável por selecionar o candidato da vaga",
+      "example_sentence": "Address the hiring manager professionally if their name is listed.",
+      "level_id": 3,
+      "category_id": 21,
+      "image_url": null
+    },
+    {
+      "word": "tech-savvy",
+      "definition": "habilidoso com tecnologia; familiarizado com ferramentas digitais",
+      "example_sentence": "Even non-technical recruiters appreciate tech-savvy applicants.",
+      "level_id": 3,
+      "category_id": 7,
+      "image_url": null
+    },
+    {
+      "word": "work-study",
+      "definition": "programa trabalho-estudo; atividade remunerada universitária ligada ao curso",
+      "example_sentence": "Her university work-study job taught her practical lab administration.",
+      "level_id": 3,
+      "category_id": 21,
+      "image_url": null
+    },
+    {
+      "word": "GPA",
+      "definition": "Grade Point Average; média de notas acadêmicas no sistema norte-americano",
+      "example_sentence": "You can list your GPA on a student resume if it is 3.5 or higher.",
+      "level_id": 3,
+      "category_id": 21,
+      "image_url": null
+    },
+    {
+      "word": "STAR method",
+      "definition": "método STAR (Situation, Task, Action, Result) para estruturar respostas de entrevista",
+      "example_sentence": "Use the STAR method to turn project stories into clear interview answers.",
+      "level_id": 3,
+      "category_id": 21,
+      "image_url": null
+    },
+    {
+      "word": "humble brag",
+      "definition": "falsa modéstia; disfarçar um elogio como se fosse defeito em entrevistas",
+      "example_sentence": "Avoid saying 'I work too hard'; hiring managers spot a humble brag fast.",
+      "level_id": 3,
+      "category_id": 21,
+      "image_url": null
     }
   ]
 }

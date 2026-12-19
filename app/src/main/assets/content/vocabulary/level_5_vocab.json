@@ -1353,6 +1353,278 @@
       "example_sentence": "We need to raise awareness about climate change.",
       "level_id": 5,
       "category_id": 26
+    },
+    {
+      "word": "calibrate",
+      "definition": "calibrar; ajustar com precisão um sensor, tela ou equipamento de medição",
+      "example_sentence": "Always calibrate temperature sensors after replacing the cooling fan.",
+      "level_id": 5,
+      "category_id": 14,
+      "image_url": null
+    },
+    {
+      "word": "diagnose",
+      "definition": "diagnosticar; investigar sintomas para descobrir a causa raiz da falha",
+      "example_sentence": "Logs allowed engineers to diagnose the API timeout within minutes.",
+      "level_id": 5,
+      "category_id": 14,
+      "image_url": null
+    },
+    {
+      "word": "disassemble",
+      "definition": "desmontar; separar peças de um equipamento seguindo uma sequência segura",
+      "example_sentence": "Disassemble the laptop chassis slowly to avoid snapping plastic clips.",
+      "level_id": 5,
+      "category_id": 14,
+      "image_url": null
+    },
+    {
+      "word": "optimize",
+      "definition": "otimizar; tornar um sistema, código ou processo mais rápido e eficiente",
+      "example_sentence": "Caching database responses helped optimize checkout load times.",
+      "level_id": 5,
+      "category_id": 14,
+      "image_url": null
+    },
+    {
+      "word": "reassemble",
+      "definition": "remontar; juntar novamente as peças na ordem inversa à desmontagem",
+      "example_sentence": "Before you reassemble the case, verify every ribbon cable is seated.",
+      "level_id": 5,
+      "category_id": 14,
+      "image_url": null
+    },
+    {
+      "word": "refurbish",
+      "definition": "recondicionar / reformar; restaurar hardware usado para plena condição de uso",
+      "example_sentence": "Schools often refurbish older laptops to cut electronic waste.",
+      "level_id": 5,
+      "category_id": 14,
+      "image_url": null
+    },
+    {
+      "word": "transform",
+      "definition": "transformar; converter formato, arquitetura ou fluxo digital completamente",
+      "example_sentence": "Cloud automation can transform manual deployments into one-click builds.",
+      "level_id": 5,
+      "category_id": 15,
+      "image_url": null
+    },
+    {
+      "word": "uninstall",
+      "definition": "desinstalar; remover completamente um programa ou driver de um dispositivo",
+      "example_sentence": "Uninstall conflicting audio drivers before installing the latest version.",
+      "level_id": 5,
+      "category_id": 14,
+      "image_url": null
+    },
+    {
+      "word": "upgrade",
+      "definition": "atualizar / fazer upgrade; elevar versão de software ou capacidade de hardware",
+      "example_sentence": "We plan to upgrade RAM from 16 GB to 32 GB on test workstations.",
+      "level_id": 5,
+      "category_id": 14,
+      "image_url": null
+    },
+    {
+      "word": "validate",
+      "definition": "validar; testar e confirmar formalmente se dados ou saídas atendem aos requisitos",
+      "example_sentence": "Automated tests validate user input before saving records to production.",
+      "level_id": 5,
+      "category_id": 14,
+      "image_url": null
+    },
+    {
+      "word": "visualize",
+      "definition": "visualizar; representar métricas ou fluxos complexos em gráficos ou diagramas",
+      "example_sentence": "Dashboards help stakeholders visualize latency spikes across regions.",
+      "level_id": 5,
+      "category_id": 13,
+      "image_url": null
+    },
+    {
+      "word": "signposting",
+      "definition": "sinalização discursiva; expressões que guiam o público numa apresentação ('Turning now to...')",
+      "example_sentence": "Clear signposting keeps listeners oriented during technical demos.",
+      "level_id": 5,
+      "category_id": 13,
+      "image_url": null
+    },
+    {
+      "word": "sequencing",
+      "definition": "sequenciamento; ordenar etapas com conectivos como 'initially', 'subsequently', 'afterwards'",
+      "example_sentence": "Good sequencing ensures junior technicians follow repair guides safely.",
+      "level_id": 5,
+      "category_id": 13,
+      "image_url": null
+    },
+    {
+      "word": "downtime",
+      "definition": "tempo de inatividade; período em que um servidor ou serviço fica fora do ar",
+      "example_sentence": "Scheduled maintenance reduced unexpected downtime by eighty percent.",
+      "level_id": 5,
+      "category_id": 14,
+      "image_url": null
+    },
+    {
+      "word": "pinpoint",
+      "definition": "apontar com precisão exata a origem ou causa de um problema",
+      "example_sentence": "Distributed tracing helped us pinpoint which microservice stalled.",
+      "level_id": 5,
+      "category_id": 14,
+      "image_url": null
+    },
+    {
+      "word": "glitch",
+      "definition": "falha momentânea / bug passageiro em software ou tela",
+      "example_sentence": "A minor rendering glitch caused the login button to flicker on iOS.",
+      "level_id": 5,
+      "category_id": 14,
+      "image_url": null
+    },
+    {
+      "word": "decline",
+      "definition": "cair / diminuir gradualmente (métricas, vendas ou tráfego)",
+      "example_sentence": "Desktop visits began to decline after our mobile redesign launched.",
+      "level_id": 5,
+      "category_id": 13,
+      "image_url": null
+    },
+    {
+      "word": "indicate",
+      "definition": "indicar / apontar (evidência ou tendência sugerida pelos dados)",
+      "example_sentence": "Survey scores indicate strong satisfaction with live chat support.",
+      "level_id": 5,
+      "category_id": 13,
+      "image_url": null
+    },
+    {
+      "word": "predict",
+      "definition": "prever / projetar com base em dados históricos ou tendências",
+      "example_sentence": "Analysts predict cloud spending will grow 22 percent next year.",
+      "level_id": 5,
+      "category_id": 13,
+      "image_url": null
+    },
+    {
+      "word": "prove",
+      "definition": "provar / comprovar definitivamente com evidência irrefutável",
+      "example_sentence": "One small survey cannot prove causation across an entire country.",
+      "level_id": 5,
+      "category_id": 13,
+      "image_url": null
+    },
+    {
+      "word": "recover",
+      "definition": "recuperar-se; voltar ao patamar anterior após uma queda",
+      "example_sentence": "Traffic recovered within an hour after the CDN route was restored.",
+      "level_id": 5,
+      "category_id": 13,
+      "image_url": null
+    },
+    {
+      "word": "suggest",
+      "definition": "sugerir / indicar como hipótese provável a partir dos resultados",
+      "example_sentence": "Lower bounce rates suggest visitors find the new menu clearer.",
+      "level_id": 5,
+      "category_id": 13,
+      "image_url": null
+    },
+    {
+      "word": "trend",
+      "definition": "tendência; direção geral de subida, queda ou estabilidade nos dados",
+      "example_sentence": "The five-year trend shows rising demand for cybersecurity skills.",
+      "level_id": 5,
+      "category_id": 13,
+      "image_url": null
+    },
+    {
+      "word": "closed-response question",
+      "definition": "pergunta fechada de pesquisa; limita respostas a opções fixas (Sim/Não, múltipla escolha)",
+      "example_sentence": "Closed-response questions make statistical tallying fast and reliable.",
+      "level_id": 5,
+      "category_id": 25,
+      "image_url": null
+    },
+    {
+      "word": "open-response question",
+      "definition": "pergunta aberta de pesquisa; permite resposta livre com as próprias palavras do entrevistado",
+      "example_sentence": "Add one open-response question at the end to capture nuanced feedback.",
+      "level_id": 5,
+      "category_id": 25,
+      "image_url": null
+    },
+    {
+      "word": "demographics",
+      "definition": "dados demográficos; características do público como idade, região ou cargo",
+      "example_sentence": "Keep demographics questions optional unless needed for segmentation.",
+      "level_id": 5,
+      "category_id": 25,
+      "image_url": null
+    },
+    {
+      "word": "double-barreled question",
+      "definition": "pergunta dupla (erro de pesquisa); mistura dois tópicos diferentes na mesma pergunta",
+      "example_sentence": "'Is our app fast and affordable?' is a double-barreled question.",
+      "level_id": 5,
+      "category_id": 25,
+      "image_url": null
+    },
+    {
+      "word": "leading question",
+      "definition": "pergunta indutiva/tendenciosa que empurra o respondente para uma resposta esperada",
+      "example_sentence": "Avoid leading questions like 'Don't you agree our UI is awesome?'.",
+      "level_id": 5,
+      "category_id": 25,
+      "image_url": null
+    },
+    {
+      "word": "observer bias",
+      "definition": "viés do observador; quando expectativas do pesquisador distorcem a interpretação",
+      "example_sentence": "Standardized scoring rubrics reduce observer bias in usability tests.",
+      "level_id": 5,
+      "category_id": 25,
+      "image_url": null
+    },
+    {
+      "word": "response bias",
+      "definition": "viés de resposta; quando participantes respondem de modo impreciso ou para agradar",
+      "example_sentence": "Anonymous forms lower response bias in workplace feedback surveys.",
+      "level_id": 5,
+      "category_id": 25,
+      "image_url": null
+    },
+    {
+      "word": "respondent",
+      "definition": "respondente; pessoa que preenche ou responde a um questionário ou enquete",
+      "example_sentence": "We collected answers from 450 respondents across three cities.",
+      "level_id": 5,
+      "category_id": 25,
+      "image_url": null
+    },
+    {
+      "word": "target population",
+      "definition": "população-alvo; grupo específico que a pesquisa ou produto busca representar",
+      "example_sentence": "Define your target population before sending out beta invitations.",
+      "level_id": 5,
+      "category_id": 25,
+      "image_url": null
+    },
+    {
+      "word": "valid",
+      "definition": "válido (pesquisa); mede com precisão exatamente o que se propôs a medir",
+      "example_sentence": "Unbiased wording keeps our annual customer survey valid and trustworthy.",
+      "level_id": 5,
+      "category_id": 25,
+      "image_url": null
+    },
+    {
+      "word": "Likert scale",
+      "definition": "escala Likert; escala graduada (ex.: 1 a 5 de 'discordo totalmente' a 'concordo totalmente')",
+      "example_sentence": "Include a neutral midpoint on every five-point Likert scale item.",
+      "level_id": 5,
+      "category_id": 25,
+      "image_url": null
     }
   ]
 }

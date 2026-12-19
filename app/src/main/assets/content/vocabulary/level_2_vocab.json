@@ -5035,6 +5035,246 @@
       "level_id": 2,
       "category_id": 19,
       "image_url": "local:yoghurt.jpg"
+    },
+    {
+      "word": "adaptable",
+      "definition": "adaptável; capaz de se ajustar rapidamente a mudanças no trabalho",
+      "example_sentence": "An adaptable technician handles unexpected software updates smoothly.",
+      "level_id": 2,
+      "category_id": 4,
+      "image_url": null
+    },
+    {
+      "word": "analytical",
+      "definition": "analítico; que examina problemas de forma lógica e detalhada",
+      "example_sentence": "You need an analytical mind to track down tricky network faults.",
+      "level_id": 2,
+      "category_id": 4,
+      "image_url": null
+    },
+    {
+      "word": "a team player",
+      "definition": "pessoa colaborativa que trabalha bem em equipe",
+      "example_sentence": "Employers in IT want a team player who shares documentation openly.",
+      "level_id": 2,
+      "category_id": 4,
+      "image_url": null
+    },
+    {
+      "word": "creative",
+      "definition": "criativo; capaz de propor soluções novas e originais",
+      "example_sentence": "Web designers use creative ideas to make portals easier to navigate.",
+      "level_id": 2,
+      "category_id": 4,
+      "image_url": null
+    },
+    {
+      "word": "detail-oriented",
+      "definition": "atento aos detalhes; minucioso na execução de tarefas",
+      "example_sentence": "Being detail-oriented helps programmers catch small syntax mistakes.",
+      "level_id": 2,
+      "category_id": 4,
+      "image_url": null
+    },
+    {
+      "word": "hardworking",
+      "definition": "esforçado; dedicado e trabalhador",
+      "example_sentence": "A hardworking intern asks clear questions and delivers tasks on time.",
+      "level_id": 2,
+      "category_id": 4,
+      "image_url": null
+    },
+    {
+      "word": "independent",
+      "definition": "independente; capaz de trabalhar com autonomia sem supervisão constante",
+      "example_sentence": "Remote developers must be independent and manage their own schedules.",
+      "level_id": 2,
+      "category_id": 4,
+      "image_url": null
+    },
+    {
+      "word": "patient",
+      "definition": "paciente; calmo ao explicar soluções para clientes ou colegas",
+      "example_sentence": "IT support specialists stay patient when guiding flustered users.",
+      "level_id": 2,
+      "category_id": 4,
+      "image_url": null
+    },
+    {
+      "word": "proactive",
+      "definition": "proativo; que antecipa problemas e age antes que piorem",
+      "example_sentence": "Proactive engineers test system backups before a crash happens.",
+      "level_id": 2,
+      "category_id": 4,
+      "image_url": null
+    },
+    {
+      "word": "reliable",
+      "definition": "confiável; em quem a equipe e os clientes podem confiar",
+      "example_sentence": "Clients stay loyal when support service is fast and reliable.",
+      "level_id": 2,
+      "category_id": 4,
+      "image_url": null
+    },
+    {
+      "word": "qualification",
+      "definition": "qualificação; formação, certificação ou requisito para uma vaga",
+      "example_sentence": "A bachelor's degree in computer science is a key qualification here.",
+      "level_id": 2,
+      "category_id": 4,
+      "image_url": null
+    },
+    {
+      "word": "experienced",
+      "definition": "experiente; com prática comprovada em determinada função",
+      "example_sentence": "An experienced developer reviewed our code before release.",
+      "level_id": 2,
+      "category_id": 4,
+      "image_url": null
+    },
+    {
+      "word": "innovative",
+      "definition": "inovador; que cria ou aplica novas ideias e tecnologias",
+      "example_sentence": "Our startup builds innovative AI tools for small clinics.",
+      "level_id": 2,
+      "category_id": 4,
+      "image_url": null
+    },
+    {
+      "word": "resourceful",
+      "definition": "engenhoso; habilidoso para encontrar saídas práticas",
+      "example_sentence": "Resourceful technicians fix urgent hardware issues with available spare parts.",
+      "level_id": 2,
+      "category_id": 4,
+      "image_url": null
+    },
+    {
+      "word": "self-motivated",
+      "definition": "automotivado; com iniciativa própria para aprender e produzir",
+      "example_sentence": "Self-motivated learners practice spoken English every day.",
+      "level_id": 2,
+      "category_id": 4,
+      "image_url": null
+    },
+    {
+      "word": "dynamic",
+      "definition": "dinâmico; cheio de energia e aberto a novos projetos",
+      "example_sentence": "We are hiring for a dynamic support team in a growing tech hub.",
+      "level_id": 2,
+      "category_id": 4,
+      "image_url": null
+    },
+    {
+      "word": "big picture-oriented",
+      "definition": "focado na visão ampla e nos objetivos gerais do projeto",
+      "example_sentence": "Project managers need to be big picture-oriented during planning.",
+      "level_id": 2,
+      "category_id": 4,
+      "image_url": null
+    },
+    {
+      "word": "peripherals",
+      "definition": "periféricos; dispositivos externos conectados ao computador (mouse, monitor, impressora)",
+      "example_sentence": "Please unplug all peripherals before restarting the desktop tower.",
+      "level_id": 2,
+      "category_id": 5,
+      "image_url": null
+    },
+    {
+      "word": "troubleshooting",
+      "definition": "resolução de problemas; diagnóstico sistemático de falhas técnicas",
+      "example_sentence": "Basic troubleshooting solved the printer error in five minutes.",
+      "level_id": 2,
+      "category_id": 5,
+      "image_url": null
+    },
+    {
+      "word": "motherboard",
+      "definition": "placa-mãe; placa principal de circuitos dentro do computador",
+      "example_sentence": "The technician carefully inspected the motherboard for damaged ports.",
+      "level_id": 2,
+      "category_id": 5,
+      "image_url": null
+    },
+    {
+      "word": "heatsink",
+      "definition": "dissipador de calor; peça metálica que resfria o processador",
+      "example_sentence": "Remove the aluminum heatsink before accessing the CPU socket.",
+      "level_id": 2,
+      "category_id": 5,
+      "image_url": null
+    },
+    {
+      "word": "capacitor",
+      "definition": "capacitor; componente eletrônico que armazena carga elétrica",
+      "example_sentence": "A swollen capacitor on the circuit board caused the power failure.",
+      "level_id": 2,
+      "category_id": 5,
+      "image_url": null
+    },
+    {
+      "word": "faulty",
+      "definition": "defeituoso; com falha de funcionamento ou avaria",
+      "example_sentence": "We replaced the faulty HDMI cable so the projector worked again.",
+      "level_id": 2,
+      "category_id": 5,
+      "image_url": null
+    },
+    {
+      "word": "DisplayPort",
+      "definition": "DisplayPort; interface digital padrão para conectar monitores a computadores",
+      "example_sentence": "Plug the workstation monitor directly into the DisplayPort socket.",
+      "level_id": 2,
+      "category_id": 5,
+      "image_url": null
+    },
+    {
+      "word": "unplug",
+      "definition": "desconectar da tomada ou da porta; desplugar",
+      "example_sentence": "Always unplug the power cord before opening the computer case.",
+      "level_id": 2,
+      "category_id": 5,
+      "image_url": null
+    },
+    {
+      "word": "IT Support Specialist",
+      "definition": "especialista de suporte em TI; profissional que ajuda usuários com hardware e software",
+      "example_sentence": "The IT Support Specialist resolved fifteen help-desk tickets before lunch.",
+      "level_id": 2,
+      "category_id": 4,
+      "image_url": null
+    },
+    {
+      "word": "Software Developer",
+      "definition": "desenvolvedor de software; quem projeta, programa e testa aplicativos",
+      "example_sentence": "A Software Developer writes clean code and fixes application bugs.",
+      "level_id": 2,
+      "category_id": 5,
+      "image_url": null
+    },
+    {
+      "word": "Network Administrator",
+      "definition": "administrador de redes; quem configura e mantém redes e roteadores",
+      "example_sentence": "Our Network Administrator keeps office Wi-Fi and VPNs secure.",
+      "level_id": 2,
+      "category_id": 6,
+      "image_url": null
+    },
+    {
+      "word": "System Administrator",
+      "definition": "administrador de sistemas; responsável por servidores, contas e sistemas operacionais",
+      "example_sentence": "The System Administrator updated security patches across all Linux servers.",
+      "level_id": 2,
+      "category_id": 6,
+      "image_url": null
+    },
+    {
+      "word": "Web Developer",
+      "definition": "desenvolvedor web; especialista em criação e manutenção de sites e portais",
+      "example_sentence": "A Web Developer improves page loading speed and mobile responsiveness.",
+      "level_id": 2,
+      "category_id": 4,
+      "image_url": null
     }
   ]
 }

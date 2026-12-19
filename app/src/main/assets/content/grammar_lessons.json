@@ -1828,5 +1828,401 @@
         "isCorrect": true
       }
     ]
+  },
+  {
+    "id": 59,
+    "levelId": 2,
+    "grammarTopic": "professional qualities and workplace adjectives",
+    "title": "Qualidades Profissionais & Perfil em TI",
+    "explanation": "Para descrever seu perfil profissional em entrevistas e currículos de TI, usamos 'to be + adjective' (ex.: 'I am adaptable', 'She is detail-oriented') e 'adjective + noun' ('a reliable developer', 'an analytical mind'). Qualidades compostas com hífen, como 'detail-oriented', 'self-motivated' e 'big picture-oriented', funcionam como um único adjetivo antes de substantivos ou após 'to be'.",
+    "formula": "Sujeito + am/is/are + adjetivo (adaptable, proactive) | a/an + adjetivo + cargo",
+    "sortOrder": 22,
+    "iconEmoji": "💼",
+    "examples": [
+      {
+        "sentence": "An IT Support Specialist needs to be patient, reliable, and resourceful when solving hardware problems.",
+        "translation": "Um especialista de suporte em TI precisa ser paciente, confiável e engenhoso ao resolver problemas de hardware.",
+        "highlight": "patient, reliable, and resourceful",
+        "note": "Lista de três adjetivos ligados por vírgula e 'and' após 'to be'.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Our software development team is detail-oriented and self-motivated.",
+        "translation": "Nossa equipe de desenvolvimento de software é atenta aos detalhes e automotivada.",
+        "highlight": "detail-oriented and self-motivated",
+        "note": "Adjetivos compostos com hífen descrevem hábitos de trabalho de forma concisa.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "She is a proactive network administrator in the telecommunications industry.",
+        "translation": "Ela é uma administradora de redes proativa no setor de telecomunicações.",
+        "highlight": "a proactive network administrator",
+        "note": "Adjetivo vem sempre antes do substantivo/cargo em inglês.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 60,
+    "levelId": 2,
+    "grammarTopic": "IT job duties and action verbs",
+    "title": "Cargos de TI & Verbos de Ação no Trabalho",
+    "explanation": "Ao descrever rotinas e responsabilidades em tecnologia, usamos o Present Simple com verbos de ação precisos: 'collaborate' (colaborar), 'coordinate' (coordenar), 'maintain' (manter), 'monitor' (monitorar), 'evaluate' (avaliar), 'gather' (coletar) e 'escalate' (escalonar um chamado). Lembre-se do '-s' na 3ª pessoa do singular ('he monitors', 'she directs').",
+    "formula": "I/You/We/They + verbo base | He/She/Role + verbo-s (monitors, maintains) + objeto",
+    "sortOrder": 23,
+    "iconEmoji": "🖥️",
+    "examples": [
+      {
+        "sentence": "A Network Administrator maintains company servers, monitors connectivity, and fixes faulty peripherals.",
+        "translation": "Um administrador de redes mantém os servidores da empresa, monitora a conectividade e conserta periféricos defeituosos.",
+        "highlight": "maintains / monitors / fixes",
+        "note": "Todos os verbos da lista concordam no singular com 'A Network Administrator'.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Data Analysts gather raw information, consolidate reports, and identify useful business trends.",
+        "translation": "Analistas de dados coletam informações brutas, consolidam relatórios e identificam tendências úteis de negócio.",
+        "highlight": "gather / consolidate / identify",
+        "note": "No plural ('Data Analysts'), os verbos ficam na forma base sem '-s'.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Help desk technicians escalate complex cybersecurity incidents to senior engineers.",
+        "translation": "Técnicos de help desk escalonam incidentes complexos de cibersegurança para engenheiros seniores.",
+        "highlight": "escalate",
+        "note": "'Escalate to + pessoa/equipe' indica encaminhar um problema para um nível superior.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 61,
+    "levelId": 3,
+    "grammarTopic": "comparing and contrasting in business english",
+    "title": "Comparar & Contrastar: Similar to, Whereas & However",
+    "explanation": "Em reuniões e análises de carreira em TI, usamos conectivos específicos para comparar semelhanças ('the same as', 'similar to', 'like') e contrastar diferenças ('whereas', 'however', 'on the other hand'). Note a pontuação: 'whereas' une duas orações na mesma frase; 'however' e 'on the other hand' geralmente iniciam uma nova frase ou vêm após ponto e vírgula, seguidos de vírgula.",
+    "formula": "A is similar to B | [Oração A], whereas [Oração B] | [Frase A]. However, [Frase B].",
+    "sortOrder": 13,
+    "iconEmoji": "⚖️",
+    "examples": [
+      {
+        "sentence": "A System Administrator's daily duties are similar to a Network Administrator's, whereas a Web Developer focuses on interfaces.",
+        "translation": "As tarefas diárias de um administrador de sistemas são semelhantes às de um administrador de redes, ao passo que um desenvolvedor web foca em interfaces.",
+        "highlight": "similar to / whereas",
+        "note": "'Whereas' mostra contraste direto entre duas funções na mesma frase.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Entry-level jobs offer valuable training. On the other hand, senior roles offer a higher salary.",
+        "translation": "Cargos de nível inicial oferecem treinamento valioso. Por outro lado, cargos seniores oferecem um salário maior.",
+        "highlight": "On the other hand,",
+        "note": "Coloque vírgula logo após 'However,' ou 'On the other hand,'.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Like a Business Analyst, a Data Analyst evaluates metrics to support management decisions.",
+        "translation": "Assim como um analista de negócios, um analista de dados avalia métricas para apoiar decisões de gestão.",
+        "highlight": "Like",
+        "note": "'Like + substantivo' compara duas entidades equivalentes em um aspecto.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 62,
+    "levelId": 3,
+    "grammarTopic": "resume writing cover letters and quantifying impact",
+    "title": "Currículo, Cover Letter & Resultados com Números",
+    "explanation": "Um bom currículo ('resume') e uma carta de apresentação ('cover letter') usam três estratégias: vender seu diferencial ('selling yourself'), usar palavras-chave da vaga ('using key words') e enfatizar números ('emphasizing numbers'). Experiência passada usa verbos de ação fortes no Past Simple ('coordinated', 'delivered', 'negotiated', 'streamlined') combinados com métricas concretas.",
+    "formula": "Verbo de ação no passado + objeto + métrica (by 25% / for 300 users / in 6 weeks)",
+    "sortOrder": 14,
+    "iconEmoji": "📄",
+    "examples": [
+      {
+        "sentence": "I collaborated with three senior developers to deliver a cloud portal for 1,200 clients ahead of schedule.",
+        "translation": "Colaborei com três desenvolvedores seniores para entregar um portal em nuvem para 1.200 clientes antes do prazo.",
+        "highlight": "collaborated / deliver / 1,200 clients",
+        "note": "Verbos no Past Simple sem pronome repetido funcionam perfeitamente em tópicos de currículo.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "While working at my internship, I reduced server downtime by 30 percent and optimized database queries.",
+        "translation": "Enquanto trabalhava no meu estágio, reduzi o tempo de inatividade do servidor em 30% e otimizei consultas de banco de dados.",
+        "highlight": "reduced server downtime by 30 percent",
+        "note": "Quantificar impacto comprova resultado real para o recrutador ('hiring manager').",
+        "isCorrect": true
+      },
+      {
+        "sentence": "My background in Java and troubleshooting makes me an ideal candidate for this entry-level position.",
+        "translation": "Minha experiência em Java e resolução de problemas me torna um candidato ideal para esta vaga inicial.",
+        "highlight": "makes me an ideal candidate",
+        "note": "Frase clássica de 'cover letter' conectando palavras-chave da vaga ao seu perfil.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 63,
+    "levelId": 3,
+    "grammarTopic": "job interviews and the star storytelling method",
+    "title": "Entrevistas de Emprego & Método STAR",
+    "explanation": "Em perguntas comportamentais de entrevista ('Tell me about a time when...'), estruturamos a resposta com o método STAR: Situation (contexto), Task (seu papel/objetivo), Action (o que você fez, usando 'I' + Past Simple) e Result (impacto mensurável). Para falar da sua trajetória geral até hoje, alternamos Present Simple/Present Perfect com Past Simple.",
+    "formula": "S: Contexto (Past) -> T: Meta (I needed to...) -> A: I + verbo Past -> R: As a result, we achieved...",
+    "sortOrder": 15,
+    "iconEmoji": "🎤",
+    "examples": [
+      {
+        "sentence": "During a peak holiday weekend, our hotel booking system suffered a critical glitch (Situation & Task: I had to restore service quickly).",
+        "translation": "Durante um feriado movimentado, nosso sistema de reservas sofreu uma falha crítica (Situação e Tarefa: eu precisava restaurar o serviço rapidamente).",
+        "highlight": "suffered / had to restore",
+        "note": "S e T definem o cenário e a responsabilidade em 1 ou 2 frases objetivas.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "I diagnosed the database bottleneck, coordinated a hotfix with QA, and validated backups before redeploying (Action).",
+        "translation": "Diagnostiquei o gargalo no banco de dados, coordenei uma correção urgente com QA e validei backups antes de republicar (Ação).",
+        "highlight": "I diagnosed / coordinated / validated",
+        "note": "Na etapa Action, foque no que VOCÊ fez usando 'I' e verbos específicos.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "As a result, our team cut response time in half and saved zero lost reservations (Result).",
+        "translation": "Como resultado, nossa equipe reduziu o tempo de resposta pela metade e evitou perda de reservas (Resultado).",
+        "highlight": "As a result, our team cut",
+        "note": "Encerre com resultados claros e evite 'humble brags' quando responder sobre fraquezas.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 64,
+    "levelId": 4,
+    "grammarTopic": "professional emails small talk and question design",
+    "title": "E-mails Corporativos, Small Talk & Perguntas Abertas",
+    "explanation": "Um e-mail profissional claro segue seis partes: Subject Line (assunto objetivo), Greeting ('Dear Mr/Ms...'), Opener ('I hope this email finds you well'), Main Idea/Request, Closing ('Best regards') e Signature. No 'small talk' e em entrevistas, prefira perguntas abertas ('Open-ended: What brought you into cybersecurity?') em vez de apenas perguntas fechadas ('Closed: Do you work here?').",
+    "formula": "Subject Line: [Ação + Tema] | Opener -> Could you please + verbo? | Closing + Name",
+    "sortOrder": 15,
+    "iconEmoji": "✉️",
+    "examples": [
+      {
+        "sentence": "Subject: Preliminary Incident Report and Action Plan — Dear Team, I am writing to share our security update.",
+        "translation": "Assunto: Relatório Preliminar de Incidente e Plano de Ação — Cara equipe, escrevo para compartilhar nossa atualização de segurança.",
+        "highlight": "Subject: ... I am writing to",
+        "note": "'I am writing to + infinitive' apresenta o objetivo do e-mail logo na primeira linha.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Could we circle back on Thursday afternoon to touch base about the deployment timeline?",
+        "translation": "Poderíamos retomar na quinta à tarde para alinhar rapidamente sobre o cronograma de implantação?",
+        "highlight": "Could we circle back / touch base",
+        "note": "'Could we...?' suaviza pedidos e expressões idiomáticas de negócios deixam o tom natural.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Instead of asking 'Did you enjoy the tech conference?', ask 'What session stood out to you most?'",
+        "translation": "Em vez de perguntar 'Você gostou da conferência de tecnologia?', pergunte 'Qual palestra mais chamou sua atenção?'",
+        "highlight": "What session stood out",
+        "note": "Perguntas abertas ('What / How / Why') mantêm o fluxo da conversa ('Keep it going').",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 65,
+    "levelId": 4,
+    "grammarTopic": "supporting opinions facts vs opinions and counterarguments",
+    "title": "Fatos, Opiniões & Estrutura de Argumentos",
+    "explanation": "Em apresentações e pitches de TI, é essencial distinguir 'fact' (algo objetivo e comprovável por evidências) de 'opinion' (julgamento subjetivo). Um argumento sólido combina: Topic + Position, 3 razões com explicação/exemplos/evidência, um Counterargument ('Critics argue that...') seguido de resposta ('However, we mitigate this by...') e conclusão.",
+    "formula": "Position + Reason (because...) + Evidence/Example | Although critics say [X], [Y]",
+    "sortOrder": 16,
+    "iconEmoji": "🧠",
+    "examples": [
+      {
+        "sentence": "It is a documented fact that cloud storage scales faster than on-premise servers, whereas pricing models can be debated.",
+        "translation": "É um fato documentado que o armazenamento em nuvem escala mais rápido que servidores locais, ao passo que modelos de preço podem ser debatidos.",
+        "highlight": "It is a documented fact that",
+        "note": "Diferenciar fatos objetivos de opiniões subjetivas fortalece sua credibilidade técnica.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Our company should adopt e-commerce tools because online channels expand reach and lower overhead costs.",
+        "translation": "Nossa empresa deveria adotar ferramentas de e-commerce porque canais online ampliam o alcance e reduzem custos operacionais.",
+        "highlight": "should adopt ... because",
+        "note": "'Should + base verb' apresenta uma recomendação clara sustentada por razões com 'because'.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "While some stakeholders worry about migration downtime, our phased rollout eliminates service interruptions.",
+        "translation": "Embora alguns stakeholders se preocupem com a indisponibilidade na migração, nossa implantação em fases elimina interrupções.",
+        "highlight": "While some stakeholders worry ... our phased rollout eliminates",
+        "note": "Reconhecer e responder a contra-argumentos torna seu 'elevator pitch' muito mais persuasivo.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 66,
+    "levelId": 4,
+    "grammarTopic": "turn-taking and disagreeing politely in meetings",
+    "title": "Reuniões: Turn-Taking & Discordando com Educação",
+    "explanation": "Em reuniões em inglês, entramos na conversa ('turn-taking') com marcadores claros ('From my point of view...', 'I'd like to add that...', 'From an economic perspective...'). Ao discordar, evitamos confrontos diretos e usamos escuta ativa, terreno comum e 'hedging language' ('I'm not sure I totally agree', 'We might also want to consider...', 'Can you walk me through...?').",
+    "formula": "Common ground + 'However, we might also want to consider...' / 'Can you walk me through...?'",
+    "sortOrder": 17,
+    "iconEmoji": "🤝",
+    "examples": [
+      {
+        "sentence": "It sounds like you're saying we should outsource QA testing; is that right?",
+        "translation": "Parece que você está dizendo que deveríamos terceirizar os testes de QA; está correto?",
+        "highlight": "It sounds like you're saying ... is that right?",
+        "note": "Parafrasear confirma o entendimento antes de concordar ou contra-argumentar.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "I see your point about cost savings; however, I'm not sure I totally agree that outsourcing solves accountability.",
+        "translation": "Entendo seu ponto sobre economia de custos; contudo, não tenho certeza se concordo totalmente que terceirizar resolva a responsabilidade.",
+        "highlight": "I see your point ... however, I'm not sure I totally agree",
+        "note": "Hedging language suaviza a discordância mantendo o foco nos fatos.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "That's a great perspective. Can you walk me through how the vendor would protect user credentials?",
+        "translation": "Essa é uma ótima perspectiva. Você pode me explicar passo a passo como o fornecedor protegeria as credenciais dos usuários?",
+        "highlight": "Can you walk me through how",
+        "note": "Perguntas abertas investigam detalhes técnicos sem soar agressivo.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 67,
+    "levelId": 5,
+    "grammarTopic": "customer service empathy hedging and de-escalating",
+    "title": "Suporte ao Cliente: Empatia, Hedging & Desescalonamento",
+    "explanation": "Ao lidar com um cliente irritado ('irate') ou frustrado ('flustered') em suporte técnico, combinamos três estratégias: Empatia ('I completely understand how frustrating this temporary freeze must be'), Hedging para não culpar o usuário ('It looks like the cable may be slightly loose') e Perguntas Guiadas/Ação ('Could we try a quick reboot or check the HDMI port?').",
+    "formula": "Empathy ('I understand how...') + Hedge ('It seems / might be') + Action ('Let's try...')",
+    "sortOrder": 15,
+    "iconEmoji": "🎧",
+    "examples": [
+      {
+        "sentence": "I completely understand how frustrating it is when your monitor refuses to display during an important meeting.",
+        "translation": "Entendo perfeitamente como é frustrante quando seu monitor se recusa a exibir imagem durante uma reunião importante.",
+        "highlight": "I completely understand how frustrating",
+        "note": "Validar o sentimento do cliente reduz a tensão imediata ('de-escalating').",
+        "isCorrect": true
+      },
+      {
+        "sentence": "It looks like the USB-C cable might need to be unplugged and re-plugged into the DisplayPort adapter.",
+        "translation": "Parece que o cabo USB-C talvez precise ser desconectado e reconectado ao adaptador DisplayPort.",
+        "highlight": "It looks like ... might need to be",
+        "note": "'It looks like' + 'might' atenua ordens e evita culpar o usuário final.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Rather than doing a full factory reset right away, let's check your login credentials and file an incident report first.",
+        "translation": "Em vez de fazer uma restauração de fábrica completa agora, vamos verificar suas credenciais de acesso e registrar um relatório de incidente primeiro.",
+        "highlight": "Rather than ... let's check",
+        "note": "'Let's + base verb' cria senso de parceria entre atendente e cliente.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 68,
+    "levelId": 5,
+    "grammarTopic": "technical instructions signposting sequencing and imperatives",
+    "title": "Instruções Técnicas: Imperativos, Signposting & Sequência",
+    "explanation": "Tutoriais e manuais de TI usam verbos no imperativo direto ('Disassemble', 'Calibrate', 'Debug', 'Reassemble') acompanhados de marcadores de sequência ('initially', 'subsequently', 'afterwards') e 'signposting' para guiar o ouvinte ('Today's topic is...', 'Turning now to...', 'As indicated earlier...', 'To sum up...'). Para descrever peças, siga a ordem de atributos: número, tamanho/forma, cor, localização e material.",
+    "formula": "Signpost -> Sequenciador (Initially / Subsequently), + Verbo Imperativo + Componente",
+    "sortOrder": 16,
+    "iconEmoji": "🔧",
+    "examples": [
+      {
+        "sentence": "Initially, power down the workstation and unplug every peripheral before touching the motherboard.",
+        "translation": "Inicialmente, desligue a estação de trabalho e desconecte cada periférico antes de tocar na placa-mãe.",
+        "highlight": "Initially, power down ... and unplug",
+        "note": "O imperativo em inglês usa o verbo na forma base, sem sujeito explícito.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Turning now to cooling hardware: detach the silver aluminum heatsink located above the processor.",
+        "translation": "Passando agora ao hardware de refrigeração: solte o dissipador de alumínio prateado localizado acima do processador.",
+        "highlight": "Turning now to / silver aluminum heatsink located above",
+        "note": "Signposting organiza palestras técnicas e adjetivos seguem ordem cor + material + substantivo.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Subsequently, reassemble the plastic clips, reboot the system, and validate that all drivers are calibrated.",
+        "translation": "Em seguida, remonte as travas plásticas, reinicie o sistema e valide que todos os drivers estão calibrados.",
+        "highlight": "Subsequently, reassemble / reboot / validate",
+        "note": "Verbos técnicos precisos tornam procedimentos de manutenção inequívocos.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 69,
+    "levelId": 5,
+    "grammarTopic": "describing charts trends and market research bias",
+    "title": "Gráficos, Tendências & Viés em Pesquisas de Mercado",
+    "explanation": "Ao interpretar gráficos e pesquisas de usuários em TI, combinamos verbos de tendência ('climb', 'decline', 'recover') e verbos de evidência ('indicate', 'suggest', 'prove') respeitando a diferença entre certeza e hipótese. Ao redigir questionários, evite 'leading questions' (perguntas tendenciosas) e 'double-barreled questions' (duas perguntas em uma) para garantir dados válidos e confiáveis.",
+    "formula": "The Y-axis indicates that [métrica] climbed/declined/recovered over [período].",
+    "sortOrder": 17,
+    "iconEmoji": "📈",
+    "examples": [
+      {
+        "sentence": "The chart indicates that server traffic climbed sharply in Q2 before recovering from a brief glitch in July.",
+        "translation": "O gráfico indica que o tráfego do servidor subiu fortemente no 2º trimestre antes de se recuperar de uma breve falha em julho.",
+        "highlight": "indicates / climbed sharply / recovering",
+        "note": "'Indicate' e 'suggest' são preferidos ao interpretar tendências; reserve 'prove' apenas para comprovação definitiva.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Double-barreled survey items create response bias because respondents cannot rate two separate features with one answer.",
+        "translation": "Itens de pesquisa duplos criam viés de resposta porque os respondentes não conseguem avaliar dois recursos distintos com uma única resposta.",
+        "highlight": "Double-barreled / create response bias",
+        "note": "Separe perguntas compostas e inclua opções neutras na escala Likert para manter a pesquisa válida.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "While the target population declined slightly on the X-axis, active daily usage suggests strong product retention.",
+        "translation": "Embora o público-alvo tenha caído levemente no eixo X, o uso diário ativo sugere forte retenção do produto.",
+        "highlight": "declined slightly / suggests",
+        "note": "Advérbios como 'sharply' e 'slightly' dão precisão ao descrever curvas de gráfico.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 70,
+    "levelId": 6,
+    "grammarTopic": "modals of certainty probability and business proposals",
+    "title": "Certeza, Probabilidade & Propostas de Negócio em TI",
+    "explanation": "Em análises de mercado e propostas de negócio ('Business Proposals'), calibramos previsões conforme o grau de certeza: Alta certeza ('will', 'definitely', 'certainly', 'without a doubt'), Moderada ('probably', 'likely', 'more likely than not'), Baixa ('might', 'may', 'could', 'possibly') e obrigação/recomendação estratégica ('must', 'should', 'ought to').",
+    "formula": "Sujeito + will definitely / is likely to / might + verbo base (gap, niche, corner the market)",
+    "sortOrder": 13,
+    "iconEmoji": "🚀",
+    "examples": [
+      {
+        "sentence": "Without a doubt, this job portal fills a clear market gap for entry-level IT internships and remote recruitment.",
+        "translation": "Sem dúvida, este portal de empregos preenche uma lacuna clara de mercado para estágios iniciais de TI e recrutamento remoto.",
+        "highlight": "Without a doubt / fills a clear market gap",
+        "note": "'Without a doubt' e 'definitely' comunicam alta convicção apoiada em pesquisa primária e secundária.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "With targeted social distribution channels, our SaaS product will likely break into the educational niche within six months.",
+        "translation": "Com canais de distribuição social direcionados, nosso produto SaaS provavelmente entrará no nicho educacional em seis meses.",
+        "highlight": "will likely break into",
+        "note": "'Will likely' (probabilidade moderada-alta) posiciona projeções de crescimento sem prometer o impossível.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "While early competitors might lower prices, we ought to differentiate through reliable customer support rather than guesswork.",
+        "translation": "Embora os primeiros concorrentes possam reduzir preços, devemos nos diferenciar por meio de suporte confiável em vez de achismos.",
+        "highlight": "might lower / ought to differentiate",
+        "note": "'Might' expressa possibilidade incerta; 'ought to' reforça recomendação estratégica.",
+        "isCorrect": true
+      }
+    ]
   }
 ]

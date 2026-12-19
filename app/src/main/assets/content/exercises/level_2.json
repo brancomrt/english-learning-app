@@ -4681,5 +4681,567 @@
         "hint_type": "answer"
       }
     ]
+  },
+  {
+    "id": 859,
+    "level_id": 2,
+    "category_id": 4,
+    "answer_text": "An adaptable technician stays patient and resourceful during hardware failures.",
+    "context_text": "Business IT (W1): Pergunte quais qualidades um técnico adaptável tem.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "be + professional qualities",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 89,
+    "accepted_answers": [
+      {
+        "id": 1507,
+        "question_text": "What qualities does an adaptable technician have?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1508,
+        "question_text": "What is an adaptable technician like?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1807,
+        "hint_order": 1,
+        "hint_text": "Use 'What qualities does + sujeito + have?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1808,
+        "hint_order": 2,
+        "hint_text": "Termos: 'adaptable technician', 'qualities'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1809,
+        "hint_order": 3,
+        "hint_text": "What qualities does an adaptable technician have?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 860,
+    "level_id": 2,
+    "category_id": 4,
+    "answer_text": "Yes, she is detail-oriented and reliable when reviewing code.",
+    "context_text": "Business IT (W1): Pergunte se ela é atenta aos detalhes e confiável.",
+    "question_type": "YES_NO",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "to be + detail-oriented",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 90,
+    "accepted_answers": [
+      {
+        "id": 1509,
+        "question_text": "Is she detail-oriented and reliable when reviewing code?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1510,
+        "question_text": "Is she detail-oriented and reliable?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1810,
+        "hint_order": 1,
+        "hint_text": "Inicie com 'Is she + adjetivo...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1811,
+        "hint_order": 2,
+        "hint_text": "Adjetivos: 'detail-oriented', 'reliable'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1812,
+        "hint_order": 3,
+        "hint_text": "Is she detail-oriented and reliable when reviewing code?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 861,
+    "level_id": 2,
+    "category_id": 6,
+    "answer_text": "A Network Administrator maintains the office servers and monitors router traffic.",
+    "context_text": "Business IT (W2): Pergunte quem mantém os servidores do escritório.",
+    "question_type": "WH_WHO",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "IT job roles + present simple",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 91,
+    "accepted_answers": [
+      {
+        "id": 1511,
+        "question_text": "Who maintains the office servers?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1512,
+        "question_text": "Who maintains the office servers and monitors router traffic?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1813,
+        "hint_order": 1,
+        "hint_text": "Use 'Who + verbo no singular (-s)...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1814,
+        "hint_order": 2,
+        "hint_text": "Verbo: 'maintains', objeto: 'office servers'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1815,
+        "hint_order": 3,
+        "hint_text": "Who maintains the office servers?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 862,
+    "level_id": 2,
+    "category_id": 5,
+    "answer_text": "You should unplug the faulty peripherals before opening the case.",
+    "context_text": "Business IT (W2/W8): Pergunte o que você deve desconectar antes de abrir o gabinete.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "hardware + peripherals",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 92,
+    "accepted_answers": [
+      {
+        "id": 1513,
+        "question_text": "What should I unplug before opening the case?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1514,
+        "question_text": "What should you unplug before opening the case?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1816,
+        "hint_order": 1,
+        "hint_text": "Use 'What should + sujeito + verbo base...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1817,
+        "hint_order": 2,
+        "hint_text": "Objeto: 'unplug', 'case'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1818,
+        "hint_order": 3,
+        "hint_text": "What should I unplug before opening the case?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 863,
+    "level_id": 2,
+    "category_id": 4,
+    "answer_text": "Technicians escalate a ticket when basic troubleshooting fails.",
+    "context_text": "Business IT (W2): Pergunte quando os técnicos escalonam um chamado.",
+    "question_type": "WH_WHEN",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "troubleshooting + escalate",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 93,
+    "accepted_answers": [
+      {
+        "id": 1515,
+        "question_text": "When do technicians escalate a ticket?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1516,
+        "question_text": "When should technicians escalate a ticket?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1819,
+        "hint_order": 1,
+        "hint_text": "Use 'When do + sujeito plural + verbo base...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1820,
+        "hint_order": 2,
+        "hint_text": "Verbo: 'escalate', substantivo: 'ticket'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1821,
+        "hint_order": 3,
+        "hint_text": "When do technicians escalate a ticket?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 864,
+    "level_id": 2,
+    "category_id": 5,
+    "answer_text": "The monitor plugs into the DisplayPort socket on the back of the PC.",
+    "context_text": "Business IT (W8): Pergunte onde o monitor é conectado.",
+    "question_type": "WH_WHERE",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "DisplayPort + workstation monitor",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 94,
+    "accepted_answers": [
+      {
+        "id": 1517,
+        "question_text": "Where does the monitor plug into?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1518,
+        "question_text": "Where does the monitor plug in?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1822,
+        "hint_order": 1,
+        "hint_text": "Preposição vai no fim da pergunta: 'Where does ... plug into?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1823,
+        "hint_order": 2,
+        "hint_text": "Sujeito: 'the monitor'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1824,
+        "hint_order": 3,
+        "hint_text": "Where does the monitor plug into?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 865,
+    "level_id": 2,
+    "category_id": 6,
+    "answer_text": "Yes, a System Administrator's role is similar to a Network Administrator's.",
+    "context_text": "Business IT (W2): Pergunte se o cargo de System Administrator é parecido com o de Network Administrator.",
+    "question_type": "YES_NO",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "similar to + comparing roles",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 95,
+    "accepted_answers": [
+      {
+        "id": 1519,
+        "question_text": "Is a System Administrator's role similar to a Network Administrator's?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      }
+    ],
+    "hints": [
+      {
+        "id": 1825,
+        "hint_order": 1,
+        "hint_text": "Use 'Is [A] similar to [B]?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1826,
+        "hint_order": 2,
+        "hint_text": "Expressão comparativa: 'similar to'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1827,
+        "hint_order": 3,
+        "hint_text": "Is a System Administrator's role similar to a Network Administrator's?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 866,
+    "level_id": 2,
+    "category_id": 4,
+    "answer_text": "We check the motherboard carefully with an analytical mindset.",
+    "context_text": "Business IT (W1/W9): Pergunte como vocês inspecionam a placa-mãe.",
+    "question_type": "WH_HOW",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "how + troubleshooting steps",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 96,
+    "accepted_answers": [
+      {
+        "id": 1520,
+        "question_text": "How do you check the motherboard?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1521,
+        "question_text": "How do we check the motherboard?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1828,
+        "hint_order": 1,
+        "hint_text": "Use 'How do + sujeito + verbo base...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1829,
+        "hint_order": 2,
+        "hint_text": "Substantivo: 'motherboard'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1830,
+        "hint_order": 3,
+        "hint_text": "How do you check the motherboard?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 867,
+    "level_id": 2,
+    "category_id": 4,
+    "answer_text": "E-commerce handles online shopping platforms.",
+    "context_text": "Business IT (W1): Responda qual setor gerencia lojas virtuais.",
+    "question_type": "WH_WHICH",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "industries in IT",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 97,
+    "accepted_answers": [
+      {
+        "id": 1522,
+        "question_text": "The e-commerce industry manages online stores and digital shopping carts.",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1523,
+        "question_text": "E-commerce manages online stores.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1831,
+        "hint_order": 1,
+        "hint_text": "Sujeito + verbo '-s' + complemento.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1832,
+        "hint_order": 2,
+        "hint_text": "Setor: 'The e-commerce industry'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1833,
+        "hint_order": 3,
+        "hint_text": "The e-commerce industry manages online stores and digital shopping carts.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Which industry manages online stores and digital shopping carts?"
+  },
+  {
+    "id": 868,
+    "level_id": 2,
+    "category_id": 5,
+    "answer_text": "The aluminum heatsink cools the CPU.",
+    "context_text": "Business IT (W9): Responda qual peça resfria o processador.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "hardware components: heatsink & motherboard",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 98,
+    "accepted_answers": [
+      {
+        "id": 1524,
+        "question_text": "The heatsink cools the processor inside a desktop computer.",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1525,
+        "question_text": "The aluminum heatsink cools the processor.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1834,
+        "hint_order": 1,
+        "hint_text": "Sujeito ('The heatsink') + 'cools the processor'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1835,
+        "hint_order": 2,
+        "hint_text": "Peça: 'heatsink'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1836,
+        "hint_order": 3,
+        "hint_text": "The heatsink cools the processor inside a desktop computer.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "What cools the processor inside a desktop computer?"
+  },
+  {
+    "id": 869,
+    "level_id": 2,
+    "category_id": 6,
+    "answer_text": "Web Developers build sites, whereas Cybersecurity Analysts defend networks.",
+    "context_text": "Business IT (W2): Responda negativamente contrastando os dois cargos.",
+    "question_type": "YES_NO",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "contrasting duties with whereas",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 99,
+    "accepted_answers": [
+      {
+        "id": 1526,
+        "question_text": "No, they don't; Web Developers build websites, whereas Cybersecurity Analysts protect networks.",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1527,
+        "question_text": "No, Web Developers build sites, whereas Cybersecurity Analysts defend networks.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1837,
+        "hint_order": 1,
+        "hint_text": "Comece com 'No,' e use 'whereas' para contrastar os cargos.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1838,
+        "hint_order": 2,
+        "hint_text": "Verbos: 'build' vs 'protect/defend'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1839,
+        "hint_order": 3,
+        "hint_text": "No, Web Developers build sites, whereas Cybersecurity Analysts defend networks.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Do Web Developers and Cybersecurity Analysts do the exact same work?"
+  },
+  {
+    "id": 870,
+    "level_id": 2,
+    "category_id": 4,
+    "answer_text": "Because proactive staff fix issues early before servers crash.",
+    "context_text": "Business IT (W1): Responda usando 'Because...'.",
+    "question_type": "WH_WHY",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "proactive workplace habit",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 100,
+    "accepted_answers": [
+      {
+        "id": 1528,
+        "question_text": "Because a proactive technician solves small issues before they cause outages.",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1529,
+        "question_text": "Because they fix problems early before work stops.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1840,
+        "hint_order": 1,
+        "hint_text": "Use 'Because + sujeito + verbo...'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1841,
+        "hint_order": 2,
+        "hint_text": "Ideia: resolver cedo ('early').",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1842,
+        "hint_order": 3,
+        "hint_text": "Because a proactive technician solves small issues before they cause outages.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Why is a proactive technician helpful during busy office hours?"
   }
 ]

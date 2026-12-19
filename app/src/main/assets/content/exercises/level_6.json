@@ -1334,5 +1334,567 @@
         "hint_type": "answer"
       }
     ]
+  },
+  {
+    "id": 907,
+    "level_id": 6,
+    "category_id": 28,
+    "answer_text": "Teams should avoid reinventing the wheel on authentication because battle-tested OAuth libraries already exist.",
+    "context_text": "Business IT (W5): Pergunte por que equipes não devem reinventar a roda na autenticação.",
+    "question_type": "WH_WHY",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "business idiom: reinvent the wheel",
+    "difficulty_score": 6,
+    "xp_reward": 40,
+    "sort_order": 26,
+    "accepted_answers": [
+      {
+        "id": 1599,
+        "question_text": "Why should teams avoid reinventing the wheel on authentication?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1600,
+        "question_text": "Why should engineers avoid reinventing the wheel?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1951,
+        "hint_order": 1,
+        "hint_text": "Use 'Why should + sujeito + avoid...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1952,
+        "hint_order": 2,
+        "hint_text": "Expressão idiomática: 'reinvent the wheel'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1953,
+        "hint_order": 3,
+        "hint_text": "Why should teams avoid reinventing the wheel on authentication?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 908,
+    "level_id": 6,
+    "category_id": 28,
+    "answer_text": "Optimizing core search latency will actually move the needle more than minor icon tweaks.",
+    "context_text": "Business IT (W5): Pergunte qual mudança vai realmente gerar grande impacto nos resultados.",
+    "question_type": "WH_WHICH",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "business idioms: low-hanging fruit vs move the needle",
+    "difficulty_score": 6,
+    "xp_reward": 40,
+    "sort_order": 27,
+    "accepted_answers": [
+      {
+        "id": 1601,
+        "question_text": "Which change will actually move the needle more?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1602,
+        "question_text": "Which change moves the needle more than minor icon tweaks?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1954,
+        "hint_order": 1,
+        "hint_text": "Use 'Which change will actually move the needle...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1955,
+        "hint_order": 2,
+        "hint_text": "Idioma: 'move the needle'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1956,
+        "hint_order": 3,
+        "hint_text": "Which change will actually move the needle more?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 909,
+    "level_id": 6,
+    "category_id": 16,
+    "answer_text": "Yes, encrypted backups will definitely reduce recovery risk during ransomware attacks.",
+    "context_text": "Business IT (W11): Pergunte se backups criptografados definitivamente reduzirão o risco.",
+    "question_type": "YES_NO",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "modals of high certainty: definitely",
+    "difficulty_score": 6,
+    "xp_reward": 40,
+    "sort_order": 28,
+    "accepted_answers": [
+      {
+        "id": 1603,
+        "question_text": "Will encrypted backups definitely reduce recovery risk during ransomware attacks?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1604,
+        "question_text": "Will encrypted backups definitely reduce recovery risk?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1957,
+        "hint_order": 1,
+        "hint_text": "Inicie com 'Will + sujeito + definitely + verbo base...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1958,
+        "hint_order": 2,
+        "hint_text": "Advérbio de certeza: 'definitely'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1959,
+        "hint_order": 3,
+        "hint_text": "Will encrypted backups definitely reduce recovery risk during ransomware attacks?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 910,
+    "level_id": 6,
+    "category_id": 16,
+    "answer_text": "Founders eliminate guesswork by combining primary customer interviews with secondary industry reports.",
+    "context_text": "Business IT (W11): Pergunte como fundadores eliminam o achismo.",
+    "question_type": "WH_HOW",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "reducing guesswork via market research",
+    "difficulty_score": 6,
+    "xp_reward": 40,
+    "sort_order": 29,
+    "accepted_answers": [
+      {
+        "id": 1605,
+        "question_text": "How do founders eliminate guesswork before launching a product?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1606,
+        "question_text": "How can startups replace guesswork with market research?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1960,
+        "hint_order": 1,
+        "hint_text": "Use 'How do + sujeito + eliminate guesswork...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1961,
+        "hint_order": 2,
+        "hint_text": "Substantivo: 'guesswork'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1962,
+        "hint_order": 3,
+        "hint_text": "How do founders eliminate guesswork before launching a product?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 911,
+    "level_id": 6,
+    "category_id": 18,
+    "answer_text": "A structured IT business proposal contains seven sections from Introduction to Conclusion.",
+    "context_text": "Business IT (W12): Pergunte quantas seções principais compõem a proposta de negócios.",
+    "question_type": "WH_HOW_MANY",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "business proposal seven sections",
+    "difficulty_score": 6,
+    "xp_reward": 40,
+    "sort_order": 30,
+    "accepted_answers": [
+      {
+        "id": 1607,
+        "question_text": "How many sections does a structured IT business proposal contain?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1608,
+        "question_text": "How many sections does an IT business proposal have?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1963,
+        "hint_order": 1,
+        "hint_text": "Use 'How many sections does + sujeito + contain?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1964,
+        "hint_order": 2,
+        "hint_text": "Termo: 'business proposal'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1965,
+        "hint_order": 3,
+        "hint_text": "How many sections does a structured IT business proposal contain?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 912,
+    "level_id": 6,
+    "category_id": 16,
+    "answer_text": "University tech clubs can serve as an effective distribution channel to reach our target demographic.",
+    "context_text": "Business IT (W11): Pergunte o que funciona como canal de distribuição eficaz para o público-alvo.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "distribution channels & niche",
+    "difficulty_score": 6,
+    "xp_reward": 40,
+    "sort_order": 31,
+    "accepted_answers": [
+      {
+        "id": 1609,
+        "question_text": "What can serve as an effective distribution channel to reach your target demographic?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1610,
+        "question_text": "What can serve as an effective distribution channel?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1966,
+        "hint_order": 1,
+        "hint_text": "Use 'What can serve as an effective distribution channel...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1967,
+        "hint_order": 2,
+        "hint_text": "Termos: 'distribution channel', 'target demographic'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1968,
+        "hint_order": 3,
+        "hint_text": "What can serve as an effective distribution channel to reach your target demographic?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 913,
+    "level_id": 6,
+    "category_id": 28,
+    "answer_text": "Yes, we should touch base with remote engineers who feel out of the loop after leave.",
+    "context_text": "Business IT (W5): Forme uma tag question confirmando que devemos alinhar com quem ficou por fora.",
+    "question_type": "TAG",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "idiom: out of the loop + circle back",
+    "difficulty_score": 6,
+    "xp_reward": 40,
+    "sort_order": 32,
+    "accepted_answers": [
+      {
+        "id": 1611,
+        "question_text": "We should touch base with remote engineers who feel out of the loop, shouldn't we?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      }
+    ],
+    "hints": [
+      {
+        "id": 1969,
+        "hint_order": 1,
+        "hint_text": "Modal afirmativo 'should' pede tag negativa ', shouldn't we?'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1970,
+        "hint_order": 2,
+        "hint_text": "Idiomas: 'touch base', 'out of the loop'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1971,
+        "hint_order": 3,
+        "hint_text": "We should touch base with remote engineers who feel out of the loop, shouldn't we?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 914,
+    "level_id": 6,
+    "category_id": 16,
+    "answer_text": "The sharpest market gap appears in bilingual recruitment tools for entry-level interns.",
+    "context_text": "Business IT (W12): Pergunte onde surge a lacuna de mercado mais evidente.",
+    "question_type": "WH_WHERE",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "identifying market gaps",
+    "difficulty_score": 6,
+    "xp_reward": 40,
+    "sort_order": 33,
+    "accepted_answers": [
+      {
+        "id": 1612,
+        "question_text": "Where does the sharpest market gap appear?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1613,
+        "question_text": "Where is the clearest market gap?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1972,
+        "hint_order": 1,
+        "hint_text": "Use 'Where does + sujeito + appear?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1973,
+        "hint_order": 2,
+        "hint_text": "Expressão: 'market gap'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1974,
+        "hint_order": 3,
+        "hint_text": "Where does the sharpest market gap appear?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 915,
+    "level_id": 6,
+    "category_id": 28,
+    "answer_text": "Prioritizing critical work first.",
+    "context_text": "Business IT (W5): Explique o significado do idioma 'on the backburner'.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "idiom: putting a feature on the backburner",
+    "difficulty_score": 6,
+    "xp_reward": 40,
+    "sort_order": 34,
+    "accepted_answers": [
+      {
+        "id": 1614,
+        "question_text": "It means postponing dark mode temporarily to focus on higher-priority features right now.",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1615,
+        "question_text": "They are setting dark mode aside for later without canceling it.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1975,
+        "hint_order": 1,
+        "hint_text": "Use 'It means postponing... temporarily'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1976,
+        "hint_order": 2,
+        "hint_text": "Ideia: menor prioridade no momento ('higher-priority').",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1977,
+        "hint_order": 3,
+        "hint_text": "It means postponing dark mode temporarily to focus on higher-priority features right now.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "What does a product manager mean by putting dark mode 'on the backburner' until Q4?"
+  },
+  {
+    "id": 916,
+    "level_id": 6,
+    "category_id": 16,
+    "answer_text": "Low certainty modal vs high certainty adverb.",
+    "context_text": "Business IT (W11): Escolha e justifique a expressão correta para baixa certeza.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "calibrated probability degrees",
+    "difficulty_score": 6,
+    "xp_reward": 40,
+    "sort_order": 35,
+    "accepted_answers": [
+      {
+        "id": 1616,
+        "question_text": "'Might' fits a 50-percent-or-less guess, whereas 'definitely' expresses near-100-percent certainty.",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1617,
+        "question_text": "Use 'might' because it signals low probability rather than guaranteed certainty.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1978,
+        "hint_order": 1,
+        "hint_text": "Compare 'might' (incerteza) com 'definitely' (quase 100%).",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1979,
+        "hint_order": 2,
+        "hint_text": "Resposta começa com \"'Might' fits...\".",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1980,
+        "hint_order": 3,
+        "hint_text": "'Might' fits a 50-percent-or-less guess, whereas 'definitely' expresses near-100-percent certainty.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Which certainty expression fits a 50-percent-or-less guess: 'definitely' or 'might'?"
+  },
+  {
+    "id": 917,
+    "level_id": 6,
+    "category_id": 18,
+    "answer_text": "Credibility with investors and partners.",
+    "context_text": "Business IT (W12): Explique por que incluir desafios reais na proposta de negócios.",
+    "question_type": "WH_WHY",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "business proposal Challenges and Solutions",
+    "difficulty_score": 6,
+    "xp_reward": 40,
+    "sort_order": 36,
+    "accepted_answers": [
+      {
+        "id": 1618,
+        "question_text": "Because showing you anticipate risks and have practical solutions proves strategic preparation to stakeholders.",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1619,
+        "question_text": "Investors trust proposals that address real challenges openly with clear mitigation steps.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1981,
+        "hint_order": 1,
+        "hint_text": "Comece com 'Because...' citando antecipação de riscos e soluções.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1982,
+        "hint_order": 2,
+        "hint_text": "Termos: 'risks', 'solutions', 'stakeholders'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1983,
+        "hint_order": 3,
+        "hint_text": "Because showing you anticipate risks and have practical solutions proves strategic preparation to stakeholders.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Why should an entrepreneur include realistic obstacles in the Challenges and Solutions section?"
+  },
+  {
+    "id": 918,
+    "level_id": 6,
+    "category_id": 16,
+    "answer_text": "Collecting fresh data vs studying existing publications.",
+    "context_text": "Business IT (W11): Diferencie pesquisa primária de pesquisa secundária.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "primary vs secondary research distinction",
+    "difficulty_score": 6,
+    "xp_reward": 40,
+    "sort_order": 37,
+    "accepted_answers": [
+      {
+        "id": 1620,
+        "question_text": "Primary research collects brand-new data directly from users, whereas secondary research analyzes existing published studies.",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1621,
+        "question_text": "You gather primary data yourself through surveys, while secondary data comes from published reports.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1984,
+        "hint_order": 1,
+        "hint_text": "Contraste usando 'whereas' ou 'while'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1985,
+        "hint_order": 2,
+        "hint_text": "Conceitos: 'brand-new data' vs 'existing reports'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1986,
+        "hint_order": 3,
+        "hint_text": "Primary research collects brand-new data directly from users, whereas secondary research analyzes existing published studies.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "What distinguishes primary market research from secondary market research?"
   }
 ]

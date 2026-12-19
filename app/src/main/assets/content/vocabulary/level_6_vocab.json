@@ -1385,6 +1385,302 @@
       "example_sentence": "Let's just play it by ear.",
       "level_id": 6,
       "category_id": 28
+    },
+    {
+      "word": "backburner",
+      "definition": "deixar em segundo plano / em espera ('put on the backburner')",
+      "example_sentence": "Let's put the theme redesign on the backburner until security patches ship.",
+      "level_id": 6,
+      "category_id": 28,
+      "image_url": null
+    },
+    {
+      "word": "circle back",
+      "definition": "retomar um assunto mais tarde depois de apurar detalhes",
+      "example_sentence": "I don't have the exact invoice yet; let me circle back this afternoon.",
+      "level_id": 6,
+      "category_id": 28,
+      "image_url": null
+    },
+    {
+      "word": "circle the wagons",
+      "definition": "unir esforços da equipe para se defender ou resolver uma crise urgente",
+      "example_sentence": "When servers went down, engineers circled the wagons to restore access.",
+      "level_id": 6,
+      "category_id": 28,
+      "image_url": null
+    },
+    {
+      "word": "deep dive",
+      "definition": "análise profunda e minuciosa sobre um problema técnico ou negócio",
+      "example_sentence": "Tomorrow's workshop will do a deep dive into database indexing.",
+      "level_id": 6,
+      "category_id": 28,
+      "image_url": null
+    },
+    {
+      "word": "good to go",
+      "definition": "pronto para seguir / aprovado e liberado para produção",
+      "example_sentence": "QA signed off on the build, so we are good to go for deployment.",
+      "level_id": 6,
+      "category_id": 28,
+      "image_url": null
+    },
+    {
+      "word": "herding cats",
+      "definition": "tarefa quase impossível de coordenar pessoas dispersas ou independentes",
+      "example_sentence": "Scheduling twelve busy freelancers at once felt like herding cats.",
+      "level_id": 6,
+      "category_id": 28,
+      "image_url": null
+    },
+    {
+      "word": "kill it",
+      "definition": "arrasar / mandar muito bem numa apresentação, código ou entrega",
+      "example_sentence": "You really killed it during your technical interview this morning!",
+      "level_id": 6,
+      "category_id": 28,
+      "image_url": null
+    },
+    {
+      "word": "leverage",
+      "definition": "alavancar / aproveitar estrategicamente um recurso ou parceria",
+      "example_sentence": "We can leverage open-source libraries to cut development time in half.",
+      "level_id": 6,
+      "category_id": 28,
+      "image_url": null
+    },
+    {
+      "word": "low-hanging fruit",
+      "definition": "ganhos fáceis / metas rápidas de resolver com pouco esforço",
+      "example_sentence": "Fixing broken links is low-hanging fruit that boosts SEO immediately.",
+      "level_id": 6,
+      "category_id": 28,
+      "image_url": null
+    },
+    {
+      "word": "move the needle",
+      "definition": "gerar impacto visível e relevante nos resultados principais",
+      "example_sentence": "Adding dark mode pleased users, though faster checkout really moved the needle.",
+      "level_id": 6,
+      "category_id": 28,
+      "image_url": null
+    },
+    {
+      "word": "out of the loop",
+      "definition": "por fora do assunto / desinformado sobre atualizações recentes",
+      "example_sentence": "Sorry, I was on leave last week and I'm out of the loop on the API swap.",
+      "level_id": 6,
+      "category_id": 28,
+      "image_url": null
+    },
+    {
+      "word": "reinvent the wheel",
+      "definition": "reinventar a roda; refazer do zero algo que já existe pronto e testado",
+      "example_sentence": "Use a standard authentication library instead of reinventing the wheel.",
+      "level_id": 6,
+      "category_id": 28,
+      "image_url": null
+    },
+    {
+      "word": "streamline",
+      "definition": "simplificar e otimizar um fluxo eliminando etapas burocráticas",
+      "example_sentence": "Automation helped streamline onboarding for new remote engineers.",
+      "level_id": 6,
+      "category_id": 28,
+      "image_url": null
+    },
+    {
+      "word": "touch base",
+      "definition": "fazer um contato breve para alinhar status ou tirar dúvida rápida",
+      "example_sentence": "Let's touch base on Friday morning before sending the client report.",
+      "level_id": 6,
+      "category_id": 28,
+      "image_url": null
+    },
+    {
+      "word": "certainly",
+      "definition": "certamente; expressa alta convicção ou certeza (~100%)",
+      "example_sentence": "Automating backups will certainly reduce manual human errors.",
+      "level_id": 6,
+      "category_id": 16,
+      "image_url": null
+    },
+    {
+      "word": "definitely",
+      "definition": "definitivamente / sem dúvida; marca previsão com alta segurança",
+      "example_sentence": "Adding two-factor login will definitely improve account protection.",
+      "level_id": 6,
+      "category_id": 16,
+      "image_url": null
+    },
+    {
+      "word": "probably",
+      "definition": "provavelmente; indica probabilidade moderada a alta (~70-85%)",
+      "example_sentence": "Remote hybrid interviews will probably remain common in tech.",
+      "level_id": 6,
+      "category_id": 16,
+      "image_url": null
+    },
+    {
+      "word": "likely",
+      "definition": "provável / com grande chance de acontecer ('is likely to...')",
+      "example_sentence": "Cloud demand is likely to rise as more clinics digitize records.",
+      "level_id": 6,
+      "category_id": 16,
+      "image_url": null
+    },
+    {
+      "word": "ought to",
+      "definition": "deveria; modal de recomendação forte ou expectativa lógica",
+      "example_sentence": "Every IT team ought to document incident runbooks clearly.",
+      "level_id": 6,
+      "category_id": 16,
+      "image_url": null
+    },
+    {
+      "word": "distribution channel",
+      "definition": "canal de distribuição; meio pelo qual produto ou serviço chega ao cliente",
+      "example_sentence": "Online app stores became our main distribution channel in year one.",
+      "level_id": 6,
+      "category_id": 16,
+      "image_url": null
+    },
+    {
+      "word": "competitors",
+      "definition": "concorrentes; empresas que disputam o mesmo público ou mercado",
+      "example_sentence": "Study top competitors' pricing before setting your SaaS tiers.",
+      "level_id": 6,
+      "category_id": 16,
+      "image_url": null
+    },
+    {
+      "word": "market gap",
+      "definition": "lacuna de mercado; necessidade não atendida que gera oportunidade de negócio",
+      "example_sentence": "Our bilingual IT glossary fills a clear market gap for local graduates.",
+      "level_id": 6,
+      "category_id": 16,
+      "image_url": null
+    },
+    {
+      "word": "guesswork",
+      "definition": "achismo / suposição sem dados concretos ou pesquisa",
+      "example_sentence": "Replace guesswork with user interviews before building new features.",
+      "level_id": 6,
+      "category_id": 16,
+      "image_url": null
+    },
+    {
+      "word": "market research",
+      "definition": "pesquisa de mercado; coleta sistemática de dados sobre clientes e concorrência",
+      "example_sentence": "Solid market research lowers startup risk before launch.",
+      "level_id": 6,
+      "category_id": 16,
+      "image_url": null
+    },
+    {
+      "word": "niche",
+      "definition": "nicho; segmento especializado de mercado com necessidades específicas",
+      "example_sentence": "We targeted a profitable niche: compliance tools for dental clinics.",
+      "level_id": 6,
+      "category_id": 16,
+      "image_url": null
+    },
+    {
+      "word": "primary research",
+      "definition": "pesquisa primária; dados novos coletados diretamente pela sua equipe (enquetes, entrevistas)",
+      "example_sentence": "Running ten user interviews counts as valuable primary research.",
+      "level_id": 6,
+      "category_id": 16,
+      "image_url": null
+    },
+    {
+      "word": "secondary research",
+      "definition": "pesquisa secundária; análise de relatórios e estudos já publicados por terceiros",
+      "example_sentence": "Industry reports and government stats are examples of secondary research.",
+      "level_id": 6,
+      "category_id": 16,
+      "image_url": null
+    },
+    {
+      "word": "target demographic",
+      "definition": "público-alvo demográfico; perfil específico de consumidor que a empresa deseja atrair",
+      "example_sentence": "Recent university graduates form our primary target demographic.",
+      "level_id": 6,
+      "category_id": 16,
+      "image_url": null
+    },
+    {
+      "word": "break into",
+      "definition": "entrar / conquistar espaço em um mercado ou setor pela primeira vez",
+      "example_sentence": "Interactive portfolios help junior coders break into fintech.",
+      "level_id": 6,
+      "category_id": 16,
+      "image_url": null
+    },
+    {
+      "word": "corner the market",
+      "definition": "dominar um nicho de mercado superando concorrentes em participação",
+      "example_sentence": "Excellent customer care helped the startup corner the regional niche.",
+      "level_id": 6,
+      "category_id": 16,
+      "image_url": null
+    },
+    {
+      "word": "entrepreneurship",
+      "definition": "empreendedorismo; iniciativa de criar e gerir novos negócios inovadores",
+      "example_sentence": "University incubators encourage entrepreneurship among engineering students.",
+      "level_id": 6,
+      "category_id": 16,
+      "image_url": null
+    },
+    {
+      "word": "job portal",
+      "definition": "portal de empregos; plataforma online que conecta candidatos a vagas",
+      "example_sentence": "Many entry-level tech firms post internships on a specialized job portal.",
+      "level_id": 6,
+      "category_id": 18,
+      "image_url": null
+    },
+    {
+      "word": "recruitment",
+      "definition": "recrutamento; processo de atrair, entrevistar e selecionar talentos",
+      "example_sentence": "Automated screening tools accelerated technical recruitment.",
+      "level_id": 6,
+      "category_id": 16,
+      "image_url": null
+    },
+    {
+      "word": "business proposal",
+      "definition": "proposta de negócios / plano formal apresentado a investidores ou parceiros",
+      "example_sentence": "Our business proposal outlines industry analysis, market gaps, and solutions.",
+      "level_id": 6,
+      "category_id": 18,
+      "image_url": null
+    },
+    {
+      "word": "feedback",
+      "definition": "feedback / retorno avaliativo de clientes, colegas ou usuários",
+      "example_sentence": "Early customer feedback guided three essential improvements in v2.",
+      "level_id": 6,
+      "category_id": 16,
+      "image_url": null
+    },
+    {
+      "word": "deadlines",
+      "definition": "prazos finais de entrega de projetos ou tarefas",
+      "example_sentence": "Clear sprint milestones help remote teams meet strict deadlines.",
+      "level_id": 6,
+      "category_id": 16,
+      "image_url": null
+    },
+    {
+      "word": "workplace",
+      "definition": "ambiente de trabalho (físico ou remoto)",
+      "example_sentence": "Respectful communication strengthens trust across any workplace.",
+      "level_id": 6,
+      "category_id": 16,
+      "image_url": null
     }
   ]
 }

@@ -2843,5 +2843,567 @@
       }
     ],
     "prompt_text": "Did Grandpa use to walk to work every day?"
+  },
+  {
+    "id": 883,
+    "level_id": 4,
+    "category_id": 24,
+    "answer_text": "Professionals write clear subject lines because recipients prioritize urgent threads faster.",
+    "context_text": "Business IT (W5): Pergunte por que escrever uma linha de assunto clara.",
+    "question_type": "WH_WHY",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "email subject lines clarity",
+    "difficulty_score": 4,
+    "xp_reward": 30,
+    "sort_order": 55,
+    "accepted_answers": [
+      {
+        "id": 1553,
+        "question_text": "Why do professionals write clear subject lines?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1554,
+        "question_text": "Why should we write clear email subject lines?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1879,
+        "hint_order": 1,
+        "hint_text": "Use 'Why do + sujeito + write clear subject lines?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1880,
+        "hint_order": 2,
+        "hint_text": "Expressão: 'subject lines'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1881,
+        "hint_order": 3,
+        "hint_text": "Why do professionals write clear subject lines?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 884,
+    "level_id": 4,
+    "category_id": 12,
+    "answer_text": "Objective facts rely on verified evidence, whereas opinions reflect subjective taste.",
+    "context_text": "Business IT (W6): Pergunte qual é a diferença entre fato objetivo e opinião.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "fact vs opinion differentiation",
+    "difficulty_score": 4,
+    "xp_reward": 30,
+    "sort_order": 56,
+    "accepted_answers": [
+      {
+        "id": 1555,
+        "question_text": "What is the difference between an objective fact and a subjective opinion?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1556,
+        "question_text": "What separates an objective fact from an opinion?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1882,
+        "hint_order": 1,
+        "hint_text": "Use 'What is the difference between [A] and [B]?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1883,
+        "hint_order": 2,
+        "hint_text": "Termos: 'objective fact', 'subjective opinion'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1884,
+        "hint_order": 3,
+        "hint_text": "What is the difference between an objective fact and a subjective opinion?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 885,
+    "level_id": 4,
+    "category_id": 24,
+    "answer_text": "Agents de-escalate an irate caller by empathizing calmly before troubleshooting.",
+    "context_text": "Business IT (W8): Pergunte como atendentes acalmam um cliente furioso.",
+    "question_type": "WH_HOW",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "de-escalating irate clients",
+    "difficulty_score": 4,
+    "xp_reward": 30,
+    "sort_order": 57,
+    "accepted_answers": [
+      {
+        "id": 1557,
+        "question_text": "How do agents de-escalate an irate caller?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1558,
+        "question_text": "How can support agents de-escalate an irate customer?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1885,
+        "hint_order": 1,
+        "hint_text": "Use 'How do + sujeito + de-escalate...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1886,
+        "hint_order": 2,
+        "hint_text": "Adjetivo: 'irate'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1887,
+        "hint_order": 3,
+        "hint_text": "How do agents de-escalate an irate caller?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 886,
+    "level_id": 4,
+    "category_id": 11,
+    "answer_text": "SafeTech rotated vulnerable credentials and audited server logs to mitigate the data breach.",
+    "context_text": "Business IT (W8): Pergunte o que a SafeTech fez para mitigar a violação de dados.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "SafeTech data breach mitigation",
+    "difficulty_score": 4,
+    "xp_reward": 30,
+    "sort_order": 58,
+    "accepted_answers": [
+      {
+        "id": 1559,
+        "question_text": "What did SafeTech do to mitigate the data breach?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1560,
+        "question_text": "What actions did SafeTech take to mitigate the data breach?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1888,
+        "hint_order": 1,
+        "hint_text": "Use 'What did SafeTech do to mitigate...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1889,
+        "hint_order": 2,
+        "hint_text": "Termos: 'mitigate', 'data breach'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1890,
+        "hint_order": 3,
+        "hint_text": "What did SafeTech do to mitigate the data breach?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 887,
+    "level_id": 4,
+    "category_id": 10,
+    "answer_text": "Yes, technicians must warn users before running a factory reset because it erases local files.",
+    "context_text": "Business IT (W8): Pergunte se técnicos devem avisar antes de uma restauração de fábrica.",
+    "question_type": "YES_NO",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "factory reset warning",
+    "difficulty_score": 4,
+    "xp_reward": 30,
+    "sort_order": 59,
+    "accepted_answers": [
+      {
+        "id": 1561,
+        "question_text": "Must technicians warn users before running a factory reset?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1562,
+        "question_text": "Should technicians warn users before running a factory reset?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1891,
+        "hint_order": 1,
+        "hint_text": "Inicie com 'Should' ou 'Must + sujeito + warn...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1892,
+        "hint_order": 2,
+        "hint_text": "Expressão: 'factory reset'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1893,
+        "hint_order": 3,
+        "hint_text": "Must technicians warn users before running a factory reset?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 888,
+    "level_id": 4,
+    "category_id": 24,
+    "answer_text": "Workplace small talk should avoid gossip, salary questions, and sensitive politics.",
+    "context_text": "Business IT (W5): Pergunte quais tópicos o small talk no trabalho deve evitar.",
+    "question_type": "WH_WHICH",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "avoiding office gossip in small talk",
+    "difficulty_score": 4,
+    "xp_reward": 30,
+    "sort_order": 60,
+    "accepted_answers": [
+      {
+        "id": 1563,
+        "question_text": "Which topics should workplace small talk avoid?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1564,
+        "question_text": "What topics should you avoid during workplace small talk?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1894,
+        "hint_order": 1,
+        "hint_text": "Use 'Which topics should + sujeito + avoid?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1895,
+        "hint_order": 2,
+        "hint_text": "Termo: 'workplace small talk'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1896,
+        "hint_order": 3,
+        "hint_text": "Which topics should workplace small talk avoid?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 889,
+    "level_id": 4,
+    "category_id": 12,
+    "answer_text": "Yes, addressing a counterargument makes an elevator pitch much more persuasive.",
+    "context_text": "Business IT (W6): Forme uma tag question afirmando que responder a um contra-argumento fortalece o pitch.",
+    "question_type": "TAG",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "brick-and-mortar vs e-commerce counterargument",
+    "difficulty_score": 4,
+    "xp_reward": 30,
+    "sort_order": 61,
+    "accepted_answers": [
+      {
+        "id": 1565,
+        "question_text": "Addressing a counterargument makes an elevator pitch more persuasive, doesn't it?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      }
+    ],
+    "hints": [
+      {
+        "id": 1897,
+        "hint_order": 1,
+        "hint_text": "Frase afirmativa no Present Simple -> tag ', doesn't it?'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1898,
+        "hint_order": 2,
+        "hint_text": "Termos: 'counterargument', 'elevator pitch'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1899,
+        "hint_order": 3,
+        "hint_text": "Addressing a counterargument makes an elevator pitch more persuasive, doesn't it?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 890,
+    "level_id": 4,
+    "category_id": 11,
+    "answer_text": "Hostile parties attempted to access backup files containing unencrypted user records.",
+    "context_text": "Business IT (W8): Pergunte quem tentou acessar os arquivos de backup.",
+    "question_type": "WH_WHO",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "hostile parties security alert",
+    "difficulty_score": 4,
+    "xp_reward": 30,
+    "sort_order": 62,
+    "accepted_answers": [
+      {
+        "id": 1566,
+        "question_text": "Who attempted to access the backup files?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1567,
+        "question_text": "Who tried to access the backup files?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1900,
+        "hint_order": 1,
+        "hint_text": "Pergunta de sujeito: 'Who attempted to access...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1901,
+        "hint_order": 2,
+        "hint_text": "Termo: 'backup files'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1902,
+        "hint_order": 3,
+        "hint_text": "Who attempted to access the backup files?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 891,
+    "level_id": 4,
+    "category_id": 24,
+    "answer_text": "Use active listening and hedging.",
+    "context_text": "Business IT (W7): Dê um exemplo de discordância educada com hedging.",
+    "question_type": "WH_HOW",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "polite disagreement with hedging",
+    "difficulty_score": 4,
+    "xp_reward": 30,
+    "sort_order": 63,
+    "accepted_answers": [
+      {
+        "id": 1568,
+        "question_text": "Say you understand their point on cost, then add that we might also want to consider service accountability.",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1569,
+        "question_text": "Acknowledge common ground first, then use hedging like 'I'm not sure I totally agree that outsourcing solves quality.'",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1903,
+        "hint_order": 1,
+        "hint_text": "Mostre escuta ativa antes do 'however' ou 'might consider'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1904,
+        "hint_order": 2,
+        "hint_text": "Frase-modelo: 'I see your point... however...'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1905,
+        "hint_order": 3,
+        "hint_text": "Acknowledge common ground first, then use hedging like 'I'm not sure I totally agree that outsourcing solves quality.'",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "How can you disagree politely with a colleague's proposal to outsource tech support?"
+  },
+  {
+    "id": 892,
+    "level_id": 4,
+    "category_id": 12,
+    "answer_text": "Digital storefronts remove physical boundaries.",
+    "context_text": "Business IT (W6): Cite uma vantagem do comércio eletrônico sobre lojas físicas.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "three pros of e-commerce over brick-and-mortar",
+    "difficulty_score": 4,
+    "xp_reward": 30,
+    "sort_order": 64,
+    "accepted_answers": [
+      {
+        "id": 1570,
+        "question_text": "An e-commerce store reaches customers globally at lower overhead cost than a brick-and-mortar shop.",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1571,
+        "question_text": "Online stores operate twenty-four hours a day with lower rent expenses.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1906,
+        "hint_order": 1,
+        "hint_text": "Compare usando '-er than' ('lower overhead than...').",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1907,
+        "hint_order": 2,
+        "hint_text": "Termos: 'e-commerce', 'brick-and-mortar'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1908,
+        "hint_order": 3,
+        "hint_text": "An e-commerce store reaches customers globally at lower overhead cost than a brick-and-mortar shop.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "What is one advantage an e-commerce store has over a brick-and-mortar shop?"
+  },
+  {
+    "id": 893,
+    "level_id": 4,
+    "category_id": 24,
+    "answer_text": "Replace yes/no prompts with 'What' or 'How'.",
+    "context_text": "Business IT (W5): Reescreva como pergunta aberta.",
+    "question_type": "WH_HOW",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "converting closed to open small talk",
+    "difficulty_score": 4,
+    "xp_reward": 30,
+    "sort_order": 65,
+    "accepted_answers": [
+      {
+        "id": 1572,
+        "question_text": "Ask 'What part of working in IT do you enjoy most?' so the listener shares more detail.",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1573,
+        "question_text": "Change it to 'What brought you into the IT field?'.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1909,
+        "hint_order": 1,
+        "hint_text": "Inicie a pergunta sugerida com 'What...'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1910,
+        "hint_order": 2,
+        "hint_text": "Exemplo: 'What part of IT do you enjoy most?'",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1911,
+        "hint_order": 3,
+        "hint_text": "Ask 'What part of working in IT do you enjoy most?' so the listener shares more detail.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "How can you turn 'Do you like working in IT?' into an open-ended question?"
+  },
+  {
+    "id": 894,
+    "level_id": 4,
+    "category_id": 11,
+    "answer_text": "Early impact and containment actions.",
+    "context_text": "Business IT (W8): Resuma o objetivo do relatório preliminar.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "purpose of preliminary incident report",
+    "difficulty_score": 4,
+    "xp_reward": 30,
+    "sort_order": 66,
+    "accepted_answers": [
+      {
+        "id": 1574,
+        "question_text": "It summarizes early root-cause findings, affected systems, and immediate steps taken to mitigate damage.",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1575,
+        "question_text": "A preliminary report records initial scope and containment measures while logs are investigated.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1912,
+        "hint_order": 1,
+        "hint_text": "Use 'It summarizes early findings and steps taken to mitigate...'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1913,
+        "hint_order": 2,
+        "hint_text": "Palavras: 'findings', 'mitigate'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1914,
+        "hint_order": 3,
+        "hint_text": "It summarizes early root-cause findings, affected systems, and immediate steps taken to mitigate damage.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "What does a preliminary incident report summarize right after a security alert?"
   }
 ]

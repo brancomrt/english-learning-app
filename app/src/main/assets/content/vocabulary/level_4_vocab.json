@@ -3320,6 +3320,238 @@
       "level_id": 4,
       "category_id": 23,
       "image_url": "local:zebra.jpg"
+    },
+    {
+      "word": "subject line",
+      "definition": "linha de assunto; título objetivo de um e-mail profissional",
+      "example_sentence": "Write a clear subject line so recipients open urgent tickets right away.",
+      "level_id": 4,
+      "category_id": 24,
+      "image_url": null
+    },
+    {
+      "word": "gossip",
+      "definition": "fofoca / boato; assunto informal sobre a vida alheia (a evitar no trabalho)",
+      "example_sentence": "Steer clear of office gossip during workplace small talk.",
+      "level_id": 4,
+      "category_id": 24,
+      "image_url": null
+    },
+    {
+      "word": "pros and cons",
+      "definition": "prós e contras; vantagens e desvantagens de uma decisão",
+      "example_sentence": "Let's weigh the pros and cons of remote work versus office attendance.",
+      "level_id": 4,
+      "category_id": 12,
+      "image_url": null
+    },
+    {
+      "word": "objective",
+      "definition": "objetivo; baseado em fatos mensuráveis e sem opinião pessoal",
+      "example_sentence": "Performance benchmarks provide objective proof of server speed.",
+      "level_id": 4,
+      "category_id": 12,
+      "image_url": null
+    },
+    {
+      "word": "subjective",
+      "definition": "subjetivo; baseado em gosto pessoal ou opinião sem medição fixa",
+      "example_sentence": "Saying an interface looks 'modern' is a subjective judgment.",
+      "level_id": 4,
+      "category_id": 12,
+      "image_url": null
+    },
+    {
+      "word": "differentiate",
+      "definition": "diferenciar; distinguir uma coisa da outra com clareza",
+      "example_sentence": "Learners should differentiate between verified data and personal opinions.",
+      "level_id": 4,
+      "category_id": 12,
+      "image_url": null
+    },
+    {
+      "word": "evidence",
+      "definition": "evidência / prova; dados ou fatos que sustentam um argumento",
+      "example_sentence": "Include customer analytics as evidence in your Q3 proposal.",
+      "level_id": 4,
+      "category_id": 12,
+      "image_url": null
+    },
+    {
+      "word": "counterargument",
+      "definition": "contra-argumento; objeção ou visão oposta considerada numa discussão",
+      "example_sentence": "Addressing a counterargument early makes your presentation more convincing.",
+      "level_id": 4,
+      "category_id": 12,
+      "image_url": null
+    },
+    {
+      "word": "brick-and-mortar",
+      "definition": "loja ou empresa física tradicional (tijolo e argamassa), em contraste com e-commerce",
+      "example_sentence": "Many brick-and-mortar bookstores lost sales to online retailers.",
+      "level_id": 4,
+      "category_id": 12,
+      "image_url": null
+    },
+    {
+      "word": "elevator pitch",
+      "definition": "apresentação curta e persuasiva de ~30 a 60 segundos sobre uma ideia ou produto",
+      "example_sentence": "Prepare a thirty-second elevator pitch explaining your coding app.",
+      "level_id": 4,
+      "category_id": 12,
+      "image_url": null
+    },
+    {
+      "word": "moderator",
+      "definition": "moderador; pessoa que conduz e organiza os turnos numa reunião ou debate",
+      "example_sentence": "The moderator kept our product review meeting strictly on schedule.",
+      "level_id": 4,
+      "category_id": 24,
+      "image_url": null
+    },
+    {
+      "word": "accountable",
+      "definition": "responsável; quem responde pelos resultados e falhas de uma tarefa",
+      "example_sentence": "Every vendor must remain accountable for meeting uptime targets.",
+      "level_id": 4,
+      "category_id": 12,
+      "image_url": null
+    },
+    {
+      "word": "fraudulent",
+      "definition": "fraudulento; enganoso ou falsificado com intenção ilegal",
+      "example_sentence": "Machine-learning filters block fraudulent transactions in milliseconds.",
+      "level_id": 4,
+      "category_id": 11,
+      "image_url": null
+    },
+    {
+      "word": "outsource",
+      "definition": "terceirizar; contratar empresa externa para realizar um serviço ou setor",
+      "example_sentence": "Should we outsource level-one customer support or train an internal team?",
+      "level_id": 4,
+      "category_id": 10,
+      "image_url": null
+    },
+    {
+      "word": "hedging language",
+      "definition": "linguagem atenuada/diplomática para discordar ou sugerir com educação",
+      "example_sentence": "Phrases like 'I see your point, however...' use helpful hedging language.",
+      "level_id": 4,
+      "category_id": 24,
+      "image_url": null
+    },
+    {
+      "word": "active listening",
+      "definition": "escuta ativa; ouvir atentamente e parafrasear antes de responder",
+      "example_sentence": "Active listening prevents misunderstandings during tense design reviews.",
+      "level_id": 4,
+      "category_id": 24,
+      "image_url": null
+    },
+    {
+      "word": "common ground",
+      "definition": "ponto em comum; área de acordo compartilhada antes de negociar diferenças",
+      "example_sentence": "Finding common ground helps engineering and marketing agree on deadlines.",
+      "level_id": 4,
+      "category_id": 24,
+      "image_url": null
+    },
+    {
+      "word": "empathize",
+      "definition": "empatizar; reconhecer e validar a frustração ou sentimento do interlocutor",
+      "example_sentence": "First empathize with the caller before walking them through troubleshooting.",
+      "level_id": 4,
+      "category_id": 24,
+      "image_url": null
+    },
+    {
+      "word": "de-escalate",
+      "definition": "desescalar / acalmar; reduzir a tensão de uma situação ou conflito",
+      "example_sentence": "Calm tone and clear next steps help de-escalate an angry customer call.",
+      "level_id": 4,
+      "category_id": 24,
+      "image_url": null
+    },
+    {
+      "word": "irate",
+      "definition": "furioso / muito irritado (especialmente um cliente insatisfeito)",
+      "example_sentence": "An irate client demanded an immediate refund after two hours of downtime.",
+      "level_id": 4,
+      "category_id": 24,
+      "image_url": null
+    },
+    {
+      "word": "flustered",
+      "definition": "nervoso / agitado e confuso sob pressão",
+      "example_sentence": "Stay reassuring when a flustered user cannot remember their password.",
+      "level_id": 4,
+      "category_id": 24,
+      "image_url": null
+    },
+    {
+      "word": "credentials",
+      "definition": "credenciais; usuário, senha, chaves ou tokens de autenticação",
+      "example_sentence": "Never share your administrator credentials over plain text chat.",
+      "level_id": 4,
+      "category_id": 11,
+      "image_url": null
+    },
+    {
+      "word": "incident report",
+      "definition": "relatório de incidente; registro formal de falha, erro ou violação",
+      "example_sentence": "Write an accurate incident report immediately after restoring service.",
+      "level_id": 4,
+      "category_id": 11,
+      "image_url": null
+    },
+    {
+      "word": "data breach",
+      "definition": "vazamento / violação de dados; acesso não autorizado a informações sigilosas",
+      "example_sentence": "Following a data breach, companies must inform affected users quickly.",
+      "level_id": 4,
+      "category_id": 11,
+      "image_url": null
+    },
+    {
+      "word": "mitigate",
+      "definition": "mitigar / amenizar; reduzir o impacto ou risco de um problema",
+      "example_sentence": "Multi-factor authentication helps mitigate unauthorized account access.",
+      "level_id": 4,
+      "category_id": 11,
+      "image_url": null
+    },
+    {
+      "word": "hostile parties",
+      "definition": "agentes mal-intencionados / invasores externos (atacantes)",
+      "example_sentence": "Encryption prevented hostile parties from reading stolen backup files.",
+      "level_id": 4,
+      "category_id": 11,
+      "image_url": null
+    },
+    {
+      "word": "vulnerable",
+      "definition": "vulnerável; exposto a risco de ataque ou falha",
+      "example_sentence": "Unpatched web servers remain vulnerable to known exploits.",
+      "level_id": 4,
+      "category_id": 11,
+      "image_url": null
+    },
+    {
+      "word": "preliminary",
+      "definition": "preliminar; inicial, ainda sujeito a verificação posterior",
+      "example_sentence": "The security team published preliminary findings while logs were audited.",
+      "level_id": 4,
+      "category_id": 11,
+      "image_url": null
+    },
+    {
+      "word": "factory reset",
+      "definition": "restauração de fábrica; apagar configurações e voltar o aparelho ao estado original",
+      "example_sentence": "Perform a factory reset only after backing up all personal documents.",
+      "level_id": 4,
+      "category_id": 10,
+      "image_url": null
     }
   ]
 }

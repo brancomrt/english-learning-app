@@ -1416,5 +1416,173 @@
     "translation": "Esta ponte histórica foi projetada por um engenheiro famoso cem anos atrás. Antes de os carros modernos serem inventados, as pessoas costumavam viajar entre vilarejos a cavalo ou a pé. As cartas não eram enviadas por e-mail naquela época; eram entregues cuidadosamente por carteiros. Hoje, mensagens são trocadas ao redor do planeta em apenas um segundo!",
     "wordCount": 52,
     "grammarFocus": "Stage 4 (JEG): Passive voice (Present & Past) + used to"
+  },
+  {
+    "id": 89,
+    "stage": 2,
+    "title": "Business IT 1 - Qualities & Jobs in IT",
+    "text": "IT companies look for adaptable and reliable professionals who stay patient under pressure. A Network Administrator maintains office connectivity, whereas a Software Developer builds and tests applications. During daily troubleshooting, support specialists inspect faulty peripherals and escalate urgent security issues.",
+    "segments": [
+      "IT companies look for adaptable and reliable professionals who stay patient under pressure.",
+      "A Network Administrator maintains office connectivity, whereas a Software Developer builds and tests applications.",
+      "During daily troubleshooting, support specialists inspect faulty peripherals and escalate urgent security issues."
+    ],
+    "translation": "Empresas de TI procuram profissionais adaptáveis e confiáveis que mantêm a calma sob pressão. Um administrador de redes mantém a conectividade do escritório, enquanto um desenvolvedor de software cria e testa aplicativos. Na resolução diária de problemas, especialistas de suporte inspecionam periféricos defeituosos e escalonam falhas urgentes de segurança.",
+    "wordCount": 40,
+    "grammarFocus": "Business IT (Unit 1): Qualities, Job Roles & Action Verbs"
+  },
+  {
+    "id": 90,
+    "stage": 2,
+    "title": "Business IT 2 - Comparing Roles & Industries",
+    "text": "In telecommunications and e-commerce, teams collaborate closely to deliver fast digital services. A Data Analyst's job is similar to a Business Analyst's, because both gather information and evaluate metrics. Entry-level positions offer practical training; however, senior engineers receive salaries commensurate with experience.",
+    "segments": [
+      "In telecommunications and e-commerce, teams collaborate closely to deliver fast digital services.",
+      "A Data Analyst's job is similar to a Business Analyst's, because both gather information and evaluate metrics.",
+      "Entry-level positions offer practical training; however, senior engineers receive salaries commensurate with experience."
+    ],
+    "translation": "Em telecomunicações e comércio eletrônico, as equipes colaboram de perto para entregar serviços digitais rápidos. O trabalho de um analista de dados é semelhante ao de um analista de negócios, pois ambos coletam informações e avaliam métricas. Vagas iniciais oferecem treinamento prático; contudo, engenheiros seniores recebem salários compatíveis com a experiência.",
+    "wordCount": 42,
+    "grammarFocus": "Business IT (Unit 1): Comparing & Contrasting Connectors"
+  },
+  {
+    "id": 91,
+    "stage": 3,
+    "title": "Business IT 3 - Resume & Cover Letter Impact",
+    "text": "Before applying to an IT position, carefully read the criteria listed in the job advertisement. Use key words from the description, sell your strengths, and emphasize real numbers in your resume. For example, Omari Hassan coordinated three developers during his internship and reduced bug counts by forty percent.",
+    "segments": [
+      "Before applying to an IT position, carefully read the criteria listed in the job advertisement.",
+      "Use key words from the description, sell your strengths, and emphasize real numbers in your resume.",
+      "For example, Omari Hassan coordinated three developers during his internship and reduced bug counts by forty percent."
+    ],
+    "translation": "Antes de se candidatar a uma vaga de TI, leia atentamente os critérios listados no anúncio. Use palavras-chave da descrição, valorize seus pontos fortes e enfatize números reais no currículo. Por exemplo, Omari Hassan coordenou três desenvolvedores durante seu estágio e reduziu a quantidade de bugs em quarenta por cento.",
+    "wordCount": 48,
+    "grammarFocus": "Business IT (Unit 1): Cover Letters & Quantifying Results"
+  },
+  {
+    "id": 92,
+    "stage": 3,
+    "title": "Business IT 4 - Interview Storytelling (STAR)",
+    "text": "Hiring managers frequently ask behavioral questions to see how you solve workplace problems. Using the STAR method keeps your answer structured across Situation, Task, Action, and Result. During a busy holiday rush, a hotel booking glitch hit production, so I diagnosed the database timeout and cut delays in half.",
+    "segments": [
+      "Hiring managers frequently ask behavioral questions to see how you solve workplace problems.",
+      "Using the STAR method keeps your answer structured across Situation, Task, Action, and Result.",
+      "During a busy holiday rush, a hotel booking glitch hit production, so I diagnosed the database timeout and cut delays in half."
+    ],
+    "translation": "Gestores contratantes fazem perguntas comportamentais com frequência para ver como você resolve problemas no trabalho. Usar o método STAR mantém sua resposta estruturada em Situação, Tarefa, Ação e Resultado. Durante um feriado movimentado, uma falha no sistema de reservas atingiu produção, então diagnostiquei o tempo limite do banco e reduzi atrasos pela metade.",
+    "wordCount": 49,
+    "grammarFocus": "Business IT (Unit 1): Interviews & Past Simple STAR Model"
+  },
+  {
+    "id": 93,
+    "stage": 4,
+    "title": "Business IT 5 - Workplace Emails & Small Talk",
+    "text": "A clear business email starts with a direct subject line, a polite greeting, and a warm opener. In office small talk, keep conversations safe, simple, and flowing with thoughtful open-ended questions. Avoid workplace gossip completely, and circle back by Friday whenever a teammate asks to touch base.",
+    "segments": [
+      "A clear business email starts with a direct subject line, a polite greeting, and a warm opener.",
+      "In office small talk, keep conversations safe, simple, and flowing with thoughtful open-ended questions.",
+      "Avoid workplace gossip completely, and circle back by Friday whenever a teammate asks to touch base."
+    ],
+    "translation": "Um e-mail corporativo claro começa com uma linha de assunto direta, uma saudação educada e uma abertura cordial. No small talk do escritório, mantenha as conversas seguras, simples e contínuas com perguntas abertas atenciosas. Evite fofocas no trabalho completamente e retome até sexta-feira sempre que um colega pedir um contato rápido.",
+    "wordCount": 47,
+    "grammarFocus": "Business IT (Unit 2): Email Structure, Small Talk & Idioms"
+  },
+  {
+    "id": 94,
+    "stage": 4,
+    "title": "Business IT 6 - Facts, Opinions & Elevator Pitch",
+    "text": "Persuasive tech presentations separate objective facts from subjective personal opinions. Compare the pros and cons of brick-and-mortar shops versus online platforms using verified customer evidence. When preparing your thirty-second elevator pitch, anticipate a likely counterargument and explain your practical solution.",
+    "segments": [
+      "Persuasive tech presentations separate objective facts from subjective personal opinions.",
+      "Compare the pros and cons of brick-and-mortar shops versus online platforms using verified customer evidence.",
+      "When preparing your thirty-second elevator pitch, anticipate a likely counterargument and explain your practical solution."
+    ],
+    "translation": "Apresentações persuasivas em tecnologia separam fatos objetivos de opiniões pessoais subjetivas. Compare os prós e contras de lojas físicas em relação a plataformas online usando evidências verificadas de clientes. Ao preparar seu elevator pitch de trinta segundos, antecipe um contra-argumento provável e explique sua solução prática.",
+    "wordCount": 40,
+    "grammarFocus": "Business IT (Unit 2): Argument Structure & Evidence"
+  },
+  {
+    "id": 95,
+    "stage": 4,
+    "title": "Business IT 7 - Meetings & Polite Disagreement",
+    "text": "During product meetings, the moderator invites every voice by saying: from my point of view, let's check both sides. Active listening helps you find common ground before introducing sensitive concerns with hedging language. For instance, you might say: I'm not sure I totally agree; can you walk me through how we stay accountable if we outsource support?",
+    "segments": [
+      "During product meetings, the moderator invites every voice by saying: from my point of view, let's check both sides.",
+      "Active listening helps you find common ground before introducing sensitive concerns with hedging language.",
+      "For instance, you might say: I'm not sure I totally agree; can you walk me through how we stay accountable if we outsource support?"
+    ],
+    "translation": "Durante reuniões de produto, o moderador convida cada voz dizendo: do meu ponto de vista, vamos analisar os dois lados. A escuta ativa ajuda a encontrar terreno em comum antes de apresentar preocupações delicadas com linguagem atenuada. Por exemplo, você pode dizer: não tenho certeza se concordo totalmente; pode me explicar como mantemos responsabilidade se terceirizarmos o suporte?",
+    "wordCount": 57,
+    "grammarFocus": "Business IT (Unit 2): Turn-Taking & Hedging Language"
+  },
+  {
+    "id": 96,
+    "stage": 4,
+    "title": "Business IT 8 - Support De-Escalation & Security",
+    "text": "When an irate customer calls about a temporary monitor freeze, empathize first instead of blaming the user. Politely suggest unplugging and re-plugging the HDMI or DisplayPort cable before trying a system reboot. Meanwhile, after any suspected data breach by hostile parties, issue a preliminary incident report and reset vulnerable credentials immediately.",
+    "segments": [
+      "When an irate customer calls about a temporary monitor freeze, empathize first instead of blaming the user.",
+      "Politely suggest unplugging and re-plugging the HDMI or DisplayPort cable before trying a system reboot.",
+      "Meanwhile, after any suspected data breach by hostile parties, issue a preliminary incident report and reset vulnerable credentials immediately."
+    ],
+    "translation": "Quando um cliente furioso liga sobre um congelamento temporário no monitor, demonstre empatia primeiro em vez de culpar o usuário. Sugira com educação desconectar e reconectar o cabo HDMI ou DisplayPort antes de tentar reiniciar o sistema. Enquanto isso, após qualquer suspeita de vazamento de dados por invasores, emita um relatório preliminar de incidente e redefina credenciais vulneráveis imediatamente.",
+    "wordCount": 51,
+    "grammarFocus": "Business IT (Unit 2): Empathy, Hardware Helpdesk & Security"
+  },
+  {
+    "id": 97,
+    "stage": 5,
+    "title": "Business IT 9 - Hardware Instructions & Signposting",
+    "text": "Today's topic is safe hardware maintenance, so watch my signposting and sequence markers closely. Initially, unplug all power cords and remove the silver aluminum heatsink mounted above the motherboard. Subsequently, inspect every capacitor carefully, reassemble the plastic clips, and calibrate cooling fans afterwards.",
+    "segments": [
+      "Today's topic is safe hardware maintenance, so watch my signposting and sequence markers closely.",
+      "Initially, unplug all power cords and remove the silver aluminum heatsink mounted above the motherboard.",
+      "Subsequently, inspect every capacitor carefully, reassemble the plastic clips, and calibrate cooling fans afterwards."
+    ],
+    "translation": "O tópico de hoje é manutenção segura de hardware, portanto observe minha sinalização e os marcadores de sequência atentamente. Inicialmente, desconecte todos os cabos de energia e remova o dissipador de alumínio prateado montado acima da placa-mãe. Em seguida, inspecione cada capacitor com cuidado, remonte as travas plásticas e calibre as ventoinhas depois.",
+    "wordCount": 43,
+    "grammarFocus": "Business IT (Unit 3): Technical Imperatives & Adjective Order"
+  },
+  {
+    "id": 98,
+    "stage": 5,
+    "title": "Business IT 10 - Charts, Trends & Survey Quality",
+    "text": "Looking at the Y-axis, mobile visits climbed steadily before recovering sharply from a brief server glitch. Those results suggest high retention, though small samples rarely prove trends across the entire target population. To keep questionnaire data valid and prevent response bias, eliminate double-barreled and leading questions.",
+    "segments": [
+      "Looking at the Y-axis, mobile visits climbed steadily before recovering sharply from a brief server glitch.",
+      "Those results suggest high retention, though small samples rarely prove trends across the entire target population.",
+      "To keep questionnaire data valid and prevent response bias, eliminate double-barreled and leading questions."
+    ],
+    "translation": "Observando o eixo Y, os acessos móveis subiram de forma constante antes de se recuperarem rapidamente de uma breve falha no servidor. Esses resultados sugerem alta retenção, embora amostras pequenas raramente provem tendências em toda a população-alvo. Para manter os dados do questionário válidos e evitar viés de resposta, elimine perguntas duplas e tendenciosas.",
+    "wordCount": 46,
+    "grammarFocus": "Business IT (Unit 3): Graph Verbs & Survey Methodology"
+  },
+  {
+    "id": 99,
+    "stage": 6,
+    "title": "Business IT 11 - Market Research & Probability",
+    "text": "Strong IT startups replace guesswork with disciplined primary and secondary market research. Well-tested features will definitely help an emerging SaaS product break into a specialized niche. While existing competitors might cut subscription prices, startups ought to leverage reliable service and clear market gaps.",
+    "segments": [
+      "Strong IT startups replace guesswork with disciplined primary and secondary market research.",
+      "Well-tested features will definitely help an emerging SaaS product break into a specialized niche.",
+      "While existing competitors might cut subscription prices, startups ought to leverage reliable service and clear market gaps."
+    ],
+    "translation": "Startups sólidas de TI substituem o achismo por pesquisa de mercado primária e secundária disciplinada. Recursos bem testados certamente ajudarão um produto SaaS emergente a entrar em um nicho especializado. Embora concorrentes existentes possam cortar preços de assinatura, startups devem alavancar atendimento confiável e lacunas claras de mercado.",
+    "wordCount": 43,
+    "grammarFocus": "Business IT (Unit 3): Modals of Certainty & Market Strategy"
+  },
+  {
+    "id": 100,
+    "stage": 6,
+    "title": "Business IT 12 - Entrepreneurship & IT Proposals",
+    "text": "Our seven-part business proposal outlines the target demographic, distribution channels, and realistic financial risks. Instead of reinventing the wheel, we streamline campus recruitment through one bilingual job portal for interns. Addressing technical challenges early proves to stakeholders that our team is accountable and good to go.",
+    "segments": [
+      "Our seven-part business proposal outlines the target demographic, distribution channels, and realistic financial risks.",
+      "Instead of reinventing the wheel, we streamline campus recruitment through one bilingual job portal for interns.",
+      "Addressing technical challenges early proves to stakeholders that our team is accountable and good to go."
+    ],
+    "translation": "Nossa proposta de negócios em sete partes detalha o público-alvo demográfico, os canais de distribuição e riscos financeiros realistas. Em vez de reinventar a roda, simplificamos o recrutamento universitário por meio de um portal bilíngue de vagas para estagiários. Abordar desafios técnicos cedo prova aos stakeholders que nossa equipe é responsável e está pronta para seguir.",
+    "wordCount": 46,
+    "grammarFocus": "Business IT (Unit 3): Business Idioms & Proposal Writing"
   }
 ]
