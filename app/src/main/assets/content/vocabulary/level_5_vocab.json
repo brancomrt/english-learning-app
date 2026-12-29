@@ -1625,6 +1625,238 @@
       "level_id": 5,
       "category_id": 25,
       "image_url": null
+    },
+    {
+      "word": "IaaS",
+      "definition": "Infrastructure as a Service; aluguel de servidores, rede e storage na nuvem",
+      "example_sentence": "Teams rent virtual machines on IaaS clouds instead of buying hardware.",
+      "level_id": 5,
+      "category_id": 13,
+      "image_url": null
+    },
+    {
+      "word": "PaaS",
+      "definition": "Platform as a Service; ambiente pronto em nuvem para publicar apps sem gerir SO",
+      "example_sentence": "PaaS providers handle OS patching so developers focus on code.",
+      "level_id": 5,
+      "category_id": 13,
+      "image_url": null
+    },
+    {
+      "word": "SaaS",
+      "definition": "Software as a Service; software hospedado na nuvem acessado via navegador/assinatura",
+      "example_sentence": "CRM tools delivered over the web are classic SaaS products.",
+      "level_id": 5,
+      "category_id": 13,
+      "image_url": null
+    },
+    {
+      "word": "elasticity",
+      "definition": "elasticidade em nuvem; ajustar recursos automaticamente conforme a demanda",
+      "example_sentence": "Cloud elasticity scales up worker nodes during Black Friday spikes.",
+      "level_id": 5,
+      "category_id": 13,
+      "image_url": null
+    },
+    {
+      "word": "PCI compliance",
+      "definition": "conformidade com padrão de segurança de dados de cartões de pagamento",
+      "example_sentence": "Online checkout flows must pass strict annual PCI compliance audits.",
+      "level_id": 5,
+      "category_id": 14,
+      "image_url": null
+    },
+    {
+      "word": "ingress filter",
+      "definition": "filtro de entrada de pacotes bloqueando tráfego externo inválido na rede",
+      "example_sentence": "Configure ingress filters on edge routers to stop spoofed IPs.",
+      "level_id": 5,
+      "category_id": 14,
+      "image_url": null
+    },
+    {
+      "word": "egress filter",
+      "definition": "filtro de saída monitorando tráfego que deixa a rede interna",
+      "example_sentence": "Egress filters alert admins if malware tries sending data outside.",
+      "level_id": 5,
+      "category_id": 14,
+      "image_url": null
+    },
+    {
+      "word": "purge",
+      "definition": "expurgar / limpar definitivamente registros ou caches obsoletos",
+      "example_sentence": "Purge expired session tokens every night to reclaim table space.",
+      "level_id": 5,
+      "category_id": 14,
+      "image_url": null
+    },
+    {
+      "word": "GIS",
+      "definition": "Geographic Information System; sistema para capturar e analisar dados espaciais/mapas",
+      "example_sentence": "Utility engineers overlay fiber routes using GIS layers.",
+      "level_id": 5,
+      "category_id": 15,
+      "image_url": null
+    },
+    {
+      "word": "remote sensing",
+      "definition": "sensoriamento remoto; coleta de imagens/dados por satélite ou drone à distância",
+      "example_sentence": "Forestry agencies monitor deforestation via satellite remote sensing.",
+      "level_id": 5,
+      "category_id": 15,
+      "image_url": null
+    },
+    {
+      "word": "Boolean operator",
+      "definition": "operador booleano (AND, OR, NOT) para combinar buscas precisas",
+      "example_sentence": "Combine search keywords with Boolean operators to refine results.",
+      "level_id": 5,
+      "category_id": 15,
+      "image_url": null
+    },
+    {
+      "word": "heuristics",
+      "definition": "heurísticas; regras práticas rápidas para resolver problemas ou detectar ameaças",
+      "example_sentence": "Antivirus engines pair signatures with behavioral heuristics.",
+      "level_id": 5,
+      "category_id": 15,
+      "image_url": null
+    },
+    {
+      "word": "pattern recognition",
+      "definition": "reconhecimento de padrões; identificar formas ou regularidades em dados/imagens",
+      "example_sentence": "Computer vision relies on pattern recognition to read road signs.",
+      "level_id": 5,
+      "category_id": 15,
+      "image_url": null
+    },
+    {
+      "word": "computer vision",
+      "definition": "visão computacional; área da IA que interpreta imagens e vídeos",
+      "example_sentence": "Factory inspection cameras use computer vision to spot cracks.",
+      "level_id": 5,
+      "category_id": 15,
+      "image_url": null
+    },
+    {
+      "word": "actuator",
+      "definition": "atuador; componente que converte sinal elétrico/hidráulico em movimento físico",
+      "example_sentence": "Each robotic arm joint contains a precision servo actuator.",
+      "level_id": 5,
+      "category_id": 15,
+      "image_url": null
+    },
+    {
+      "word": "end-effector",
+      "definition": "efetuador final; garra ou ferramenta na ponta de um braço robótico",
+      "example_sentence": "Swap the welding end-effector for a vacuum gripper on assembly line B.",
+      "level_id": 5,
+      "category_id": 15,
+      "image_url": null
+    },
+    {
+      "word": "nanotechnology",
+      "definition": "nanotecnologia; engenharia de materiais e chips em escala atômica/molecular",
+      "example_sentence": "Modern processors shrink transistors using advanced nanotechnology.",
+      "level_id": 5,
+      "category_id": 15,
+      "image_url": null
+    },
+    {
+      "word": "alloy",
+      "definition": "liga metálica formada pela mistura de dois ou mais elementos (ex.: aço, bronze)",
+      "example_sentence": "Aerospace frames use lightweight aluminum-titanium alloy.",
+      "level_id": 5,
+      "category_id": 14,
+      "image_url": null
+    },
+    {
+      "word": "composite",
+      "definition": "material compósito combinando fibra resistente e matriz (ex.: fibra de carbono)",
+      "example_sentence": "Carbon-fiber composites offer high strength with minimal weight.",
+      "level_id": 5,
+      "category_id": 14,
+      "image_url": null
+    },
+    {
+      "word": "polymer",
+      "definition": "polímero; material plástico sintético ou borracha de cadeias moleculares",
+      "example_sentence": "Flexible insulated cables are coated in durable PVC polymer.",
+      "level_id": 5,
+      "category_id": 14,
+      "image_url": null
+    },
+    {
+      "word": "ceramic",
+      "definition": "cerâmica técnica; material duro, isolante e resistente a altas temperaturas",
+      "example_sentence": "High-voltage insulators and heat shields often use industrial ceramic.",
+      "level_id": 5,
+      "category_id": 14,
+      "image_url": null
+    },
+    {
+      "word": "tensile strength",
+      "definition": "resistência à tração; capacidade de suportar estiramento sem romper",
+      "example_sentence": "Suspension cables require extremely high tensile strength.",
+      "level_id": 5,
+      "category_id": 14,
+      "image_url": null
+    },
+    {
+      "word": "ductility",
+      "definition": "ductilidade; capacidade de um metal ser esticado em fios sem quebrar",
+      "example_sentence": "Copper's high ductility allows manufacturers to draw ultra-thin wires.",
+      "level_id": 5,
+      "category_id": 14,
+      "image_url": null
+    },
+    {
+      "word": "brittleness",
+      "definition": "fragilidade; tendência de quebrar repentinamente sem deformar antes",
+      "example_sentence": "Cast iron exhibits higher brittleness under sharp impact than mild steel.",
+      "level_id": 5,
+      "category_id": 14,
+      "image_url": null
+    },
+    {
+      "word": "conductivity",
+      "definition": "condutividade elétrica ou térmica de um material",
+      "example_sentence": "Silver and copper rank highest in electrical conductivity.",
+      "level_id": 5,
+      "category_id": 14,
+      "image_url": null
+    },
+    {
+      "word": "thermal expansion",
+      "definition": "dilatação térmica; aumento de dimensão causado por aquecimento",
+      "example_sentence": "Expansion joints on bridges absorb seasonal thermal expansion.",
+      "level_id": 5,
+      "category_id": 14,
+      "image_url": null
+    },
+    {
+      "word": "corrosion",
+      "definition": "corrosão; desgaste químico ou oxidação de metais pelo ambiente",
+      "example_sentence": "Galvanized zinc coatings protect outdoor steel from corrosion.",
+      "level_id": 5,
+      "category_id": 14,
+      "image_url": null
+    },
+    {
+      "word": "fatigue",
+      "definition": "fadiga estrutural por ciclos repetidos de carga ou vibração",
+      "example_sentence": "Routine ultrasonic scans detect early metal fatigue in turbine blades.",
+      "level_id": 5,
+      "category_id": 14,
+      "image_url": null
+    },
+    {
+      "word": "abrasion",
+      "definition": "abrasão / desgaste mecânico por atrito contínuo de partículas",
+      "example_sentence": "Hardened steel liners resist gravel abrasion inside mining chutes.",
+      "level_id": 5,
+      "category_id": 14,
+      "image_url": null
     }
   ]
 }

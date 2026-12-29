@@ -1681,6 +1681,150 @@
       "level_id": 6,
       "category_id": 16,
       "image_url": null
+    },
+    {
+      "word": "weld",
+      "definition": "soldar metais por fusão de alta temperatura",
+      "example_sentence": "Robots weld chassis seams consistently on the assembly floor.",
+      "level_id": 6,
+      "category_id": 17,
+      "image_url": null
+    },
+    {
+      "word": "solder",
+      "definition": "soldar componentes eletrônicos com liga de baixo ponto de fusão (estanho)",
+      "example_sentence": "Carefully solder the replacement capacitor onto the motherboard.",
+      "level_id": 6,
+      "category_id": 17,
+      "image_url": null
+    },
+    {
+      "word": "rivet",
+      "definition": "rebite; pino metálico deformado para unir chapas permanentemente",
+      "example_sentence": "Aircraft fuselage panels are fastened with thousands of flush rivets.",
+      "level_id": 6,
+      "category_id": 17,
+      "image_url": null
+    },
+    {
+      "word": "clearance fit",
+      "definition": "ajuste com folga permitindo movimento livre ou montagem manual entre peças",
+      "example_sentence": "Keep a slight clearance fit so the sliding shaft moves freely.",
+      "level_id": 6,
+      "category_id": 17,
+      "image_url": null
+    },
+    {
+      "word": "interference fit",
+      "definition": "ajuste com interferência / prensado sob pressão firme entre eixos e furos",
+      "example_sentence": "Bearings use a tight interference fit to stay locked without screws.",
+      "level_id": 6,
+      "category_id": 17,
+      "image_url": null
+    },
+    {
+      "word": "tolerance",
+      "definition": "tolerância dimensional; margem admissível de variação (ex.: ±0,02 mm)",
+      "example_sentence": "Laser cutting holds tolerances within plus or minus zero point one millimeters.",
+      "level_id": 6,
+      "category_id": 17,
+      "image_url": null
+    },
+    {
+      "word": "schematic",
+      "definition": "esquema elétrico ou diagrama funcional simplificado de conexões",
+      "example_sentence": "Consult the power supply schematic before replacing the transformer.",
+      "level_id": 6,
+      "category_id": 17,
+      "image_url": null
+    },
+    {
+      "word": "cross-section",
+      "definition": "vista em corte transversal mostrando o interior de uma peça",
+      "example_sentence": "The cross-section reveals copper cooling pipes inside the block.",
+      "level_id": 6,
+      "category_id": 17,
+      "image_url": null
+    },
+    {
+      "word": "feasibility",
+      "definition": "viabilidade técnica e econômica de um projeto antes da produção",
+      "example_sentence": "Run a quick feasibility study before ordering custom moulds.",
+      "level_id": 6,
+      "category_id": 16,
+      "image_url": null
+    },
+    {
+      "word": "transducer",
+      "definition": "transdutor; sensor que converte energia física (pressão, som) em sinal elétrico",
+      "example_sentence": "Pressure transducers feed real-time values into the PLC controller.",
+      "level_id": 6,
+      "category_id": 17,
+      "image_url": null
+    },
+    {
+      "word": "threshold",
+      "definition": "limiar; valor limite crítico que dispara um alarme ou ação de controle",
+      "example_sentence": "An alert triggers whenever core temperature crosses the 85-degree threshold.",
+      "level_id": 6,
+      "category_id": 17,
+      "image_url": null
+    },
+    {
+      "word": "torque",
+      "definition": "torque / momento de força rotacional medido em Newton-metros (Nm)",
+      "example_sentence": "Tighten cylinder head bolts strictly to the specified torque.",
+      "level_id": 6,
+      "category_id": 17,
+      "image_url": null
+    },
+    {
+      "word": "aerodynamic drag",
+      "definition": "arrasto aerodinâmico; força de resistência do ar contra um corpo em movimento",
+      "example_sentence": "Smooth hull contours reduce aerodynamic drag at cruising speed.",
+      "level_id": 6,
+      "category_id": 17,
+      "image_url": null
+    },
+    {
+      "word": "thrust",
+      "definition": "empuxo; força propulsora que impulsiona foguetes ou aeronaves para frente",
+      "example_sentence": "Jet engines generate forward thrust by accelerating exhaust air.",
+      "level_id": 6,
+      "category_id": 17,
+      "image_url": null
+    },
+    {
+      "word": "buoyancy",
+      "definition": "empuxo hidrostático / flutuabilidade de um corpo submerso em fluido",
+      "example_sentence": "Subsea inspection drones adjust ballast tanks to keep neutral buoyancy.",
+      "level_id": 6,
+      "category_id": 17,
+      "image_url": null
+    },
+    {
+      "word": "prepress",
+      "definition": "pré-impressão; etapa técnica de preparação de arquivos antes da gráfica",
+      "example_sentence": "Mac workstations dominated desktop prepress workflows for decades.",
+      "level_id": 6,
+      "category_id": 17,
+      "image_url": null
+    },
+    {
+      "word": "priority inversion",
+      "definition": "inversão de prioridade em sistemas de tempo real quando tarefa baixa trava tarefa crítica",
+      "example_sentence": "Real-time operating systems apply priority inheritance to avoid priority inversion.",
+      "level_id": 6,
+      "category_id": 17,
+      "image_url": null
+    },
+    {
+      "word": "offset lithography",
+      "definition": "impressão offset litográfica de alta tiragem em prensas comerciais",
+      "example_sentence": "Books and glossy magazines rely on commercial offset lithography.",
+      "level_id": 6,
+      "category_id": 17,
+      "image_url": null
     }
   ]
 }

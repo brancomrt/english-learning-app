@@ -5243,5 +5243,573 @@
       }
     ],
     "prompt_text": "Why is a proactive technician helpful during busy office hours?"
+  },
+  {
+    "id": 919,
+    "level_id": 2,
+    "category_id": 31,
+    "answer_text": "The inkjet printer sits beside the desktop tower on the desk.",
+    "context_text": "Stage 3 (L34): Pergunte onde fica a impressora jato de tinta.",
+    "question_type": "WH_WHERE",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "beside preposition",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 101,
+    "accepted_answers": [
+      {
+        "id": 1622,
+        "question_text": "Where does the inkjet printer sit?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1623,
+        "question_text": "Where is the inkjet printer?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1987,
+        "hint_order": 1,
+        "hint_text": "Use 'Where does + sujeito + sit?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1988,
+        "hint_order": 2,
+        "hint_text": "Substantivo: 'inkjet printer'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1989,
+        "hint_order": 3,
+        "hint_text": "Where does the inkjet printer sit?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 920,
+    "level_id": 2,
+    "category_id": 32,
+    "answer_text": "Yes, every student in this class brings a notebook to the lesson.",
+    "context_text": "Stage 3 (L35): Pergunte se todo aluno traz um caderno para a aula.",
+    "question_type": "YES_NO",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "every + singular agreement",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 102,
+    "accepted_answers": [
+      {
+        "id": 1624,
+        "question_text": "Does every student in this class bring a notebook to the lesson?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1625,
+        "question_text": "Does every student bring a notebook?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1990,
+        "hint_order": 1,
+        "hint_text": "Como 'every student' é singular, comece com 'Does every student...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1991,
+        "hint_order": 2,
+        "hint_text": "Verbo base: 'bring'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1992,
+        "hint_order": 3,
+        "hint_text": "Does every student in this class bring a notebook to the lesson?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 921,
+    "level_id": 2,
+    "category_id": 31,
+    "answer_text": "Yes, the IT technician was in the server room ten minutes ago.",
+    "context_text": "Stage 3 (L35): Pergunte quando o técnico estava na sala de servidores.",
+    "question_type": "WH_WHEN",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "ago + was/were",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 103,
+    "accepted_answers": [
+      {
+        "id": 1626,
+        "question_text": "When was the IT technician in the server room?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1627,
+        "question_text": "Was the IT technician in the server room ten minutes ago?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1993,
+        "hint_order": 1,
+        "hint_text": "Use 'When was + sujeito + ...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1994,
+        "hint_order": 2,
+        "hint_text": "Cargo: 'IT technician'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1995,
+        "hint_order": 3,
+        "hint_text": "When was the IT technician in the server room?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 922,
+    "level_id": 2,
+    "category_id": 32,
+    "answer_text": "No, it never snows in southern Brazil in January.",
+    "context_text": "Stage 3 (L36): Pergunte se alguma vez neva no sul do Brasil em janeiro.",
+    "question_type": "YES_NO",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "ever in questions",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 104,
+    "accepted_answers": [
+      {
+        "id": 1628,
+        "question_text": "Does it ever snow in southern Brazil in January?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1629,
+        "question_text": "Does it ever snow in southern Brazil?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1996,
+        "hint_order": 1,
+        "hint_text": "Em perguntas sobre frequência, inicie com 'Does it ever...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 1997,
+        "hint_order": 2,
+        "hint_text": "Verbo: 'snow'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 1998,
+        "hint_order": 3,
+        "hint_text": "Does it ever snow in southern Brazil in January?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 923,
+    "level_id": 2,
+    "category_id": 5,
+    "answer_text": "A surge protector shields computer hardware against sudden voltage spikes.",
+    "context_text": "CYEV (1.11): Pergunte o que o filtro de linha protege contra surtos.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "surge protector function",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 105,
+    "accepted_answers": [
+      {
+        "id": 1630,
+        "question_text": "What does a surge protector shield against sudden voltage spikes?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1631,
+        "question_text": "What does a surge protector protect?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 1999,
+        "hint_order": 1,
+        "hint_text": "Use 'What does a surge protector shield...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 2000,
+        "hint_order": 2,
+        "hint_text": "Expressão: 'surge protector'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 2001,
+        "hint_order": 3,
+        "hint_text": "What does a surge protector shield against sudden voltage spikes?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 924,
+    "level_id": 2,
+    "category_id": 4,
+    "answer_text": "You should hit the backspace key to erase one character to the left.",
+    "context_text": "CYEV (1.4): Pergunte qual tecla apertar para apagar um caractere.",
+    "question_type": "WH_WHICH",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "backspace vs caps lock key",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 106,
+    "accepted_answers": [
+      {
+        "id": 1632,
+        "question_text": "Which key should you hit to erase one character to the left?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1633,
+        "question_text": "Which key do you press to erase one character?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 2002,
+        "hint_order": 1,
+        "hint_text": "Use 'Which key should you hit...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 2003,
+        "hint_order": 2,
+        "hint_text": "Substantivo: 'backspace key'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 2004,
+        "hint_order": 3,
+        "hint_text": "Which key should you hit to erase one character to the left?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 925,
+    "level_id": 2,
+    "category_id": 6,
+    "answer_text": "Yes, travelers should turn off mobile roaming before boarding international flights.",
+    "context_text": "CYEV (1.9): Pergunte se viajantes devem desligar o roaming antes do voo.",
+    "question_type": "YES_NO",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "mobile roaming charges",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 107,
+    "accepted_answers": [
+      {
+        "id": 1634,
+        "question_text": "Should travelers turn off mobile roaming before boarding international flights?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1635,
+        "question_text": "Should travelers disable mobile roaming?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 2005,
+        "hint_order": 1,
+        "hint_text": "Inicie com 'Should + sujeito + turn off...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 2006,
+        "hint_order": 2,
+        "hint_text": "Termo: 'mobile roaming'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 2007,
+        "hint_order": 3,
+        "hint_text": "Should travelers turn off mobile roaming before boarding international flights?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 926,
+    "level_id": 2,
+    "category_id": 5,
+    "answer_text": "A laser printer prints monochrome office documents faster than an inkjet printer.",
+    "context_text": "CYEV (1.8): Pergunte como uma impressora a laser imprime em comparação à jato de tinta.",
+    "question_type": "WH_HOW",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "laser vs inkjet printing speed",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 108,
+    "accepted_answers": [
+      {
+        "id": 1636,
+        "question_text": "How does a laser printer print compared with an inkjet printer?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1637,
+        "question_text": "How fast does a laser printer print monochrome documents?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 2008,
+        "hint_order": 1,
+        "hint_text": "Use 'How does a laser printer print...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 2009,
+        "hint_order": 2,
+        "hint_text": "Termos: 'laser printer', 'inkjet printer'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 2010,
+        "hint_order": 3,
+        "hint_text": "How does a laser printer print compared with an inkjet printer?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 927,
+    "level_id": 2,
+    "category_id": 31,
+    "answer_text": "One describes location; the other adds extra items.",
+    "context_text": "Stage 3 (L34): Explique a diferença entre 'beside' e 'besides'.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "beside vs besides meaning",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 109,
+    "accepted_answers": [
+      {
+        "id": 1638,
+        "question_text": "Beside means next to, whereas besides means apart from or in addition to.",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1639,
+        "question_text": "The difference is that beside means next to, whereas besides means apart from.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 2011,
+        "hint_order": 1,
+        "hint_text": "Contraste usando 'whereas'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 2012,
+        "hint_order": 2,
+        "hint_text": "Ideia: 'next to' vs 'apart from'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 2013,
+        "hint_order": 3,
+        "hint_text": "Beside means next to, whereas besides means apart from or in addition to.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "What is the difference between 'beside' and 'besides'?"
+  },
+  {
+    "id": 928,
+    "level_id": 2,
+    "category_id": 32,
+    "answer_text": "Respond denying both options with 'neither...nor'.",
+    "context_text": "Stage 3 (L44) & CPIT: Negue ambas as opções usando 'neither ... nor'.",
+    "question_type": "YES_NO",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "neither ... nor negation",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 110,
+    "accepted_answers": [
+      {
+        "id": 1640,
+        "question_text": "No, a tablet PC is neither a mainframe nor a server; it is a portable computer.",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1641,
+        "question_text": "No, it is neither a mainframe nor a server.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 2014,
+        "hint_order": 1,
+        "hint_text": "Use verbo afirmativo ('is') + 'neither ... nor'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 2015,
+        "hint_order": 2,
+        "hint_text": "Termos: 'mainframe', 'server'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 2016,
+        "hint_order": 3,
+        "hint_text": "No, a tablet PC is neither a mainframe nor a server; it is a portable computer.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Is a tablet PC a mainframe or a server?"
+  },
+  {
+    "id": 929,
+    "level_id": 2,
+    "category_id": 5,
+    "answer_text": "Horizontal width holds extra columns.",
+    "context_text": "CYEV (1.8): Responda por que imprimir planilhas largas no modo paisagem.",
+    "question_type": "WH_WHY",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "landscape orientation for spreadsheets",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 111,
+    "accepted_answers": [
+      {
+        "id": 1642,
+        "question_text": "Because landscape orientation makes the page wider so more spreadsheet columns fit neatly.",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1643,
+        "question_text": "Because wide tables fit better across a horizontal landscape sheet.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 2017,
+        "hint_order": 1,
+        "hint_text": "Comece com 'Because...' explicando a largura da página.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 2018,
+        "hint_order": 2,
+        "hint_text": "Termos: 'landscape orientation', 'wider'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 2019,
+        "hint_order": 3,
+        "hint_text": "Because landscape orientation makes the page wider so more spreadsheet columns fit neatly.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Why do people print wide spreadsheets in landscape orientation instead of portrait?"
+  },
+  {
+    "id": 930,
+    "level_id": 2,
+    "category_id": 4,
+    "answer_text": "Windows stores deleted files briefly.",
+    "context_text": "CYEV (2.1): Responda onde ficam arquivos recém-excluídos.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "recycle bin purpose",
+    "difficulty_score": 2,
+    "xp_reward": 20,
+    "sort_order": 112,
+    "accepted_answers": [
+      {
+        "id": 1644,
+        "question_text": "They go into the recycle bin so you can restore accidentally deleted documents.",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1645,
+        "question_text": "Deleted files go to the recycle bin.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 2020,
+        "hint_order": 1,
+        "hint_text": "Mencione 'recycle bin' na resposta.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 2021,
+        "hint_order": 2,
+        "hint_text": "Verbo: 'go into / stay in'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 2022,
+        "hint_order": 3,
+        "hint_text": "They go into the recycle bin so you can restore accidentally deleted documents.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Where do deleted files go temporarily before you empty the system trash?"
   }
 ]

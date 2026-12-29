@@ -4024,6 +4024,422 @@
       "level_id": 3,
       "category_id": 21,
       "image_url": null
+    },
+    {
+      "word": "OCR software",
+      "definition": "software de Reconhecimento Óptico de Caracteres (lê texto de imagens escaneadas)",
+      "example_sentence": "Use OCR software to convert scanned contracts into editable text.",
+      "level_id": 3,
+      "category_id": 7,
+      "image_url": null
+    },
+    {
+      "word": "collate",
+      "definition": "agrupar / intercalar cópias impressas na ordem exata de páginas",
+      "example_sentence": "Select collate so the printer outputs complete sets in order.",
+      "level_id": 3,
+      "category_id": 7,
+      "image_url": null
+    },
+    {
+      "word": "defragment",
+      "definition": "desfragmentar o disco rígido para reorganizar blocos de arquivos",
+      "example_sentence": "Older mechanical drives ran faster after users defragmented them.",
+      "level_id": 3,
+      "category_id": 7,
+      "image_url": null
+    },
+    {
+      "word": "bus topology",
+      "definition": "topologia em barramento; computadores ligados a um cabo linear comum",
+      "example_sentence": "In bus topology, workstations share one central backbone cable.",
+      "level_id": 3,
+      "category_id": 9,
+      "image_url": null
+    },
+    {
+      "word": "star topology",
+      "definition": "topologia em estrela; nós ligados individualmente a um switch/servidor central",
+      "example_sentence": "Modern offices use star topology around a central network hub.",
+      "level_id": 3,
+      "category_id": 9,
+      "image_url": null
+    },
+    {
+      "word": "ring topology",
+      "definition": "topologia em anel; dispositivos conectados em circuito fechado",
+      "example_sentence": "Each terminal connects to two neighbors in a classic ring topology.",
+      "level_id": 3,
+      "category_id": 9,
+      "image_url": null
+    },
+    {
+      "word": "EPOS",
+      "definition": "Electronic Point of Sale; caixa registradora eletrônica conectada à loja",
+      "example_sentence": "Retail EPOS terminals record stock sales and print itemized receipts.",
+      "level_id": 3,
+      "category_id": 21,
+      "image_url": null
+    },
+    {
+      "word": "EFTPOS",
+      "definition": "transferência eletrônica de fundos no ponto de venda com cartão",
+      "example_sentence": "EFTPOS terminals transfer card funds directly from the bank.",
+      "level_id": 3,
+      "category_id": 21,
+      "image_url": null
+    },
+    {
+      "word": "trial version",
+      "definition": "versão de avaliação gratuita por tempo limitado",
+      "example_sentence": "Download the thirty-day trial version before buying the license.",
+      "level_id": 3,
+      "category_id": 21,
+      "image_url": null
+    },
+    {
+      "word": "shareware",
+      "definition": "software testável de graça por período curto mediante taxa opcional posterior",
+      "example_sentence": "Many early utilities were distributed online as shareware.",
+      "level_id": 3,
+      "category_id": 21,
+      "image_url": null
+    },
+    {
+      "word": "freeware",
+      "definition": "software gratuito com direitos reservados para uso livre",
+      "example_sentence": "Our PDF viewer is reliable freeware with zero subscription fees.",
+      "level_id": 3,
+      "category_id": 21,
+      "image_url": null
+    },
+    {
+      "word": "pirated",
+      "definition": "pirateado; cópia não autorizada ou ilegal de software ou mídia",
+      "example_sentence": "Companies forbid installing pirated software due to malware risks.",
+      "level_id": 3,
+      "category_id": 21,
+      "image_url": null
+    },
+    {
+      "word": "user-friendly",
+      "definition": "amigável ao usuário; fácil e agradável de operar",
+      "example_sentence": "A user-friendly dashboard lets beginners filter sales without SQL.",
+      "level_id": 3,
+      "category_id": 7,
+      "image_url": null
+    },
+    {
+      "word": "intuitive",
+      "definition": "intuitivo; óbvio de usar sem precisar ler manual extenso",
+      "example_sentence": "Mobile icons should be intuitive for first-time visitors.",
+      "level_id": 3,
+      "category_id": 7,
+      "image_url": null
+    },
+    {
+      "word": "tailor-made",
+      "definition": "sob medida / customizado especificamente para um cliente",
+      "example_sentence": "Hospitals often commission tailor-made billing applications.",
+      "level_id": 3,
+      "category_id": 7,
+      "image_url": null
+    },
+    {
+      "word": "superscript",
+      "definition": "sobrescrito; caractere menor elevado acima da linha (ex.: x²)",
+      "example_sentence": "Format ordinal dates like 15th with automatic superscript.",
+      "level_id": 3,
+      "category_id": 7,
+      "image_url": null
+    },
+    {
+      "word": "subscript",
+      "definition": "subscrito; caractere menor abaixo da linha (ex.: H₂O)",
+      "example_sentence": "Chemistry formulas require subscript for atomic counts.",
+      "level_id": 3,
+      "category_id": 7,
+      "image_url": null
+    },
+    {
+      "word": "bullet points",
+      "definition": "marcadores em tópicos para listar ideias com clareza",
+      "example_sentence": "Summarize your resume duties using short bullet points.",
+      "level_id": 3,
+      "category_id": 7,
+      "image_url": null
+    },
+    {
+      "word": "indent",
+      "definition": "recuo na primeira linha de um parágrafo",
+      "example_sentence": "Press the tab key to add a clean five-space indent.",
+      "level_id": 3,
+      "category_id": 7,
+      "image_url": null
+    },
+    {
+      "word": "header",
+      "definition": "cabeçalho repetido no topo de cada página do documento",
+      "example_sentence": "Put the document title and company logo in the top header.",
+      "level_id": 3,
+      "category_id": 7,
+      "image_url": null
+    },
+    {
+      "word": "footer",
+      "definition": "rodapé repetido na parte inferior de cada página",
+      "example_sentence": "Place automatic page numbers inside the center footer.",
+      "level_id": 3,
+      "category_id": 7,
+      "image_url": null
+    },
+    {
+      "word": "footnote",
+      "definition": "nota de rodapé explicativa ligada a um trecho do texto",
+      "example_sentence": "Cite the hardware datasheet inside a brief footnote.",
+      "level_id": 3,
+      "category_id": 7,
+      "image_url": null
+    },
+    {
+      "word": "watermark",
+      "definition": "marca d'água pálida atrás do texto (ex.: 'CONFIDENCIAL')",
+      "example_sentence": "Add a light grey 'DRAFT' watermark across unpublished pages.",
+      "level_id": 3,
+      "category_id": 7,
+      "image_url": null
+    },
+    {
+      "word": "clipboard",
+      "definition": "área de transferência temporária para copiar e colar",
+      "example_sentence": "Copied snippets remain in the clipboard until replaced.",
+      "level_id": 3,
+      "category_id": 7,
+      "image_url": null
+    },
+    {
+      "word": "crop",
+      "definition": "recortar bordas ou partes indesejadas de uma imagem",
+      "example_sentence": "Crop the empty background before uploading your profile portrait.",
+      "level_id": 3,
+      "category_id": 7,
+      "image_url": null
+    },
+    {
+      "word": "sharpen",
+      "definition": "aumentar a nitidez de uma foto borrada",
+      "example_sentence": "Slightly sharpen scanned text for cleaner readability.",
+      "level_id": 3,
+      "category_id": 7,
+      "image_url": null
+    },
+    {
+      "word": "zoom in",
+      "definition": "aproximar a visualização para enxergar detalhes",
+      "example_sentence": "Zoom in to inspect each pixel along the icon edge.",
+      "level_id": 3,
+      "category_id": 7,
+      "image_url": null
+    },
+    {
+      "word": "zoom out",
+      "definition": "afastar a visualização para ver a página inteira",
+      "example_sentence": "Zoom out to check overall page layout balance.",
+      "level_id": 3,
+      "category_id": 7,
+      "image_url": null
+    },
+    {
+      "word": "thumbnail",
+      "definition": "miniatura em baixa resolução para pré-visualizar imagens",
+      "example_sentence": "Click any image thumbnail to load the high-res file.",
+      "level_id": 3,
+      "category_id": 7,
+      "image_url": null
+    },
+    {
+      "word": "active cell",
+      "definition": "célula ativa selecionada na planilha pronta para digitação",
+      "example_sentence": "Notice the thick border around the active cell B3.",
+      "level_id": 3,
+      "category_id": 8,
+      "image_url": null
+    },
+    {
+      "word": "workbook",
+      "definition": "pasta de trabalho; arquivo de planilha que contém uma ou mais abas",
+      "example_sentence": "Save the quarterly budget workbook on the shared drive.",
+      "level_id": 3,
+      "category_id": 8,
+      "image_url": null
+    },
+    {
+      "word": "worksheet",
+      "definition": "aba / folha individual de linhas e colunas dentro de uma planilha",
+      "example_sentence": "Rename the first worksheet to 'January Revenue'.",
+      "level_id": 3,
+      "category_id": 8,
+      "image_url": null
+    },
+    {
+      "word": "ascending order",
+      "definition": "ordem crescente (do menor para o maior ou A–Z)",
+      "example_sentence": "Sort client IDs in ascending order before importing.",
+      "level_id": 3,
+      "category_id": 8,
+      "image_url": null
+    },
+    {
+      "word": "descending order",
+      "definition": "ordem decrescente (do maior para o menor ou Z–A)",
+      "example_sentence": "Rank server errors in descending order of frequency.",
+      "level_id": 3,
+      "category_id": 8,
+      "image_url": null
+    },
+    {
+      "word": "mainframe",
+      "definition": "computador de grande porte para processamento massivo corporativo",
+      "example_sentence": "Large banks still rely on mainframe systems for core transactions.",
+      "level_id": 3,
+      "category_id": 7,
+      "image_url": null
+    },
+    {
+      "word": "supercomputer",
+      "definition": "supercomputador de altíssimo desempenho para simulações científicas",
+      "example_sentence": "Meteorologists model hurricanes on a liquid-cooled supercomputer.",
+      "level_id": 3,
+      "category_id": 7,
+      "image_url": null
+    },
+    {
+      "word": "CAT-5 cable",
+      "definition": "cabo de par trançado Categoria 5 para redes Ethernet",
+      "example_sentence": "Replace the frayed CAT-5 cable to restore gigabit speed.",
+      "level_id": 3,
+      "category_id": 9,
+      "image_url": null
+    },
+    {
+      "word": "GUI",
+      "definition": "Graphical User Interface; interface visual com janelas e ícones",
+      "example_sentence": "Modern operating systems replaced text terminals with a friendly GUI.",
+      "level_id": 3,
+      "category_id": 7,
+      "image_url": null
+    },
+    {
+      "word": "spell check",
+      "definition": "corretor ortográfico automático de texto",
+      "example_sentence": "Run spell check carefully before emailing the client proposal.",
+      "level_id": 3,
+      "category_id": 7,
+      "image_url": null
+    },
+    {
+      "word": "POP3",
+      "definition": "Post Office Protocol 3; protocolo clássico para baixar e-mails ao cliente",
+      "example_sentence": "Configure POP3 if your desktop client downloads messages locally.",
+      "level_id": 3,
+      "category_id": 8,
+      "image_url": null
+    },
+    {
+      "word": "SMTP",
+      "definition": "Simple Mail Transfer Protocol; protocolo padrão de envio de e-mails",
+      "example_sentence": "Check the outgoing SMTP port if emails get stuck in Outbox.",
+      "level_id": 3,
+      "category_id": 8,
+      "image_url": null
+    },
+    {
+      "word": "URL",
+      "definition": "Uniform Resource Locator; endereço completo de uma página na web",
+      "example_sentence": "Verify the HTTPS URL before typing your banking password.",
+      "level_id": 3,
+      "category_id": 7,
+      "image_url": null
+    },
+    {
+      "word": "hyperlink",
+      "definition": "link clicável que leva a outro arquivo ou página da web",
+      "example_sentence": "Insert a hyperlink to the full API documentation.",
+      "level_id": 3,
+      "category_id": 7,
+      "image_url": null
+    },
+    {
+      "word": "bid",
+      "definition": "dar lance em leilão online / proposta comercial",
+      "example_sentence": "She placed an early bid on a refurbished server rack.",
+      "level_id": 3,
+      "category_id": 21,
+      "image_url": null
+    },
+    {
+      "word": "outbid",
+      "definition": "cobrir o lance de outro comprador em leilão",
+      "example_sentence": "I was outbid during the final ten seconds of the auction.",
+      "level_id": 3,
+      "category_id": 21,
+      "image_url": null
+    },
+    {
+      "word": "affiliate",
+      "definition": "afiliado; parceiro que direciona tráfego online em troca de comissão",
+      "example_sentence": "Our affiliate program pays two percent on referred hardware sales.",
+      "level_id": 3,
+      "category_id": 21,
+      "image_url": null
+    },
+    {
+      "word": "rasterize",
+      "definition": "converter desenho vetorial em mapa de bits (pixels)",
+      "example_sentence": "Wait until final export before you rasterize vector logos.",
+      "level_id": 3,
+      "category_id": 7,
+      "image_url": null
+    },
+    {
+      "word": "kerning",
+      "definition": "ajuste do espaçamento individual entre pares de letras",
+      "example_sentence": "Good typography adjusts kerning so headlines look balanced.",
+      "level_id": 3,
+      "category_id": 7,
+      "image_url": null
+    },
+    {
+      "word": "gradient",
+      "definition": "degradê; transição suave entre duas ou mais cores",
+      "example_sentence": "Use a subtle blue gradient behind the hero header.",
+      "level_id": 3,
+      "category_id": 7,
+      "image_url": null
+    },
+    {
+      "word": "CMYK",
+      "definition": "Ciano, Magenta, Amarelo e Preto; padrão de cores para impressão",
+      "example_sentence": "Convert RGB web banners to CMYK before sending to press.",
+      "level_id": 3,
+      "category_id": 7,
+      "image_url": null
+    },
+    {
+      "word": "padlock",
+      "definition": "ícone de cadeado no navegador indicando conexão HTTPS segura",
+      "example_sentence": "Check for the padlock icon on the checkout page.",
+      "level_id": 3,
+      "category_id": 7,
+      "image_url": null
+    },
+    {
+      "word": "blind carbon copy",
+      "definition": "cópia oculta (Bcc) em e-mails mantendo endereços privados",
+      "example_sentence": "Use blind carbon copy when emailing external mailing lists.",
+      "level_id": 3,
+      "category_id": 9,
+      "image_url": null
     }
   ]
 }

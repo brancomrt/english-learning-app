@@ -22756,6 +22756,882 @@
         "Naming potential obstacles alongside proactive solutions proves strategic maturity."
       ],
       "grammar": "risk mitigation in proposals"
+    },
+    {
+      "id": 1976,
+      "level": 3,
+      "lesson": 34,
+      "prompt": "What is the difference between 'beside' and 'besides'?",
+      "context": "beside vs besides",
+      "answer": "The difference between 'beside' and 'besides' is that 'beside' means 'next to', whereas 'besides' means 'apart from'.",
+      "alt_answers": [
+        "Beside means next to, whereas besides means apart from."
+      ],
+      "grammar": "prepositions: beside vs besides"
+    },
+    {
+      "id": 1977,
+      "level": 3,
+      "lesson": 34,
+      "prompt": "Is Paris beside the sea?",
+      "context": "inland vs beside the sea",
+      "answer": "No, Paris isn't beside the sea; it's inland.",
+      "alt_answers": [
+        "No, it's inland."
+      ],
+      "grammar": "geography + beside"
+    },
+    {
+      "id": 1978,
+      "level": 3,
+      "lesson": 34,
+      "prompt": "What do you do in the evening besides watching television?",
+      "context": "besides + -ing",
+      "answer": "I go for a walk, read, or practice English in the evening besides watching television.",
+      "alt_answers": [
+        "I read books or study besides watching TV."
+      ],
+      "grammar": "besides + gerund"
+    },
+    {
+      "id": 1979,
+      "level": 3,
+      "lesson": 34,
+      "prompt": "Put both hands on the table, one beside the other. Are you touching your face?",
+      "context": "present continuous + beside",
+      "answer": "No, I'm not touching my face; my hands are on the table, one beside the other.",
+      "alt_answers": [
+        "My hands are on the table beside each other."
+      ],
+      "grammar": "one beside the other"
+    },
+    {
+      "id": 1980,
+      "level": 3,
+      "lesson": 35,
+      "prompt": "Do we say 'every student is good' or 'every students are good'? Why?",
+      "context": "every + singular",
+      "answer": "We say 'every student is good' because 'every' is singular.",
+      "alt_answers": [
+        "Every student is good, because 'every' takes a singular verb."
+      ],
+      "grammar": "every agreement"
+    },
+    {
+      "id": 1981,
+      "level": 3,
+      "lesson": 35,
+      "prompt": "Does everybody in the world have enough food to eat?",
+      "context": "everybody + singular verb",
+      "answer": "No, not everybody in the world has enough food to eat.",
+      "alt_answers": [
+        "No, not everybody has enough food."
+      ],
+      "grammar": "everybody + singular"
+    },
+    {
+      "id": 1982,
+      "level": 3,
+      "lesson": 35,
+      "prompt": "Does it snow everywhere in the world?",
+      "context": "everywhere",
+      "answer": "No, it doesn't snow everywhere in the world; in some places it does and in some places it doesn't.",
+      "alt_answers": [
+        "No, only in cold countries or seasons."
+      ],
+      "grammar": "everywhere"
+    },
+    {
+      "id": 1983,
+      "level": 3,
+      "lesson": 35,
+      "prompt": "What is the past tense of 'I am', 'you are', 'he is'?",
+      "context": "to be past + ago",
+      "answer": "The past tense of 'I am', 'you are', 'he is' is 'I was', 'you were', 'he was'.",
+      "alt_answers": [
+        "I was, you were, he was, she was, it was, we were, they were."
+      ],
+      "grammar": "was / were"
+    },
+    {
+      "id": 1984,
+      "level": 3,
+      "lesson": 35,
+      "prompt": "Were you in this room two weeks ago?",
+      "context": "were + ago",
+      "answer": "Yes, I was here two weeks ago.",
+      "alt_answers": [
+        "No, I wasn't here two weeks ago."
+      ],
+      "grammar": "ago + Past of To Be"
+    },
+    {
+      "id": 1985,
+      "level": 3,
+      "lesson": 36,
+      "prompt": "On which side of your body is your heart?",
+      "context": "body vocabulary",
+      "answer": "My heart is on the left side of my body.",
+      "alt_answers": [
+        "On the left side."
+      ],
+      "grammar": "heart + left side"
+    },
+    {
+      "id": 1986,
+      "level": 3,
+      "lesson": 36,
+      "prompt": "What is the difference between 'quick' and 'quickly'?",
+      "context": "adjective vs adverb",
+      "answer": "The difference between 'quick' and 'quickly' is that 'quick' is an adjective, whereas 'quickly' is an adverb.",
+      "alt_answers": [
+        "Quick describes a noun; quickly describes a verb."
+      ],
+      "grammar": "adjectives vs adverbs"
+    },
+    {
+      "id": 1987,
+      "level": 3,
+      "lesson": 36,
+      "prompt": "Can you type on a phone as quickly as you can speak?",
+      "context": "comparative adverb",
+      "answer": "No, I can't type on a phone as quickly as I can speak; I type more slowly than I speak.",
+      "alt_answers": [
+        "No, I speak more quickly than I type."
+      ],
+      "grammar": "as quickly as"
+    },
+    {
+      "id": 1988,
+      "level": 3,
+      "lesson": 36,
+      "prompt": "What is the opposite of 'deep'?",
+      "context": "deep vs shallow",
+      "answer": "The opposite of 'deep' is 'shallow'.",
+      "alt_answers": [
+        "Shallow."
+      ],
+      "grammar": "adjectives: deep vs shallow"
+    },
+    {
+      "id": 1989,
+      "level": 3,
+      "lesson": 36,
+      "prompt": "What is the difference between 'ever' and 'never'?",
+      "context": "ever vs never",
+      "answer": "The difference between 'ever' and 'never' is that 'ever' is positive and generally used in questions, whilst 'never' is negative.",
+      "alt_answers": [
+        "Ever is used in questions; never makes a negative statement."
+      ],
+      "grammar": "ever vs never"
+    },
+    {
+      "id": 1990,
+      "level": 3,
+      "lesson": 37,
+      "prompt": "Do children depend on their parents for food and shelter?",
+      "context": "depend on",
+      "answer": "Yes, children depend on their parents for food and shelter.",
+      "alt_answers": [
+        "Yes, they depend on their parents."
+      ],
+      "grammar": "verb + on: depend on"
+    },
+    {
+      "id": 1991,
+      "level": 3,
+      "lesson": 37,
+      "prompt": "Do you remember when to use capital letters in English?",
+      "context": "remember + rules",
+      "answer": "Yes: at the beginning of a sentence, for the pronoun 'I', and for names of people, places, days, months, nationalities, and languages.",
+      "alt_answers": [
+        "Yes, we capitalize sentences, 'I', names, days, months, nationalities, and languages."
+      ],
+      "grammar": "capitalization rules"
+    },
+    {
+      "id": 1992,
+      "level": 3,
+      "lesson": 37,
+      "prompt": "Do you ever forget to answer important emails?",
+      "context": "ever + forget",
+      "answer": "No, I never forget to answer important emails.",
+      "alt_answers": [
+        "Yes, I sometimes forget to answer emails when I'm busy."
+      ],
+      "grammar": "ever / forget"
+    },
+    {
+      "id": 1993,
+      "level": 3,
+      "lesson": 37,
+      "prompt": "Is it nearly midnight right now?",
+      "context": "nearly",
+      "answer": "No, it isn't nearly midnight right now.",
+      "alt_answers": [
+        "Yes, it's nearly midnight."
+      ],
+      "grammar": "adverb: nearly"
+    },
+    {
+      "id": 1994,
+      "level": 3,
+      "lesson": 38,
+      "prompt": "Does it often snow in warm tropical countries?",
+      "context": "often + Present Simple",
+      "answer": "No, it doesn't often snow in warm tropical countries; in fact, it rarely snows there.",
+      "alt_answers": [
+        "No, it almost never snows there."
+      ],
+      "grammar": "often / rarely"
+    },
+    {
+      "id": 1995,
+      "level": 3,
+      "lesson": 38,
+      "prompt": "What is the difference between 'each' and 'every' when referring to hands?",
+      "context": "each vs every",
+      "answer": "We generally use 'each' for a small separate number like two hands ('each hand'), whereas 'every' refers to a whole group.",
+      "alt_answers": [
+        "Each focuses individually; we say 'a finger on each hand'."
+      ],
+      "grammar": "each vs every"
+    },
+    {
+      "id": 1996,
+      "level": 3,
+      "lesson": 38,
+      "prompt": "Which direction lies opposite north, and which lies opposite west?",
+      "context": "cardinal points",
+      "answer": "South lies opposite north, and east lies opposite west.",
+      "alt_answers": [
+        "South and east."
+      ],
+      "grammar": "compass directions"
+    },
+    {
+      "id": 1997,
+      "level": 3,
+      "lesson": 42,
+      "prompt": "If a stranger offers you something suspicious, do you always accept it?",
+      "context": "partner / willing / offer",
+      "answer": "No, I don't always accept things from strangers.",
+      "alt_answers": [
+        "No, I refuse politely."
+      ],
+      "grammar": "conditional + offer"
+    },
+    {
+      "id": 1998,
+      "level": 3,
+      "lesson": 42,
+      "prompt": "What do we use to make a real wooden table?",
+      "context": "materials: wood vs steel",
+      "answer": "We use wood to make a wooden table, and sometimes steel screws to hold it together.",
+      "alt_answers": [
+        "Wood and metal screws."
+      ],
+      "grammar": "made of wood / steel"
+    },
+    {
+      "id": 1999,
+      "level": 3,
+      "lesson": 43,
+      "prompt": "What is the opposite of the word 'friend'?",
+      "context": "enemy vs friend",
+      "answer": "The opposite of the word 'friend' is 'enemy'.",
+      "alt_answers": [
+        "Enemy."
+      ],
+      "grammar": "opposites"
+    },
+    {
+      "id": 2000,
+      "level": 3,
+      "lesson": 43,
+      "prompt": "What are the three most famous precious and industrial metals mentioned in Stage 3?",
+      "context": "gold, silver, iron",
+      "answer": "Gold, silver, and iron are famous metals; steel is also made from iron.",
+      "alt_answers": [
+        "Gold, silver, and iron."
+      ],
+      "grammar": "metals vocabulary"
+    },
+    {
+      "id": 2001,
+      "level": 3,
+      "lesson": 44,
+      "prompt": "Is this pen a desk or a chair? (Answer using 'neither ... nor')",
+      "context": "neither ... nor",
+      "answer": "No, it is neither a desk nor a chair; it is a pen.",
+      "alt_answers": [
+        "It is neither a desk nor a chair."
+      ],
+      "grammar": "neither ... nor"
+    },
+    {
+      "id": 2002,
+      "level": 3,
+      "lesson": 44,
+      "prompt": "Are you always willing to help a teammate who has a computer problem?",
+      "context": "willing to",
+      "answer": "Yes, I am always willing to help a teammate with a computer problem.",
+      "alt_answers": [
+        "Yes, I'm willing to help."
+      ],
+      "grammar": "willing to + infinitive"
+    },
+    {
+      "id": 2003,
+      "level": 4,
+      "lesson": 54,
+      "prompt": "What does it mean 'to swim like a fish'?",
+      "context": "idiom + swim",
+      "answer": "'To swim like a fish' means to be a very strong and natural swimmer.",
+      "alt_answers": [
+        "It means someone swims extremely well."
+      ],
+      "grammar": "stage 4 expressions"
+    },
+    {
+      "id": 2004,
+      "level": 4,
+      "lesson": 54,
+      "prompt": "Why do we always try on new shoes before buying them?",
+      "context": "try on + return",
+      "answer": "We always try them on because we cannot generally return them later if they are the wrong size.",
+      "alt_answers": [
+        "Because they might be the wrong size."
+      ],
+      "grammar": "phrasal verb: try on"
+    },
+    {
+      "id": 2005,
+      "level": 4,
+      "lesson": 54,
+      "prompt": "What do we call a bad dream, and what are the three forms of 'dream'?",
+      "context": "dream - dreamt - dreamt / nightmare",
+      "answer": "We call a bad dream a nightmare, and the three forms of 'dream' are 'dream, dreamt, dreamt'.",
+      "alt_answers": [
+        "A nightmare; dream, dreamt, dreamt."
+      ],
+      "grammar": "irregular verbs + nightmare"
+    },
+    {
+      "id": 2006,
+      "level": 4,
+      "lesson": 54,
+      "prompt": "What is the best way to keep warm on a freezing winter morning?",
+      "context": "keep + adjective / keep + -ing",
+      "answer": "The best way to keep warm is to wear a thick coat, gloves, and a scarf.",
+      "alt_answers": [
+        "Wear warm layers and a scarf."
+      ],
+      "grammar": "meanings of keep"
+    },
+    {
+      "id": 2007,
+      "level": 4,
+      "lesson": 54,
+      "prompt": "Will you keep practicing spoken English every week?",
+      "context": "keep + gerund",
+      "answer": "Yes, I will keep practicing spoken English every week.",
+      "alt_answers": [
+        "Yes, I'll keep practicing."
+      ],
+      "grammar": "keep + -ing"
+    },
+    {
+      "id": 2008,
+      "level": 4,
+      "lesson": 55,
+      "prompt": "What is the difference between the present perfect and the past simple?",
+      "context": "Present Perfect vs Past Simple",
+      "answer": "We use the present perfect when thinking about time before and up to now ('I have lived here for two months'), whereas we use the past simple for a specific finished past time ('I arrived two months ago').",
+      "alt_answers": [
+        "Present perfect links past to now; past simple refers to a finished time in the past."
+      ],
+      "grammar": "present perfect vs past simple"
+    },
+    {
+      "id": 2009,
+      "level": 4,
+      "lesson": 55,
+      "prompt": "How long have you studied English so far? (Use 'for')",
+      "context": "Present Perfect + for",
+      "answer": "I have studied English for several months.",
+      "alt_answers": [
+        "I've studied English for more than a year."
+      ],
+      "grammar": "for + duration"
+    },
+    {
+      "id": 2010,
+      "level": 4,
+      "lesson": 55,
+      "prompt": "When did your last school term or English module finish? (Use Past Simple)",
+      "context": "Past Simple finished time",
+      "answer": "It finished a few weeks ago.",
+      "alt_answers": [
+        "It ended last month."
+      ],
+      "grammar": "past simple + ago"
+    },
+    {
+      "id": 2011,
+      "level": 4,
+      "lesson": 56,
+      "prompt": "What kind of hobbies do you enjoy doing at the weekend?",
+      "context": "enjoy + -ing",
+      "answer": "I enjoy reading tech blogs, visiting museums, and going out with friends.",
+      "alt_answers": [
+        "I enjoy exercising and listening to music."
+      ],
+      "grammar": "enjoy + gerund"
+    },
+    {
+      "id": 2012,
+      "level": 4,
+      "lesson": 56,
+      "prompt": "What is the difference between 'each other' and 'one another'?",
+      "context": "each other vs one another",
+      "answer": "We generally use 'each other' for two people or things, whereas 'one another' is used for more than two.",
+      "alt_answers": [
+        "Each other for two; one another for a larger group."
+      ],
+      "grammar": "reciprocal pronouns"
+    },
+    {
+      "id": 2013,
+      "level": 4,
+      "lesson": 58,
+      "prompt": "What is the difference between 'fun' and 'funny'?",
+      "context": "fun vs funny",
+      "answer": "'Fun' describes something enjoyable that makes you happy, whereas 'funny' describes something comical that makes you laugh.",
+      "alt_answers": [
+        "Fun means enjoyable; funny makes you laugh."
+      ],
+      "grammar": "fun vs funny"
+    },
+    {
+      "id": 2014,
+      "level": 4,
+      "lesson": 58,
+      "prompt": "Do you sometimes build small coding projects at the weekend for fun?",
+      "context": "for fun",
+      "answer": "Yes, I sometimes build small projects at the weekend just for fun.",
+      "alt_answers": [
+        "Yes, coding small tools is fun."
+      ],
+      "grammar": "phrase: for fun"
+    },
+    {
+      "id": 2015,
+      "level": 4,
+      "lesson": 59,
+      "prompt": "Do you always turn off your computer and monitor when you finish working?",
+      "context": "turn on / turn off",
+      "answer": "Yes, I always save my files and turn off both the computer and the monitor.",
+      "alt_answers": [
+        "Yes, I shut down the PC and turn off the monitor."
+      ],
+      "grammar": "phrasal verbs: turn on/off"
+    },
+    {
+      "id": 2016,
+      "level": 4,
+      "lesson": 59,
+      "prompt": "What happens if somebody sits near a deep lake without knowing how to swim?",
+      "context": "Conditional + great risk",
+      "answer": "If they fall into the deep lake, they might be in serious danger.",
+      "alt_answers": [
+        "They risk drowning if they cannot swim."
+      ],
+      "grammar": "first conditional"
+    },
+    {
+      "id": 2017,
+      "level": 4,
+      "lesson": 60,
+      "prompt": "Who plays roles in movies, and what do we call a very famous one?",
+      "context": "actor / actress / film star",
+      "answer": "An actor or actress plays roles in movies, and a very famous one is called a film star.",
+      "alt_answers": [
+        "Actors and actresses; famous ones are film stars."
+      ],
+      "grammar": "cinema vocabulary"
+    },
+    {
+      "id": 2018,
+      "level": 4,
+      "lesson": 60,
+      "prompt": "What message do people generally write inside a Christmas card?",
+      "context": "merry + card",
+      "answer": "People generally write 'Merry Christmas and a Happy New Year!' inside a card.",
+      "alt_answers": [
+        "Merry Christmas!"
+      ],
+      "grammar": "merry vs happy"
+    },
+    {
+      "id": 2019,
+      "level": 4,
+      "lesson": 61,
+      "prompt": "How does a student generally feel before an important job interview or exam?",
+      "context": "nervous",
+      "answer": "A student generally feels nervous before an important exam or interview.",
+      "alt_answers": [
+        "They usually feel nervous."
+      ],
+      "grammar": "feelings + adjectives"
+    },
+    {
+      "id": 2020,
+      "level": 4,
+      "lesson": 61,
+      "prompt": "Did we walk along the busy road or straight through the park to reach the train station?",
+      "context": "prepositions: through vs along",
+      "answer": "We walked straight through the park because it was quieter and shorter.",
+      "alt_answers": [
+        "We walked through the park."
+      ],
+      "grammar": "preposition: through"
+    },
+    {
+      "id": 2021,
+      "level": 4,
+      "lesson": 62,
+      "prompt": "Do many English academic and IT words have their origins in Latin?",
+      "context": "origin + Latin",
+      "answer": "Yes, many English academic and technical words have their origins in Latin and Greek.",
+      "alt_answers": [
+        "Yes, many come from Latin."
+      ],
+      "grammar": "word origins"
+    },
+    {
+      "id": 2022,
+      "level": 4,
+      "lesson": 62,
+      "prompt": "What does 'whether' mean, and how is it used in indirect questions?",
+      "context": "whether vs if",
+      "answer": "'Whether' means 'if' when presenting two possibilities or choices, as in 'I do not know whether he will stay or leave'.",
+      "alt_answers": [
+        "Whether introduces choices or doubt in indirect clauses."
+      ],
+      "grammar": "whether + indirect question"
+    },
+    {
+      "id": 2023,
+      "level": 4,
+      "lesson": 63,
+      "prompt": "Why should companies back up digital documents so a fire cannot destroy them?",
+      "context": "destroy + document + personal",
+      "answer": "Because a fire can destroy paper folders quickly, whereas encrypted cloud backups protect personal and business documents.",
+      "alt_answers": [
+        "Cloud backups keep documents safe if physical hardware burns."
+      ],
+      "grammar": "document protection"
+    },
+    {
+      "id": 2024,
+      "level": 5,
+      "lesson": 71,
+      "prompt": "How does OCR software work together with a flatbed scanner?",
+      "context": "CYEV 1.6 Scanning",
+      "answer": "A flatbed scanner captures an image of the printed page, and OCR software converts that text into editable words.",
+      "alt_answers": [
+        "OCR reads characters from scanned pages so you can edit them in Word."
+      ],
+      "grammar": "defining technical workflows"
+    },
+    {
+      "id": 2025,
+      "level": 5,
+      "lesson": 71,
+      "prompt": "When should you choose a laser printer instead of an inkjet printer?",
+      "context": "CYEV 1.8 Printing",
+      "answer": "Choose a laser printer for fast, high-volume monochrome office pages, and an inkjet printer for cheaper photo prints at home.",
+      "alt_answers": [
+        "Laser printers use toner and print faster at lower cost per page for text."
+      ],
+      "grammar": "comparing hardware choices"
+    },
+    {
+      "id": 2026,
+      "level": 5,
+      "lesson": 71,
+      "prompt": "Why do office staff put wide spreadsheets in landscape orientation rather than portrait?",
+      "context": "CYEV 1.8 Page orientation",
+      "answer": "Because landscape orientation makes the page wider horizontally so extra columns fit on one sheet.",
+      "alt_answers": [
+        "More vertical columns fit across a wider landscape sheet."
+      ],
+      "grammar": "page orientation reasoning"
+    },
+    {
+      "id": 2027,
+      "level": 5,
+      "lesson": 71,
+      "prompt": "What must a technician always do before opening a desktop tower cover?",
+      "context": "CYEV 1.11 / Infotech Power safety",
+      "answer": "Switch off the computer and unplug it from mains electricity to prevent electric shock and overheating damage.",
+      "alt_answers": [
+        "Disconnect mains power first and allow hot heatsinks to cool down."
+      ],
+      "grammar": "hardware precautions"
+    },
+    {
+      "id": 2028,
+      "level": 5,
+      "lesson": 71,
+      "prompt": "What causes repetitive strain injury (RSI), and what keyboard helps prevent it?",
+      "context": "CYEV 1.4-1.5 / Infotech U7",
+      "answer": "Repeating mouse clicks and poor wrist posture for hours cause RSI; an ergonomic keyboard and adjusted chair help prevent it.",
+      "alt_answers": [
+        "Poor ergonomics causes RSI; ergonomic keyboards keep wrists aligned naturally."
+      ],
+      "grammar": "ergonomics + cause/prevention"
+    },
+    {
+      "id": 2029,
+      "level": 6,
+      "lesson": 92,
+      "prompt": "What is the difference between freeware, shareware, and a pirated copy?",
+      "context": "CYEV 2.4-2.5 Software types",
+      "answer": "Freeware is legally free to use, shareware invites a small fee after a trial period, and a pirated copy is illegal.",
+      "alt_answers": [
+        "Freeware costs nothing, shareware requests a fee after trial, and pirated software violates licenses."
+      ],
+      "grammar": "software licensing distinctions"
+    },
+    {
+      "id": 2030,
+      "level": 6,
+      "lesson": 92,
+      "prompt": "Why should graphic designers convert RGB files to CMYK before going to press?",
+      "context": "CYEV 2.10 Graphic design",
+      "answer": "Because screens display colors in RGB light, whereas commercial printing presses mix Cyan, Magenta, Yellow, and Black inks.",
+      "alt_answers": [
+        "CMYK matches the four physical inks used on printing presses."
+      ],
+      "grammar": "prepress color workflows"
+    },
+    {
+      "id": 2031,
+      "level": 6,
+      "lesson": 92,
+      "prompt": "Where are copied text snippets stored temporarily, and how do you keep page numbers consistent?",
+      "context": "CYEV 2.6-2.8 Word processing",
+      "answer": "Copied items wait on the clipboard, while automatic page numbers inside the footer stay consistent across every page.",
+      "alt_answers": [
+        "Cut or copied text goes to the clipboard; headers and footers repeat automatically."
+      ],
+      "grammar": "word processing concepts"
+    },
+    {
+      "id": 2032,
+      "level": 6,
+      "lesson": 92,
+      "prompt": "How do star topology and bus topology organize computers on a LAN differently?",
+      "context": "CYEV 1.14 Networks",
+      "answer": "Bus topology links all PCs to one shared backbone cable, whereas star topology connects each PC directly to a central switch.",
+      "alt_answers": [
+        "In star topology each node has its own cable to a central hub or server."
+      ],
+      "grammar": "network topologies"
+    },
+    {
+      "id": 2033,
+      "level": 6,
+      "lesson": 92,
+      "prompt": "What happens inside an E-commerce checkout when you see the padlock icon?",
+      "context": "CYEV 3.6 & CPIT U15",
+      "answer": "The website connects via an encrypted secure server backed by a trusted digital certificate authority.",
+      "alt_answers": [
+        "Your payment details travel encrypted over HTTPS verified by a digital certificate."
+      ],
+      "grammar": "e-commerce security"
+    },
+    {
+      "id": 2034,
+      "level": 6,
+      "lesson": 93,
+      "prompt": "How do a virus, a worm, a trojan horse, and a keylogger harm a computer differently?",
+      "context": "CYEV 3.7 & CPIT B3 U7-8",
+      "answer": "A virus attaches to files, a worm replicates across networks alone, a trojan disguises itself as useful, and a keylogger records keystrokes.",
+      "alt_answers": [
+        "Each malware spreads differently: file infection, network self-replication, deception, or key capture."
+      ],
+      "grammar": "malware classification"
+    },
+    {
+      "id": 2035,
+      "level": 6,
+      "lesson": 93,
+      "prompt": "What happens when antivirus software detects a suspicious program: quarantine or false positive?",
+      "context": "CPIT B3 U10 Antivirus",
+      "answer": "If genuine malware is found, the tool moves it into quarantine; if a safe app is flagged by mistake, that is a false positive.",
+      "alt_answers": [
+        "Quarantine isolates risky files safely, whereas a false positive flags clean files wrongly."
+      ],
+      "grammar": "security troubleshooting"
+    },
+    {
+      "id": 2036,
+      "level": 6,
+      "lesson": 93,
+      "prompt": "Explain how RAM differs from non-volatile ROM and virtual memory.",
+      "context": "Infotech U3 & CPIT B2 U1",
+      "answer": "RAM holds active programs temporarily while power is on, ROM/Flash store permanent non-volatile code, and virtual memory borrows disk space.",
+      "alt_answers": [
+        "RAM is fast volatile working memory; Flash/ROM retain data without power; virtual memory uses a paging file."
+      ],
+      "grammar": "memory classification"
+    },
+    {
+      "id": 2037,
+      "level": 6,
+      "lesson": 93,
+      "prompt": "What do a compiler and a linker do before software can run on a CPU?",
+      "context": "CPIT B2 U2 & Infotech U24",
+      "answer": "The compiler translates source code into object files, and the linker combines libraries to produce runnable machine code.",
+      "alt_answers": [
+        "Compilation translates code and linking resolves shared module addresses into an executable."
+      ],
+      "grammar": "software build pipeline"
+    },
+    {
+      "id": 2038,
+      "level": 7,
+      "lesson": 106,
+      "prompt": "Contrast IaaS, PaaS, and SaaS cloud models with one quick IT example each.",
+      "context": "CPIT B3 U11 Cloud Computing",
+      "answer": "IaaS rents raw servers like virtual machines, PaaS hosts application code environments, and SaaS delivers ready web apps like Gmail.",
+      "alt_answers": [
+        "Infrastructure, Platform, and Software layers trade control for lower operational maintenance."
+      ],
+      "grammar": "cloud service classification"
+    },
+    {
+      "id": 2039,
+      "level": 7,
+      "lesson": 106,
+      "prompt": "Why do high-traffic web portals combine cloud elasticity with a global CDN?",
+      "context": "CPIT B3 U11",
+      "answer": "Elasticity adds compute power automatically during demand spikes, while a CDN caches static pages close to users worldwide.",
+      "alt_answers": [
+        "Elasticity scales backend compute while CDNs minimize regional download latency."
+      ],
+      "grammar": "scalability and latency"
+    },
+    {
+      "id": 2040,
+      "level": 7,
+      "lesson": 106,
+      "prompt": "How do ingress filters and egress filters protect an enterprise network perimeter?",
+      "context": "CPIT B3 U13 Security",
+      "answer": "Ingress filters block spoofed packets entering from outside, while egress filters inspect outgoing traffic to catch leaks.",
+      "alt_answers": [
+        "Ingress guards incoming connections and egress monitors outbound data transfers."
+      ],
+      "grammar": "firewall packet filtering"
+    },
+    {
+      "id": 2041,
+      "level": 7,
+      "lesson": 106,
+      "prompt": "What are actuators and end-effectors on an industrial assembly robot?",
+      "context": "CPIT B2 U13 Robotics",
+      "answer": "Actuators drive physical movement at each joint, and the end-effector is the gripper or welding tool attached at the tip.",
+      "alt_answers": [
+        "Actuators provide joint motion while the end-effector interacts directly with parts."
+      ],
+      "grammar": "robotics hardware"
+    },
+    {
+      "id": 2042,
+      "level": 7,
+      "lesson": 107,
+      "prompt": "Make two future predictions about AI and biometrics using Future Continuous and Future Perfect.",
+      "context": "Infotech U30 Future forms",
+      "answer": "In five years, wearables will be tracking real-time vitals continuously, and by 2035 AI tools will have automated routine QA.",
+      "alt_answers": [
+        "Future Continuous describes ongoing future trends; Future Perfect marks milestones completed by a deadline."
+      ],
+      "grammar": "will be -ing / will have + pp"
+    },
+    {
+      "id": 2043,
+      "level": 8,
+      "lesson": 122,
+      "prompt": "Explain how to choose between 'allow/enable', 'ensure', and 'prevent' when describing machine safety.",
+      "context": "Cambridge Eng U1",
+      "answer": "Use 'enable' or 'allow' for new capabilities, 'ensure' for guaranteeing reliability, and 'prevent ... from -ing' for blocking hazards.",
+      "alt_answers": [
+        "Enable grants ability, ensure guarantees an outcome, and prevent blocks failures."
+      ],
+      "grammar": "technical function verbs"
+    },
+    {
+      "id": 2044,
+      "level": 8,
+      "lesson": 122,
+      "prompt": "Contrast ductility and brittleness when selecting alloys versus cast iron or ceramics.",
+      "context": "Cambridge Eng U2 Materials",
+      "answer": "High ductility lets copper or mild steel bend into wires safely, whereas brittle ceramics fracture suddenly under shock.",
+      "alt_answers": [
+        "Ductile materials deform without snapping; brittle materials crack abruptly under impact."
+      ],
+      "grammar": "material properties contrast"
+    },
+    {
+      "id": 2045,
+      "level": 8,
+      "lesson": 122,
+      "prompt": "When do engineers specify an interference fit instead of a clearance fit for a metal bearing?",
+      "context": "Cambridge Eng U3-4 Assemblies",
+      "answer": "Specify an interference fit when parts must stay locked tightly under pressure, and a clearance fit when shafts need free movement.",
+      "alt_answers": [
+        "Clearance fit leaves movement room; interference fit presses parts tight without extra screws."
+      ],
+      "grammar": "engineering tolerances"
+    },
+    {
+      "id": 2046,
+      "level": 8,
+      "lesson": 122,
+      "prompt": "What is the practical difference between welding thick steel beams and soldering PCB pins?",
+      "context": "Cambridge Eng U3 Joining",
+      "answer": "Welding melts thick structural metal edges directly into one strong joint, whereas soldering joins delicate electronics with low-melting alloy.",
+      "alt_answers": [
+        "Welding fuses parent steel at extreme heat; soldering bonds tiny pins without melting components."
+      ],
+      "grammar": "joining techniques"
+    },
+    {
+      "id": 2047,
+      "level": 8,
+      "lesson": 123,
+      "prompt": "Make a logical past deduction about an unexpected turbine shutdown caused by a cooling fan.",
+      "context": "Cambridge Eng U5/9 Past deduction",
+      "answer": "The overheating shutdown must have been caused by airflow loss when the cooling fan jammed; abrasion might have worn the bearing.",
+      "alt_answers": [
+        "Must have been caused by overheating; wear might have occurred from dust abrasion."
+      ],
+      "grammar": "past modal deduction + cause"
+    },
+    {
+      "id": 2048,
+      "level": 8,
+      "lesson": 123,
+      "prompt": "How should an automated SCADA warning report a pressure spike near the limit?",
+      "context": "Cambridge Eng U8 Monitoring",
+      "answer": "Report approximate readings clearly: 'Output pressure reached roughly 4.2 bar, just under the safety threshold during peak demand.'",
+      "alt_answers": [
+        "Use approximate modifiers like 'roughly' or 'just under' alongside the safety threshold."
+      ],
+      "grammar": "approximate readings & thresholds"
     }
   ]
 }

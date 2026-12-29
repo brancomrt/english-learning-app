@@ -3552,6 +3552,270 @@
       "level_id": 4,
       "category_id": 10,
       "image_url": null
+    },
+    {
+      "word": "spyware",
+      "definition": "software espião que coleta informações privadas sem consentimento",
+      "example_sentence": "Run a full scan to remove hidden spyware from your laptop.",
+      "level_id": 4,
+      "category_id": 11,
+      "image_url": null
+    },
+    {
+      "word": "trojan horse",
+      "definition": "Cavalo de Troia; programa disfarçado de útil que abre acesso a invasores",
+      "example_sentence": "Never launch cracked installers that hide a trojan horse.",
+      "level_id": 4,
+      "category_id": 11,
+      "image_url": null
+    },
+    {
+      "word": "keylogger",
+      "definition": "programa ou dispositivo que registra todas as teclas digitadas",
+      "example_sentence": "Anti-malware tools block keyloggers before passwords leak.",
+      "level_id": 4,
+      "category_id": 11,
+      "image_url": null
+    },
+    {
+      "word": "worm",
+      "definition": "malware autorreplicante que se espalha pela rede sem ação do usuário",
+      "example_sentence": "Network segmentation slows a fast-moving email worm.",
+      "level_id": 4,
+      "category_id": 11,
+      "image_url": null
+    },
+    {
+      "word": "pharming",
+      "definition": "ataque que redireciona o tráfego de DNS de um site legítimo para falso",
+      "example_sentence": "DNSSEC protections help defend web users against pharming.",
+      "level_id": 4,
+      "category_id": 11,
+      "image_url": null
+    },
+    {
+      "word": "quarantine",
+      "definition": "quarentena; isolar arquivo suspeito em área segura pelo antivírus",
+      "example_sentence": "The security scanner moved two infected files into quarantine.",
+      "level_id": 4,
+      "category_id": 11,
+      "image_url": null
+    },
+    {
+      "word": "false positive",
+      "definition": "falso positivo; alerta incorreto marcando arquivo limpo como ameaça",
+      "example_sentence": "New beta executables sometimes trigger an antivirus false positive.",
+      "level_id": 4,
+      "category_id": 11,
+      "image_url": null
+    },
+    {
+      "word": "backdoor",
+      "definition": "porta dos fundos oculta para contornar autenticação normal",
+      "example_sentence": "Patch the firmware immediately to close the vendor backdoor.",
+      "level_id": 4,
+      "category_id": 11,
+      "image_url": null
+    },
+    {
+      "word": "rootkit",
+      "definition": "conjunto de ferramentas maliciosas que oculta controle invasor no sistema",
+      "example_sentence": "Kernel-level rootkits are hard to detect without offline boot scans.",
+      "level_id": 4,
+      "category_id": 11,
+      "image_url": null
+    },
+    {
+      "word": "digital certificate",
+      "definition": "certificado digital eletrônico que autentica a identidade de um site",
+      "example_sentence": "E-commerce stores verify identity with a trusted digital certificate.",
+      "level_id": 4,
+      "category_id": 11,
+      "image_url": null
+    },
+    {
+      "word": "certificate authority",
+      "definition": "autoridade certificadora que emite e valida certificados digitais",
+      "example_sentence": "Browsers trust websites signed by a recognized certificate authority.",
+      "level_id": 4,
+      "category_id": 11,
+      "image_url": null
+    },
+    {
+      "word": "non-volatile memory",
+      "definition": "memória não volátil; mantém dados gravados mesmo sem energia (SSD/ROM)",
+      "example_sentence": "Flash chips provide compact non-volatile memory for phones.",
+      "level_id": 4,
+      "category_id": 10,
+      "image_url": null
+    },
+    {
+      "word": "virtual memory",
+      "definition": "memória virtual usando espaço em disco para ampliar RAM temporariamente",
+      "example_sentence": "Increase the paging file when apps exhaust physical RAM and virtual memory.",
+      "level_id": 4,
+      "category_id": 10,
+      "image_url": null
+    },
+    {
+      "word": "paging file",
+      "definition": "arquivo de paginação no disco usado pelo SO como extensão da RAM",
+      "example_sentence": "Windows manages the paging file automatically on the system drive.",
+      "level_id": 4,
+      "category_id": 10,
+      "image_url": null
+    },
+    {
+      "word": "RAID",
+      "definition": "Redundant Array of Independent Disks; discos combinados por desempenho/segurança",
+      "example_sentence": "Enterprise servers mirror drives with RAID 10 to survive disk failure.",
+      "level_id": 4,
+      "category_id": 10,
+      "image_url": null
+    },
+    {
+      "word": "SATA",
+      "definition": "Serial ATA; interface padrão de conexão para discos rígidos e SSDs internos",
+      "example_sentence": "Connect the backup HDD to an open SATA port on the board.",
+      "level_id": 4,
+      "category_id": 10,
+      "image_url": null
+    },
+    {
+      "word": "linker",
+      "definition": "ligador; ferramenta que une código compilado e bibliotecas em executável",
+      "example_sentence": "The linker reported a missing math library symbol.",
+      "level_id": 4,
+      "category_id": 10,
+      "image_url": null
+    },
+    {
+      "word": "multi-thread",
+      "definition": "execução paralela em múltiplas linhas de processamento (threads)",
+      "example_sentence": "Modern compilers optimize multi-thread code for multicore CPUs.",
+      "level_id": 4,
+      "category_id": 10,
+      "image_url": null
+    },
+    {
+      "word": "CSS",
+      "definition": "Cascading Style Sheets; linguagem de estilos visuais de páginas web",
+      "example_sentence": "Separate HTML content from CSS visual rules for cleaner maintenance.",
+      "level_id": 4,
+      "category_id": 12,
+      "image_url": null
+    },
+    {
+      "word": "XML",
+      "definition": "Extensible Markup Language; formato estruturado em tags para troca de dados",
+      "example_sentence": "Legacy banking APIs still exchange configuration via XML schemas.",
+      "level_id": 4,
+      "category_id": 12,
+      "image_url": null
+    },
+    {
+      "word": "meta tag",
+      "definition": "tag HTML oculta com metadados de descrição para buscadores",
+      "example_sentence": "Update page meta tags so search engines index articles accurately.",
+      "level_id": 4,
+      "category_id": 12,
+      "image_url": null
+    },
+    {
+      "word": "full bleed",
+      "definition": "sangria total na impressão até a borda sem margens brancas",
+      "example_sentence": "Design brochure covers with full bleed artwork for clean trimming.",
+      "level_id": 4,
+      "category_id": 12,
+      "image_url": null
+    },
+    {
+      "word": "reprographics",
+      "definition": "processo de preparação gráfica e separação de cores para gráfica",
+      "example_sentence": "Check CMYK proofs carefully during the reprographics stage.",
+      "level_id": 4,
+      "category_id": 12,
+      "image_url": null
+    },
+    {
+      "word": "Blu-ray",
+      "definition": "disco óptico de alta densidade lido por laser azul para HD/dados",
+      "example_sentence": "Each dual-layer Blu-ray disc stores 50 GB of archived video.",
+      "level_id": 4,
+      "category_id": 12,
+      "image_url": null
+    },
+    {
+      "word": "ergonomics",
+      "definition": "ergonomia; ciência que adapta equipamentos e posturas à saúde humana",
+      "example_sentence": "Proper chair height and lighting are core principles of office ergonomics.",
+      "level_id": 4,
+      "category_id": 12,
+      "image_url": null
+    },
+    {
+      "word": "repetitive strain injury",
+      "definition": "lesão por esforço repetitivo (LER) por digitação ou uso contínuo do mouse",
+      "example_sentence": "Ergonomic vertical mice help prevent repetitive strain injury.",
+      "level_id": 4,
+      "category_id": 12,
+      "image_url": null
+    },
+    {
+      "word": "embedded system",
+      "definition": "sistema embarcado dedicado dentro de carros, sensores ou aparelhos",
+      "example_sentence": "Modern braking controllers run on real-time embedded systems.",
+      "level_id": 4,
+      "category_id": 10,
+      "image_url": null
+    },
+    {
+      "word": "fault tolerant",
+      "definition": "tolerante a falhas; continua operando mesmo se um módulo quebrar",
+      "example_sentence": "Critical hospital networks require fault tolerant power and routing.",
+      "level_id": 4,
+      "category_id": 10,
+      "image_url": null
+    },
+    {
+      "word": "telecommuting",
+      "definition": "trabalho remoto / teletrabalho usando ferramentas colaborativas online",
+      "example_sentence": "Reliable video bridges made global telecommuting practical.",
+      "level_id": 4,
+      "category_id": 10,
+      "image_url": null
+    },
+    {
+      "word": "echo-cancellation",
+      "definition": "cancelamento de eco em áudio de chamadas e videoconferências",
+      "example_sentence": "Enable hardware echo-cancellation when using conference speakerphones.",
+      "level_id": 4,
+      "category_id": 10,
+      "image_url": null
+    },
+    {
+      "word": "codec",
+      "definition": "codificador/decodificador que comprime e descomprime fluxos de áudio/vídeo",
+      "example_sentence": "Select an efficient low-bitrate codec for slow mobile connections.",
+      "level_id": 4,
+      "category_id": 10,
+      "image_url": null
+    },
+    {
+      "word": "VoIP",
+      "definition": "Voice over IP; chamadas de voz transmitidas pela rede de dados/internet",
+      "example_sentence": "Branch offices cut telephone costs by switching to VoIP.",
+      "level_id": 4,
+      "category_id": 10,
+      "image_url": null
+    },
+    {
+      "word": "biometrics",
+      "definition": "biometria; autenticação por impressão digital, íris ou reconhecimento facial",
+      "example_sentence": "Modern smartphones combine passcodes with fast biometrics.",
+      "level_id": 4,
+      "category_id": 10,
+      "image_url": null
     }
   ]
 }

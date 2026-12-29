@@ -5275,6 +5275,222 @@
       "level_id": 2,
       "category_id": 4,
       "image_url": null
+    },
+    {
+      "word": "beside",
+      "definition": "ao lado de / junto a ('next to')",
+      "example_sentence": "Place the external hard drive beside your laptop.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": null
+    },
+    {
+      "word": "besides",
+      "definition": "além de / fora isso ('apart from')",
+      "example_sentence": "Besides Python, our team uses SQL every day.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": null
+    },
+    {
+      "word": "neither ... nor",
+      "definition": "nem ... nem (nega duas opções com verbo afirmativo)",
+      "example_sentence": "This file is neither a JPEG nor a PNG; it is a PDF.",
+      "level_id": 2,
+      "category_id": 32,
+      "image_url": null
+    },
+    {
+      "word": "shallow",
+      "definition": "raso (oposto de 'deep' = fundo)",
+      "example_sentence": "Kids should swim only in the shallow end of the pool.",
+      "level_id": 2,
+      "category_id": 31,
+      "image_url": null
+    },
+    {
+      "word": "docking station",
+      "definition": "estação de acoplamento / dock para conectar notebook a monitor e rede",
+      "example_sentence": "Snap the laptop into the docking station for dual screens.",
+      "level_id": 2,
+      "category_id": 5,
+      "image_url": null
+    },
+    {
+      "word": "flatbed scanner",
+      "definition": "scanner de mesa com tampo de vidro plano",
+      "example_sentence": "Place the printed contract facedown on the flatbed scanner.",
+      "level_id": 2,
+      "category_id": 5,
+      "image_url": null
+    },
+    {
+      "word": "inkjet printer",
+      "definition": "impressora jato de tinta líquida",
+      "example_sentence": "An inkjet printer is cheaper to buy for occasional home photos.",
+      "level_id": 2,
+      "category_id": 5,
+      "image_url": null
+    },
+    {
+      "word": "laser printer",
+      "definition": "impressora a laser com toner em pó, mais rápida em escritórios",
+      "example_sentence": "Our office bought a fast monochrome laser printer.",
+      "level_id": 2,
+      "category_id": 5,
+      "image_url": null
+    },
+    {
+      "word": "cartridge",
+      "definition": "cartucho de tinta ou toner de impressora",
+      "example_sentence": "When the ink runs out, install a replacement cartridge.",
+      "level_id": 2,
+      "category_id": 5,
+      "image_url": null
+    },
+    {
+      "word": "paper jam",
+      "definition": "atolamentos / papel preso dentro da impressora",
+      "example_sentence": "Open the rear cover gently to clear the paper jam.",
+      "level_id": 2,
+      "category_id": 5,
+      "image_url": null
+    },
+    {
+      "word": "portrait orientation",
+      "definition": "orientação retrato (página mais alta que larga)",
+      "example_sentence": "Most business letters print best in portrait orientation.",
+      "level_id": 2,
+      "category_id": 5,
+      "image_url": null
+    },
+    {
+      "word": "landscape orientation",
+      "definition": "orientação paisagem (página mais larga que alta)",
+      "example_sentence": "Wide spreadsheets fit much better in landscape orientation.",
+      "level_id": 2,
+      "category_id": 5,
+      "image_url": null
+    },
+    {
+      "word": "mouse mat",
+      "definition": "tapete de apoio para o mouse ('mouse pad')",
+      "example_sentence": "Optical sensors track smoothly on a clean mouse mat.",
+      "level_id": 2,
+      "category_id": 4,
+      "image_url": null
+    },
+    {
+      "word": "scroll wheel",
+      "definition": "rodinha de rolagem central do mouse",
+      "example_sentence": "Roll the scroll wheel down to view pages below.",
+      "level_id": 2,
+      "category_id": 4,
+      "image_url": null
+    },
+    {
+      "word": "touchpad",
+      "definition": "superfície sensível ao toque integrada em notebooks",
+      "example_sentence": "Use the touchpad in front of the laptop keyboard.",
+      "level_id": 2,
+      "category_id": 4,
+      "image_url": null
+    },
+    {
+      "word": "backspace key",
+      "definition": "tecla Backspace; apaga um caractere para trás",
+      "example_sentence": "To erase the last typed letter, hit the backspace key.",
+      "level_id": 2,
+      "category_id": 4,
+      "image_url": null
+    },
+    {
+      "word": "caps lock key",
+      "definition": "tecla Caps Lock; trava letras maiúsculas permanentemente",
+      "example_sentence": "Turn off the caps lock key before typing your password.",
+      "level_id": 2,
+      "category_id": 4,
+      "image_url": null
+    },
+    {
+      "word": "escape key",
+      "definition": "tecla Esc; cancela ou interrompe um comando atual",
+      "example_sentence": "Press the escape key to close the pop-up dialog.",
+      "level_id": 2,
+      "category_id": 4,
+      "image_url": null
+    },
+    {
+      "word": "surge protector",
+      "definition": "filtro de linha / protetor contra surtos elétricos",
+      "example_sentence": "Plug every monitor and tower into a surge protector.",
+      "level_id": 2,
+      "category_id": 4,
+      "image_url": null
+    },
+    {
+      "word": "boot up",
+      "definition": "inicializar / ligar e carregar o sistema operacional",
+      "example_sentence": "SSD drives help modern computers boot up in under ten seconds.",
+      "level_id": 2,
+      "category_id": 4,
+      "image_url": null
+    },
+    {
+      "word": "recycle bin",
+      "definition": "lixeira do sistema para arquivos excluídos",
+      "example_sentence": "Restore the deleted report from the recycle bin right away.",
+      "level_id": 2,
+      "category_id": 4,
+      "image_url": null
+    },
+    {
+      "word": "wallpaper",
+      "definition": "papel de parede / imagem de fundo da área de trabalho",
+      "example_sentence": "You can customize your desktop wallpaper in the control panel.",
+      "level_id": 2,
+      "category_id": 4,
+      "image_url": null
+    },
+    {
+      "word": "screen saver",
+      "definition": "protetor de tela animado após inatividade",
+      "example_sentence": "Set the screen saver timeout to five minutes for privacy.",
+      "level_id": 2,
+      "category_id": 4,
+      "image_url": null
+    },
+    {
+      "word": "pay-as-you-go",
+      "definition": "plano pré-pago (paga apenas pelo que consumir)",
+      "example_sentence": "Travelers often buy a pay-as-you-go SIM card abroad.",
+      "level_id": 2,
+      "category_id": 6,
+      "image_url": null
+    },
+    {
+      "word": "roaming",
+      "definition": "uso de rede móvel fora da área local ou no exterior",
+      "example_sentence": "Disable data roaming before boarding an international flight.",
+      "level_id": 2,
+      "category_id": 6,
+      "image_url": null
+    },
+    {
+      "word": "predictive text",
+      "definition": "texto preditivo / autocompletar no teclado",
+      "example_sentence": "Predictive text speeds up replying to short mobile messages.",
+      "level_id": 2,
+      "category_id": 4,
+      "image_url": null
+    },
+    {
+      "word": "nightmare",
+      "definition": "pesadelo; sonho ruim",
+      "example_sentence": "Losing unsaved work right before a deadline is a developer's nightmare.",
+      "level_id": 2,
+      "category_id": 20,
+      "image_url": null
     }
   ]
 }

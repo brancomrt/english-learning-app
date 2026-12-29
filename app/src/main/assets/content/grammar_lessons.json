@@ -2224,5 +2224,467 @@
         "isCorrect": true
       }
     ]
+  },
+  {
+    "id": 71,
+    "levelId": 2,
+    "grammarTopic": "beside vs besides and neither nor",
+    "title": "Beside vs. Besides & Neither ... Nor (Stage 3)",
+    "explanation": "'Beside' (sem 's') significa 'ao lado de' ('next to'). 'Besides' (com 's') significa 'além de / fora isso' ('apart from'). Já 'neither ... nor' nega duas opções simultaneamente sem usar 'not' no verbo ('It is neither a desk nor a chair').",
+    "formula": "beside = next to | besides = apart from | Sujeito + verbo afirmativo + neither [A] nor [B]",
+    "sortOrder": 24,
+    "iconEmoji": "🧭",
+    "examples": [
+      {
+        "sentence": "The printer is standing beside the desktop tower on the right.",
+        "translation": "A impressora está ao lado da torre do computador à direita.",
+        "highlight": "beside",
+        "note": "'Beside' indica posição física próxima ('next to').",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Besides vegetables and fruit, we eat bread and rice for lunch.",
+        "translation": "Além de vegetais e frutas, comemos pão e arroz no almoço.",
+        "highlight": "Besides",
+        "note": "'Besides' adiciona um item extra ('apart from').",
+        "isCorrect": true
+      },
+      {
+        "sentence": "No, that cable is neither HDMI nor USB-C; it is a DisplayPort cord.",
+        "translation": "Não, esse cabo não é nem HDMI nem USB-C; é um cabo DisplayPort.",
+        "highlight": "neither ... nor",
+        "note": "Não use outro negativo ('isn't') junto com 'neither ... nor'.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 72,
+    "levelId": 2,
+    "grammarTopic": "every everybody everything everywhere singular agreement",
+    "title": "Every, Everybody, Everything & Everywhere (Stage 3)",
+    "explanation": "Embora 'every' tenha sentido parecido com 'all', ele é sempre gramaticalmente singular. Dizemos 'All the chairs are red', mas 'Every chair is red'. Da mesma forma, 'everybody', 'everything' e 'everywhere' usam verbo sempre na 3ª pessoa do singular ('is', 'has', 'works').",
+    "formula": "Every + substantivo singular + verbo singular | Everybody / Everything + is / has / verbo-s",
+    "sortOrder": 25,
+    "iconEmoji": "🌍",
+    "examples": [
+      {
+        "sentence": "Every student in this class has an updated English workbook.",
+        "translation": "Todo aluno nesta turma tem uma apostila de inglês atualizada.",
+        "highlight": "Every student ... has",
+        "note": "Use substantivo singular ('student') e verbo singular ('has') após 'every'.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Everything in the workstation drawer belongs to the lab technician.",
+        "translation": "Tudo na gaveta da estação de trabalho pertence ao técnico do laboratório.",
+        "highlight": "Everything ... belongs",
+        "note": "'Everything' pede verbo singular ('belongs').",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Does everybody in the office use dual monitors every day?",
+        "translation": "Todo mundo no escritório usa dois monitores todos os dias?",
+        "highlight": "Does everybody ... use",
+        "note": "Nas perguntas, 'everybody' usa auxiliar 'Does', nunca 'Do'.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 73,
+    "levelId": 2,
+    "grammarTopic": "ever never keep ing and expressions of date",
+    "title": "Ever vs. Never, Keep + -ing & Datas (Stages 3–4)",
+    "explanation": "Usamos 'ever' em perguntas sobre experiências ('Do you ever work on Sunday?') e 'never' em respostas negativas sem 'not' ('I never work on Sunday'). O verbo 'keep' (ou 'keep on') seguido de '-ing' significa continuar fazendo algo. Para datas em inglês, usamos números ordinais ('the 15th of January') e lemos anos em pares ('nineteen eighty-eight', 'two thousand and twenty-six').",
+    "formula": "Do you ever + verbo? | never + verbo afirmativo | keep (on) + verbo-ing",
+    "sortOrder": 26,
+    "iconEmoji": "📅",
+    "examples": [
+      {
+        "sentence": "Do you ever forget to back up important files before leaving?",
+        "translation": "Você alguma vez esquece de fazer backup de arquivos importantes antes de sair?",
+        "highlight": "ever forget",
+        "note": "'Ever' aparece em perguntas; na negativa dizemos 'No, I never forget'.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "If you keep practicing Q&A drills every morning, your fluency grows quickly.",
+        "translation": "Se você continuar praticando drills de perguntas e respostas toda manhã, sua fluência cresce rápido.",
+        "highlight": "keep practicing",
+        "note": "Após 'keep', o verbo seguinte recebe obrigatoriamente '-ing'.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "The date today is the twenty-ninth of December, twenty twenty-six.",
+        "translation": "A data de hoje é vinte e nove de dezembro de dois mil e vinte e seis.",
+        "highlight": "the twenty-ninth of December",
+        "note": "Dias do mês são pronunciados com números ordinais em inglês.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 74,
+    "levelId": 3,
+    "grammarTopic": "classifying computer systems and parts",
+    "title": "Classificando Sistemas em TI: Consist of & Comprise (Infotech)",
+    "explanation": "Em manuais e descrições técnicas (Infotech / Career Paths), classificamos componentes do todo para as partes ('A computer system consists of hardware and software', 'The CPU is divided into three units') ou das partes para o todo ('Keyboard and mouse are classified as input peripherals').",
+    "formula": "[Todo] consists of / comprises / includes [Partes] | [Parte] is a type of / belongs to [Categoria]",
+    "sortOrder": 16,
+    "iconEmoji": "🧩",
+    "examples": [
+      {
+        "sentence": "A complete PC system consists of hardware peripherals, an operating system, and user applications.",
+        "translation": "Um sistema de PC completo consiste em periféricos de hardware, um sistema operacional e aplicativos do usuário.",
+        "highlight": "consists of",
+        "note": "Note que 'consist of' nunca vai na voz passiva; já 'comprise' pode dispensar 'of'.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Computer memory can be divided into volatile RAM and non-volatile storage like SSDs.",
+        "translation": "A memória do computador pode ser dividida em RAM volátil e armazenamento não volátil como SSDs.",
+        "highlight": "can be divided into",
+        "note": "Estrutura padrão em textos de arquitetura para separar categorias.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Barcode readers, scanners, and light pens are classified as data input devices.",
+        "translation": "Leitores de código de barras, scanners e canetas ópticas são classificados como dispositivos de entrada de dados.",
+        "highlight": "are classified as",
+        "note": "Útil para agrupar acessórios e periféricos sob uma função comum.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 75,
+    "levelId": 3,
+    "grammarTopic": "defining relative clauses in computing",
+    "title": "Defining Relative Clauses em TI: Who, Which & That (Infotech)",
+    "explanation": "Para definir termos técnicos com precisão sem repetir substantivos, usamos orações relativas restritivas: 'who/that' para pessoas (profissionais de TI, usuários) e 'which/that' para coisas (dispositivos, programas, protocolos). Não colocamos vírgula antes de 'that' em definições essenciais.",
+    "formula": "[Termo técnico] is a device/program/person + which / who / that + definição",
+    "sortOrder": 17,
+    "iconEmoji": "🔍",
+    "examples": [
+      {
+        "sentence": "A compiler is a program that translates high-level source code into machine code.",
+        "translation": "Um compilador é um programa que traduz código-fonte de alto nível em código de máquina.",
+        "highlight": "a program that translates",
+        "note": "'Which' ou 'that' substitui o sujeito 'it' ao definir software e hardware.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "A Database Administrator is the specialist who keeps company tables indexed and backed up.",
+        "translation": "Um administrador de banco de dados é o especialista que mantém as tabelas da empresa indexadas e com backup.",
+        "highlight": "the specialist who keeps",
+        "note": "Use 'who' (ou 'that') quando o termo definido for um profissional.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "An applet is a small application which runs inside a web browser window.",
+        "translation": "Um applet é um pequeno aplicativo que roda dentro da janela de um navegador web.",
+        "highlight": "which runs",
+        "note": "O verbo após 'which/that' concorda com o substantivo anterior ('a small application -> runs').",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 76,
+    "levelId": 4,
+    "grammarTopic": "word building suffixes and prefixes e- cyber-",
+    "title": "Formação de Palavras em TI: Sufixos & Prefixos (Infotech)",
+    "explanation": "Em tecnologia, novas palavras surgem rapidamente combinando prefixos ('e-' de eletrônico, 'cyber-' de rede digital, 're-' de repetir, 'un-' de reverter) e sufixos: pessoas/ferramentas ('-er/-or': compiler, scanner, browser), processos ('-tion/-ment': encryption, attachment), qualidades ('-ability': scalability, usability) e capacidade ('-able': pluggable, upgradeable).",
+    "formula": "Verbo + -er/-or (agente/programa) | Adjetivo/Verbo + -tion/-ity (processo/conceito) | e- / cyber- + termo",
+    "sortOrder": 18,
+    "iconEmoji": "🔤",
+    "examples": [
+      {
+        "sentence": "Rasterize turns vector artwork into pixels, while encryption converts plain files into secure cipher text.",
+        "translation": "Rasterizar transforma arte vetorial em pixels, enquanto criptografia converte arquivos comuns em texto cifrado seguro.",
+        "highlight": "Rasterize / encryption",
+        "note": "Sufixo '-ize' forma verbos técnicos; '-tion' forma substantivos de processo.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "E-commerce sites rely on cybersecurity firewalls to protect digital certificates from cybercriminals.",
+        "translation": "Sites de e-commerce dependem de firewalls de cibersegurança para proteger certificados digitais contra cibercriminosos.",
+        "highlight": "E-commerce / cybersecurity / cybercriminals",
+        "note": "O prefixo 'e-' marca comércio/documentos eletrônicos; 'cyber-' marca segurança e ambiente digital.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Cloud elasticity and interoperability improve system reliability during traffic peaks.",
+        "translation": "Elasticidade e interoperabilidade em nuvem melhoram a confiabilidade do sistema durante picos de tráfego.",
+        "highlight": "elasticity / interoperability / reliability",
+        "note": "O sufixo '-ity' cria substantivos abstratos muito comuns em arquitetura de software.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 77,
+    "levelId": 4,
+    "grammarTopic": "engineering functions allow enable permit ensure prevent",
+    "title": "Funções Técnicas: Allow, Enable, Permit, Ensure & Prevent (Engineering)",
+    "explanation": "Em inglês de engenharia e sistemas (Cambridge Engineering U1), escolhemos verbos exatos para descrever o que um mecanismo faz: 'allow/enable/permit + objeto + to + infinitivo' (tornar possível), 'ensure (that)...' (garantir com segurança que algo ocorra) e 'prevent + objeto + from + -ing' (impedir falha ou contato).",
+    "formula": "enable/allow + [objeto] + to [verbo] | prevent + [objeto] + from [verbo-ing] | ensure (that)...",
+    "sortOrder": 19,
+    "iconEmoji": "⚙️",
+    "examples": [
+      {
+        "sentence": "Surge protectors prevent voltage spikes from damaging sensitive motherboard capacitors.",
+        "translation": "Protetores contra surtos impedem que picos de tensão danifiquem capacitores sensíveis da placa-mãe.",
+        "highlight": "prevent voltage spikes from damaging",
+        "note": "Padrão obrigatório: 'prevent + algo + from + verbo com -ing' (nunca use 'to').",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Bluetooth chips enable mobile handsets to exchange files over short-range radio links.",
+        "translation": "Chips Bluetooth permitem que celulares troquem arquivos por enlaces de rádio de curto alcance.",
+        "highlight": "enable mobile handsets to exchange",
+        "note": "'Enable' e 'allow' sempre pedem 'to + infinitivo' após o objeto.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Automated checksums ensure that downloaded software packages have not been altered.",
+        "translation": "Somas de verificação automáticas garantem que pacotes de software baixados não foram alterados.",
+        "highlight": "ensure that",
+        "note": "Use 'ensure' (não 'enable') quando o objetivo for segurança e garantia de resultado.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 78,
+    "levelId": 4,
+    "grammarTopic": "countable and uncountable nouns in IT",
+    "title": "Contáveis vs. Incontáveis em TI: Data, Software & Equipment",
+    "explanation": "Armadilha clássica no inglês técnico: substantivos como 'software', 'hardware', 'equipment', 'information', 'feedback', 'storage', 'bandwidth', 'spam' e 'data' (no uso corporativo moderno) são incontáveis! Nunca diga 'an equipment', 'two softwares' ou 'informations' — use 'a piece of hardware/software/equipment', 'some information' ou 'much bandwidth'.",
+    "formula": "Incontáveis sem 's' e sem 'a/an': some software, much bandwidth, a piece of equipment",
+    "sortOrder": 20,
+    "iconEmoji": "📦",
+    "examples": [
+      {
+        "sentence": "We installed new diagnostic equipment and antivirus software on every terminal.",
+        "translation": "Instalamos novos equipamentos de diagnóstico e software antivírus em cada terminal.",
+        "highlight": "equipment / software",
+        "note": "'Equipment' e 'software' permanecem sempre no singular incontável.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "A firewall filters out unwanted spam and blocks unauthorized access to confidential information.",
+        "translation": "Um firewall filtra spam indesejado e bloqueia acesso não autorizado a informações confidenciais.",
+        "highlight": "spam / information",
+        "note": "Diga 'confidential information' ou 'pieces of information', nunca 'informations'.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "How much bandwidth does a multipoint videoconference require per channel?",
+        "translation": "Quanta largura de banda uma videoconferência multiponto exige por canal?",
+        "highlight": "How much bandwidth",
+        "note": "'Bandwidth' e 'memory' são incontáveis -> use 'How much', e não 'How many'.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 79,
+    "levelId": 5,
+    "grammarTopic": "ergonomics health safety precautions and written notices",
+    "title": "Ergonomia, Segurança & Precauções Técnicas (Infotech & Engineering)",
+    "explanation": "Para redigir normas de ergonomia no escritório (Infotech U7/U9) e avisos de segurança industrial (Cambridge U7), usamos 'should/must + verbo base', imperativos negativos ('Never...', 'Do not...'), e verbos de cautela ('Make sure you...', 'Take care not to...', 'Avoid + -ing') ao tratar de EPIs ('PPE'), altura ou eletricidade.",
+    "formula": "Make sure you + [verbo] | Avoid + [verbo-ing] | Never attempt to + [verbo] without + [PPE]",
+    "sortOrder": 18,
+    "iconEmoji": "🦺",
+    "examples": [
+      {
+        "sentence": "Position the top of your flat-panel monitor at eye level and avoid resting wrists directly on hard desk edges.",
+        "translation": "Posicione o topo do monitor de tela plana na altura dos olhos e evite apoiar os pulsos diretamente em bordas rígidas da mesa.",
+        "highlight": "avoid resting wrists",
+        "note": "'Avoid' exige gerúndio ('resting'), prevenindo lesões por esforço repetitivo ('RSI').",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Disconnect mains electricity before removing the tower cover; otherwise you risk a severe electric shock.",
+        "translation": "Desconecte a rede elétrica antes de remover a tampa da torre; caso contrário você corre risco de choque elétrico grave.",
+        "highlight": "Disconnect ... before removing",
+        "note": "'Before + -ing' torna instruções de segurança curtas e diretas.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Wearing safety goggles and ear protection is mandatory at all times inside the machining workshop.",
+        "translation": "O uso de óculos de segurança e proteção auricular é obrigatório em tempo integral dentro da oficina de usinagem.",
+        "highlight": "Wearing safety goggles ... is mandatory",
+        "note": "Gerúndio como sujeito + 'is mandatory' é padrão formal em avisos de EPI ('PPE').",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 80,
+    "levelId": 5,
+    "grammarTopic": "engineering materials properties assembly positions tolerances",
+    "title": "Materiais, Montagem, Posições & Tolerâncias (Engineering)",
+    "explanation": "Em desenhos técnicos e fabricação (Cambridge U2–U4), descrevemos composição ('made of', 'alloyed with', 'coated with galvanized zinc'), propriedades ('tensile strength', 'ductility', 'brittleness'), uniões ('bolted to', 'welded onto', 'soldered to'), posições relativas ('adjacent to', 'flush with', 'perpendicular to') e tolerâncias ('within plus or minus 0.05 mm').",
+    "formula": "[Peça] is made of/coated with [Material] | mounted flush with / perpendicular to [Peça B] | within ± [valor]",
+    "sortOrder": 19,
+    "iconEmoji": "📐",
+    "examples": [
+      {
+        "sentence": "Copper traces on a circuit board offer high conductivity, while ceramic insulators resist thermal stress.",
+        "translation": "Trilhas de cobre numa placa de circuito oferecem alta condutividade, enquanto isolantes cerâmicos resistem ao estresse térmico.",
+        "highlight": "conductivity / ceramic insulators",
+        "note": "Combine substantivos de propriedade ('conductivity, ductility') para especificações.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "The outer steel frame is bolted to the concrete plinth and aligned perpendicular to the main conveyor.",
+        "translation": "A estrutura externa de aço é parafusada ao pedestal de concreto e alinhada perpendicularmente à esteira principal.",
+        "highlight": "bolted to / perpendicular to",
+        "note": "Preposição após 'bolted/welded/adjacent/perpendicular' em posicionamento é 'to'; para nivelamento é 'flush with'.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Shaft dimensions require a tight tolerance of plus or minus 0.02 mm to ensure an accurate interference fit.",
+        "translation": "Dimensões do eixo exigem tolerância estreita de mais ou menos 0,02 mm para garantir um ajuste por interferência preciso.",
+        "highlight": "plus or minus / interference fit",
+        "note": "'Clearance fit' indica folga livre; 'interference fit' indica encaixe sob pressão.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 81,
+    "levelId": 5,
+    "grammarTopic": "fault diagnosis cause effect and past modal deduction",
+    "title": "Diagnóstico de Falhas & Deduções no Passado (Engineering)",
+    "explanation": "Ao investigar falhas em equipamentos ou servidores ('Breaking point' & 'Theory and practice', Cambridge U5/U9), ligamos causa e consequência ('due to', 'caused by', 'resulting in') e fazemos deduções lógicas sobre o passado com modais perfeitos: 'must have + particípio' (certeza alta), 'could/might have + particípio' (possibilidade) e 'can't have + particípio' (impossibilidade).",
+    "formula": "caused by / due to + [causa] | Sujeito + must have / might have + particípio passado",
+    "sortOrder": 20,
+    "iconEmoji": "🔎",
+    "examples": [
+      {
+        "sentence": "The sudden motor shutdown must have been caused by overheating after the cooling fan jammed.",
+        "translation": "O desligamento repentino do motor deve ter sido causado por superaquecimento depois que a ventoinha travou.",
+        "highlight": "must have been caused by",
+        "note": "Combina dedução forte no passado ('must have been') com agente da causa ('caused by').",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Saltwater abrasion and cyclic fatigue resulted in premature metal fracture along the joint.",
+        "translation": "Abrasão por água salgada e fadiga cíclica resultaram em fratura metálica prematura ao longo da junta.",
+        "highlight": "resulted in",
+        "note": "'Due to / caused by' apontam para a causa; 'resulted in / led to' apontam para o efeito.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "This packet loss might have occurred due to a damaged CAT-5 cable rather than a firewall bug.",
+        "translation": "Essa perda de pacotes pode ter ocorrido devido a um cabo CAT-5 danificado em vez de um bug de firewall.",
+        "highlight": "might have occurred due to",
+        "note": "'Might have' mantém hipótese aberta durante a análise preliminar de causa raiz.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 82,
+    "levelId": 6,
+    "grammarTopic": "phrasal verbs in computing and IT support",
+    "title": "Phrasal Verbs em Computação & Suporte Técnico (Infotech & CYEV)",
+    "explanation": "No dia a dia de TI e internet, verbos frasais substituem termos formais: 'boot up' (inicializar), 'shut down' (desligar), 'plug in / unplug' (conectar/desconectar), 'log on / log off' (entrar/sair de sessão), 'back up' (fazer cópia de segurança), 'key in / type in' (digitar), 'scroll up/down' (rolar tela), 'zoom in/out' (ampliar/reduzir), 'top up' (recarregar crédito) e 'print out' (imprimir).",
+    "formula": "Verbo + partícula (separável com pronome: 'plug it in', 'back it up', nunca 'back up it')",
+    "sortOrder": 14,
+    "iconEmoji": "🔌",
+    "examples": [
+      {
+        "sentence": "Back up your SQL database to an external SSD before you shut the main server down.",
+        "translation": "Faça backup do seu banco de dados SQL em um SSD externo antes de desligar o servidor principal.",
+        "highlight": "Back up ... shut ... down",
+        "note": "Substantivos podem ir depois ou entre as duas palavras; pronomes ('it') vão sempre no meio ('shut it down').",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Wait until the OS finishes booting up, then log onto the intranet with your domain credentials.",
+        "translation": "Espere o sistema operacional terminar de inicializar e então entre na intranet com suas credenciais de domínio.",
+        "highlight": "booting up / log onto",
+        "note": "'Log onto / log into' + sistema; 'log off' para encerrar a sessão.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Scroll down to the bottom margin, zoom in on the footnote, and print out two copies.",
+        "translation": "Role até a margem inferior, dê zoom na nota de rodapé e imprima duas cópias.",
+        "highlight": "Scroll down / zoom in / print out",
+        "note": "Phrasal verbs curtos dominam instruções orais de suporte e edição.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 83,
+    "levelId": 6,
+    "grammarTopic": "measurable parameters monitoring and approximate figures",
+    "title": "Monitoramento, Controle & Valores Aproximados (Engineering)",
+    "explanation": "Em sistemas automatizados (PLC/SCADA) e leitura de sensores (Cambridge U8), comunicamos valores aproximados com naturalidade ('roughly 450 RPM', 'approximately 85%', 'well over 100 volts', 'just under 2 ms') e descrevemos picos ou oscilações breves ('a momentary blip', 'a gradual rise', 'peak demand').",
+    "formula": "roughly / approximately + número | well over / just under + limite | threshold exceeded",
+    "sortOrder": 15,
+    "iconEmoji": "📊",
+    "examples": [
+      {
+        "sentence": "When grid power reaches peak demand, monitoring sensors detect a slight drop in alternating current frequency.",
+        "translation": "Quando a rede elétrica atinge a demanda de pico, sensores de monitoramento detectam leve queda na frequência de corrente alternada.",
+        "highlight": "peak demand / slight drop",
+        "note": "Use 'slight' para variações pequenas e 'momentary blip' para picos passageiros.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "The transducer measured an output pressure of roughly 4.2 bar, just under the safety threshold.",
+        "translation": "O transdutor mediu pressão de saída de aproximadamente 4,2 bar, logo abaixo do limiar de segurança.",
+        "highlight": "roughly / just under the safety threshold",
+        "note": "'Just under' = ligeiramente abaixo; 'well over' = bem acima.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Automated PLCs operate continuously on a start-run-stop-wait cycle without manual intervention.",
+        "translation": "CLPs automatizados operam continuamente em ciclo iniciar-executar-parar-aguardar sem intervenção manual.",
+        "highlight": "operate continuously",
+        "note": "Advérbio após o verbo principal descreve regime de operação constante.",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 84,
+    "levelId": 6,
+    "grammarTopic": "future forms and emerging ICT predictions",
+    "title": "Formas Futuras & Tecnologias Emergentes em TI (Infotech U30)",
+    "explanation": "Para prever avanços futuros em computação (IA, nanotecnologia, biometria, computação ubíqua), usamos quatro formas: 'will + infinitivo' (previsões gerais), 'going to' (planos e evidências presentes), 'Future Continuous' ('will be + -ing' para ações em andamento num ponto futuro: 'In ten years, wearable sensors will be monitoring health') e 'Future Perfect' ('will have + particípio' para conquistas concluídas antes de um prazo: 'By 2035, AI tools will have automated routine QA').",
+    "formula": "will be + verbo-ing (em curso no futuro) | By [ano], sujeito + will have + particípio (concluído até lá)",
+    "sortOrder": 16,
+    "iconEmoji": "🤖",
+    "examples": [
+      {
+        "sentence": "In the near future, biometric wearables will be transmitting health telemetry seamlessly to hospital EHR systems.",
+        "translation": "Num futuro próximo, vestíveis biométricos estarão transmitindo telemetria de saúde continuamente para prontuários eletrônicos hospitalares.",
+        "highlight": "will be transmitting",
+        "note": "Future Continuous retrata tendências já em operação contínua no futuro.",
+        "isCorrect": true
+      },
+      {
+        "sentence": "By the end of the decade, machine learning algorithms will have transformed how robots recognize complex terrain.",
+        "translation": "Até o fim da década, algoritmos de aprendizado de máquina terão transformado a forma como robôs reconhecem terrenos complexos.",
+        "highlight": "will have transformed",
+        "note": "'By + tempo futuro' pede normalmente o Future Perfect ('will have + past participle').",
+        "isCorrect": true
+      },
+      {
+        "sentence": "Our R&D department is going to prototype a low-power embedded chip next quarter.",
+        "translation": "Nosso departamento de P&D vai prototipar um chip embarcado de baixo consumo no próximo trimestre.",
+        "highlight": "is going to prototype",
+        "note": "Use 'be going to' quando o plano de engenharia já estiver decidido.",
+        "isCorrect": true
+      }
+    ]
   }
 ]

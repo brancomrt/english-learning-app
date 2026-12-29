@@ -1896,5 +1896,567 @@
       }
     ],
     "prompt_text": "What distinguishes primary market research from secondary market research?"
+  },
+  {
+    "id": 967,
+    "level_id": 6,
+    "category_id": 17,
+    "answer_text": "Engineers choose an interference fit when shaft bearings must remain pressed tightly without bolts.",
+    "context_text": "Cambridge Eng (U4): Pergunte qual ajuste de engenharia mantém rolamentos prensados sem parafusos.",
+    "question_type": "WH_WHICH",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "clearance fit vs interference fit",
+    "difficulty_score": 6,
+    "xp_reward": 40,
+    "sort_order": 38,
+    "accepted_answers": [
+      {
+        "id": 1715,
+        "question_text": "Which fit do engineers choose when shaft bearings must remain pressed tightly without bolts?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1716,
+        "question_text": "Which assembly fit locks bearings under pressure?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 2131,
+        "hint_order": 1,
+        "hint_text": "Use 'Which fit do engineers choose...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 2132,
+        "hint_order": 2,
+        "hint_text": "Termo: 'interference fit'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 2133,
+        "hint_order": 3,
+        "hint_text": "Which fit do engineers choose when shaft bearings must remain pressed tightly without bolts?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 968,
+    "level_id": 6,
+    "category_id": 17,
+    "answer_text": "The unexpected shutdown must have been caused by severe bearing fatigue inside the turbine.",
+    "context_text": "Cambridge Eng (U5): Pergunte o que deve ter causado a parada inesperada.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "past modal deduction: must have been caused by",
+    "difficulty_score": 6,
+    "xp_reward": 40,
+    "sort_order": 39,
+    "accepted_answers": [
+      {
+        "id": 1717,
+        "question_text": "What must have caused the unexpected turbine shutdown?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1718,
+        "question_text": "What could have caused the unexpected shutdown?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 2134,
+        "hint_order": 1,
+        "hint_text": "Pergunta de dedução com modal perfeito: 'What must have caused...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 2135,
+        "hint_order": 2,
+        "hint_text": "Termos: 'bearing fatigue', 'shutdown'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 2136,
+        "hint_order": 3,
+        "hint_text": "What must have caused the unexpected turbine shutdown?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 969,
+    "level_id": 6,
+    "category_id": 17,
+    "answer_text": "Automated PLCs detect pressure overloads whenever transducer values rise past the safety threshold.",
+    "context_text": "Cambridge Eng (U8): Pergunte como CLPs automatizados detectam sobrecargas de pressão.",
+    "question_type": "WH_HOW",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "monitoring thresholds & transducers",
+    "difficulty_score": 6,
+    "xp_reward": 40,
+    "sort_order": 40,
+    "accepted_answers": [
+      {
+        "id": 1719,
+        "question_text": "How do automated PLCs detect pressure overloads?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1720,
+        "question_text": "How does the monitoring system detect pressure overloads?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 2137,
+        "hint_order": 1,
+        "hint_text": "Use 'How do automated PLCs detect...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 2138,
+        "hint_order": 2,
+        "hint_text": "Termos: 'transducer', 'safety threshold'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 2139,
+        "hint_order": 3,
+        "hint_text": "How do automated PLCs detect pressure overloads?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 970,
+    "level_id": 6,
+    "category_id": 18,
+    "answer_text": "Administrators always back up critical schemas before shutting database nodes down for patching.",
+    "context_text": "Infotech (U27) & CYEV: Pergunte quando administradores fazem backup de schemas críticos.",
+    "question_type": "WH_WHEN",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "phrasal verbs: boot up & back up",
+    "difficulty_score": 6,
+    "xp_reward": 40,
+    "sort_order": 41,
+    "accepted_answers": [
+      {
+        "id": 1721,
+        "question_text": "When do administrators back up critical schemas?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1722,
+        "question_text": "When should admins back up critical database schemas?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 2140,
+        "hint_order": 1,
+        "hint_text": "Use 'When do administrators back up...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 2141,
+        "hint_order": 2,
+        "hint_text": "Phrasal verb: 'back up'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 2142,
+        "hint_order": 3,
+        "hint_text": "When do administrators back up critical schemas?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 971,
+    "level_id": 6,
+    "category_id": 16,
+    "answer_text": "Yes, AI testing pipelines will have automated most regression checks by 2035.",
+    "context_text": "Infotech (U30): Pergunte se pipelines de IA terão automatizado testes de regressão até 2035.",
+    "question_type": "YES_NO",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "future perfect in emerging ICT",
+    "difficulty_score": 6,
+    "xp_reward": 40,
+    "sort_order": 42,
+    "accepted_answers": [
+      {
+        "id": 1723,
+        "question_text": "Will AI testing pipelines have automated most regression checks by 2035?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1724,
+        "question_text": "Will AI tools have automated regression checks by 2035?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 2143,
+        "hint_order": 1,
+        "hint_text": "No Future Perfect, inicie com 'Will + sujeito + have + particípio...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 2144,
+        "hint_order": 2,
+        "hint_text": "Marcador temporal: 'by 2035'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 2145,
+        "hint_order": 3,
+        "hint_text": "Will AI testing pipelines have automated most regression checks by 2035?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 972,
+    "level_id": 6,
+    "category_id": 17,
+    "answer_text": "Technicians solder PCB components rather than welding them because lower heat protects delicate silicon chips.",
+    "context_text": "Cambridge Eng (U3): Pergunte por que técnicos soldam com estanho (solder) em vez de solda pesada (weld).",
+    "question_type": "WH_WHY",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "welding vs soldering difference",
+    "difficulty_score": 6,
+    "xp_reward": 40,
+    "sort_order": 43,
+    "accepted_answers": [
+      {
+        "id": 1725,
+        "question_text": "Why do technicians solder PCB components rather than welding them?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1726,
+        "question_text": "Why should technicians solder electronic boards instead of welding them?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 2146,
+        "hint_order": 1,
+        "hint_text": "Use 'Why do technicians solder...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 2147,
+        "hint_order": 2,
+        "hint_text": "Verbos contrastados: 'solder' vs 'weld'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 2148,
+        "hint_order": 3,
+        "hint_text": "Why do technicians solder PCB components rather than welding them?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 973,
+    "level_id": 6,
+    "category_id": 17,
+    "answer_text": "Yes, streamlining outer fuselage contours reduces aerodynamic drag dramatically.",
+    "context_text": "Cambridge Eng (U10): Forme uma tag question sobre fuselagens aerodinâmicas reduzirem arrasto.",
+    "question_type": "TAG",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "aerodynamic drag vs fuel efficiency",
+    "difficulty_score": 6,
+    "xp_reward": 40,
+    "sort_order": 44,
+    "accepted_answers": [
+      {
+        "id": 1727,
+        "question_text": "Streamlining outer fuselage contours reduces aerodynamic drag dramatically, doesn't it?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      }
+    ],
+    "hints": [
+      {
+        "id": 2149,
+        "hint_order": 1,
+        "hint_text": "Gerúndio como sujeito singular ('reduces') -> tag ', doesn't it?'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 2150,
+        "hint_order": 2,
+        "hint_text": "Termo: 'aerodynamic drag'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 2151,
+        "hint_order": 3,
+        "hint_text": "Streamlining outer fuselage contours reduces aerodynamic drag dramatically, doesn't it?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 974,
+    "level_id": 6,
+    "category_id": 17,
+    "answer_text": "Engineering directors review cost, tolerances, and market feasibility before authorizing factory tooling.",
+    "context_text": "Cambridge Eng (U6): Pergunte o que diretores de engenharia revisam antes de autorizar ferramental.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "feasibility study timing",
+    "difficulty_score": 6,
+    "xp_reward": 40,
+    "sort_order": 45,
+    "accepted_answers": [
+      {
+        "id": 1728,
+        "question_text": "What do engineering directors review before authorizing factory tooling?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1729,
+        "question_text": "What must directors check before authorizing factory tooling?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 2152,
+        "hint_order": 1,
+        "hint_text": "Use 'What do engineering directors review...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 2153,
+        "hint_order": 2,
+        "hint_text": "Termo: 'feasibility'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 2154,
+        "hint_order": 3,
+        "hint_text": "What do engineering directors review before authorizing factory tooling?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 975,
+    "level_id": 6,
+    "category_id": 17,
+    "answer_text": "Metals lengthen under summer heat.",
+    "context_text": "Cambridge Eng (U2/5): Explique usando 'thermal expansion'.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "thermal expansion compensation",
+    "difficulty_score": 6,
+    "xp_reward": 40,
+    "sort_order": 46,
+    "accepted_answers": [
+      {
+        "id": 1730,
+        "question_text": "Because expansion joints safely absorb seasonal thermal expansion without buckling metal structures.",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1731,
+        "question_text": "To absorb thermal expansion so hot steel beams do not warp or crack.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 2155,
+        "hint_order": 1,
+        "hint_text": "Comece com 'Because...' ou 'To absorb...' usando 'thermal expansion'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 2156,
+        "hint_order": 2,
+        "hint_text": "Termos: 'absorption', 'thermal expansion'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 2157,
+        "hint_order": 3,
+        "hint_text": "Because expansion joints safely absorb seasonal thermal expansion without buckling metal structures.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Why do bridge and pipe designers include expansion joints in long metal spans?"
+  },
+  {
+    "id": 976,
+    "level_id": 6,
+    "category_id": 18,
+    "answer_text": "Pronoun rule for separable phrasal verbs.",
+    "context_text": "Infotech (U27): Escolha e justifique a posição do pronome 'it'.",
+    "question_type": "WH_WHERE",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "pronoun placement in separable phrasal verbs",
+    "difficulty_score": 6,
+    "xp_reward": 40,
+    "sort_order": 47,
+    "accepted_answers": [
+      {
+        "id": 1732,
+        "question_text": "'Back it up' is correct because object pronouns always sit between the verb and particle in separable phrasal verbs.",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1733,
+        "question_text": "Always say 'back it up'; pronouns go in the middle before the particle.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 2158,
+        "hint_order": 1,
+        "hint_text": "Diga que 'Back it up' está correto pois pronomes ficam no meio.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 2159,
+        "hint_order": 2,
+        "hint_text": "Compare com 'back up the file'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 2160,
+        "hint_order": 3,
+        "hint_text": "'Back it up' is correct because object pronouns always sit between the verb and particle in separable phrasal verbs.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Which phrasing is grammatically correct with the pronoun 'it': 'back up it' or 'back it up'?"
+  },
+  {
+    "id": 977,
+    "level_id": 6,
+    "category_id": 17,
+    "answer_text": "Use approximation modifiers.",
+    "context_text": "Cambridge Eng (U8): Formule uma leitura aproximada natural.",
+    "question_type": "WH_HOW",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "reporting approximate sensor readings",
+    "difficulty_score": 6,
+    "xp_reward": 40,
+    "sort_order": 48,
+    "accepted_answers": [
+      {
+        "id": 1734,
+        "question_text": "State that system pressure measured roughly 4.2 bar, just under the safety threshold.",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1735,
+        "question_text": "Say the pressure reached approximately 4.2 bar during peak load.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 2161,
+        "hint_order": 1,
+        "hint_text": "Use 'roughly' ou 'approximately' ou 'just under'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 2162,
+        "hint_order": 2,
+        "hint_text": "Valor-modelo: 'roughly 4.2 bar'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 2163,
+        "hint_order": 3,
+        "hint_text": "State that system pressure measured roughly 4.2 bar, just under the safety threshold.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "How should an engineer report a pressure reading of 4.18 bar when summarizing roughly 4.2 bar?"
+  },
+  {
+    "id": 978,
+    "level_id": 6,
+    "category_id": 16,
+    "answer_text": "Action in progress in future vs completed before deadline.",
+    "context_text": "Infotech (U30): Contraste Future Continuous e Future Perfect.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "Future Continuous vs Future Perfect",
+    "difficulty_score": 6,
+    "xp_reward": 40,
+    "sort_order": 49,
+    "accepted_answers": [
+      {
+        "id": 1736,
+        "question_text": "Future Continuous describes an ongoing activity at a future time, whereas Future Perfect marks a milestone finished before a future deadline.",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1737,
+        "question_text": "Will be -ing shows progress in the future, while will have + past participle shows completion before a deadline.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 2164,
+        "hint_order": 1,
+        "hint_text": "Contraste 'ongoing activity' com 'completed before a deadline'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 2165,
+        "hint_order": 2,
+        "hint_text": "Tempos: Future Continuous vs Future Perfect.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 2166,
+        "hint_order": 3,
+        "hint_text": "Future Continuous describes an ongoing activity at a future time, whereas Future Perfect marks a milestone finished before a future deadline.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "What is the difference between 'Wearables will be monitoring vitals' and 'AI will have automated testing by 2035'?"
   }
 ]

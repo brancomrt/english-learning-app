@@ -3564,5 +3564,567 @@
       }
     ],
     "prompt_text": "What does 'salary commensurate with experience' mean in an IT job posting?"
+  },
+  {
+    "id": 931,
+    "level_id": 3,
+    "category_id": 7,
+    "answer_text": "A compiler is a program that translates source code into machine code.",
+    "context_text": "Infotech (U3/24): Pergunte o que um compilador faz.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "defining relative clauses: compiler",
+    "difficulty_score": 3,
+    "xp_reward": 25,
+    "sort_order": 68,
+    "accepted_answers": [
+      {
+        "id": 1646,
+        "question_text": "What does a compiler translate source code into?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1647,
+        "question_text": "What is a compiler?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 2023,
+        "hint_order": 1,
+        "hint_text": "Use 'What does a compiler translate...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 2024,
+        "hint_order": 2,
+        "hint_text": "Termos: 'source code', 'machine code'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 2025,
+        "hint_order": 3,
+        "hint_text": "What does a compiler translate source code into?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 932,
+    "level_id": 3,
+    "category_id": 7,
+    "answer_text": "Yes, they have lived in London for three years and opened the office in 2023.",
+    "context_text": "Stage 4 (L55): Pergunte há quanto tempo ou se eles moram em Londres há três anos.",
+    "question_type": "YES_NO",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "Present Perfect vs Past Simple (ago)",
+    "difficulty_score": 3,
+    "xp_reward": 25,
+    "sort_order": 69,
+    "accepted_answers": [
+      {
+        "id": 1648,
+        "question_text": "Have they lived in London for three years?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1649,
+        "question_text": "Have they lived in London for three years and opened the office in 2023?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 2026,
+        "hint_order": 1,
+        "hint_text": "No Present Perfect, inicie com 'Have they lived...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 2027,
+        "hint_order": 2,
+        "hint_text": "Duração: 'for three years'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 2028,
+        "hint_order": 3,
+        "hint_text": "Have they lived in London for three years?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 933,
+    "level_id": 3,
+    "category_id": 21,
+    "answer_text": "Shareware expects users to pay a small license fee after a free trial period ends.",
+    "context_text": "CYEV (2.5): Pergunte o que o shareware espera após o período de teste.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "freeware vs shareware license",
+    "difficulty_score": 3,
+    "xp_reward": 25,
+    "sort_order": 70,
+    "accepted_answers": [
+      {
+        "id": 1650,
+        "question_text": "What does shareware expect users to pay after a free trial period ends?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1651,
+        "question_text": "What does shareware ask for after the trial period?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 2029,
+        "hint_order": 1,
+        "hint_text": "Use 'What does shareware expect users to pay...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 2030,
+        "hint_order": 2,
+        "hint_text": "Substantivo: 'shareware'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 2031,
+        "hint_order": 3,
+        "hint_text": "What does shareware expect users to pay after a free trial period ends?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 934,
+    "level_id": 3,
+    "category_id": 8,
+    "answer_text": "Cut or copied text waits inside the system clipboard until you paste it elsewhere.",
+    "context_text": "CYEV (2.8): Pergunte onde o texto recortado ou copiado fica guardado.",
+    "question_type": "WH_WHERE",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "word processing clipboard",
+    "difficulty_score": 3,
+    "xp_reward": 25,
+    "sort_order": 71,
+    "accepted_answers": [
+      {
+        "id": 1652,
+        "question_text": "Where does cut or copied text wait until you paste it?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1653,
+        "question_text": "Where is cut or copied text stored temporarily?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 2032,
+        "hint_order": 1,
+        "hint_text": "Use 'Where does + sujeito + wait...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 2033,
+        "hint_order": 2,
+        "hint_text": "Termo: 'clipboard'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 2034,
+        "hint_order": 3,
+        "hint_text": "Where does cut or copied text wait until you paste it?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 935,
+    "level_id": 3,
+    "category_id": 9,
+    "answer_text": "Star topology connects every workstation directly to a central network hub or server.",
+    "context_text": "CYEV (1.14): Pergunte como a topologia em estrela conecta os computadores.",
+    "question_type": "WH_HOW",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "star topology LAN layout",
+    "difficulty_score": 3,
+    "xp_reward": 25,
+    "sort_order": 72,
+    "accepted_answers": [
+      {
+        "id": 1654,
+        "question_text": "How does star topology connect workstations on a LAN?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1655,
+        "question_text": "How does star topology connect computers?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 2035,
+        "hint_order": 1,
+        "hint_text": "Use 'How does star topology connect...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 2036,
+        "hint_order": 2,
+        "hint_text": "Termos: 'star topology', 'central hub'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 2037,
+        "hint_order": 3,
+        "hint_text": "How does star topology connect workstations on a LAN?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 936,
+    "level_id": 3,
+    "category_id": 7,
+    "answer_text": "Designers convert images from RGB to CMYK because printing presses mix four physical ink colors.",
+    "context_text": "CYEV (2.10): Pergunte por que designers convertem RGB em CMYK.",
+    "question_type": "WH_WHY",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "CMYK conversion before print",
+    "difficulty_score": 3,
+    "xp_reward": 25,
+    "sort_order": 73,
+    "accepted_answers": [
+      {
+        "id": 1656,
+        "question_text": "Why do designers convert images from RGB to CMYK?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1657,
+        "question_text": "Why should designers convert RGB to CMYK before printing?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 2038,
+        "hint_order": 1,
+        "hint_text": "Use 'Why do designers convert...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 2039,
+        "hint_order": 2,
+        "hint_text": "Siglas: 'RGB', 'CMYK'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 2040,
+        "hint_order": 3,
+        "hint_text": "Why do designers convert images from RGB to CMYK?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 937,
+    "level_id": 3,
+    "category_id": 34,
+    "answer_text": "Yes, we should keep testing backups regularly to avoid losing work.",
+    "context_text": "Stage 4 (L54): Forme uma tag question confirmando que devemos continuar testando backups.",
+    "question_type": "TAG",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "Stage 4 keep + -ing",
+    "difficulty_score": 3,
+    "xp_reward": 25,
+    "sort_order": 74,
+    "accepted_answers": [
+      {
+        "id": 1658,
+        "question_text": "We should keep testing backups regularly, shouldn't we?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      }
+    ],
+    "hints": [
+      {
+        "id": 2041,
+        "hint_order": 1,
+        "hint_text": "Modal afirmativo 'should' gera tag negativa ', shouldn't we?'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 2042,
+        "hint_order": 2,
+        "hint_text": "Estrutura: 'keep testing'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 2043,
+        "hint_order": 3,
+        "hint_text": "We should keep testing backups regularly, shouldn't we?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 938,
+    "level_id": 3,
+    "category_id": 21,
+    "answer_text": "An EFTPOS terminal transfers funds directly from the customer's bank account via debit card.",
+    "context_text": "CYEV (1.15): Pergunte qual terminal transfere fundos diretamente da conta bancária.",
+    "question_type": "WH_WHICH",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "EPOS vs EFTPOS card transfer",
+    "difficulty_score": 3,
+    "xp_reward": 25,
+    "sort_order": 75,
+    "accepted_answers": [
+      {
+        "id": 1659,
+        "question_text": "Which terminal does a shop use to transfer funds directly from the customer's bank account?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1660,
+        "question_text": "Which payment terminal transfers bank funds via debit card?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 2044,
+        "hint_order": 1,
+        "hint_text": "Use 'Which terminal does a shop use...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 2045,
+        "hint_order": 2,
+        "hint_text": "Sigla: 'EFTPOS'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 2046,
+        "hint_order": 3,
+        "hint_text": "Which terminal does a shop use to transfer funds directly from the customer's bank account?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 939,
+    "level_id": 3,
+    "category_id": 34,
+    "answer_text": "Enjoyable activities versus humor.",
+    "context_text": "Stage 4 (L58): Diferencie 'fun' e 'funny'.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "fun vs funny Stage 4",
+    "difficulty_score": 3,
+    "xp_reward": 25,
+    "sort_order": 76,
+    "accepted_answers": [
+      {
+        "id": 1661,
+        "question_text": "Fun describes something enjoyable that makes you happy, whereas funny describes something comical that makes you laugh.",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1662,
+        "question_text": "Fun means enjoyable, while funny means comical or amusing.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 2047,
+        "hint_order": 1,
+        "hint_text": "Contraste 'enjoyable' vs 'makes you laugh'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 2048,
+        "hint_order": 2,
+        "hint_text": "Use 'whereas' ou 'while'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 2049,
+        "hint_order": 3,
+        "hint_text": "Fun describes something enjoyable that makes you happy, whereas funny describes something comical that makes you laugh.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "What is the difference between 'fun' and 'funny'?"
+  },
+  {
+    "id": 940,
+    "level_id": 3,
+    "category_id": 7,
+    "answer_text": "Input, processing, and output devices.",
+    "context_text": "Infotech (U2): Liste os blocos usando 'consists of'.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "consist of vs classify CPU",
+    "difficulty_score": 3,
+    "xp_reward": 25,
+    "sort_order": 77,
+    "accepted_answers": [
+      {
+        "id": 1663,
+        "question_text": "A desktop computer system consists of input peripherals, the central system unit, and output devices.",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1664,
+        "question_text": "It consists of input devices, the central processing unit, and output devices.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 2050,
+        "hint_order": 1,
+        "hint_text": "Comece com 'It consists of...'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 2051,
+        "hint_order": 2,
+        "hint_text": "Mencione 'input', 'CPU / system unit' e 'output'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 2052,
+        "hint_order": 3,
+        "hint_text": "A desktop computer system consists of input peripherals, the central system unit, and output devices.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "What three main hardware components does a desktop computer system consist of?"
+  },
+  {
+    "id": 941,
+    "level_id": 3,
+    "category_id": 8,
+    "answer_text": "File container versus single grid tab.",
+    "context_text": "CYEV (2.11): Diferencie 'workbook' e 'worksheet'.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "workbook vs worksheet spreadsheets",
+    "difficulty_score": 3,
+    "xp_reward": 25,
+    "sort_order": 78,
+    "accepted_answers": [
+      {
+        "id": 1665,
+        "question_text": "A workbook is the complete spreadsheet file, whereas a worksheet is a single tab of columns and rows inside it.",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1666,
+        "question_text": "A worksheet is one grid page inside a larger workbook file.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 2053,
+        "hint_order": 1,
+        "hint_text": "Contraste arquivo completo vs aba única.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 2054,
+        "hint_order": 2,
+        "hint_text": "Termos: 'file', 'single tab'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 2055,
+        "hint_order": 3,
+        "hint_text": "A workbook is the complete spreadsheet file, whereas a worksheet is a single tab of columns and rows inside it.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "What is the difference between a spreadsheet workbook and a worksheet?"
+  },
+  {
+    "id": 942,
+    "level_id": 3,
+    "category_id": 7,
+    "answer_text": "Turns static text images into editable characters.",
+    "context_text": "CYEV (1.6): Explique a função do software OCR após escanear.",
+    "question_type": "WH_HOW",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "OCR + flatbed scanner workflow",
+    "difficulty_score": 3,
+    "xp_reward": 25,
+    "sort_order": 79,
+    "accepted_answers": [
+      {
+        "id": 1667,
+        "question_text": "OCR software reads the scanned page image and converts printed text into editable words.",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1668,
+        "question_text": "It converts scanned images of text into editable digital documents.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 2056,
+        "hint_order": 1,
+        "hint_text": "Use 'OCR software converts scanned images into editable text'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 2057,
+        "hint_order": 2,
+        "hint_text": "Verbo: 'convert / read'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 2058,
+        "hint_order": 3,
+        "hint_text": "OCR software reads the scanned page image and converts printed text into editable words.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "How can OCR software help after you scan a printed contract on a flatbed scanner?"
   }
 ]

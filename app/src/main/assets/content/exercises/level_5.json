@@ -1804,5 +1804,567 @@
       }
     ],
     "prompt_text": "What helps engineers pinpoint the exact line of code causing a sudden glitch?"
+  },
+  {
+    "id": 955,
+    "level_id": 5,
+    "category_id": 13,
+    "answer_text": "Cloud elasticity adjusts compute nodes automatically to handle sudden traffic surges cleanly.",
+    "context_text": "CPIT B3 (U11): Pergunte como a elasticidade na nuvem lida com picos de tráfego.",
+    "question_type": "WH_HOW",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "cloud elasticity benefits",
+    "difficulty_score": 5,
+    "xp_reward": 35,
+    "sort_order": 35,
+    "accepted_answers": [
+      {
+        "id": 1692,
+        "question_text": "How does cloud elasticity handle sudden traffic surges?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1693,
+        "question_text": "How does elasticity help cloud platforms manage demand spikes?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 2095,
+        "hint_order": 1,
+        "hint_text": "Use 'How does cloud elasticity handle...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 2096,
+        "hint_order": 2,
+        "hint_text": "Termos: 'elasticity', 'traffic surges'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 2097,
+        "hint_order": 3,
+        "hint_text": "How does cloud elasticity handle sudden traffic surges?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 956,
+    "level_id": 5,
+    "category_id": 14,
+    "answer_text": "Technicians align monitors at eye level to prevent repetitive strain injury across the neck and wrists.",
+    "context_text": "Infotech (U7): Pergunte por que técnicos alinham monitores na altura dos olhos.",
+    "question_type": "WH_WHY",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "office ergonomics & RSI prevention",
+    "difficulty_score": 5,
+    "xp_reward": 35,
+    "sort_order": 36,
+    "accepted_answers": [
+      {
+        "id": 1694,
+        "question_text": "Why do technicians align monitors at eye level?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1695,
+        "question_text": "Why should office staff position monitors at eye level?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 2098,
+        "hint_order": 1,
+        "hint_text": "Use 'Why do technicians align monitors...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 2099,
+        "hint_order": 2,
+        "hint_text": "Sigla/Termo: 'repetitive strain injury'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 2100,
+        "hint_order": 3,
+        "hint_text": "Why do technicians align monitors at eye level?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 957,
+    "level_id": 5,
+    "category_id": 15,
+    "answer_text": "The end-effector at the tip of a robotic arm grips, welds, or paints assembly parts.",
+    "context_text": "CPIT B2 (U13): Pergunte o que o efetuador final faz na ponta do braço robótico.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "robotics actuator vs end-effector",
+    "difficulty_score": 5,
+    "xp_reward": 35,
+    "sort_order": 37,
+    "accepted_answers": [
+      {
+        "id": 1696,
+        "question_text": "What does the end-effector do at the tip of a robotic arm?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1697,
+        "question_text": "What task does a robotic end-effector perform?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 2101,
+        "hint_order": 1,
+        "hint_text": "Use 'What does the end-effector do...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 2102,
+        "hint_order": 2,
+        "hint_text": "Substantivo: 'end-effector'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 2103,
+        "hint_order": 3,
+        "hint_text": "What does the end-effector do at the tip of a robotic arm?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 958,
+    "level_id": 5,
+    "category_id": 14,
+    "answer_text": "No, industrial ceramics do not have high ductility; they exhibit extreme brittleness under sharp impact.",
+    "context_text": "Cambridge Eng (U2): Pergunte se cerâmicas industriais têm alta ductilidade.",
+    "question_type": "YES_NO",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "ductility vs brittleness of ceramics",
+    "difficulty_score": 5,
+    "xp_reward": 35,
+    "sort_order": 38,
+    "accepted_answers": [
+      {
+        "id": 1698,
+        "question_text": "Do industrial ceramics have high ductility?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1699,
+        "question_text": "Are industrial ceramics ductile under sharp impact?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 2104,
+        "hint_order": 1,
+        "hint_text": "Inicie com 'Do industrial ceramics have...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 2105,
+        "hint_order": 2,
+        "hint_text": "Propriedades: 'ductility', 'brittleness'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 2106,
+        "hint_order": 3,
+        "hint_text": "Do industrial ceramics have high ductility?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 959,
+    "level_id": 5,
+    "category_id": 14,
+    "answer_text": "Payment portals pass PCI compliance audits because strict encryption protects customer card numbers.",
+    "context_text": "CPIT B3 (U13): Pergunte por que portais de pagamento passam por auditorias de PCI compliance.",
+    "question_type": "WH_WHY",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "PCI compliance in online retail",
+    "difficulty_score": 5,
+    "xp_reward": 35,
+    "sort_order": 39,
+    "accepted_answers": [
+      {
+        "id": 1700,
+        "question_text": "Why do payment portals pass PCI compliance audits?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1701,
+        "question_text": "Why must payment portals maintain PCI compliance?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 2107,
+        "hint_order": 1,
+        "hint_text": "Use 'Why do payment portals pass...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 2108,
+        "hint_order": 2,
+        "hint_text": "Termo: 'PCI compliance'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 2109,
+        "hint_order": 3,
+        "hint_text": "Why do payment portals pass PCI compliance audits?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 960,
+    "level_id": 5,
+    "category_id": 15,
+    "answer_text": "Civil engineers store satellite elevation layers inside a GIS platform for flood mapping.",
+    "context_text": "CPIT B2 (U10): Pergunte onde engenheiros civis armazenam camadas de elevação por satélite.",
+    "question_type": "WH_WHERE",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "GIS remote sensing applications",
+    "difficulty_score": 5,
+    "xp_reward": 35,
+    "sort_order": 40,
+    "accepted_answers": [
+      {
+        "id": 1702,
+        "question_text": "Where do civil engineers store satellite elevation layers for flood mapping?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1703,
+        "question_text": "Where are remote sensing layers stored?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 2110,
+        "hint_order": 1,
+        "hint_text": "Use 'Where do civil engineers store...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 2111,
+        "hint_order": 2,
+        "hint_text": "Sigla: 'GIS'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 2112,
+        "hint_order": 3,
+        "hint_text": "Where do civil engineers store satellite elevation layers for flood mapping?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 961,
+    "level_id": 5,
+    "category_id": 14,
+    "answer_text": "Yes, zinc coatings protect outdoor steel frames against saltwater corrosion.",
+    "context_text": "Cambridge Eng (U2): Forme uma tag question sobre revestimento de zinco proteger aço contra corrosão.",
+    "question_type": "TAG",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "galvanizing steel corrosion prevention",
+    "difficulty_score": 5,
+    "xp_reward": 35,
+    "sort_order": 41,
+    "accepted_answers": [
+      {
+        "id": 1704,
+        "question_text": "Zinc coatings protect outdoor steel frames against saltwater corrosion, don't they?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      }
+    ],
+    "hints": [
+      {
+        "id": 2113,
+        "hint_order": 1,
+        "hint_text": "Sujeito plural ('coatings') no Present Simple pede tag ', don't they?'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 2114,
+        "hint_order": 2,
+        "hint_text": "Termo: 'corrosion'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 2115,
+        "hint_order": 3,
+        "hint_text": "Zinc coatings protect outdoor steel frames against saltwater corrosion, don't they?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 962,
+    "level_id": 5,
+    "category_id": 14,
+    "answer_text": "An egress filter inspects outgoing network packets to stop unauthorized data leaks early.",
+    "context_text": "CPIT B3 (U13): Pergunte o que um filtro de saída (egress filter) inspeciona.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "QUESTION_FROM_ANSWER",
+    "grammar_focus": "ingress vs egress filters",
+    "difficulty_score": 5,
+    "xp_reward": 35,
+    "sort_order": 42,
+    "accepted_answers": [
+      {
+        "id": 1705,
+        "question_text": "What does an egress filter inspect to stop unauthorized data leaks?",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1706,
+        "question_text": "What traffic does an egress filter check?",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 2116,
+        "hint_order": 1,
+        "hint_text": "Use 'What does an egress filter inspect...?'",
+        "hint_type": "structural"
+      },
+      {
+        "id": 2117,
+        "hint_order": 2,
+        "hint_text": "Expressão: 'egress filter'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 2118,
+        "hint_order": 3,
+        "hint_text": "What does an egress filter inspect to stop unauthorized data leaks?",
+        "hint_type": "answer"
+      }
+    ]
+  },
+  {
+    "id": 963,
+    "level_id": 5,
+    "category_id": 13,
+    "answer_text": "Managed runtime and ready web apps versus raw servers.",
+    "context_text": "CPIT B3 (U11): Diferencie IaaS de PaaS e SaaS.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "IaaS vs SaaS cloud models",
+    "difficulty_score": 5,
+    "xp_reward": 35,
+    "sort_order": 43,
+    "accepted_answers": [
+      {
+        "id": 1707,
+        "question_text": "IaaS rents raw servers and storage, PaaS manages the deployment runtime, and SaaS delivers finished software over the web.",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1708,
+        "question_text": "IaaS gives infrastructure control, while PaaS and SaaS handle servers and updates automatically.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 2119,
+        "hint_order": 1,
+        "hint_text": "Compare os três níveis em sequência lógica.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 2120,
+        "hint_order": 2,
+        "hint_text": "Use termos: 'raw servers', 'runtime', 'finished software'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 2121,
+        "hint_order": 3,
+        "hint_text": "IaaS rents raw servers and storage, PaaS manages the deployment runtime, and SaaS delivers finished software over the web.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "How does a PaaS or SaaS cloud model differ from renting raw virtual machines on IaaS?"
+  },
+  {
+    "id": 964,
+    "level_id": 5,
+    "category_id": 14,
+    "answer_text": "Power isolation and anti-static precautions.",
+    "context_text": "Infotech / Cambridge U7: Escreva uma regra clara de segurança usando 'Avoid + -ing' ou 'Disconnect'.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "safety precaution imperative + avoid -ing",
+    "difficulty_score": 5,
+    "xp_reward": 35,
+    "sort_order": 44,
+    "accepted_answers": [
+      {
+        "id": 1709,
+        "question_text": "Disconnect mains electricity before removing panels, and avoid touching live capacitors inside the chassis.",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1710,
+        "question_text": "Always unplug mains power first and avoid working on live circuits.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 2122,
+        "hint_order": 1,
+        "hint_text": "Comece com verbo no imperativo ('Disconnect / Unplug') e inclua 'avoid + -ing'.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 2123,
+        "hint_order": 2,
+        "hint_text": "Termos: 'mains electricity', 'live capacitors'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 2124,
+        "hint_order": 3,
+        "hint_text": "Disconnect mains electricity before removing panels, and avoid touching live capacitors inside the chassis.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "What safety notice should technicians follow before opening an energized server chassis?"
+  },
+  {
+    "id": 965,
+    "level_id": 5,
+    "category_id": 15,
+    "answer_text": "Cameras scan parts and algorithms detect defects.",
+    "context_text": "CPIT B2 (U15): Explique como visão computacional e reconhecimento de padrões operam juntos.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "computer vision + pattern recognition",
+    "difficulty_score": 5,
+    "xp_reward": 35,
+    "sort_order": 45,
+    "accepted_answers": [
+      {
+        "id": 1711,
+        "question_text": "Cameras capture real-time images while pattern recognition algorithms inspect products for hairline cracks or misalignments.",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1712,
+        "question_text": "Computer vision captures part frames and pattern recognition identifies manufacturing defects automatically.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 2125,
+        "hint_order": 1,
+        "hint_text": "Conecte câmera/imagem ao algoritmo que detecta falhas.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 2126,
+        "hint_order": 2,
+        "hint_text": "Termos: 'pattern recognition', 'defects'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 2127,
+        "hint_order": 3,
+        "hint_text": "Cameras capture real-time images while pattern recognition algorithms inspect products for hairline cracks or misalignments.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "How do factory inspection robots use computer vision and pattern recognition together?"
+  },
+  {
+    "id": 966,
+    "level_id": 5,
+    "category_id": 14,
+    "answer_text": "Electrical conduction versus heat and electrical insulation.",
+    "context_text": "Cambridge Eng (U2): Justifique a escolha de cobre e cerâmica.",
+    "question_type": "WH_WHAT",
+    "exercise_mode": "ANSWER_FROM_QUESTION",
+    "grammar_focus": "copper conductivity vs ceramic heat resistance",
+    "difficulty_score": 5,
+    "xp_reward": 35,
+    "sort_order": 46,
+    "accepted_answers": [
+      {
+        "id": 1713,
+        "question_text": "Copper offers exceptional electrical conductivity and ductility, whereas ceramic resists extreme heat and blocks current safely.",
+        "is_primary": true,
+        "match_threshold": 0.85
+      },
+      {
+        "id": 1714,
+        "question_text": "Copper conducts current efficiently, while ceramic acts as a heat-resistant insulator.",
+        "is_primary": false,
+        "match_threshold": 0.8
+      }
+    ],
+    "hints": [
+      {
+        "id": 2128,
+        "hint_order": 1,
+        "hint_text": "Contraste 'conductivity/ductility' do cobre com a resistência térmica da cerâmica.",
+        "hint_type": "structural"
+      },
+      {
+        "id": 2129,
+        "hint_order": 2,
+        "hint_text": "Use 'whereas'.",
+        "hint_type": "vocabulary"
+      },
+      {
+        "id": 2130,
+        "hint_order": 3,
+        "hint_text": "Copper offers exceptional electrical conductivity and ductility, whereas ceramic resists extreme heat and blocks current safely.",
+        "hint_type": "answer"
+      }
+    ],
+    "prompt_text": "Why are motor windings made of copper while high-voltage insulators are made of ceramic?"
   }
 ]
